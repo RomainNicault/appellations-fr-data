@@ -21,5 +21,7 @@ for r in index:
         erreurs.append(f"lien PDF absent : {r['slug']}")
 if len(list((RACINE / 'appellations').glob('*.json'))) != len(index):
     erreurs.append('nombre de fiches différent de l\'index')
+if not (RACINE / 'appellation_couleur.csv').exists():
+    erreurs.append('appellation_couleur.csv absent')
 print(len(index), 'appellations,', len(erreurs), 'erreur(s)')
 sys.exit(1 if erreurs else 0)

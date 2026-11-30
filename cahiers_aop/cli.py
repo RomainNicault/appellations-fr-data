@@ -75,9 +75,12 @@ def rafraichir():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog='cahiers')
-    ap.add_argument('commande', choices=['regenerer', 'rafraichir'])
+    ap.add_argument('commande', choices=['regenerer', 'rafraichir', 'table'])
     ap.add_argument('--dest', default=str(EXPORT))
     a = ap.parse_args(argv)
+    if a.commande == 'table':
+        from cahiers_aop import table
+        return table.main(['--export', a.dest])
     if a.commande == 'rafraichir':
         rafraichir()
     regenerer(a.dest)

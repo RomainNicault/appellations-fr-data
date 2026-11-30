@@ -41,3 +41,25 @@ Chaque champ garde `brut` : en cas de doute, la section d'origine prime sur `val
 ## index.csv
 
 Une ligne par appellation : `slug`, `nom`, `statut`, `motif_code`, `date_acte`, `date_source`, `methode`, `via`, `bo_uuid`, `pdf_sha256`, `pdf_url`, puis un résumé des champs : `champs_segment`, `couleurs`, `n_communes`, `n_cepages`, `n_rendements`, `n_butoirs`.
+
+## appellation_couleur.csv
+
+Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `effervescent`, ou `non_renseignee` si aucune couleur n'est identifiée). Généré par `cahiers-aop table` ; les champs en JSON sont sérialisés en texte. Une couleur est retenue si le cahier, le référentiel INAO SIQO ou les volumes Douanes la signalent.
+
+| Champ | Contenu | Grain d'origine |
+|---|---|---|
+| `appellation_id`, `couleur`, `slug`, `nom` | Clé et identité | |
+| `regions` | Régions viticoles (liste JSON) | appellation |
+| `signe`, `delegation_inao`, `produits_siqo` | Signe (AOC/AOP), délégation INAO, nombre de produits SIQO de cette couleur | appellation, produits par couleur |
+| `cahier_statut`, `cahier_date_acte`, `cahier_pdf_url`, `couleur_au_cahier` | Cahier retenu ; la couleur figure-t-elle au cahier (1 ou 0) | appellation |
+| `cepages`, `rendement_hl_ha`, `rendement_butoir_hl_ha`, `rendements`, `n_communes` | Cépages et rendements du cahier ; rendement vide si ambigu entre couleurs | couleur si le cahier distingue, sinon appellation |
+| `densite_min_pieds_ha`, `degre_naturel_min_pct`, `degre_naturel_max_pct`, `vendange_manuelle`, `irrigation`, `enrichissement`, `elevage_min_mois`, `regles` | Règles de production (voir `champs.regles`) | appellation |
+| `date_creation`, `date_creation_approximative`, `date_creation_source` | Première reconnaissance, ISO jour ou année ; approximative signalée | appellation |
+| `surface_moy_ha` | Surface moyenne déclarée (Douanes, campagnes publiques) | appellation seulement |
+| `volume_moy_hl`, `campagnes` | Volume annuel moyen par couleur (Douanes) ; vide pour le gris et quand la répartition est exclue | couleur |
+| `qualite` | Provenance et grain de chaque valeur (JSON) | |
+| `contrainte_score`, `contrainte_composantes` | Indice de contrainte et rangs par composante | |
+
+### Indice de contrainte
+
+`contrainte_score` va de 0 (cahier ouvert) à 100 (très contraint). C'est la moyenne des rangs centiles, parmi toutes les lignes où la valeur existe, de neuf composantes à poids égaux : peu de cépages, rendement bas, aire étroite (peu de communes), densité de plantation élevée, degré naturel minimum élevé, élevage minimum long, vendange manuelle, irrigation interdite, enrichissement interdit. L'indice reste vide sous quatre composantes connues. Il mesure la rigidité écrite du cahier, pas la dispersion sensorielle des vins. Les valeurs d'une appellation sont souvent identiques entre couleurs, faute de règles distinctes. Les poids sont un choix : discutez-les en issue.

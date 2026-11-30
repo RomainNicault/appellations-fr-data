@@ -1,0 +1,194 @@
+"""Table appellation × couleur : compile export des cahiers, SIQO, dates, Douanes et régions ; indice de contrainte.
+
+Entrées : export/appellations/*.json (cahiers) et cahiers_aop/data/ (faits Douanes, dates, exclusions, SIQO, régions).
+Sortie : export/appellation_couleur.csv, une ligne par appellation × couleur ; champs JSON sérialisés en texte.
+Usage : cahiers-aop table [--export DIR]
+"""
+import argparse
+import csv
+import json
+import unicodedata
+from pathlib import Path
+
+from cahiers_aop import DATA, EXPORT
+
+COULEURS = ('rouge', 'rose', 'blanc', 'gris', 'effervescent')
+INCONNUE = 'non_renseignee'
+def norm(texte):
+    texte = unicodedata.normalize('NFKD', texte.casefold())
+    return ''.join(c for c in texte if not unicodedata.combining(c))
+
+
+def couleur_de(mot):
+    mot = norm(mot)
+    for c in COULEURS:
+        if c in mot:
+            return c
+    return None
+
+
+def lire_json(nom):
+    return json.loads((DATA / nom).read_text(encoding='utf-8'))
+
+
+def lire_faits():
+    """Mesures Douanes et date du décret par appellation, depuis faits_appellations.csv."""
+    with (DATA / 'faits_appellations.csv').open(encoding='utf-8', newline='') as f:
+        return {r['appellation_id']: r for r in csv.DictReader(f)}
+
+
+def nombre(texte):
+    return float(texte) if texte not in (None, '') else None
+
+
+def rendements_couleur(champs, couleur):
+    rd = ((champs or {}).get('rendements') or {}).get('valeurs') or {}
+    out = {}
+    for cle in ('rendement', 'rendement_butoir'):
+        vals = rd.get(cle) or []
+        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if len(vals) == 1 else [])
+        out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
+    return out, rd
+
+
+def cepages_couleur(champs, couleur):
+    blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
+    noms, retenus = [], [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])] or [b for b in blocs if not b['couleurs']]
+    for b in retenus:
+        for cle in ('principaux', 'accessoires', 'complementaires'):
+            noms += [c['nom'] for c in b.get(cle, [])]
+    return sorted(set(noms))
+
+
+# Composante : (indice dans la ligne, sens). Sens +1 : valeur haute = cahier plus contraignant ; -1 : valeur basse.
+COMPOSANTES = {
+    'cepages': (-1, lambda r: len(json.loads(r['cepages'])) or None if r['cepages'] else None),
+    'rendement': (-1, lambda r: r['rendement_hl_ha']),
+    'densite': (+1, lambda r: r['densite_min_pieds_ha']),
+    'aire': (-1, lambda r: r['n_communes'] or None),
+    'degre_min': (+1, lambda r: r['degre_naturel_min_pct']),
+    'elevage': (+1, lambda r: r['elevage_min_mois']),
+    'vendange_manuelle': (+1, lambda r: r['vendange_manuelle']),
+    'irrigation_interdite': (+1, lambda r: None if r['irrigation'] is None else int(r['irrigation'] == 'interdite')),
+    'enrichissement_interdit': (+1, lambda r: None if r['enrichissement'] is None else int(r['enrichissement'] == 'interdit')),
+}
+SEUIL_COMPOSANTES = 4
+
+
+def rang_percentile(valeurs):
+    """Rang centile moyen (0 à 100) de chaque valeur parmi les valeurs connues, ex æquo au rang moyen."""
+    tri = sorted(valeurs)
+    n = len(tri)
+    out = []
+    for v in valeurs:
+        bas = sum(1 for x in tri if x < v)
+        egal = sum(1 for x in tri if x == v)
+        out.append(100 * (bas + (egal - 1) / 2) / (n - 1) if n > 1 else 50.0)
+    return out
+
+
+def ajouter_contrainte(lignes):
+    """Indice de contrainte (0 = ouvert, 100 = très contraint) : moyenne des rangs centiles des composantes connues.
+
+    Au moins SEUIL_COMPOSANTES composantes sont requises, sinon l'indice reste vide. Poids égaux."""
+    rangs = {}
+    for nom, (sens, f) in COMPOSANTES.items():
+        idx = [(i, f(d)) for i, d in enumerate(lignes)]
+        idx = [(i, v) for i, v in idx if v is not None]
+        for (i, _), rang in zip(idx, rang_percentile([v for _, v in idx])):
+            rangs.setdefault(i, {})[nom] = round(rang if sens > 0 else 100 - rang, 1)
+    for i, ligne in enumerate(lignes):
+        comp = rangs.get(i, {})
+        ligne['contrainte_score'] = round(sum(comp.values()) / len(comp), 1) if len(comp) >= SEUIL_COMPOSANTES else None
+        ligne['contrainte_composantes'] = json.dumps(comp, ensure_ascii=False)
+    return lignes
+
+
+COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
+            'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
+            'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
+            'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'date_creation', 'date_creation_approximative',
+            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', 'contrainte_score', 'contrainte_composantes')
+
+
+def dates_creation(faits):
+    """Date de création par appellation : décret de la référence, sinon dates complémentaires (approximatives signalées)."""
+    out = {i: {'date': r['date_decret'], 'approximative': False, 'source': r['source_date']} for i, r in faits.items() if r['date_decret']}
+    for ligne in lire_json('faits_dates_complement.json'):
+        out.setdefault(ligne['appellation_id'], {'date': ligne['date'], 'approximative': bool(ligne['approximative']) or len(ligne['date']) == 4,
+                                                 'source': ligne['source']})
+    return out
+
+
+def construire_lignes(export=EXPORT):
+    identite = lire_json('appellations.json')
+    faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
+    dates = dates_creation(faits)
+    exclues = lire_json('faits_mesures_exclues.json')
+    lignes = []
+    for appellation in sorted(identite, key=lambda j: j['slug']):
+        ident, slug = appellation['appellation_id'], appellation['slug']
+        f = Path(export) / 'appellations' / f'{slug}.json'
+        fiche = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+        champs, cahier = fiche.get('champs'), fiche.get('cahier') or {}
+        app_siqo = siqo.get((fiche.get('siqo') or {}).get('id_appellation'), {})
+        rf = faits.get(ident) if slug not in exclues['toute_mesure'] else None
+        parts = slug not in exclues['repartition']
+        volumes = {c: (nombre(rf.get(f'{c}_hl')) if rf and (parts or c == 'effervescent') else None) for c in COULEURS if c != 'gris'}
+        couleurs_cahier = {couleur_de(c) for c in ((champs or {}).get('couleurs_types') or {}).get('valeurs', {}).get('couleurs', [])} - {None}
+        couleurs = couleurs_cahier | set(app_siqo.get('couleurs', {})) | {c for c, v in volumes.items() if v}
+        d = dates.get(ident)
+        rg = ((champs or {}).get('regles') or {}).get('valeurs') or {}
+        n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
+        for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
+            rend, rd = rendements_couleur(champs, c)
+            qualite = {'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
+                       'volume': 'couleur' if volumes.get(c) else 'absent',
+                       'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
+                                                          ('douanes', bool(volumes.get(c)))) if ok],
+                       'rendement': 'couleur' if rend['rendement'] is not None else 'absent_ou_ambigu'}
+            camp = (rf or {}).get(f'campagnes_{c}') or (rf or {}).get('campagnes') or ''
+            lignes.append({
+                'appellation_id': ident, 'couleur': c, 'slug': slug, 'nom': fiche.get('nom') or appellation['nom'],
+                'regions': json.dumps(regions.get(ident, []), ensure_ascii=False), 'signe': app_siqo.get('signe'),
+                'delegation_inao': app_siqo.get('delegation'), 'produits_siqo': app_siqo.get('couleurs', {}).get(c, 0),
+                'cahier_statut': fiche.get('statut'), 'cahier_date_acte': (cahier.get('acte') or {}).get('date') or cahier.get('date_bo'),
+                'cahier_pdf_url': cahier.get('pdf_url'), 'couleur_au_cahier': int(c in couleurs_cahier),
+                'cepages': json.dumps(cepages_couleur(champs, c), ensure_ascii=False) if champs else None,
+                'rendement_hl_ha': rend['rendement'], 'rendement_butoir_hl_ha': rend['rendement_butoir'],
+                'rendements': json.dumps(rd, ensure_ascii=False) if rd else None, 'n_communes': n_com,
+                'densite_min_pieds_ha': rg.get('densite_min_pieds_ha'),
+                'degre_naturel_min_pct': (rg.get('degre_naturel_min_pct') or {}).get('min'),
+                'degre_naturel_max_pct': (rg.get('degre_naturel_min_pct') or {}).get('max'),
+                'vendange_manuelle': int(rg['vendange_manuelle']) if 'vendange_manuelle' in rg else None,
+                'irrigation': rg.get('irrigation'), 'enrichissement': rg.get('enrichissement'), 'elevage_min_mois': rg.get('elevage_min_mois'),
+                'regles': json.dumps(rg, ensure_ascii=False) if rg else None,
+                'date_creation': d and d['date'], 'date_creation_approximative': int(d['approximative']) if d else None,
+                'date_creation_source': d and d['source'], 'surface_moy_ha': nombre(rf.get('surface_moy_ha')) if rf else None,
+                'volume_moy_hl': volumes.get(c) or None, 'campagnes': camp or None,
+                'qualite': json.dumps(qualite, ensure_ascii=False)})
+    return ajouter_contrainte(lignes)
+
+
+def ecrire(lignes, export=EXPORT):
+    chemin = Path(export) / 'appellation_couleur.csv'
+    part = chemin.with_name(chemin.name + '.part')
+    with part.open('w', encoding='utf-8', newline='') as f:
+        w = csv.DictWriter(f, fieldnames=COLONNES, extrasaction='raise', lineterminator='\n')
+        w.writeheader()
+        w.writerows(lignes)
+    part.replace(chemin)
+    return chemin
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog='cahiers-aop table')
+    ap.add_argument('--export', default=str(EXPORT))
+    a = ap.parse_args(argv)
+    lignes = construire_lignes(a.export)
+    chemin = ecrire(lignes, a.export)
+    print(len(lignes), 'lignes,', len({r['appellation_id'] for r in lignes}), 'appellations ->', chemin)
+
+
+if __name__ == '__main__':
+    main()
