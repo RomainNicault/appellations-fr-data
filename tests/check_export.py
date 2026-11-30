@@ -23,5 +23,12 @@ if len(list((RACINE / 'appellations').glob('*.json'))) != len(index):
     erreurs.append('nombre de fiches différent de l\'index')
 if not (RACINE / 'appellation_couleur.csv').exists():
     erreurs.append('appellation_couleur.csv absent')
+import csv as _csv
+sources = set(line.split(':')[0] for line in (Path(__file__).resolve().parent.parent / 'cahiers_aop' / 'data' / 'sources.yaml').read_text().splitlines() if line and not line.startswith((' ', '#')))
+with (RACINE / 'faits.csv').open(newline='') as _f:
+    for _r in _csv.DictReader(_f):
+        if _r['source'] not in sources:
+            erreurs.append(f"source inconnue : {_r['source']}")
+            break
 print(len(index), 'appellations,', len(erreurs), 'erreur(s)')
 sys.exit(1 if erreurs else 0)

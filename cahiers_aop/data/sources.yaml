@@ -1,0 +1,49 @@
+# Registre des sources : une entrée par identifiant cité dans export/faits.csv.
+bo_agri:
+  nom: Bulletin officiel du ministère de l'Agriculture (cahiers des charges homologués)
+  url: https://info.agriculture.gouv.fr/boagri/
+  licence: Licence Ouverte 2.0
+  mise_a_jour: par cahier (date d'acte dans la fiche)
+  perimetre: AOP viticoles, un document par appellation ou groupe
+inao_siqo:
+  nom: INAO, référentiel des produits SIQO (aires et produits)
+  url: https://www.data.gouv.fr/datasets/aires-et-produits-aoc-aop-et-igp/
+  licence: Licence Ouverte 2.0
+  mise_a_jour: 2025-12-31
+  perimetre: signe, délégation, produits par couleur, code produit Douanes
+inao_aires:
+  nom: INAO, aires géographiques des AOC/AOP (communes)
+  url: https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop/
+  licence: Licence Ouverte 2.0
+  mise_a_jour: 2025-10-09
+  perimetre: liste officielle des communes par aire
+geo_api:
+  nom: geo.api.gouv.fr, centres de communes
+  url: https://geo.api.gouv.fr/communes
+  licence: Licence Ouverte 2.0
+  mise_a_jour: à la collecte
+  perimetre: centres de communes (diamètre d'aire)
+douane_production:
+  nom: Douanes, superficies et volumes en production par produit (déclarations de récolte)
+  url: https://www.douane.gouv.fr/la-douane/opendata
+  licence: Licence Ouverte 2.0
+  mise_a_jour: campagnes 2021 à 2024
+  perimetre: surface, volume total produit, par code produit
+decrets_reconnaissance:
+  nom: Décrets de reconnaissance (Légifrance, eAmbrosia, INAO, Wikipédia selon la ligne)
+  url: https://www.legifrance.gouv.fr/
+  licence: Licence Ouverte 2.0 pour les textes officiels ; autres sources citées par ligne
+  mise_a_jour: par ligne
+  perimetre: date de première reconnaissance, approximative signalée
+classification_regions:
+  nom: Rattachement des appellations aux régions viticoles (projet Laureati)
+  url: https://github.com/RomainNicault/appellations-fr-data
+  licence: Licence Ouverte 2.0
+  mise_a_jour: à la publication
+  perimetre: régions
+calcul:
+  nom: Calculs du dépôt (indice de contrainte)
+  url: https://github.com/RomainNicault/appellations-fr-data
+  licence: Licence Ouverte 2.0
+  mise_a_jour: à chaque régénération
+  perimetre: indice dérivé, best effort

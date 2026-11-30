@@ -24,6 +24,12 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(m['surface'], 115.0)
         self.assertEqual(table.mesures_douanes('215', 'gris', codes, produits), None)
 
+    def test_filtre_par_couleur_de_baie(self):
+        champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [], 'cepages': [
+            {'nom': 'niellucio', 'couleur_baie': 'N'}, {'nom': 'vermentino', 'couleur_baie': 'B'}]}]}}
+        self.assertEqual(table.cepages_couleur(champs, 'rouge'), ['niellucio'])
+        self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['vermentino'])
+
 
 if __name__ == '__main__':
     unittest.main()

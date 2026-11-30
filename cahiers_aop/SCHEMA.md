@@ -65,3 +65,8 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 ### Indice de contrainte
 
 `contrainte_score` va de 0 (cahier ouvert) à 100 (très contraint). C'est la moyenne des rangs centiles, parmi toutes les lignes où la valeur existe, de neuf composantes à poids égaux : peu de cépages, rendement bas, aire étroite (peu de communes), densité de plantation élevée, degré naturel minimum élevé, élevage minimum long, vendange manuelle, irrigation interdite, enrichissement interdit. L'indice reste vide sous quatre composantes connues. Il mesure la rigidité écrite du cahier, pas la dispersion sensorielle des vins. Les valeurs d'une appellation sont souvent identiques entre couleurs, faute de règles distinctes. Les poids sont un choix : discutez-les en issue.
+
+## faits.csv
+
+Table longue de provenance : une ligne par valeur de `appellation_couleur.csv`. Colonnes : `appellation_id`, `slug`, `couleur`, `champ`, `valeur`, `source` (identifiant de `cahiers_aop/data/sources.yaml`, avec licence et date de mise à jour), `url`, `extrait` (passage du cahier ou précision), `methode`, `confiance`, `collecte`.
+`methode` : `officiel` (valeur lue telle quelle dans une source officielle), `regle` (extraite d'un cahier par règles), `modele` (lue par un modèle, citation vérifiée mot pour mot dans le cahier), `calcul` (dérivée). `confiance` : `haute` (source officielle structurée), `moyenne` (règles, relue par échantillon), `basse` (modèle, date approximative, indice).

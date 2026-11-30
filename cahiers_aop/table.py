@@ -52,12 +52,18 @@ def rendements_couleur(champs, couleur):
     return out, rd
 
 
+BAIES = {'rouge': {'N', 'Rg'}, 'rose': {'N', 'Rg', 'G', 'Rs'}, 'blanc': {'B', 'G', 'Rs'}}
+
+
 def cepages_couleur(champs, couleur):
+    """Cépages de la couleur : blocs qui la citent ; sinon blocs sans couleur, filtrés par la couleur de la baie (N, B, G, Rs, Rg)."""
     blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
-    noms, retenus = [], [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])] or [b for b in blocs if not b['couleurs']]
+    explicites = [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])]
+    retenus, filtre = (explicites, None) if explicites else ([b for b in blocs if not b['couleurs']], BAIES.get(couleur))
+    noms = []
     for b in retenus:
         for cle in ('principaux', 'accessoires', 'complementaires', 'cepages'):
-            noms += [c['nom'] for c in b.get(cle, [])]
+            noms += [c['nom'] for c in b.get(cle, []) if filtre is None or c.get('couleur_baie') in filtre]
     return sorted(set(noms))
 
 
@@ -153,6 +159,22 @@ def aire_de(nom, mere, aires):
     return None, None
 
 
+def lectures_modele():
+    """Valeurs lues par le second lecteur (citation vérifiée mot pour mot), par appellation ; absentes si le fichier n'existe pas."""
+    f = DATA / 'lectures.json'
+    return json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+
+
+def complete(valeur, lu, cle, mini=True):
+    """Valeur par règle si elle existe, sinon plus petite valeur lue par le modèle (ou la plus grande si mini est faux)."""
+    if valeur is not None:
+        return valeur, 'regle'
+    vals = [v['valeur'] for v in lu.get(cle, [])]
+    if not vals:
+        return None, None
+    return (min(vals) if mini else max(vals)), 'modele'
+
+
 def construire_lignes(export=EXPORT):
     identite = lire_json('appellations.json')
     faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
@@ -161,6 +183,7 @@ def construire_lignes(export=EXPORT):
     aires = lire_json('aires_etendue.json')
     jointure = lire_json('jointure.json')
     siqo_codes, produits = lire_json('siqo_codes.json'), lire_json('douanes_produits.json')
+    lectures = lectures_modele()
     lignes = []
     for appellation in sorted(identite, key=lambda j: j['slug']):
         ident, slug = appellation['appellation_id'], appellation['slug']
@@ -177,11 +200,22 @@ def construire_lignes(export=EXPORT):
         apps = jointure.get(slug, {}).get('apps', [])
         id_siqo = (fiche.get('siqo') or {}).get('id_appellation')
         aire, aire_source = aire_de(appellation['nom'], apps[0][1] if len(apps) == 1 else None, aires)
-        rg = ((champs or {}).get('regles') or {}).get('valeurs') or {}
+        rg = dict(((champs or {}).get('regles') or {}).get('valeurs') or {})
+        lu = (lectures.get(slug) or {}).get('valeurs') or {}
+        origine = {}
+        for cle, source_cle, mini in (('elevage_min_mois', 'elevage_min_mois', True),):
+            valeur, o = complete(rg.get(cle), lu, source_cle, mini)
+            if o == 'modele':
+                rg[cle] = int(valeur)
+                origine[cle] = 'modele'
+        if 'degre_naturel_min_pct' not in rg and lu.get('degre_naturel_min_pct'):
+            vals = [v['valeur'] for v in lu['degre_naturel_min_pct']]
+            rg['degre_naturel_min_pct'] = dict(min=min(vals), max=max(vals))
+            origine['degre_naturel_min_pct'] = 'modele'
         n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
             rend, rd = rendements_couleur(champs, c)
-            qualite = {'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
+            qualite = {'origine_modele': sorted(origine), 'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
                        'volume': 'couleur' if volumes.get(c) else 'absent',
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
                                                           ('douanes', bool(volumes.get(c)))) if ok],
@@ -232,6 +266,10 @@ def main(argv=None):
     a = ap.parse_args(argv)
     lignes = construire_lignes(a.export)
     chemin = ecrire(lignes, a.export)
+    from cahiers_aop import faits
+    with chemin.open(encoding='utf-8', newline='') as f:
+        n_faits = faits.ecrire(list(csv.DictReader(f)), a.export)
+    print(n_faits, 'faits ->', Path(a.export) / 'faits.csv')
     print(len(lignes), 'lignes,', len({r['appellation_id'] for r in lignes}), 'appellations ->', chemin)
 
 
