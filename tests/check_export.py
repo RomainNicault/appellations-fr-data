@@ -30,5 +30,14 @@ with (RACINE / 'faits.csv').open(newline='') as _f:
         if _r['source'] not in sources:
             erreurs.append(f"source inconnue : {_r['source']}")
             break
+_contrat = json.loads((Path(__file__).resolve().parent.parent / 'cahiers_aop' / 'data' / 'contrat.json').read_text())
+with (RACINE / 'appellation_couleur.csv').open(newline='') as _f:
+    _lecteur = _csv.DictReader(_f)
+    _manquantes = [c for c in _contrat['colonnes'] if c not in (_lecteur.fieldnames or [])]
+    if _manquantes:
+        erreurs.append(f'colonnes du contrat absentes : {_manquantes}')
+    _cles = [(r['appellation_id'], r['couleur']) for r in _lecteur]
+    if len(_cles) != len(set(_cles)):
+        erreurs.append('clé appellation_id × couleur dupliquée')
 print(len(index), 'appellations,', len(erreurs), 'erreur(s)')
 sys.exit(1 if erreurs else 0)

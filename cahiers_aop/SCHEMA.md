@@ -70,3 +70,7 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 
 Table longue de provenance : une ligne par valeur de `appellation_couleur.csv`. Colonnes : `appellation_id`, `slug`, `couleur`, `champ`, `valeur`, `source` (identifiant de `cahiers_aop/data/sources.yaml`, avec licence et date de mise à jour), `url`, `extrait` (passage du cahier ou précision), `methode`, `confiance`, `collecte`.
 `methode` : `officiel` (valeur lue telle quelle dans une source officielle), `regle` (extraite d'un cahier par règles), `modele` (lue par un modèle, citation vérifiée mot pour mot dans le cahier), `calcul` (dérivée). `confiance` : `haute` (source officielle structurée), `moyenne` (règles, relue par échantillon), `basse` (modèle, date approximative, indice).
+
+## Contrat de consommation
+
+`cahiers_aop/data/contrat.json` liste les colonnes stables de `appellation_couleur.csv` avec leur type (`texte`, `entier`, `reel`, `json`), la clé (`appellation_id`, `couleur`) et une version sémantique. Ajouter une colonne change la version mineure ; retirer, renommer ou retyper une colonne change la version majeure et doit d'abord figurer dans `deprecie` pendant une version mineure. Un consommateur qui épingle une révision peut vérifier ce fichier avant de monter l'épingle.
