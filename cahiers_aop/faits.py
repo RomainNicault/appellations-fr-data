@@ -46,7 +46,9 @@ def lignes(table, export=EXPORT, collecte=''):
             fiches[r['slug']] = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     for r in table:
         fiche = fiches[r['slug']]
-        origine = set(json.loads(r['qualite']).get('origine_modele', []))
+        qualite = json.loads(r['qualite'])
+        origine = set(qualite.get('origine_modele', []))
+        corriges = set(qualite.get('origine_correction', []))
         base = dict(appellation_id=r['appellation_id'], slug=r['slug'], couleur=r['couleur'], collecte=collecte)
 
         def ligne(champ, source, url, methode, confiance, extrait=''):
@@ -68,6 +70,8 @@ def lignes(table, export=EXPORT, collecte=''):
         sortie += [ligne(c, 'calcul', URL['calcul'], 'calcul', 'basse', r['contrainte_composantes']) for c in CALCUL]
         for x in sortie:
             if x:
+                if x['champ'] in corriges:
+                    x.update(methode='correction', confiance='haute')
                 yield x
 
 

@@ -16,6 +16,10 @@ Les fichiers de `export/` sont **générés**. Ne les modifiez pas à la main : 
 
 Le cron de Talaria régénère `export/` à partir des sources et le publie : votre correction apparaît dans l'export après fusion.
 
+## Corriger une valeur : `corrections/corrections.csv`
+
+Quand une valeur extraite est fausse et que la règle d'extraction n'est pas à changer, ajoutez une ligne à `corrections/corrections.csv` (voir `corrections/README.md`) avec le lien et l'extrait du texte officiel. La preuve est obligatoire ; le test refuse une correction sans preuve. La correction prime sur la règle et sur le modèle et apparaît dans `export/faits.csv` avec `methode: correction`.
+
 ## Signaler une erreur de donnée
 
 Ouvrez une issue « Erreur dans une fiche » avec : l'appellation (`slug`), le champ, la valeur publiée, la valeur attendue, et le passage du cahier officiel qui le prouve (page du PDF, lien BO Agri). Sans passage officiel, la correction ne peut pas être retenue.

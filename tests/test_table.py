@@ -1,5 +1,6 @@
 """Cas témoins de la table appellation × couleur : cépages d'un cahier monocépage."""
 import unittest
+from pathlib import Path
 
 from cahiers_aop import table
 
@@ -29,6 +30,22 @@ class CepagesTest(unittest.TestCase):
             {'nom': 'niellucio', 'couleur_baie': 'N'}, {'nom': 'vermentino', 'couleur_baie': 'B'}]}]}}
         self.assertEqual(table.cepages_couleur(champs, 'rouge'), ['niellucio'])
         self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['vermentino'])
+
+    def test_correction_sans_preuve_refusee(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / 'c.csv'
+            f.write_text('slug,couleur,champ,valeur,preuve_url,preuve_extrait,date\npommard,,densite_min_pieds_ha,9000,,,2026-01-01\n')
+            with self.assertRaises(ValueError):
+                table.lire_corrections(f)
+
+    def test_correction_appliquee_et_tracee(self):
+        lignes = [{'slug': 'pommard', 'couleur': 'rouge', 'densite_min_pieds_ha': '8000', 'qualite': '{}'}]
+        corr = [{'slug': 'pommard', 'couleur': '', 'champ': 'densite_min_pieds_ha', 'valeur': '9000'}]
+        out, inutiles = table.appliquer_corrections(lignes, corr)
+        self.assertEqual(out[0]['densite_min_pieds_ha'], 9000)
+        self.assertIn('densite_min_pieds_ha', out[0]['qualite'])
+        self.assertEqual(inutiles, [])
 
 
 if __name__ == '__main__':

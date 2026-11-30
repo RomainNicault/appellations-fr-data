@@ -175,6 +175,45 @@ def complete(valeur, lu, cle, mini=True):
     return (min(vals) if mini else max(vals)), 'modele'
 
 
+CORRECTIONS = Path(__file__).resolve().parent.parent / 'corrections' / 'corrections.csv'
+
+
+def lire_corrections(chemin=CORRECTIONS):
+    """Corrections contribuées : preuve obligatoire, champ existant du contrat."""
+    if not Path(chemin).exists():
+        return []
+    contrat = lire_json('contrat.json')['colonnes']
+    with Path(chemin).open(encoding='utf-8', newline='') as f:
+        lignes = list(csv.DictReader(f))
+    for i, c in enumerate(lignes, 2):
+        if not c['preuve_url'].startswith('https://') or not c['preuve_extrait'].strip() or c['champ'] not in contrat:
+            raise ValueError(f'{chemin}:{i}: correction sans preuve officielle ou champ inconnu')
+        if c['champ'] in ('appellation_id', 'couleur'):
+            raise ValueError(f'{chemin}:{i}: clé non corrigeable')
+    return lignes
+
+
+def appliquer_corrections(lignes, corrections):
+    """Remplace les valeurs corrigées ; retourne les lignes et la liste des corrections inutiles (valeur déjà identique)."""
+    inutiles = []
+    for c in corrections:
+        trouve = False
+        for ligne in lignes:
+            if ligne['slug'] == c['slug'] and (not c['couleur'] or ligne['couleur'] == c['couleur']):
+                trouve = True
+                if str(ligne.get(c['champ'])) in (c['valeur'], str(int(float(c['valeur']))) if c['valeur'].replace('.', '', 1).isdigit() else c['valeur']):
+                    inutiles.append((c['slug'], c['champ']))
+                type_ = lire_json('contrat.json')['colonnes'][c['champ']]
+                ligne[c['champ']] = int(float(c['valeur'])) if type_ == 'entier' else float(c['valeur']) if type_ == 'reel' else c['valeur']
+                q = json.loads(ligne['qualite'])
+                q.setdefault('origine_correction', [])
+                q['origine_correction'] = sorted(set(q['origine_correction']) | {c['champ']})
+                ligne['qualite'] = json.dumps(q, ensure_ascii=False)
+        if not trouve:
+            raise ValueError(f"correction sans ligne cible : {c['slug']} {c['couleur']}")
+    return lignes, inutiles
+
+
 def construire_lignes(export=EXPORT):
     identite = lire_json('appellations.json')
     faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
@@ -246,6 +285,9 @@ def construire_lignes(export=EXPORT):
                 'surface_couleur_ha': dm and dm['surface'], 'volume_couleur_hl': dm and dm['volume'],
                 'rendement_effectif_hl_ha': dm and dm['rendement'], 'douanes_campagnes': dm and dm['campagnes'],
                 'douanes_perimetre': 'appellation_et_denominations' if dm else None})
+    lignes, inutiles = appliquer_corrections(lignes, lire_corrections())
+    for slug, champ in inutiles:
+        print('correction inutile (valeur déjà identique) :', slug, champ)
     return ajouter_contrainte(lignes)
 
 
