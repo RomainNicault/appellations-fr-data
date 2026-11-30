@@ -10,7 +10,7 @@
   "id_appellation": "583",
   "appellation": "Mâcon"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -256,6 +256,33 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir Publié au BO Agri du MAASA le 20 août 2026 Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Mâcon» Vins blancs 70 77 Vins rouges et rosés 64 69 Dénominations géographiques complémentaires Vins blancs 66 77 Vins rouges et rosés 58 65 Mention « Villages » Vins blancs 68 77 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.2,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "cordon bilateral",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare ; Ces vignes présentent un écartement, entre les rangs, inférieur ou égal à 2,20 mètres et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les di",
+    "ecartement_rangs_max_m": "la plantation de 5000 pieds par hectare ; Ces vignes présentent un écartement, entre les rangs, inférieur ou égal à 2,20 mètres et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : COULEUR DES VINS REGLES DE TAILLE Les vignes sont taillées avec un maxim",
+    "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : COULEUR DES VINS REGLES DE TAILLE Les vignes sont taillées avec un maximum de 10 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, gobelet et éventail), avec un nombre d’yeux francs par mètre Vins rouges et rosés carré inférieur ou égal à 6 ; - soit en taille longue (vignes taillées en Guyot simple ou double) avec un nombre d’yeux francs par mètre carré inférieur ou é",
+    "yeux_max_par_pied": "suivantes : COULEUR DES VINS REGLES DE TAILLE Les vignes sont taillées avec un maximum de 10 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, gobelet et éventail), avec un nombre d’yeux francs par mètre Vins rouges et rosés carré inférieur ou égal à 6 ; - soit en taille longue (vignes taillées en Guyot",
+    "irrigation": "du matériel végétal sain ayant fait l’objet d’un traitement à l’eau chaude. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - pour l’élaboration d"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Mâcon », non restreints à la dénomination « Mâcon-Villages »."

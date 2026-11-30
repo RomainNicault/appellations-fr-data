@@ -10,7 +10,7 @@
   "id_appellation": "819",
   "appellation": "Cairanne"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -202,6 +202,35 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Publié au BO Agri du MAASA le 29 octobre 2026 RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins rouges 38 40 Vins blancs 40 42 2°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 48 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "ecartement_rangs_max_m": 2.4,
+    "degre_naturel_min_pct": {
+     "min": 12.0,
+     "max": 12.5
+    },
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 14.0
+   },
+   "brut": {
+    "ecartement_rangs_max_m": "duite du vignoble 1°- Modes de conduite a) - Densité de plantation L’écartement entre les rangs est inférieur ou égal à 2,40 mètres. Chaque pied dispose d'une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d'inter-rangs et d'espacement entre les pieds sur un même rang. L’écartement entre les pieds sur un même rang est compris entr",
+    "degre_naturel_min_pct": "volumique naturel minimum - Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12,5 % ; - Les vins blancs présentent un titre alcoométrique volumique naturel minimum de 12 %. VIII - Rendements – Entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Publié au BO Agri du MAASA le 29 octobre 2026 RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres pa",
+    "modes_taille": "Règles de taille DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte (gobelet ou en cordon de Royat), avec un maximum de 6 coursons par pied ; chaque courson porte un maximum de 2 yeux francs. - La période d’établissement du cordon est limitée à 2 ans au maximum ; durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous est autorisée. DISPOSITIONS PARTICULIERES Les parcelles plantées avec le cépage viognier B et les parcelles plantées avec le cépage syrah N peuvent êtr",
+    "yeux_max_par_pied": "don de Royat), avec un maximum de 6 coursons par pied ; chaque courson porte un maximum de 2 yeux francs. - La période d’établissement du cordon est limitée à 2 ans au maximum ; durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous est autorisée. DISPOSITIONS PARTICULIERES Les parcelles plantées avec le cépage viognier B et",
+    "irrigation": "le moyenne à la parcelle est fixée à 6500 kilogrammes par hectare ; - Lorsque l'irrigation est autorisée conformément aux dispositions de l'article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuils de manquants Le pourcentage de pied",
+    "enrichissement": "lisation de morceaux de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14% pour les vins rouges et de 13,5% pour les vins blancs. e) - Matériel interdit L'utilisation des pressoirs continus est interdite. f) - Capacité globale de la cuverie Tout opérateur dispose d’un volume global de c",
+    "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14% pour les vins rouges et de 13,5% pour les vins blancs. e) - Matériel interdit L'utilisation des pressoirs continus est interdite. f) - Capacité globale de la cuverie Tout opérateur dispose d’un volume global de cuverie équivalent à 1,5 fois le produit du rend"
+   }
   },
   "portee": "appellation"
  }

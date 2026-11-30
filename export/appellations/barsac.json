@@ -10,7 +10,7 @@
   "id_appellation": "8",
   "appellation": "Barsac"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -116,6 +116,32 @@
     ]
    },
    "brut": "1° Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 28 hectolitres par hectare. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la deuxième année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 4° Coefficient K : - Il ne peut être revendiqué pour les vins produits sur une même superficie déterminée de vignes en production que les appellations d’origine contrôlées « Barsac » et « Bordeaux ». Dans ce cas, la quantité déclarée dans l’appellation d’origine contrôlée « Bordeaux » ne doit pas être supérieure à la différence entre celle susceptible d’être revendiquée dans cette appellation conformément à l’article D.645-7 du code rural et de la pêche maritime et celle déclarée dans l’appellation d’origine contrôlée « Barsac » affectée d’un coefficient K. - Le coefficient K est égal au quotient obtenu en divisant le rendement établi pour la récolte en cause en ce qui concerne l’appellation d’origine contrôlée « Bordeaux » par celui de l’appellation d’origine contrôlée « Barsac ». 3 Publié au BO Agri du MAASA le 2 avril 2026"
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 6500,
+    "degre_naturel_min_pct": {
+     "min": 12.0,
+     "max": 15.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "eventail",
+     "taille courte"
+    ],
+    "yeux_max_par_pied": 8,
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 15.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "le 1° Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 6500 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les pieds sur un même rang inférieur à 0, 80 mètre. Ces vignes ne peuvent présenter un écartement moyen entre les rangs supérieur à 1, 90 mètre. b) - Règles de taille. La taille est effectuée au",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 15 %. c) - Titre alcoométrique volumique acquis minimum. Les vins présentent un titre alcoométrique volumique acquis minimum de 12 %. VIII. ― Rendements. ― Entrée en production 1° Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 2",
+    "vendange_manuelle": "Dispositions particulières de récolte. Les vins sont issus de raisins récoltés manuellement par tries successives. 2° Maturité du raisin : a) - Richesse en sucre des raisins. Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 221 grammes par litre. b) - Titre alcoométrique volumique natu",
+    "modes_taille": "Règles de taille. La taille est effectuée au plus tard le 1er mai. Les vignes sont taillées selon les techniques suivantes : - cépage muscadelle B : en éventail, le pied, formé de deux à cinq bras, portant un maximum de six coursons taillés à 2 yeux francs avec un maximum de 8 yeux francs ; - cépage sémillon B : en éventail, le pied, formé de deux à cinq bras, portant un maximum de six coursons taillés à deux yeux francs, ou en Guyot mixte, avec 6 yeux francs au maximum sur le long bois (latte) et deux coursons",
+    "yeux_max_par_pied": "à cinq bras, portant un maximum de six coursons taillés à 2 yeux francs avec un maximum de 8 yeux francs ; - cépage sémillon B : en éventail, le pied, formé de deux à cinq bras, portant un maximum de six coursons taillés à deux yeux francs, ou en Guyot mixte, avec 6 yeux francs au maximum sur le long bois (latte) et deux coursons taillés à 2 yeux francs m",
+    "enrichissement": "chargé de l’agriculture. b) - Pratiques œnologiques et traitements physiques. L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autoris",
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 21% v"
+   }
   },
   "portee": "appellation"
  }

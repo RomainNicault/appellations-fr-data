@@ -10,7 +10,7 @@
   "id_appellation": "677",
   "appellation": "Saint-Pourçain"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -150,6 +150,35 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; Publié au BO Agri du MAASA le 29 octobre 2026 - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "degre_naturel_min_pct": {
+     "min": 10.5,
+     "max": 10.5
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 12.5
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare avec un écartement maximal entre les rangs de 2,50 mètres. L’écartement entre les pieds sur un même rang est compris entre 0,90 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées selon les dispositions suivantes : DISPOSITIONS GEN",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut êt",
+    "modes_taille": "Règles de taille Les vignes sont taillées selon les dispositions suivantes : DISPOSITIONS GENERALES CÉPAGES RÈGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 12 yeux francs par pied dont 10 yeux francs maximum sur le long bois et 1 ou 2 coursons à 2 yeux francs maximum ; - soit en taille Guyot double avec un maximum de 12 yeux francs par pied, 2 baguettes à 5 yeux francs gamay N maximum et 2 coursons à 2 yeux francs maximum ; - soit en taille courte (conduite en cordon de Royat) avec un maximum",
+    "yeux_max_par_pied": "ITIONS GENERALES CÉPAGES RÈGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 12 yeux francs par pied dont 10 yeux francs maximum sur le long bois et 1 ou 2 coursons à 2 yeux francs maximum ; - soit en taille Guyot double avec un maximum de 12 yeux francs par pied, 2 baguettes à 5 yeux francs gamay N maximum et 2 coursons à 2 yeux francs maxim",
+    "irrigation": "ale moyenne à la parcelle est fixée à 9500 kilogrammes par hectare. - Lorsque l'irrigation est autorisée conformément aux dispositions de l'article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7150 kilogrammes par hectare. e) - Seuils de manquants Le pourcentage de pied",
+    "enrichissement": "lisation de morceaux de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. e) - Capacité de la cuverie Tout opérateur dispose d’une capacité de cuverie de vinification égale au moins à 1,4 fois le volume de vin vinifié au cours de la campagne précédente. f) - Bon état d’entretien gl",
+    "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. e) - Capacité de la cuverie Tout opérateur dispose d’une capacité de cuverie de vinification égale au moins à 1,4 fois le volume de vin vinifié au cours de la campagne précédente. f) - Bon état d’entretien global du chai (sols et murs) et du matériel (hygièn"
+   }
   },
   "portee": "appellation"
  }

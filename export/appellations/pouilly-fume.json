@@ -10,7 +10,7 @@
   "id_appellation": "101",
   "appellation": "Pouilly-Fumé ou Blanc Fumé de Pouilly"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -114,6 +114,31 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 6000,
+    "ecartement_rangs_max_m": 1.3,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6000 pieds à l’hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 1,30 mètre et un écartement entre les pieds sur un même rang compris entre 0,80 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées, avant le stade phénologiq",
+    "ecartement_rangs_max_m": "à la plantation de 6000 pieds à l’hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 1,30 mètre et un écartement entre les pieds sur un même rang compris entre 0,80 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées, avant le stade phénologique correspondant 2 à 3 feuilles étalées ou stade 9 de l’échelle d’Eichhorn et Lorenz, selon",
+    "modes_taille": "Règles de taille Les vignes sont taillées, avant le stade phénologique correspondant 2 à 3 feuilles étalées ou stade 9 de l’échelle d’Eichhorn et Lorenz, selon les techniques suivantes : CEPAGES REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille courte (conduite en cordon de Royat) avec un maximum de 14 yeux francs par pied, une charpente simple ou double, portant de",
+    "yeux_max_par_pied": "ques suivantes : CEPAGES REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille courte (conduite en cordon de Royat) avec un maximum de 14 yeux francs par pied, une charpente simple ou double, portant des sauvignon",
+    "enrichissement": "contrôlée « Pouilly-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit E",
+    "degre_total_max_pct": "-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Est interdite l’utilisation : - des pressoirs con"
+   }
   },
   "portee": "appellation"
  }

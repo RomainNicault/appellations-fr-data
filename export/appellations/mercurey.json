@@ -10,7 +10,7 @@
   "id_appellation": "203",
   "appellation": "Mercurey"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,6 +160,33 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Mercurey » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; 6 Publié au BO du MASA le 11 septembre 2025 - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 8000,
+    "ecartement_rangs_max_m": 1.4,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "cordon bilateral",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à l",
+    "ecartement_rangs_max_m": "densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à la plantation, et un écartement entre les pieds, supérieur à 0,50 mètre. b) -",
+    "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GENERALES COULEUR DES VINS REGLES DE TAILLE Les vignes sont taillées avec un maximum de 10 yeux francs par pied : Vins blancs - soit en taille courte (vignes conduites en cordon de Royat et cordon bilatéral); - soit en taille longue Guyot simple. Les vignes sont taillées avec un maximum de 8 yeux francs par pied : Vins rouges - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, go",
+    "yeux_max_par_pied": "NS GENERALES COULEUR DES VINS REGLES DE TAILLE Les vignes sont taillées avec un maximum de 10 yeux francs par pied : Vins blancs - soit en taille courte (vignes conduites en cordon de Royat et cordon bilatéral); - soit en taille longue Guyot simple. Les vignes sont taillées avec un maximum de 8 yeux francs par pied : Vins rouges - soit en taille courte (vi",
+    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte 5 Publié au BO du MASA le 11 septembre 2025 a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La",
+    "enrichissement": "ratiques oenologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10% ; - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas les titres alcoométriques volumiques totaux suivants : APPELLAT"
+   }
   },
   "portee": "appellation"
  }

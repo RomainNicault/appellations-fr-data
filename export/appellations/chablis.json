@@ -10,7 +10,7 @@
   "id_appellation": "146",
   "appellation": "Chablis"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -128,6 +128,32 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Chablis » 60 75 Vins susceptibles de bénéficier de la mention « premier cru » 58 73 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Publié au BO du MASA du jeudi 18 septembre 2025"
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5500,
+    "ecartement_rangs_max_m": 1.2,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 14,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 5500 pieds à l’hectare, avec un écartement moyen entre les rangs, inférieur ou égal à 1,20 mètre, à l’exception des vignes plantées sur des pentes supérieures ou égales à 40 % pour lesquelles cet écartement est inférieur ou égal à 1,60 mètre ; lorsque l’écartement est i",
+    "ecartement_rangs_max_m": "té minimale à la plantation de 5500 pieds à l’hectare, avec un écartement moyen entre les rangs, inférieur ou égal à 1,20 mètre, à l’exception des vignes plantées sur des pentes supérieures ou égales à 40 % pour lesquelles cet écartement est inférieur ou égal à 1,60 mètre ; lorsque l’écartement est irrégulier, l’écartement entre les rangs ne dépasse pas 2 mètres ; - Les vignes pré",
+    "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : Publié au BO du MASA du jeudi 18 septembre 2025 DISPOSITIONS GÉNÉRALES Les vignes sont taillées avec un maximum de 14 yeux francs par pied et un maximum de 10 yeux francs par mètre carré : - soit en taille courte (vignes conduites en cordon de Royat) ; - soit en taille longue (taille Guyot simple et double et taille Chablis). DISPOSITION PARTICULIÈRE Quel que soit le mode de taille, les vignes peuvent être taillées avec",
+    "yeux_max_par_pied": "jeudi 18 septembre 2025 DISPOSITIONS GÉNÉRALES Les vignes sont taillées avec un maximum de 14 yeux francs par pied et un maximum de 10 yeux francs par mètre carré : - soit en taille courte (vignes conduites en cordon de Royat) ; - soit en taille longue (taille Guyot simple et double et taille Chablis). DISPOSITION PARTICULIÈRE Quel que soit le mode de tail",
+    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. Publié au BO du MASA du jeudi 18 septembre 2025 VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange",
+    "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 13,5 %. c) - Matériel interdit Le",
+    "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérate"
+   }
   },
   "portee": "appellation"
  }

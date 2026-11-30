@@ -10,7 +10,7 @@
   "id_appellation": "297",
   "appellation": "Côtes de Provence"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -321,6 +321,27 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe » et « Notre-Dame des Anges », à 50 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier d’une dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour les vins de l’appellation d’origine contrôlée. c) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges susceptibles de bénéficier de la dénomination géographique complémentaire « Pierrefeu » à 45 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier de la dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour les vins de l’appellation d’origine contrôlée. d) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés susceptibles de bénéficier de la dénomination géographique complémentaire « Pierrefeu » à 50 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier de la dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour Publié au BO Agri du MAASA le 7 mai 2026 les vins de l’appellation d’origine contrôlée. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe », « Pierrefeu » et « Notre-Dame des Anges » à 55 hectolitres par hectare. 3°- Entrée en production des jeunes vignes a) - Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; -des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. b) - Le bénéfice des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe » et « Notre-Dame des Anges » ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent "
+  },
+  "regles": {
+   "valeurs": {
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "modes_taille": "Règles de taille - La taille est effectuée au plus tard avant le stade phénologique E, soit 3 feuilles étalées sur les 2 premiers yeux francs. - Les vignes sont taillées en taille courte à courson (gobelet ou cordon de Royat), avec un maximum de 6 coursons par pied et un maximum de 2 yeux francs par courson. - Pour les vignes âgées de plus de 25 ans (26ème feuille), l’un des coursons peut porter 5 yeux francs maximum, dans la limite de 12 yeux francs par pied. - A l’exception des vignes destinées à la productio",
+    "yeux_max_par_pied": "rson (gobelet ou cordon de Royat), avec un maximum de 6 coursons par pied et un maximum de 2 yeux francs par courson. - Pour les vignes âgées de plus de 25 ans (26ème feuille), l’un des coursons peut porter 5 yeux francs maximum, dans la limite de 12 yeux francs par pied. - A l’exception des vignes destinées à la production des dénominations géographiques",
+    "irrigation": "le moyenne à la parcelle est fixée à 8500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7000 kilogrammes par hectare et à 6500 kilogrammes par hectare pour les parc",
+    "enrichissement": "e passage entre l’Italie, l’Espagne et la Vallée du Rhône, contribua autant à l’enrichissement des savoir-faire qu’à l’introduction de nouvelles variétés qui se marièrent aux variétés locales plus anciennes. La proximité de la mer avec la présence de ports de commerce, tels ceux de Saint-Tropez et de Toulon, a également favorisé l’exportation de ces vi"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côtes de Provence », non restreints à la dénomination « Côtes de Provence Notre-Dame des Anges »."

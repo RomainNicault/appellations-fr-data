@@ -10,7 +10,7 @@
   "id_appellation": "6",
   "appellation": "Coteaux champenois"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -140,6 +140,31 @@
     "rendement_butoir": []
    },
    "brut": "1° - Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3°- Entrée en production des vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4° - Dispositions particulières : a) Vins blancs - les vins sont obtenus dans la limite d’un volume de 102 litres de moûts débourbés pour 160 kilogrammes de raisins mis en œuvre. Pour une récolte déterminée, compte tenu notamment des caractéristiques de celle-ci, un arrêté interministériel peut diminuer ce volume ; Publié au BO agri du MASA le 7 août 2025 - les bourbes résultant du pressurage sont extraites dans une proportion comprise entre 1 % et 4 % de la quantité de moûts débourbés. Elles sont éliminées dans le respect des dispositions encadrant l’élimination des sous-produits avant le 31 janvier de l’année qui suit la récolte. - les moûts destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont débourbés préalablement à toute sortie du centre de pressurage ; - les vins de presse obtenus en fin de pressurage au-delà du rendement maximum autorisé sont assimilés aux rebêches. b) Vins rouges et vins rosés de macération ou de saignée - les vins sont obtenus dans la limite d’un volume de 102 litres de vins pour 160 kilogrammes de raisins mis en œuvre, après égouttage et pressurage. Pour une récolte déterminée, compte tenu notamment des caractéristiques de celle-ci, un arrêté interministériel peut diminuer ce volume. - les vins de presse obtenus en fin de pressurage au-delà du rendement maximum autorisé sont assimilés aux rebêches. c) Prise en charge au compte de l’appellation d’origine contrôlée Les vins sont pris en charge au compte de l’appellation d’origine contrôlée, et au plus tard lors de la souscription de la déclaration de récolte, à raison de 98,5 % de leur volume. d) Taux de rebêches - le taux de rebêches est un minimum d’extraction compris entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée ; - ces rebêches sont éliminées avant le 15 décembre de l’année suivant celle de la récolte."
+  },
+  "regles": {
+   "valeurs": {
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 9.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 5,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII – Rendements - Entrée en production 1° - Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3°- Entrée en production des vignes : Le bénéfice de l’appellation d’origine",
+    "modes_taille": "Règles de taille On entend par œil franc, un bourgeon séparé de l’empattement du sarment ou couronne quelle que soit la longueur du mérithalle. Tout chevauchement entre pieds ainsi que toute superposition de branches à fruits est interdit. Le nombre d’yeux francs est inférieur ou égal à 18 yeux par mètre carré. La taille est effectuée au plus tard avant le stade phénologique (F) (12 de Lorentz), soit quatre feuilles étalées. Les vignes sont taillées selon les techniques suivantes : TAILLE DITE “ TAILLE CHABLIS",
+    "yeux_max_par_pied": "e des charpentes porte un prolongement à fruits à son extrémité, taillé avec un maximum de 5 yeux francs. c) Un courson de remplacement dit « rachet », taillé à 2 yeux francs maximum, est laissé à la base de la souche. Exigences particulières L’installation des souches doit être telle que le bourgeon situé à l’extrémité des prolongements se trouve à une h",
+    "irrigation": "contrôlée est interdite, à l’exclusion des travaux de défonçage classique. 3° - Irrigation L’irrigation est interdite. VII - Récolte, transport et maturité du raisin 1° - Récolte a) Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l’article D.645-6 du code rural et de la p",
+    "enrichissement": "sage œnologique, seuls ou en mélange dans des préparations, est interdit. Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichis",
+    "degre_total_max_pct": "préparations, est interdit. Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichissement. Les volumes excédentaires sont éliminés dans le respect des dispos"
+   }
   },
   "portee": "appellation"
  }

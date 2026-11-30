@@ -10,7 +10,7 @@
   "id_appellation": "56",
   "appellation": "Montravel"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -173,6 +173,34 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 58 Vins rouges 50 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) 70 Vins blancs 60 Vins rouges 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : 3 Publié au BO AGRI le 23 octobre 2014 - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "degre_naturel_min_pct": {
+     "min": 10.5,
+     "max": 11.0
+    },
+    "modes_taille": [
+     "cordon de royat",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.5,
+    "elevage_min_mois": 3
+   },
+   "brut": {
+    "densite_min_pieds_ha": "noble 1°- Mode de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. Elles ne peuvent présenter un écartement entre les rangs supérieur à 2 mètres et un espacement entre les pieds sur le même rang inférieur à 0,80 mètre. b) - Règles de taille Les vignes sont taillées en taille Guyot, en taille cordon de Royat ou e",
+    "degre_naturel_min_pct": "volumique naturel minimum répondent aux caractéristiques suivantes : RICHESSE MINIMALE EN TITRE ALCOOMÉTRIQUE COULEUR DES VINS SUCRE DES RAISINS VOLUMIQUE NATUREL (grammes par litre de moût) MINIMUM Vins blancs 170 10,5 % Vins rouges 189 11 % VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 58 Vins rouges 50 2°- Rendement butoir Le rendement butoir visé à l’ar",
+    "modes_taille": "Règles de taille Les vignes sont taillées en taille Guyot, en taille cordon de Royat ou en taille à « cots », avec un maximum de 10 yeux francs par pied. c) - Règles de palissage La hauteur de feuillage palissé doit être au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage étant mesurée à partir de 0,10 mètre sous le fil de pliage et jusqu’à la limite supérieure de rognage en fin de période culturale. d) - Charge maximale moyenne à la parcelle La charge maximale moyenne à la parcell",
+    "yeux_max_par_pied": "ées en taille Guyot, en taille cordon de Royat ou en taille à « cots », avec un maximum de 10 yeux francs par pied. c) - Règles de palissage La hauteur de feuillage palissé doit être au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage étant mesurée à partir de 0,10 mètre sous le fil de pliage et jusqu’à la limite supérieure de",
+    "irrigation": "t sanitaire et l’entretien 2 Publié au BO AGRI le 23 octobre 2014 des sols. 2°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. 2°- Maturité du raisin La richesse en sucre des raisins et le titre alcoométrique volumique naturel minimum répo",
+    "enrichissement": "vins. - L’addition de tanins est interdite. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 13 % pour les vins blancs. e) - Matériel interdit Les pressoirs continus et les foulo-bennes (bennes autovidantes munies d’une pompe à palettes dite centrifuge) sont interdits. f) -",
+    "degre_total_max_pct": "de tanins est interdite. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 13 % pour les vins blancs. e) - Matériel interdit Les pressoirs continus et les foulo-bennes (bennes autovidantes munies d’une pompe à palettes dite centrifuge) sont interdits. f) - Capacité de cuverie Tout opérateur doit disposer d",
+    "elevage_min_mois": "oduit Les vins rouges font l’objet d’un élevage au moins jusqu’au 31 mars de la 2ème année qui suit celle de la récolte dont au moins 3 mois en bouteille. 3°- Dispositions relatives au conditionnement 4 Publié au BO AGRI le 23 octobre 2014 Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé : - les"
+   }
   },
   "portee": "appellation"
  }

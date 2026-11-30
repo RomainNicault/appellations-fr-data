@@ -10,7 +10,7 @@
   "id_appellation": "5",
   "appellation": "Champagne"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -138,6 +138,31 @@
     "rendement_butoir": []
    },
    "brut": "1° Rendement : 7/28 Publié au BO agri du MASA le 7 août 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3° Mise en réserve d’une partie de la récolte. Lorsqu’une réserve est créée en application de l’article 167 du règlement (UE) n° 1308/2013 du 17 décembre 2013 portant organisation commune des marchés des produits agricoles, le volume maximum de vins de base pouvant faire l’objet d’une mise en réserve par un opérateur ne peut dépasser 10 000 kilogrammes de raisins par hectare de surface en production. Lorsqu’un arrachage pour renouvellement est effectué, la surface à prendre en compte pour déterminer le volume maximum de vins de base qu’un opérateur peut détenir en réserve est la somme de la surface en production et de la surface replantée ou arrachée à condition que la replantation intervienne au plus tard au cours de la deuxième campagne qui suit l’arrachage. Tout opérateur souhaitant alimenter cette réserve peut demander, dans ce but, à bénéficier individuellement d’une augmentation de rendement par rapport au rendement annuel de l’appellation fixé en application du 1 ou du 3 du a du II de l’article D. 645-7 du code rural et de la pêche maritime dans la limite du rendement butoir mentionné au 2° du VIII du présent cahier des charges, et dès lors qu’il peut démontrer une maîtrise qualitative de ses rendements. L’augmentation de rendement accordée individuellement à l’opérateur relève, selon le cas, du 2° ou du 4° du a du II de l’article D. 645-7 du code rural et de la pêche maritime. L’augmentation de rendement permettant d’alimenter la réserve est fixée annuellement, dans la limite du rendement butoir prévu par le présent cahier des charges et en application du I de l’article D. 645- 7 du code rural et de la pêche maritime. Cette augmentation de rendement individuelle ne peut conduire à dépasser la quantité maximale pouvant être mise en réserve par l’opérateur. Les vins de base mis en réserve ne peuvent prétendre à l’appellation d’origine contrôlée “Champagne” qu’au moment de leur sortie de la réserve et après avoir fait l’objet d’une déclaration de revendication valant déclaration de tirage en bouteille. Les vins de base qui ont fait l’objet d’une mise en réserve obligatoire ne peuvent être revendiqués avec l’indication d’un millésime. Les vins de base mis en réserve font l’objet d’un suivi qualitatif. 4° Entrée en production des vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 5° Dispositions particulières 8/28 Publié au BO agri du MASA le 7 août 2025 a) Vins blancs et vins rosés obtenus par pressurage direct, sans macération ni saignée Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite d’un volume de 102 litres de moûts débourbés pour 160 kilogrammes de raisins mis en œuvre. Pour une récolte déterminée et compte tenu notamment des caractéristiques de celle-ci, un arrêté interministériel peut diminuer ce volume. Les bourbes résultant du pressurage sont extraites dans une proportion comprise entre 1 % et 4 % de la quantité de moûts débourbés. Elles sont éliminées dans le respect des dispositions encadrant l’élimination des sous-produits avant le 31 janvier de l’année qui suit la récolte. Les moûts destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont débourbés préalablement à toute sortie du centre de pressurage. b) Vins rouges et vins rosés de macération ou de saignée Les vins de base destinés à l’élaboration des vins susceptibles de béné"
+  },
+  "regles": {
+   "valeurs": {
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 9.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 5,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII. ― Rendements. ― Entrée en production 1° Rendement : 7/28 Publié au BO agri du MASA le 7 août 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3° Mise en réserve d’une pa",
+    "modes_taille": "Règles de taille. On entend par “ œil franc “ un bourgeon séparé de l’empattement du sarment ou “ couronne “, quelle que soit la longueur du mérithalle. Tout chevauchement entre pieds ainsi que toute superposition de branches à fruits est interdit. Le nombre d’yeux francs est inférieur ou égal à 18 yeux par mètre carré. La taille est effectuée au plus tard avant le stade phénologique (F) (12 de Lorentz), soit quatre feuilles étalées. Les vignes sont taillées selon les techniques suivantes : TAILLE DITE “ TAILLE",
+    "yeux_max_par_pied": "e des charpentes porte un prolongement à fruits à son extrémité, taillé avec un maximum de 5 yeux francs. c) Un courson de remplacement dit « rachet », taillé à 2 yeux francs maximum, est laissé à la base de la souche. Exigences particulières L’installation des souches doit être telle que le bourgeon situé à 3/28 Publié au BO agri du MASA le 7 août 2025 l",
+    "irrigation": "e contrôlée est interdite, à l’exclusion des travaux de défonçage classique. 3° Irrigation : L’irrigation est interdite. VII. ― Récolte, transport et maturité du raisin 1° Récolte : a) Les vins proviennent de raisins récoltés à bonne maturité La date de début des vendanges est fixée selon les dispositions de l’article D. 645-6 du code rural et de l",
+    "enrichissement": "et traitements physiques L’utilisation de morceaux de bois est interdite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors d",
+    "degre_total_max_pct": "ite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichissement. Les volumes excédentaires sont détruits par envoi aux usages indus"
+   }
   },
   "portee": "appellation"
  }

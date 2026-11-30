@@ -10,7 +10,7 @@
   "id_appellation": "88",
   "appellation": "Coteaux du Layon"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -116,6 +116,36 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT MENTION (hectolitres par hectare) « Coteaux du Layon » 35 « Coteaux du Layon » suivie du nom de la 30 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 25 géographique complémentaire « Chaume » 2°- Rendement butoir Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR MENTION (hectolitres par hectare) « Coteaux du Layon » 40 « Coteaux du Layon » suivie du nom de la 35 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 30 géographique complémentaire « Chaume » 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulières Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Coteaux du Layon », suivie ou non du nom de la commune de provenance des raisins, et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre : - 60 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » affectée d’un coefficient k égal à 1,72 ; - 50 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » suivie du nom de la commune de provenance des raisins affectée d’un coefficient k égal à 1,67. Cette disposition ne s’applique pas aux vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "ecartement_rangs_max_m": 1.7,
+    "degre_naturel_min_pct": {
+     "min": 14.0,
+     "max": 15.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "taille courte",
+     "taille longue"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 15.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "contrôlée « Coteaux du Layon » DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres et un écartement entre les pieds sur un même rang inférieur à 0,90 mètre. DISPOSITIONS PARTICULIERES Les parcelles de vigne présentant un écartement entre les p",
+    "ecartement_rangs_max_m": "x parcelles de vigne en place à la date du 10 octobre 2019 et dont l’écartement entre les rangs est inférieur ou égal à 1,70 mètre. XII - Règles de présentation et étiquetage 1°- Dispositions générales Les vins pour lesquels, aux termes du présent cahier des charges, est revendiquée l'appellation d’origine contrôlée « Coteaux du Layon » et qui sont présentés sous ladite appellation n",
+    "degre_naturel_min_pct": "volumique naturel minimum Les richesses en sucre des raisins et les titres alcoométriques volumiques naturels répondent aux caractéristiques suivantes : RICHESSE MINIMALE EN TITRE ALCOOMÉTRIQUE APPELLATION D’ORIGINE SUCRE DES RAISINS VOLUMIQUE NATUREL CONTRÔLÉE, MENTIONS (grammes par litre de moût) MINIMUM « Coteaux du Layon » 238 14 % « Coteaux du Layon » suivie du nom de 255 15 % la commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la 272 16,50 % dénomination géog",
+    "vendange_manuelle": "plétée de la dénomination géographique complémentaire « Chaume », sont récoltés manuellement par tries successives. c) - Dispositions particulières de transport de la vendange Pour les vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume » : Publié au BO Agri du MAASA le 25 dé",
+    "modes_taille": "Règles de taille Appellation d’origine contrôlée « Coteaux du Layon » Les vignes sont taillées, soit en taille courte, soit en taille longue, soit en taille mixte, avec un maximum de 12 yeux francs par pied. Au stade phénologique correspondant à 11 ou 12 feuilles (boutons floraux séparés), le nombre de rameaux fructifères de l’année par pied est inférieur ou égal à 12. Appellation d’origine contrôlée « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination géographique complémentai",
+    "yeux_max_par_pied": "es, soit en taille courte, soit en taille longue, soit en taille mixte, avec un maximum de 12 yeux francs par pied. Au stade phénologique correspondant à 11 ou 12 feuilles (boutons floraux séparés), le nombre de rameaux fructifères de l’année par pied est inférieur ou égal à 12. Appellation d’origine contrôlée « Coteaux du Layon » suivie de la mention « pr",
+    "irrigation": "contrôle sur une parcelle, l'utilisation d'autres herbicides est interdite. 3°- Irrigation L’irrigation est interdite. VII - Récolte, transport et maturité du raisin 1°- Récolte a) - Dispositions générales Les vins proviennent de raisins récoltés à surmaturité (concentration naturelle sur pied avec présence ou non de pourriture noble). Les vins sus",
+    "enrichissement": "lliéquivalents par litre. c) - Pratiques œnologiques et traitements physiques L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autori",
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10 % des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 18 %"
+   }
   },
   "portee": "appellation"
  }

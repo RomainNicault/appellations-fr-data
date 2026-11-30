@@ -10,7 +10,7 @@
   "id_appellation": "138",
   "appellation": "Bourgogne"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -619,6 +619,34 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT COULEUR DES VINS, DÉNOMINATIONS (hectolitres par hectare) GÉOGRAPHIQUES COMPLÉMENTAIRES AOC « Bourgogne » Vins blancs 68 Vins rouges et rosés 60 AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des dénominations géographiques complémentaires « Hautes Côtes de Beaune », « Hautes Côtes de Nuits » et « Tonnerre » Vins blancs 66 Vins rouges et rosés 58 Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » Vins blancs 66 Vins rouges et rosés 60 Dénomination géographique complémentaire « Tonnerre » Vins blancs 63 b) - Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), le volume pouvant être revendiqué en appellation d’origine contrôlée ou en appellation d’origine contrôlée suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » est calculé sur la base du rendement autorisé pour l’appellation d’origine contrôlée ou pour l’appellation d’origine contrôlée suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits », affecté du coefficient de 0,90. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR COULEUR DES VINS, DÉNOMINATIONS (hectolitres par hectare) GÉOGRAPHIQUES COMPLÉMENTAIRES AOC « Bourgogne » Vins blancs 77 Vins rouges et rosés 69 AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et Hautes Côtes de Nuits » Vins blancs 77 Vins rouges et rosés 67 Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » Vins blancs 77 Vins rouges et rosés 66 b) – Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 65 hectolitres par hectare pour les vins blancs ; - 60 hectolitres par hectare pour les vins rouges et rosés. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.2,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "cordon bilateral",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GÉNÉRALES Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 2,20 mètres. Lorsque la densité à la plantation est supérieure à 8000 pieds par hectare, les vignes présentent un écartement entre les pieds, sur un même rang, supérieur ou égal à 0,50 mètre.",
+    "ecartement_rangs_max_m": "densité minimale à la plantation de 5000 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 2,20 mètres. Lorsque la densité à la plantation est supérieure à 8000 pieds par hectare, les vignes présentent un écartement entre les pieds, sur un même rang, supérieur ou égal à 0,50 mètre. Lorsque la densité à la plantation est inférieure ou égale à 8000 pieds pa",
+    "modes_taille": "Règles de taille Les vignes sont taillées selon les dispositions suivantes : ÉCARTEMENT ENTRE LES RANGS, COULEUR DES VINS, LOCALISATION DES REGLES DE TAILLE VIGNES DISPOSITIONS GÉNÉRALES - soit en taille courte (vignes conduites en cordon de Royat et cordon bilatéral), avec un nombre d'yeux francs par mètre carré inférieur Vins blancs ou égal à 10. - soit en taille longue Guyot simple ou Guyot double avec un nombre d'yeux francs par mètre carré inférieur ou égal à 8,5. Vins blancs (uniquement dans les communes",
+    "yeux_max_par_pied": "IQUE COMPLÉMENTAIRE « TONNERRE » Soit en taille longue Guyot simple avec : - un maximum de 10 yeux francs par pied et un nombre d'yeux francs par mètre carré inférieur ou égal à 8,5 ; - un maximum de 8 yeux francs sur le long bois et un courson portant au maximum 2 yeux francs. Soit en taille longue Guyot double et en taille dite « taille Chablis » avec :",
+    "irrigation": "0, 872 et 927 ; - Pour le cépage chardonnay B, les clones n° 75, 78 et 121. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - L’utilisation de mor"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Epineuil »."

@@ -1,6 +1,6 @@
 # vins-cahiers-aop
 
-**Cahiers des charges des AOP viticoles françaises, en données structurées.** Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, avec le lien vers le texte officiel.
+**Cahiers des charges des AOP viticoles françaises, en données structurées.** Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, règles de production (densité, degré minimum, taille, irrigation, élevage), avec le lien vers le texte officiel.
 
 *French wine appellation (AOP) specifications as open, machine-readable data: one JSON file per appellation, plus a CSV index and the Python tool that rebuilds them from the French agriculture ministry's official bulletin.*
 

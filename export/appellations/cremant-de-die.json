@@ -10,7 +10,7 @@
   "id_appellation": "279",
   "appellation": "Crémant de Die"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -155,6 +155,36 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. Pour les parcelles dont l’écartement entre les rangs ou bien la surface par pied n’est pas en conformité, visées au paragraphe VI-1.a, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée pour la récolte considérée, affecté du coefficient de 0,90, si ce rendement est supérieur ou égal à 60 hectolitres par hectare. En dessous de ce seuil, le volume concerné sera établi à 54 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. Publié au BO agri du MASAF le 19 décembre 2024 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre. - Le taux de « rebêches » visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "regles": {
+   "valeurs": {
+    "ecartement_rangs_max_m": 2.5,
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 10.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "elevage_min_mois": 12
+   },
+   "brut": {
+    "ecartement_rangs_max_m": "nterrang et d’espacement entre les pieds. - Les vignes présentent un écartement entre les rangs inférieur ou égal à 2,50 mètres. - L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,80 mètre et inférieur ou égal à 1,50 mètre. - 2- Les parcelles de vigne en place à la date du 31 juillet 2009 et présentant un écartement entre les rangs supérieur à 2,50 mètres o",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. c) - Titre alcoométrique volumique acquis. Les vins présentent un titre alcoométrique volumique acquis de 10 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. Pour les parcelles dont l’écartement entre les rangs ou bien la surface par pied n’est pas en conformité, visées au paragraphe VI-1.a, le",
+    "vendange_manuelle": "Dispositions particulières de récolte. Les vins sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. - Le délai s’écoulant entre la cueillette du raisin et le pressurage doit être le plus court possible. En aucun cas, ce délai ne peut être supérieur à 24 heures pour les vendanges transportées en c",
+    "modes_taille": "Règles de taille. Les vignes sont taillées soit en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage établie à 0,30 mètre au moins au-dessus du sol et la limite supérieure de rognage établie à 0,20 mètre au moins au-",
+    "yeux_max_par_pied": "t en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage éta",
+    "irrigation": "le moyenne à la parcelle est fixée à 13000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 9000 kilogrammes par hectare. - Pour les parcelles dont l’écartement entre le",
+    "enrichissement": "iques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique acquis de 13,5 %. e) - Capacité de la cuverie de vinification. Tout opérateur dispose d’une capacité de cuverie de vinification équivalente à 1,2 fois le volume vinifié au cours de la récolte précédente, à surface éga",
+    "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est déte"
+   }
   },
   "portee": "appellation"
  }

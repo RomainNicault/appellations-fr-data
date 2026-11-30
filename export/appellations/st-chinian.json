@@ -10,7 +10,7 @@
   "id_appellation": "263",
   "appellation": "Saint-Chinian"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -278,6 +278,28 @@
     "rendement_butoir": []
    },
    "brut": "o 1 Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : DÉNOMINATIONS RENDEMENT GÉOGRAPHIQUES couleur (en hectolitres par hectare) des vins Vins blancs 50 Vins rosés 54 Vins rouges 45 Dénomination géographique complémentaire « Berlou » 40 Dénomination géographique complémentaire « Roquebrun » 40 2o Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : DÉNOMINATIONS RENDEMENT BUTOIR GÉOGRAPHIQUES couleur (en hectolitres par hectare) des vins Vins blancs 65 Vins rosés 60 Vins rouges 54 Dénomination géographique complémentaire « Berlou » 50 Publié au BO agri du MASAF le 19 décembre 2024 Dénomination géographique complémentaire « Roquebrun » 50 3o Entrée en production des jeunes vignes : APPELLATION D’ORIGINE CONTRÔLÉE dénominations ENTRÉE EN PRODUCTION géographiques complémentaires AOC « Saint-Chinian » Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Dénomination géographique Le bénéfice de l’appellation d’origine contrôlée ne peut être complémentaire « Berlou » accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la neuvième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la huitième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessus relatives aux plantations en place et au greffage en place. Dénomination géographique Le bénéfice de l’appellation d’origine contrôlée ne peut être complémentaire « Roquebrun » accordé aux vins provenant : - De parcelles de jeunes vignes qu’à partir de la quatrième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet pour les cépages grenache N, mourvèdre N et syrah N, et à partir de la neuvième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet pour le cépage carignan N ; - Des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, pour les cépages grenache N, mourvèdre N et syrah N, et à partir de la huitième année qui suit celle au cours de laquelle le Publié au BO agri du MASAF le 19 décembre 2024 greffage sur place a été réalisé avant le 31 juillet pour le cépage carignan N ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessus relatives aux plantations en place et au greffage en place. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "autorisee"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1o -Modes de conduite : a) Densité de plantation. Les vignes présentent une densité minimale de 4 000 pieds à l’hectare. L’écartement entre les rangs ne peut être supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter rangs et d’espacements entre les pieds. Toute",
+    "vendange_manuelle": "ques complémentaires « Berlou » ou « Roquebrun » sont issus de raisins récoltés manuellement. c) Dispositions particulières de transport de la vendange : La vendange est transportée dans des conditions permettant le maintien de son potentiel qualitatif. Elle est transportée jusqu’au lieu de vinification le plus rapidement possible afin de limiter tou",
+    "modes_taille": "Règles de taille. La taille est effectuée avant le 30 avril de l’année de la récolte. Publié au BO agri du MASAF le 19 décembre 2024 Les vignes sont taillées selon les techniques suivantes : APPELLATION D’ORIGINE CONTRÔLÉE, dénominations RÈGLES DE TAILLE géographiques complémentaires AOC « Saint-Chinian » Les vignes sont taillées en taille courte à coursons avec un maximum de 10 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Le cépage syrah N peut être taillé en taille Guyot simple avec",
+    "yeux_max_par_pied": "« Saint-Chinian » Les vignes sont taillées en taille courte à coursons avec un maximum de 10 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 6 yeux francs maximum sur le long bois et deux coursons au plus portant un maximum de",
+    "irrigation": "» 7 500 Dénomination géographique complémentaire « Roquebrun » 7 500 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à : APPELLATION D’ORIGINE CHARGE MAXIMALE MOYENNE CONTRÔLÉE, dénominations À LA"
+   }
   },
   "portee": "appellation"
  }

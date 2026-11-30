@@ -10,7 +10,7 @@
   "id_appellation": "292",
   "appellation": "Bandol"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -291,6 +291,36 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. A compter de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, et jusqu’à leur entrée en production de vin d’appellation d’origine contrôlée, le rendement des jeunes vignes est limité à 40 hectolitres à l’hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins blancs et rosés provenant des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. De plus, le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins blancs et rosés provenant : - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet. Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins rouges provenant des parcelles de jeunes vignes qu’à partir de la 7ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. De plus, le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins rouges provenant : - des parcelles de vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4440,
+    "degre_naturel_min_pct": {
+     "min": 11.5,
+     "max": 12.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 8,
+    "irrigation": "autorisee",
+    "enrichissement": "interdit",
+    "elevage_min_mois": 18
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4440 pieds à l’hectare. L’écartement entre les rangs ne peut être supérieur à 2.50 mètres et l’écartement entre les pieds ne peut être inférieur à 0.80m. Chaque pied dispose d’une superficie maximale de 2,25 mètres carrés. Cette superficie est obtenue en multipliant les",
+    "degre_naturel_min_pct": "volumique naturel minimum. Le titre alcoométrique volumique des vins répond aux caractéristiques suivantes : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM Vins rouges 12 % Vins blancs 11,5 % 4 Publié au BO Agri du MAASA le 20 août 2026. Vins rosés 11,5 % VIII – Rendements - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et",
+    "vendange_manuelle": "Dispositions particulières de récolte. Les vins sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. Les grappes de raisin sont transportées entières jusqu’au lieu de vinification. 2°- Maturité du raisin a) - Richesse en sucre des raisins. La richesse en sucre des raisins répond aux caractéristiqu",
+    "modes_taille": "Règles de taille. - Les vignes sont taillées en taille courte (gobelet ou cordon de Royat) avec un maximum de 8 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. - Les cépages syrah N et sauvignon B peuvent être taillés en Guyot avec un maximum de 8 yeux francs par pieds. - Les vignes âgées de plus de 30 ans, peuvent être taillées avec un maximum de 12 yeux francs par pied. - La taille est effectuée avant le 1er mai. c) - Règles de palissage et de hauteur de feuillage. Pour les vignes cond",
+    "yeux_max_par_pied": "Les vignes sont taillées en taille courte (gobelet ou cordon de Royat) avec un maximum de 8 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. - Les cépages syrah N et sauvignon B peuvent être taillés en Guyot avec un maximum de 8 yeux francs par pieds. - Les vignes âgées de plus de 30 ans, peuvent être taillées avec un maximum de 12",
+    "irrigation": "e laquelle la plantation a été réalisée en place avant le 31 juillet. Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
+    "enrichissement": "dérée et à une dose maximale de 60 grammes par hectolitre ; - Toute opération d’enrichissement est interdite. e) - Matériel interdit. L’emploi de vinificateurs continus, de pressoirs continus, d’érafloirs centrifuges, d’égouttoirs à vis de moins de 750 millimètres de diamètre et de foulo-pompes à pistons est interdit. f) - Capacité de la cuverie. Tout opérateur dis",
+    "elevage_min_mois": "a) – Les vins rouges font l’objet d’un élevage minimum de 18 mois en fûts ou en foudres. b) - Les vins blancs et rosés font l’objet d’un élevage au moins jusqu’au 1er mars de l’année qui suit celle de la récolte. 3°- Dispositions relatives au conditionnement a) - L"
+   }
   },
   "portee": "appellation"
  }

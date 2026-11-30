@@ -10,7 +10,7 @@
   "id_appellation": "828",
   "appellation": "Duché d'Uzès"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -260,6 +260,28 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT (hectolitres par hectare) Vins rouges 48 Vins rosés et vins blancs 55 2°- Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT BUTOIR (hectolitres par hectare) Vins rouges 53 Vins rosés et vins blancs 60 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la troisième année pour les vins rouges et de la deuxième année pour les vins blancs et rosés, suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "degre_naturel_min_pct": {
+     "min": 12.0,
+     "max": 12.0
+    },
+    "modes_taille": [
+     "taille courte",
+     "taille longue"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "autorisee"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. L’écartement entre les rangs ne peut être supérieur à 2,50 mètres. - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds sur u",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. c) – Dispositions particulières de transport des vendanges. Si l’épaisseur de la couche de raisins transportés est supérieure à 1 mètre ou si le poids de raisins transportés est supérieur à 5000 kilogrammes, des procédures d’inertage ou de neutralisation sont mises en œuvre. Les raisins n’ayant pas fait l’objet de procédures d’inertage ou de neutralisation sont apportés dans un délai maximum de 2 heures jusqu’au lieu",
+    "modes_taille": "Règles de taille Propositions de modifications du cahier des charges de l’Appellation Duché d’Uzès 2 Publié au BO Agri du MAASA le - La taille est effectuée avant le 30 avril de l’année de la récolte ; - Les vignes sont taillées en taille courte à coursons, avec un maximum de 12 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs ; - Les cépages Syrah N et Viognier B peuvent être conduits en taille longue avec un maximum de 10 yeux par pied dont 6 au maximum sur le long bois et 2 coursons po",
+    "yeux_max_par_pied": "de la récolte ; - Les vignes sont taillées en taille courte à coursons, avec un maximum de 12 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs ; - Les cépages Syrah N et Viognier B peuvent être conduits en taille longue avec un maximum de 10 yeux par pied dont 6 au maximum sur le long bois et 2 coursons portant au maximum 2 yeux fran",
+    "irrigation": "le moyenne à la parcelle est fixée à 8000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants Le pourcentage de pieds de vigne mo"
+   }
   },
   "portee": "appellation"
  }

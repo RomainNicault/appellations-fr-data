@@ -10,7 +10,7 @@
   "id_appellation": "80",
   "appellation": "Bonnezeaux"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -104,6 +104,36 @@
     ]
    },
    "brut": "1°- Rendement Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulière Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Bonnezeaux » et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre 50 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Bonnezeaux » affectée d’un coefficient k égal à 2."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "ecartement_rangs_max_m": 1.7,
+    "degre_naturel_min_pct": {
+     "min": 11.0,
+     "max": 18.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "taille courte",
+     "taille longue"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 15.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres et un écartement entre les pieds sur un même rang inférieur à 0,90 mètre. DISPOSITIONS PARTICULIERES Les parcelles de vigne présentant un écartement entre les p",
+    "ecartement_rangs_max_m": "x parcelles de vigne en place à la date du 10 octobre 2019 et dont l’écartement entre les rangs est inférieur ou égal à 1,70 mètre. XII - Règles de présentation et étiquetage 1°- Dispositions générales Les vins pour lesquels, aux termes du présent cahier des charges, est revendiquée l’appellation d’origine Publié au BO Agri du MAASA le 25 décembre 2025 contrôlée « Bonnezeaux » et qui",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 15 %. c) - Titre alcoométrique volumique acquis minimum Les vins dont le titre alcoométrique volumique naturel est inférieur à 18 % présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11 %. VIII – Rendements, entrée en production 1°- Rendement Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres pa",
+    "vendange_manuelle": "et revendiquées en appellation d’origine contrôlée « Bonnezeaux » sont récoltés manuellement par tries successives. 2°- Maturité du raisin a) - Richesse en sucre des raisins Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 255 grammes par litre de moût. b) - Titre alcoométrique volumiqu",
+    "modes_taille": "Règles de taille Les vignes sont taillées, soit en taille courte, soit en taille longue, soit en taille mixte avec un maximum de 12 yeux francs par pied. Au stade phénologique correspondant à 11 ou 12 feuilles (boutons floraux séparés), le nombre de rameaux fructifères de l’année par pied est inférieur ou égal à 10. c) - Règles de palissage et de hauteur de feuillage DISPOSITIONS GENERALES La hauteur de feuillage palissé est au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage palis",
+    "yeux_max_par_pied": "ées, soit en taille courte, soit en taille longue, soit en taille mixte avec un maximum de 12 yeux francs par pied. Au stade phénologique correspondant à 11 ou 12 feuilles (boutons floraux séparés), le nombre de rameaux fructifères de l’année par pied est inférieur ou égal à 10. c) - Règles de palissage et de hauteur de feuillage DISPOSITIONS GENERALES La",
+    "irrigation": "contrôle sur une parcelle, l'utilisation d'autres herbicides est interdite. 3°- Irrigation L’irrigation est interdite. VII ― Récolte, transport et maturité du raisin 1°- Récolte a) - Dispositions générales Les vins proviennent de raisins récoltés à surmaturité (concentration naturelle sur pied avec présence ou non de pourriture noble). b) - Disposi",
+    "enrichissement": "lliéquivalents par litre. b) - Pratiques œnologiques et traitements physiques L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autori",
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10 % des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 18 %"
+   }
   },
   "portee": "appellation"
  }

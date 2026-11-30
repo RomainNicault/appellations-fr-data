@@ -10,7 +10,7 @@
   "id_appellation": "61",
   "appellation": "Pessac-Léognan"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -171,6 +171,29 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 54 hectolitres à l’hectare. Publié au BO Agri du MAASA le 12 novembre 2026 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5500,
+    "degre_naturel_min_pct": {
+     "min": 11.0,
+     "max": 11.0
+    },
+    "modes_taille": [
+     "eventail"
+    ],
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5500 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 1,80 mètre et la distance entre les pieds sur un même rang ne peut être inférieure à 0,80 mètre. b) - Règles de taille. Les vignes sont taillées au plus tard au stade feuilles étalées (stade 9",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 54 hectolitres à l’hectare. Publié au BO Agri du MAASA le 12 novembre 2026 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice d",
+    "modes_taille": "Règles de taille. Les vignes sont taillées au plus tard au stade feuilles étalées (stade 9 de Lorenz), avec un maximum 12 yeux francs par pied et selon les dispositions suivantes : - Taille dite à cots (ou coursons) et à astes (ou longs bois) : le long bois porte au maximum 7 yeux francs pour les cépages cabernet-sauvignon N, cot N, merlot N, muscadelle B, petit verdot N et sémillon B, et 8 yeux francs pour les cépages cabernet franc N, carmenère N et sauvignon B. Les cots de retour sont au maximum au nombre de",
+    "irrigation": "Cette charge correspond à un nombre maximum de 12 grappes par pied. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7000kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
+    "enrichissement": "ratiques œnologiques et traitements physiques. - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 15 % ; - Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. - Les vins rouges ne dépassent pas, après enrichissement, l",
+    "degre_total_max_pct": "ntration de 15 % ; - Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation"
+   }
   },
   "portee": "appellation"
  }

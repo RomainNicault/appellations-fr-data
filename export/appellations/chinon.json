@@ -10,7 +10,7 @@
   "id_appellation": "85",
   "appellation": "Chinon"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -140,6 +140,25 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges et rosés, à 67 hectolitres par hectare. b) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 69 hectolitres par hectare. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MAASA le 18 juin 2026"
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4500,
+    "modes_taille": [
+     "guyot simple",
+     "taille courte"
+    ],
+    "yeux_max_par_pied": 11,
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "noble 1°- Mode de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4500 pieds à l’hectare, avec un écartement entre les rangs de 2,10 mètres maximum. L’écartement entre les pieds sur un même rang ne peut pas être inférieur à 1 mètre. b) - Règles de taille Les vignes sont taillées avec un maximum de 11 yeux francs par pied selon les tec",
+    "modes_taille": "Règles de taille Les vignes sont taillées avec un maximum de 11 yeux francs par pied selon les techniques suivantes : - taille Guyot simple ; - taille à 2 demi-baguettes ; - taille courte à coursons. Les vignes sont ébourgeonnées ou éclaircies afin d’obtenir, à la nouaison (stade phénologique 27 de Lorenz), un maximum de 11 rameaux fructifères par pied. c) - Règles de palissage et de hauteur de feuillage Les vignes sont obligatoirement conduites en palissage « plan relevé ». La hauteur de feuillage palissé doit",
+    "yeux_max_par_pied": "tre inférieur à 1 mètre. b) - Règles de taille Les vignes sont taillées avec un maximum de 11 yeux francs par pied selon les techniques suivantes : - taille Guyot simple ; - taille à 2 demi-baguettes ; - taille courte à coursons. Les vignes sont ébourgeonnées ou éclaircies afin d’obtenir, à la nouaison (stade phénologique 27 de Lorenz), un maximum de 11 ra",
+    "enrichissement": "mélange dans des préparations, est interdite. - Les techniques soustractives d’enrichissement sont autorisées pour les vins rouges et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuveri",
+    "degre_total_max_pct": "en œuvre est fixé à 10 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie. Tout opérateur justifie d’une capacité globale de cuverie équivalente au moins à 1 fois le volume de la récolte précédente, à surface égale. f) - Entretien global du chai et du matériel. Le chai (sols et murs) et le matériel de vini"
+   }
   },
   "portee": "appellation"
  }

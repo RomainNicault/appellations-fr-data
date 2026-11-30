@@ -10,7 +10,7 @@
   "id_appellation": "21",
   "appellation": "Cahors"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -158,6 +158,37 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 50 hectolitres par hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1èreannée suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1èr année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "degre_naturel_min_pct": {
+     "min": 11.5,
+     "max": 11.5
+    },
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 8,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.5
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare, avec un écartement entre les rangs de 2,50 mètres maximum. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre et inférieur ou égal à 1,30 mètre. b) - Règles de taille. Les vignes sont taillées selon les techniques su",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11, 5 %. VIII. ― Rendements. ― Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 50 hectolitres par hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut",
+    "modes_taille": "Règles de taille. Les vignes sont taillées selon les techniques suivantes : - soit en taille courte (gobelet, éventail, ou cordon de Royat) ; chaque pied comporte au maximum 12 yeux francs dont au plus 2 yeux francs par courson ; - soit en taille longue (guyot simple ou double) ; chaque pied comporte au maximum 12 yeux francs dont au plus 2 yeux francs par courson et 8 yeux francs par long bois. Quelle que soit la technique de taille utilisée, le nombre de rameaux fructifères par pied, après floraison (stade ph",
+    "yeux_max_par_pied": "e tannat N, quelle que soit la technique de taille utilisée, est taillé avec un maximum de 8 yeux francs par pied. Le nombre de rameaux fructifères par pied, après floraison (stade phénologique 23 de Lorenz) ne peut être supérieur à 8. c) - Règles de palissage et de hauteur de feuillage. Pour les vignes conduites selon le mode de conduite dit « palissage",
+    "irrigation": "e moyenne à la parcelle est fixée à 8 500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 10% ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinifica",
+    "degre_total_max_pct": "de concentration de 10% ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le produit de la surface en production par le rendement visé au point 1° du point VIII. g) - Entretien global du chai et"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Cahors », non restreints à la dénomination « Cahors »."

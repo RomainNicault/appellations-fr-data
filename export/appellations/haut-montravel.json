@@ -10,7 +10,7 @@
   "id_appellation": "40",
   "appellation": "Haut-Montravel"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -134,6 +134,32 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières Sur une même superficie déterminée de vignes en production, il peut être revendiqué à la fois l'appella- tion d'origine contrôlée « Haut-Montravel » et l'appellation d'origine contrôlée « Côtes de Montravel ». Dans ce cas, la quantité déclarée en appellation d’origine contrôlée « Côtes de Montravel » ne doit pas être supérieure à la différence entre le rendement annuel autorisé en appellation d’origine contrôlée « Côtes de Montravel » et la quantité déclarée en appellation d’origine contrôlée « Haut-Montravel », affectée d’un coefficient k. Ce coefficient k est égal au quotient du rendement annuel autorisé de l’appellation d’origine contrôlée « Côtes de Montravel » sur le rendement annuel autorisé de l’appellation d’origine contrôlée « Haut- Montravel »."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "degre_naturel_min_pct": {
+     "min": 12.0,
+     "max": 17.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "cordon de royat",
+     "cordon"
+    ],
+    "irrigation": "interdite",
+    "enrichissement": "interdit",
+    "degre_total_max_pct": 14.5
+   },
+   "brut": {
+    "densite_min_pieds_ha": "noble 1°- Mode de conduite a) - Densité de plantation Les vignes présentent une densité minimale de plantation de 5000 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur le même rang ne peut être inférieur à 0,80 mètre. b) - Règles de taille Les vignes sont taillées selon les techniques suivantes : taille Guyot, tai",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 17%. c) - Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de 12%. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hect",
+    "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement par tries successives. 2 Publié au BO-AGRI le 26 juin 2014 2°- Maturité du raisin a) - Richesse en sucre des raisins Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 255 grammes par litre de moû",
+    "modes_taille": "Règles de taille Les vignes sont taillées selon les techniques suivantes : taille Guyot, taille à coursons en cordon de Royat ou taille à cots. Chaque pied porte au maximum 10 yeux fructifères. c) - Règles de palissage et de hauteur de feuillage La hauteur de feuillage palissé doit être au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage étant mesurée à partir de 0,10 mètre sous le fil de pliage et jusqu’à la limite supérieure de rognage, en fin de période culturale. d) - Charge ma",
+    "irrigation": "état cultural global notamment leur état sanitaire et l’entretien des sols. 2°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à surmaturité avec action ou non de la pourriture noble (botrytis cynerea). b) - Dispositions particulières de récolte Les vi",
+    "enrichissement": "culture. c) - Pratiques œnologiques et traitements physiques - Toute pratique d’enrichissement est interdite. - Tout traitement thermique de la vendange faisant intervenir une température inférieure à -5°C et toute utilisation de tunnels ou de chambre de passerillage sont interdits. - L’utilisation de morceaux de bois et l’addition de tanins sont interdites. d) - M",
+    "degre_total_max_pct": "ité et par tries successives des raisins atteints par le botrytis cinerea. D’un titre alcoométrique volumique total supérieur à 14,5 %, les vins sont obtenus en s’interdisant tout recours à l’enrichissement. Très riches en sucres fermentescibles et avec une certaine rondeur en bouche, ces vins blancs doux aux arômes de fruits compotés ou confits avec parfois des notes de miel démontrent la p"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Haut-Montravel », non restreints à la dénomination « Haut-Montravel »."

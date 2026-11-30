@@ -10,7 +10,7 @@
   "id_appellation": "94",
   "appellation": "Montlouis-sur-Loire"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -120,6 +120,37 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles et les vins mousseux élaborés par fermentation unique, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux et les vins pétillants, à 65 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles et les vins mousseux élaborés par fermentation unique à 62, hectolitres par hectare. b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux et les vins pétillants, à 75 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter 4 Publié au BO Agri du MAASA le 5 novembre 2026 que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 6250,
+    "degre_naturel_min_pct": {
+     "min": 9.5,
+     "max": 11.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "cordon de royat",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 15,
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0,
+    "elevage_min_mois": 9
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6250 pieds par hectare, avec un écartement maximum entre les rangs de 1,60 mètre. L’écartement entre les pieds sur un même rang ne peut pas être inférieur à 0,80 mètre. b) - Règles de taille - Les vignes sont taillées avant le 1er mai. - Pour les vignes taillées en tail",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de : - 11 % pour les vins tranquilles ; - 9,5 % pour les vins de base destinés à la production de vins mousseux ou pétillants. - 11 % pour les vins mousseux élaborés par fermentation unique. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles et les vins mousseux élaborés par fermentation unique, à 52 hec",
+    "vendange_manuelle": "t le début du cycle de pressurage ne doit pas excéder deux heures. - Lorsque la récolte est réalisée manuellement, le délai entre le transport de la vendange et le début du cycle de pressurage ne doit pas excéder vingt-quatre heures. - Le matériel de récolte doit être lavé une fois par jour minimum. - Les vins mousseux élaborés par fermentation unique sont issus de r",
+    "modes_taille": "Règles de taille - Les vignes sont taillées avant le 1er mai. - Pour les vignes taillées en taille courte (conduite en éventail ou en cordon de Royat) le nombre d’yeux francs laissés à la taille ne peut excéder 85800 yeux francs par hectare et 13 yeux francs par pied en moyenne, avec un maximum de 15 yeux francs par pied, chaque courson portant au maximum 3 yeux francs. - Pour les vignes taillées en taille longue le nombre d’yeux francs laissés à la taille ne peut excéder 72600 yeux francs par hectare et 11 yeu",
+    "yeux_max_par_pied": "er 85800 yeux francs par hectare et 13 yeux francs par pied en moyenne, avec un maximum de 15 yeux francs par pied, chaque courson portant au maximum 3 yeux francs. - Pour les vignes taillées en taille longue le nombre d’yeux francs laissés à la taille ne peut excéder 72600 yeux francs par hectare et 11 yeux francs par pied en moyenne, avec un maximum de 1",
+    "enrichissement": "vins mousseux ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 %. - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13%. Pour ces vins, dans la limite des dispositions réglementaires liées à l’enrichissement, l’au",
+    "degre_total_max_pct": "s, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 %. - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13%. Pour ces vins, dans la limite des dispositions réglementaires liées à l’enrichissement, l’augmentation du titre alcoométrique volumique naturel ne p",
+    "elevage_min_mois": "consommateur à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage et au plus tôt le 30 septembre de l’année qui suit celle de la récolte. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés,"
+   }
   },
   "portee": "appellation"
  }

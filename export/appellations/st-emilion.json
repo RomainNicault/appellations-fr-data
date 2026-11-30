@@ -10,7 +10,7 @@
   "id_appellation": "67",
   "appellation": "Saint-Emilion"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -138,6 +138,35 @@
     ]
    },
    "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1re année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5500,
+    "degre_naturel_min_pct": {
+     "min": 11.0,
+     "max": 11.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "eventail",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.5
+   },
+   "brut": {
+    "densite_min_pieds_ha": "1° - Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5 500 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur un même rang ne peut être inférieur à 0,50 mètre. b) - Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuill",
+    "degre_naturel_min_pct": "volumique naturel minimum. 3 Publié au BO du MASA le 24 août 2023 Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes : Le bénéfice",
+    "modes_taille": "Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuilles étalées (stade 9 de Lorenz). Les vignes sont taillées selon les techniques suivantes favorisant l’étalement et l’aération de la végétation sur un seul plan de palissage, tout en limitant le nombre de grappes : - taille en Guyot simple ou Guyot double ; - taille à coursons (cots) en cordon de Royat ou en éventail ; - taille à longs bois (astes). Chaque pied porte un maximum de 12 yeux francs. Dans tous les cas, le chev",
+    "yeux_max_par_pied": "n de Royat ou en éventail ; - taille à longs bois (astes). Chaque pied porte un maximum de 12 yeux francs. Dans tous les cas, le chevauchement des longs bois (astes) est interdit. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé est au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage palissé",
+    "irrigation": "9 000 kilogrammes par hectare. 2 Publié au BO du MASA le 24 août 2023 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6 500 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
+    "enrichissement": "hysiques. 4 Publié au BO du MASA le 24 août 2023 Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pomp",
+    "degre_total_max_pct": "x de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. L’utilisation du pressoir de type continu muni d’une vis sans fin de diamètre inférieur à 400 millimètres est interdite. f) - C"
+   }
   },
   "portee": "appellation"
  }

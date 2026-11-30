@@ -10,7 +10,7 @@
   "id_appellation": "235",
   "appellation": "Vin de Savoie ou Savoie"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -427,6 +427,38 @@
     ]
    },
    "brut": "1°- Rendement Le rendement prévu à l’article 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS RENDEMENT GEOGRAPHIQUES COMPLEMENTAIRES, (hectolitres par hectare) COULEUR ET TYPE DES VINS Vins rouges 67 Vins rosés 71 Vins blancs 71 16/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Vins mousseux de qualité rosés 75 a) – 78 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ; b) - 74 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5000 pieds par hectare et inférieure à 5500 pieds par hectare ou un écartement entre les rangs inférieur ou égal Vins susceptibles de bénéficier de l’indication à 2,50 mètres et supérieur à 1,70 mètre) ; « Crémant » c) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’indication « Crémant » sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Vin de Savoie » ou « Savoie » (vins blancs) pour la récolte considérée, si celui-ci est inférieur au rendement autorisé pour le bénéfice de l’indication « Crémant » Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », 68 « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré » Dénominations géographiques complémentaires 62 « Arbin », « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire « Ayze » Vins blancs 68 Vins mousseux de qualité blancs 75 Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » Vins blancs 68 Vins rouges 62 Dénomination géographique complémentaire 67 « Chignin-Bergeron» 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS RENDEMENT BUTOIR GEOGRAPHIQUES COMPLEMENTAIRES, (hectolitres par hectare) COULEUR ET TYPE DES VINS Vins rouges 72 17/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Vins rosés 78 Vins blancs 78 Vins mousseux de qualité rosés 78 a) – 83 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ; Vins susceptibles de bénéficier de l’indication « Crémant » b) - 80 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5000 pieds par hectare et inférieure à 5500 pieds par hectare ou un écartement entre les rangs inférieur ou égal à 2,50 mètres et supérieur à 1,70 mètre). Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », 75 « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré » Dénominations géographiques complémentaires 69 « Arbin », « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire « Ayze » Vins blancs 75 Vins mousseux de qualité blancs 78 Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » Vins blancs 75 Vins rouges 69 Dénomination géographique complémentaire 72 «Chignin-Bergeron» 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant cell"
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.5,
+    "degre_naturel_min_pct": {
+     "min": 8.5,
+     "max": 10.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "enrichissement": "interdit"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "te a) - Densité de plantation. DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 5000 pieds à l’hectare avec un écartement entre les rangs inférieur ou égal à 2,50 mètres et un écartement entre les pieds sur un même rang égal ou supérieur à 0,80 mètres. Pour les vignes dont la densité à la plantation est égale ou supérieure à 6 000 pieds à l’hectare",
+    "ecartement_rangs_max_m": "e densité minimale à la plantation de 5000 pieds à l’hectare avec un écartement entre les rangs inférieur ou égal à 2,50 mètres et un écartement entre les pieds sur un même rang égal ou supérieur à 0,80 mètres. Pour les vignes dont la densité à la plantation est égale ou supérieure à 6 000 pieds à l’hectare, l’écartement entre les pieds sur un même rang est au moins égal à 0,70 m",
+    "degre_naturel_min_pct": "volumique naturel minimum répond aux caractéristiques suivantes : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS TITRE ALCOOMÉTRIQUE VOLUMIQUE GEOGRAPHIQUES COMPLEMENTAIRES, NATUREL MINIMUM COULEUR, TYPE DES VINS ET CEPAGES a) - Vins rouges 9% Avec indication du cépage gamay N ou pinot N 9,5 % Avec indication des autres cépages 9% b) - Vins rosés 9,5 % Avec indication du cépage gamay N ou pinot N 9,5 % Avec indication des autres cépages 9% c) - Vins blancs 9% 15/39 Publié au BO-AGRI du MASA du 6 juillet 2023",
+    "vendange_manuelle": "tibles de bénéficier de l’indication « Crémant » sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. DISPOSITIONS GENERALES - Le matériel de transport et de réception de la vendange présente un bon état général d’entretien ; - L’utilisation des pompes centrifuges à ailettes sur l’équipement des be",
+    "modes_taille": "Règles de taille. Les vins proviennent des vignes taillées annuellement : - soit en taille courte (conduite en gobelet, éventail, cordon de Royat) avec un maximum de 4 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; lors du rajeunissement d’une parcelle de vigne conduite en cordon de Royat, le nombre d’yeux francs par pied est inférieur ou égal à 8 ; - soit en taille longue (guyot simple ou guyot double), avec un maximum de 12 yeux francs par pied, à l’exception du cépage gamay N pour leq",
+    "yeux_max_par_pied": "rdon de Royat) avec un maximum de 4 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; lors du rajeunissement d’une parcelle de vigne conduite en cordon de Royat, le nombre d’yeux francs par pied est inférieur ou égal à 8 ; - soit en taille longue (guyot simple ou guyot double), avec un maximum de 12 yeux francs par pied, à l’exception",
+    "enrichissement": "ualité blancs Dénomination géographique complémentaire 13 %. « Ayze » (en cas d’enrichissement du moût) (après prise de mousse et avant dégorgement) f) - Matériel interdit L’utilisation de pressoirs continus est interdite. g) – Capacité de la cuverie - Le chai dispose d’un volume, en cuverie de vinification, équivalent au moins au produit de la surface en production par le rendement visé au 1° du point VIII ; - Pour l’élaborati"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Vin de Savoie ou Savoie », non restreints à la dénomination « Vin de Savoie Arbin »."

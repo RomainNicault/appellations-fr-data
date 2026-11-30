@@ -10,7 +10,7 @@
   "id_appellation": "285",
   "appellation": "Saint-Péray"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -118,6 +118,39 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 45 hectolitres par hectare pour les vins tranquilles ; - 52 hectolitres par hectare pour les vins mousseux. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 52 hectolitres par hectare pour les vins tranquilles ; - 60 hectolitres par hectare pour les vins mousseux. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "ecartement_rangs_max_m": 2.5,
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 10.5
+    },
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0,
+    "elevage_min_mois": 12
+   },
+   "brut": {
+    "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés, cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds sur un même rang ; - Les vignes présentent un écartement entre les rang",
+    "ecartement_rangs_max_m": "cement entre les pieds sur un même rang ; - Les vignes présentent un écartement entre les rangs inférieur ou égal à 2,50 mètres. b) - Règles de taille. Les vignes sont taillées avec un maximum de 12 yeux francs par pied, selon les techniques suivantes : - taille courte à courson (gobelet, cordon de Royat à un ou deux bras) ; - taille en Guyot simple. La période d’établissement du",
+    "degre_naturel_min_pct": "volumique naturel minimum - Les vins mousseux présentent un titre alcoométrique volumique naturel minimum de 9 % ; - Les vins tranquilles présentent un titre alcoométrique volumique naturel minimum de 10,5 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 45 hectolitres par hectare pour les vins tranquilles ; - 52 hectolitres par hectare pour les vins mousseux. 2°- Rendement butoir Le rendement butoir visé à l’article D",
+    "modes_taille": "Règles de taille. Les vignes sont taillées avec un maximum de 12 yeux francs par pied, selon les techniques suivantes : - taille courte à courson (gobelet, cordon de Royat à un ou deux bras) ; - taille en Guyot simple. La période d’établissement du cordon de Royat est limitée à deux ans. La hauteur maximale du cordon est de 0,60 mètre. Cette hauteur est mesurée à partir du sol jusqu’à la partie inférieure des bras de charpente. c) - Règles de palissage, hauteur de feuillage et de hauteur d’échalassage Les vigne",
+    "yeux_max_par_pied": "ou égal à 2,50 mètres. b) - Règles de taille. Les vignes sont taillées avec un maximum de 12 yeux francs par pied, selon les techniques suivantes : - taille courte à courson (gobelet, cordon de Royat à un ou deux bras) ; - taille en Guyot simple. La période d’établissement du cordon de Royat est limitée à deux ans. La hauteur maximale du cordon est de 0,6",
+    "irrigation": "imale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pi",
+    "enrichissement": "morceaux de bois est interdite ; - Les vins tranquilles ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins mousseux, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 11,50 %. Publié au BO agri du MASA le 7 août 2025 c) - Matériels interdi",
+    "degre_total_max_pct": "t interdite ; - Les vins tranquilles ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins mousseux, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 11,50 %. Publié au BO agri du MASA le 7 août 2025 c) - Matériels interdits. Les pressoirs continus sont interdits. d) -",
+    "elevage_min_mois": "consommateur à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est déte"
+   }
   },
   "portee": "appellation"
  }

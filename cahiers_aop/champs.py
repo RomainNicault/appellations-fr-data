@@ -236,4 +236,83 @@ def extraire(tx_layout, noms):
         out['encepagement'] = dict(valeurs=encepagement(s['encepagement']), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
     if 'rendements' in s:
         out['rendements'] = dict(valeurs=rendements(s['rendements']), brut=plat(s['rendements'])[:4000])
+    out['regles'] = regles(seg)
     return out
+
+
+NOMBRE = r'(\d{1,2}(?:\s*[,.]\s*\d)?)\s*(?:%|degr)'
+MODES_TAILLE = (('guyot simple', r'guyot\s+simple'), ('guyot double', r'guyot\s+double'), ('cordon de royat', r'cordon\s+de\s+royat'),
+                ('cordon bilateral', r'cordon\s+bilat[ée]ral'), ('gobelet', r'gobelet'), ('eventail', r'[ée]ventail'),
+                ('taille courte', r'taille\s+courte'), ('taille longue', r'taille\s+longue'), ('cordon', r'\bcordon\b'))
+
+
+def _nb(texte):
+    return float(re.sub(r'\s+', '', texte).replace(',', '.'))
+
+
+def _contexte(t, m, avant=80, apres=260):
+    return t[max(0, m.start() - avant):m.end() + apres].strip()
+
+
+def regles(seg):
+    """Règles de production du chapitre Ier (conduite, maturité, élaboration) : valeurs repérées par règles et contexte brut."""
+    ch2 = CHAP2.search(seg)
+    t = plat(seg[:ch2.start()] if ch2 else seg)
+    k = t
+    valeurs, brut = {}, {}
+
+    def garde(cle, m, valeur):
+        valeurs[cle] = valeur
+        brut[cle] = _contexte(t, m)
+
+    m = re.search(r'densit[ée]\s+(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
+    if m:
+        garde('densite_min_pieds_ha', m, int(re.sub(r'\s+', '', m[1])))
+    m = re.search(r'entre\s+(?:les\s+)?rangs[^.;]{0,60}?(?:inf[ée]rieur(?:e)?\s+ou\s+[ée]gal(?:e)?\s+[àa]|maximum\s+de)\s*(\d[,.]\d{1,2})\s*m', k, re.I)
+    if m:
+        garde('ecartement_rangs_max_m', m, _nb(m[1]))
+    ancre = re.search(r'volumiques?\s+naturels?\s+minimum', k, re.I)
+    if ancre:
+        zone = k[ancre.start():ancre.start() + 700]
+        nombres = [_nb(x) for x in re.findall(NOMBRE, zone) if 7 <= _nb(x) <= 18]
+        if nombres:
+            valeurs['degre_naturel_min_pct'] = dict(min=min(nombres), max=max(nombres))
+            brut['degre_naturel_min_pct'] = _contexte(k, ancre, 0, 500)
+    else:
+        m = re.search(r'titre\s+alcoom[ée]trique\s+volumique\s+naturel\s+minimum[^.;]{0,120}?' + NOMBRE, k, re.I)
+        if m:
+            garde('degre_naturel_min_pct', m, dict(min=_nb(m[1]), max=_nb(m[1])))
+    m = re.search(r'(?:vendanges?|r[ée]coltes?)\s+(?:est\s+|sont\s+)?(?:r[ée]alis[ée]e?s?\s+)?manuel(?:le|les|lement)|manuellement|[àa]\s+la\s+main', k, re.I)
+    if m:
+        garde('vendange_manuelle', m, True)
+    modes = [nom for nom, motif in MODES_TAILLE if re.search(motif, k, re.I)]
+    if modes:
+        m = re.search(r'r[èe]gles\s+de\s+taille', k, re.I)
+        valeurs['modes_taille'] = modes
+        if m:
+            brut['modes_taille'] = _contexte(k, m, 0, 500)
+    m = re.search(r'maximum\s+de\s+(\d{1,2})\s+yeux', k, re.I)
+    if m:
+        garde('yeux_max_par_pied', m, int(m[1]))
+    for m in re.finditer(r'irrigation', k, re.I):
+        ctx = k[max(0, m.start() - 150):m.end() + 200]
+        etat = 'interdite' if re.search(r'interdit', ctx, re.I) else 'autorisee' if re.search(r'autoris', ctx, re.I) else None
+        if etat:
+            garde('irrigation', m, etat)
+            break
+    m = re.search(r'enrichissement[^.;]{0,160}?(?:interdit|n\'est pas autoris)', k, re.I)
+    if m:
+        garde('enrichissement', m, 'interdit')
+    elif re.search(r'enrichissement', k, re.I):
+        m = re.search(r'enrichissement', k, re.I)
+        garde('enrichissement', m, 'encadre')
+    m = re.search(r'titre\s+alcoom[ée]trique\s+volumique\s+total[^.;]{0,80}?(\d{1,2}(?:\s*[,.]\s*\d)?)\s*%', k, re.I)
+    if m:
+        garde('degre_total_max_pct', m, _nb(m[1]))
+    mois = []
+    for m in re.finditer(r'[ée]levage[^.;]{0,160}?(\d{1,2})\s*mois', k, re.I):
+        mois.append(int(m[1]))
+        brut.setdefault('elevage_min_mois', _contexte(k, m, 40, 200))
+    if mois:
+        valeurs['elevage_min_mois'] = min(mois)
+    return dict(valeurs=valeurs, brut=brut)

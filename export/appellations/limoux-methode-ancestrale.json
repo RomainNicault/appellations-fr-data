@@ -10,7 +10,7 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -198,6 +198,37 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 50 Vins blancs tranquilles 50 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 60 mousseux susceptibles de bénéficier de la mention « méthode ancestrale » 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : 5 COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT BUTOIR MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 60 Vins blancs tranquilles 60 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 70 susceptibles de bénéficier de la mention « méthode ancestrale » 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale » sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l'élaboration des vins mousseux susceptibles de bénéficier des mentions « blanquette de Limoux » et « méthode ancestrale » sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "degre_naturel_min_pct": {
+     "min": 9.5,
+     "max": 12.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 8,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0,
+    "elevage_min_mois": 2
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2.50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entr",
+    "degre_naturel_min_pct": "volumique naturel minimum La richesse en sucre des raisins et le titre alcoométrique volumique naturel minimum répondent aux caractéristiques suivantes : COULEUR DES VINS, TYPE RICHESSE MINIMALE EN TITRE ALCOOMÉTRIQUE DE PRODUIT, MENTIONS SUCRE DES RAISINS VOLUMIQUE NATUREL COMPLEMENTAIRES (grammes par litre de moût) MINIMUM Vins rouges 198 12 % Vins blancs tranquilles 178 12 % Vins mousseux susceptibles de bénéficier de la mention « 153 9,5 % blanquette de Limoux » Vins mousseux susceptibles de bénéficier de la mention",
+    "vendange_manuelle": "Les vins blancs tranquilles et les vins mousseux sont issus de raisins récoltés manuellement. b) - Dispositions particulières de transport de la vendange 4 Pour les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale » : - les « palox » ne contiennent pas plus de 350 kilogrammes de rai",
+    "modes_taille": "Règles de taille Les vignes sont taillées selon les dispositions suivantes : TYPE DE PRODUIT, CÉPAGE, MENTIONS RÈGLES DE TAILLE COMPLEMENTAIRES 2 Vins tranquilles Les vignes sont taillées en taille courte avec un maximum de 6 coursons à 2 yeux francs Cépages chenin B et mauzac B maximum ou un maximum de 5 coursons dont 4 coursons à 2 yeux francs maximum et 1 courson à 4 yeux francs maximum Les vignes sont taillées : - soit en taille courte avec un maximum de 6 coursons à 2 yeux francs maximum ou un maximum de 5",
+    "yeux_max_par_pied": "imum et 1 courson à 4 yeux francs maximum - soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et 2 coursons maximum à 2 yeux francs maximum Les vignes sont taillées en taille courte avec un Cépage grenache N maximum de 6 coursons à 2 yeux francs maximum Les vignes sont taillées : - soit en taille courte avec un maximum de 6 cou",
+    "irrigation": "les éléments nécessaires pour choisir le matériel végétal le mieux adapté. 3°- Irrigation L’irrigation peut être autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge",
+    "enrichissement": "bles de bénéficier de la mention « méthode ancestrale » ne font l’objet d’aucun enrichissement ; - Pour les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale », l’utilisation de morceaux de bois est interdite ; - Les vins tranquilles ne dépassent pas, après enrichissement, le titre alc",
+    "degre_total_max_pct": "t interdite ; - Les vins tranquilles ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ne dépassent pas, en cas d’enrichissement du moût, et après dégorgement, le titre alcoométrique volumique acquis de 13 %. f) - Matériels interdits 9 Pour les vins blancs t",
+    "elevage_min_mois": "blanquette de A l’issue de la période d’élevage de 9 mois Limoux » minimum à compter de la date de tirage. Vins bénéficiant de la mention « méthode A l’issue de la période d’élevage de 2 mois ancestrale » minimum à compter de la date de tirage. DISPOSITION"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Limoux », non restreints à la dénomination « Limoux Méthode Ancestrale »."

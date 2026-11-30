@@ -10,7 +10,7 @@
   "id_appellation": "278",
   "appellation": "Ventoux"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -267,6 +267,33 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 60 hectolitres par hectare. b) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés et rouges, à 55 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. b) - Pour les vignes dont la hauteur de feuillage est comprise entre 0,4 fois et 0,5 fois l'écartement entre les rangs, le rendement butoir est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; 4/12 Publié au BO Agri du MAASA le 12 novembre 2026 - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "degre_naturel_min_pct": {
+     "min": 11.5,
+     "max": 12.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de : - 11,5 % pour les vins blancs et rosés ; - 12 % pour les vins rouges. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 60 hectolitres par hectare. b) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés et rouges, à 55 hectolitres par hectare. 2",
+    "modes_taille": "Règles de taille Les vignes sont taillées : - Soit en taille courte (gobelet ou cordon) avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux francs ; - Soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un ou deux coursons de rappel portant un maximum de 2 yeux francs ; - Soit, pour les cépages syrah N et viognier B, en Guyot double avec un maximum de 6 yeux francs sur chaque long bois et un ou deux coursons à 2 yeux francs au maximum. c) - Règles de",
+    "yeux_max_par_pied": "et ou cordon) avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux francs ; - Soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un ou deux coursons de rappel portant un maximum de 2 yeux francs ; - Soit, pour les cépages syrah N et viognier B, en Guyot double avec un maximum de 6 yeux francs su",
+    "irrigation": "le moyenne à la parcelle est fixée à 9500 kilogrammes par hectare ; - Lorsque l'irrigation est autorisée conformément aux dispositions de l'article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 8000 kilogrammes par hectare pour les cépages blancs et 7000 kilogrammes par",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d'enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d'un taux de concentration de 10 % ; - Pour l'élaboration des vins rosés, l’utilisation des charbons à usage œnologiques est autorisée chez le vinificateur, exclusivement sur les moûts issus de presse",
+    "degre_total_max_pct": "MAASA le 12 novembre 2026 - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins blancs et rosés et 13,5 % pour les vins rouges. e) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie supérieure ou égale au produit du rendement visé au 1° du point VIII par la surface des vignes destinées à être vin"
+   }
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "209",
   "appellation": "Morgon"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -118,6 +118,37 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir 5 Publié au BO AGRI du 02 janvier 2025 a) Le rendement et le rendement butoir, visés à l'article D. 645-7 du code rural et de la pêche maritime, sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) 56 61 b) Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 2 mètres carrés, et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (Nx2) x (R/10 000). La surface égale au nombre de pieds réellement plantées à la plantation sur la parcelle concernée affecté de la surface de 2 mètres carrés par pied, ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 6000,
+    "ecartement_rangs_max_m": 2.1,
+    "degre_naturel_min_pct": {
+     "min": 10.5,
+     "max": 10.5
+    },
+    "modes_taille": [
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ite a) – Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 6000 pieds par hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 2,10 mètres et un écartement entre les pieds sur un même rang supérieur ou égal à 0,80 mètre. DISPOSITIONS PARTICULIERES Sous réserve du respect de la densité minimale de 600",
+    "ecartement_rangs_max_m": "à la plantation de 6000 pieds par hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 2,10 mètres et un écartement entre les pieds sur un même rang supérieur ou égal à 0,80 mètre. DISPOSITIONS PARTICULIERES Sous réserve du respect de la densité minimale de 6000 pieds par hectare, et à des fins de mécanisation, les vignes peuvent disposer d’inter-rang",
+    "degre_naturel_min_pct": "VOLUMIQUE NATUREL MINIMUM (grammes par litre de moût) 180 10,5 % VIII. - Rendements – Entrée en production 1°- Rendement et rendement butoir 5 Publié au BO AGRI du 02 janvier 2025 a) Le rendement et le rendement butoir, visés à l'article D. 645-7 du code rural et de la pêche maritime, sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) 56 61 b) Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la sur",
+    "modes_taille": "Règles de taille - La taille est achevée le 15 mai ; - Les vins proviennent des vignes taillées en taille courte (conduites en gobelet, en éventail ou en cordon de Royat simple, double ou « charmet ») avec un maximum de 10 yeux francs par pied ; - Chaque pied porte 3 à 5 coursons à 2 yeux francs maximum ; en vue du rajeunissement, chaque pied peut également porter un courson à 2 yeux francs maximum taillé sur un gourmand issu du vieux bois ; - Lors de la taille de formation ou lors d’une transformation du mode",
+    "yeux_max_par_pied": "belet, en éventail ou en cordon de Royat simple, double ou « charmet ») avec un maximum de 10 yeux francs par pied ; - Chaque pied porte 3 à 5 coursons à 2 yeux francs maximum ; en vue du rajeunissement, chaque pied peut également porter un courson à 2 yeux francs maximum taillé sur un gourmand issu du vieux bois ; - Lors de la taille de formation ou lors",
+    "irrigation": "plants standards et des plants issus de pépinières privées est obligatoire. 3°- Irrigation L'irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) – Les vins proviennent de raisins récoltés à bonne maturité. b) – Dispositions particulières de récolte et de transport de la vendange DISPOSITIONS GENERALES Le tri de",
+    "enrichissement": "tilisation de morceaux de bois est interdite ; - Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 10 % ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13 %. e) - Capacité de cuverie La capacité de cuverie est au moins équivalente au",
+    "degre_total_max_pct": "taux de concentration de 10 % ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13 %. e) - Capacité de cuverie La capacité de cuverie est au moins équivalente au produit de la surface en production en appellation d’origine contrôlée par le rendement fixé au 1° du point VIII. f) - Maîtrise de la température - Le chai de vinification présente l"
+   }
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "276",
   "appellation": "Côtes du Rhône Villages"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -390,6 +390,31 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 44 hectolitres par hectare. b) - Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier d'une dénomination géographique complémentaire, à 41 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 50 hectolitres par hectare b) - Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier d'une dénomination géographique complémentaire, à 45 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 55 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "ecartement_rangs_max_m": 2.5,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "gobelet",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "irrigation": "autorisee",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 14.5
+   },
+   "brut": {
+    "ecartement_rangs_max_m": "te du vignoble 1°- Modes de conduite a) - Densité de plantation. - L'écartement entre les rangs est inférieur ou égal à 2,50 mètres ; - Chaque pied dispose d'une superficie maximale de 2,50 mètres carrés ; cette superficie est obtenue en multipliant les distances d'inter-rang, et d'espacement, entre les pieds sur un même rang ; - L'écartement entre les pieds sur un même rang est comp",
+    "modes_taille": "Règles de taille DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte, (conduite en gobelet ou en cordon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour le cépage viognier B, est autorisée. DISPOSITION PARTICULIERE Le cépage viognier B peut être taillé : - soit en taille Guyot simple avec",
+    "yeux_max_par_pied": "rdon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour le cépage viognier B, est autorisée. DISPOSITION PARTICULIERE Le cépage viognier B peut êtr",
+    "irrigation": "s par hectare ; 6/17 Publié au BO agri du MASAF le 28 novembre 2024 - Lorsque l'irrigation est autorisée, conformément aux dispositions de l'article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare et à 5500 kilogrammes par hectare pour les déno",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d'enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d'un taux de concentration de 10 % ; - Pour l'élaboration des vins rosés, l'utilisation de charbons à usage œnologique est autorisée chez le vinificateur, exclusivement sur les moûts issus de presse et",
+    "degre_total_max_pct": "é, pour la récolte considérée ; - Les vins présentent, après enrichissement, un titre alcoométrique volumique total inférieur ou égal à 14,5 %. e) - Matériel pour l'élaboration des vins Le matériel utilisé pour l'élaboration des vins ne doit pas affecter le potentiel qualitatif. Ce matériel pour l'élaboration des vins peut faire l'objet d'une classification des opérateurs selon les modalités définie"
+   }
   },
   "portee": "appellation"
  }

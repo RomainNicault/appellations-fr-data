@@ -10,7 +10,7 @@
   "id_appellation": "32",
   "appellation": "Entre-deux-Mers"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -283,6 +283,32 @@
     "rendement_butoir": []
    },
    "brut": "1°- Rendement Vin blanc : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. Vin rouge : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Vin blanc : 5 Publié au BO Agri du MAASA le 10 septembre 2026 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. Vin rouge : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4500,
+    "degre_naturel_min_pct": {
+     "min": 10.5,
+     "max": 12.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "eventail",
+     "cordon"
+    ],
+    "irrigation": "autorisee",
+    "enrichissement": "interdit",
+    "degre_total_max_pct": 13.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4500 pieds par hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres, et un écartement entre les pieds sur un même rang inférieur à 0, 85 mètres. b) - Règles de taille. 3 Publié au BO Agri du MAASA le 10 septembre 2026 Les vignes",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins blancs présentent un titre alcoométrique volumique naturel minimum de 10,5 %. Les vins rouges présentent un titre alcoométrique volumique naturel minimum de 12%. VIII. - Rendements. - Entrée en production 1°- Rendement Vin blanc : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. Vin rouge : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement",
+    "modes_taille": "Règles de taille. 3 Publié au BO Agri du MAASA le 10 septembre 2026 Les vignes sont taillées au plus tard au stade feuilles étalées (stade 9 de Lorenz) et selon les techniques suivantes : Seules sont autorisées les tailles suivantes : - les tailles Guyot simple et mixte ; - la taille Guyot double ; - les tailles à cots (ou coursons) de type cordon bas et éventail. Pour les cépages blancs et gris : Dans tous les cas, chaque pied ne peut porter plus de 14 yeux francs. Pour les cépages noirs : Dans tous les cas, c",
+    "irrigation": "Cette charge correspond à un nombre maximal de 18 grappes par pied. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime et du 3° ci-après, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 8000 kilogrammes par hectare. Cette charge correspond à un",
+    "enrichissement": "ne température supérieure à 40°C est interdit. - Les techniques soustractives d’enrichissement sont autorisées dans la limite d’un taux de concentration de 15% e) - Matériel interdit. - L’utilisation du foulo-benne avec pompe de type centrifuge à palettes est interdite. - L’utilisation de l’égouttoir dynamique, du pressoir de type continu (tous deux munis d’une vis sans fin de diamètre inférieur à 400 millimètres) est interdite. f) - Capa",
+    "degre_total_max_pct": "s et traitements physiques. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. Vin rouge : - L’emploi de morceaux de bois de chêne dont la dimension la plus élevée est inférieure à 5 centimètres est interdit après écoulage du vin. - Tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interd"
+   }
   },
   "portee": "appellation"
  }

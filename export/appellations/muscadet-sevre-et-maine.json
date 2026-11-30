@@ -17,7 +17,7 @@
   "id_appellation": "100",
   "appellation": "Muscadet Sèvre et Maine"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -148,6 +148,34 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir 6 Publié au BO Agri du MAASA le 11 décembre 2025 Le rendement et le rendement butoir visés à l’article D.645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT RENDEMENT MENTION, DENOMINATIONS BUTOIR (hectolitres par hectare) GEOGRAPHIQUES COMPLEMENTAIRES (hectolitres par hectare) Appellation d’origine contrôlée « Muscadet Sèvre et 55 66 Maine » complétée ou non par la mention « sur lie » Dénominations géographiques complémentaires « Château-Thébaud », « Clisson », « Gorges », 45 50 « Goulaine », « Monnières – Saint-Fiacre », « Mouzillon – Tillières » et « Le Pallet » 2°- Entrée en production des jeunes vignes a) - Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que ces parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause. b) - Le bénéfice des dénominations géographiques complémentaires « Château-Thébaud », « Clisson », « Gorges », « Goulaine », « Monnières – Saint-Fiacre », « Mouzillon – Tillières » et « Le Pallet » ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 5 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.2,
+    "degre_naturel_min_pct": {
+     "min": 10.0,
+     "max": 11.0
+    },
+    "modes_taille": [
+     "guyot simple",
+     "taille courte"
+    ],
+    "yeux_max_par_pied": 12,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 12.0
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. L’écartement entre les rangs est inférieur ou égal à 2,20 mètres et l’écartement entre les pieds sur un même rang est compris entre 0,90 mètre et 1,10 mètre. b) - Règles de taille DISPOSITIONS GENERALES Les vignes sont taillées avec un maximum de",
+    "ecartement_rangs_max_m": "nt une densité minimale à la plantation de 5000 pieds par hectare. L’écartement entre les rangs est inférieur ou égal à 2,20 mètres et l’écartement entre les pieds sur un même rang est compris entre 0,90 mètre et 1,10 mètre. b) - Règles de taille DISPOSITIONS GENERALES Les vignes sont taillées avec un maximum de 12 yeux francs par pied : - soit en taille courte à courson avec un maxi",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de : APPELLATION D’ORIGINE CONTRÔLÉE, TITRE ALCOOMETRIQUE VOLUMIQUE MENTION, DENOMINATIONS NATUREL MINIMUM GEOGRAPHIQUES COMPLEMENTAIRES Appellation d’origine contrôlée « Muscadet Sèvre et 10 % Maine » complétée ou non par la mention « sur lie » Dénominations géographiques complémentaires « Château-Thébaud », « Clisson », « Gorges », 11% « Goulaine », « Monnières – Saint-Fiacre », « Mouzillon – Tillières » et « Le Pallet » VII",
+    "modes_taille": "Règles de taille DISPOSITIONS GENERALES Les vignes sont taillées avec un maximum de 12 yeux francs par pied : - soit en taille courte à courson avec un maximum de 5 coursons par pied ; - soit en taille guyot simple ou double. La taille est achevée avant débourrement ou stade 5 de l’échelle d’Eichhorn et Lorentz. DISPOSITIONS PARTICULIERES Quel que soit le mode de taille, les vignes peuvent être taillées avec 4 yeux francs supplémentaires par pied, sous réserve qu’au stade phénologique correspondant à 11 ou 12 f",
+    "yeux_max_par_pied": ". b) - Règles de taille DISPOSITIONS GENERALES Les vignes sont taillées avec un maximum de 12 yeux francs par pied : - soit en taille courte à courson avec un maximum de 5 coursons par pied ; - soit en taille guyot simple ou double. La taille est achevée avant débourrement ou stade 5 de l’échelle d’Eichhorn et Lorentz. DISPOSITIONS PARTICULIERES Quel que s",
+    "irrigation": "contrôlée est interdite, à l'exception des travaux de défonçage classique. 3°- Irrigation 5 Publié au BO Agri du MAASA le 11 décembre 2025 L’irrigation est interdite. VII. – Récolte, transport et maturité du raisin 1°- Récolte a) - Dispositions générales Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de",
+    "enrichissement": "n des vins (conditionnés ou non conditionnés). Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Les pressoirs continus à vis hélicoïdale sont interdits. d) - Capacité de cuverie La capacité de la cuverie de vinification est au moins équivalente à 1,4 fois le produit du rendement fix",
+    "degre_total_max_pct": "onnés ou non conditionnés). Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Les pressoirs continus à vis hélicoïdale sont interdits. d) - Capacité de cuverie La capacité de la cuverie de vinification est au moins équivalente à 1,4 fois le produit du rendement fixé au 1° du point VIII par la surface en producti"
+   }
   },
   "portee": "appellation"
  }

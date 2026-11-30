@@ -10,7 +10,7 @@
   "id_appellation": "175",
   "appellation": "Crémant de Bourgogne"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -517,6 +517,42 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement 78 entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et 74 inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et 67 inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs 60 supérieur à 2,50 mètres b) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera pour la récolte considérée : - pour les vignes présentant un écartement entre les rangs inférieur ou égal à 2,50 mètres, sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée, - pour les vignes présentant un écartement entre les rangs supérieur à 2,50 mètres sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé : RENDEMENT BUTOIR ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre 90 Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et 85 inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et 76 inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs 65 supérieur à 2,50 mètres 7/20 Publié au BO Agri du MAASA le 10 septembre 2026 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières a) - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre. b) - Le taux de « rebêches », visé à l’article D. 645-16 du code rural et de la pêche maritime, est un minimum d’extraction fixé entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.5,
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 9.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "cordon bilateral",
+     "gobelet",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 11.5,
+    "elevage_min_mois": 12
+   },
+   "brut": {
+    "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare, avec un écartement entre les rangs, inférieur ou égal à 2,50 mètres. - Pour le « vignoble des Hautes Côtes », les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou",
+    "ecartement_rangs_max_m": "densité minimale à la plantation de 5000 pieds par hectare, avec un écartement entre les rangs, inférieur ou égal à 2,50 mètres. - Pour le « vignoble des Hautes Côtes », les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 3 mètres. - Lorsque la densité à la plantation est supérieure à 8000",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. 6/20 Publié au BO Agri du MAASA le 10 septembre 2026 VIII. - Rendements. ― Entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement 78 entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les",
+    "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant son transport. La vendange est transportée du lieu de la récolte jusqu’à l’installation de pressurage dans des récipients : - ne dépassant la profondeur",
+    "modes_taille": "Règles de taille CEPAGES, LOCALISATION DES VIGNES REGLES DE TAILLE DISPOSITIONS GENERALES Les vignes sont taillées selon les dispositions suivantes : - soit en taille courte (vignes conduites en cordon de Royat), avec un nombre d'yeux francs par mètre carré inférieur ou égal à 12. - soit en taille longue Guyot simple ou Guyot double avec un nombre d'yeux francs par mètre carré inférieur ou égal à 10. En taille dite « taille à queue du Mâconnais », Cépages chardonnay B et sacy B avec un nombre d'yeux francs par",
+    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement. c) - Dispo",
+    "enrichissement": "de morceaux de bois est interdite ; - Les vins de base ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 11,5 % ; - Les vins, avant adjonction de la liqueur d’expédition et en cas d’enrichissement du moût, ne dépassent pas le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie Tout opérateur dispose d’",
+    "degre_total_max_pct": "s est interdite ; - Les vins de base ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 11,5 % ; - Les vins, avant adjonction de la liqueur d’expédition et en cas d’enrichissement du moût, ne dépassent pas le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et s",
+    "elevage_min_mois": "ot gris G, chardonnay B). Une période d’élevage longue, avec une mise en marché à destination du consommateur après 12 mois, au moins, à compter de la date de tirage, permet au vin de développer ses caractéristiques aromatiques, sa complexité et sa finesse. Le « Crémant de Bourgogne » apparaît comme une composante inconto"
+   }
   },
   "portee": "appellation"
  }

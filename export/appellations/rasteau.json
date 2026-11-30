@@ -10,7 +10,7 @@
   "id_appellation": "313",
   "appellation": "Rasteau"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -219,6 +219,38 @@
     "rendement_butoir": []
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 38 hectolitres par hectare, pour les vins tranquilles ; - 30 hectolitres de moût par hectare, pour les vins doux naturels. 2°- Rendement butoir Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 42 hectolitres par hectare pour les vins tranquilles ; - 40 hectolitres de moût à l'hectare, pour les vins doux naturels. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins tranquilles sont obtenus dans la limite d’un rendement de 50 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "ecartement_rangs_max_m": 1.7,
+    "degre_naturel_min_pct": {
+     "min": 12.5,
+     "max": 12.5
+    },
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 2,
+    "irrigation": "autorisee",
+    "enrichissement": "interdit",
+    "degre_total_max_pct": 21.5
+   },
+   "brut": {
+    "densite_min_pieds_ha": "un même rang est inférieur ou égal à 1,70 mètre. Sous réserve du respect de la densité minimale à la plantation de 4000 pieds à l’hectare, les vignes plantées après le 13 octobre 2009, en continuité d’un îlot existant, peuvent présenter un écartement entre les rangs supérieur à 2,30 mètres. b) - Règles de taille - Les vignes sont taillées avec un maximum de 6 coursons par pied. Chaq",
+    "ecartement_rangs_max_m": "ces d’inter-rang et d’espacement entre les pieds sur un même rang. L’écartement entre les rangs et l’écartement entre les pieds sur un même rang est inférieur ou égal à 1,70 mètre. Sous réserve du respect de la densité minimale à la plantation de 4000 pieds à l’hectare, les vignes plantées après le 13 octobre 2009, en continuité d’un îlot existant, peuvent présenter un écartement entre les rangs supérieur à 2,30 mètres. b) - Règles",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins tranquilles présentent un titre alcoométrique volumique naturel minimum de 12,5 %. VIII - Rendements – Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 38 hectolitres par hectare, pour les vins tranquilles ; - 30 hectolitres de moût par hectare, pour les vins doux naturels. 2°- Rendement butoir Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 42 hectolitres par hecta",
+    "modes_taille": "Règles de taille - Les vignes sont taillées avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. - Pour les vins tranquilles, le cépage syrah N, pour les vignes âgées de plus de 20 ans (21ème feuille), peut être taillé en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un courson à 2 yeux francs maximum. 4 Publié au BO du MASA le 25 janvier 2024 c) – Règles de palissage et de hauteur de feuillage REGLES DE PALISSAGE ET DE HAUTEUR TYPE DE PRODUIT DE F",
+    "yeux_max_par_pied": "s sont taillées avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. - Pour les vins tranquilles, le cépage syrah N, pour les vignes âgées de plus de 20 ans (21ème feuille), peut être taillé en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un courson à 2 yeux francs maximum. 4 Publié au BO du",
+    "irrigation": "tranquilles 7000 Vins doux naturels 6000 - Pour les vins tranquilles, lorsque l'irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) – Seuils de manquants Le pourcentage de pied",
+    "enrichissement": "IQUES ET TYPE DE PRODUIT TRAITEMENTS PHYSIQUES Les vins ne dépassent pas, après enrichissement, Vins tranquilles un titre alcoométrique volumique total de 14 % - L’addition de tout produit susceptible de modifier la couleur des vins est interdite. - Toute opération d’enrichissement est interdite. - Pour les vins doux naturels, le mutage et les Vins doux naturels compléments de mutage, sont autorisés dans les conditions visées au 2° ci-après ; - Tout traitement thermique de la vendange faisant interve",
+    "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier Supérieure ou égale à 2,80 Intensité coloran"
+   }
   },
   "portee": "appellation"
  }

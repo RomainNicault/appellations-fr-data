@@ -10,7 +10,7 @@
   "id_appellation": "1032",
   "appellation": "Beaujolais"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -270,6 +270,31 @@
     ]
    },
    "brut": "1°- Rendement et rendement butoir a) - Le rendement et le rendement butoir, visés à l'article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR CONTRÔLEE, MENTION, (hectolitres par hectare) (hectolitres par hectare) COULEUR DES VINS AOC « Beaujolais » Vins blancs 68 75 Vins rosés et rouges 60 65 Vins susceptibles de bénéficier 58 63 de la mention « supérieur » AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins Vins blancs 66 73 Vins rosés et rouges 58 63 8 Publié au BO Agri du MAASA le 20 août 2026 b) Les vins susceptibles de bénéficier de la mention « primeur » ou « nouveau » sont issus d’une sélection qualitative qui, afin de conserver les caractères de primeur, ne peut conduire à un volume déclaré, en récolte ou production, en appellation d’origine contrôlée « Beaujolais » complétée par la mention « primeur » ou « nouveau », supérieur à 0,6 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais », et supérieur à 0,5 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais » suivie de la mention « Villages ». Le volume pouvant être déclaré s’entend du volume pouvant être récolté ou produit sur l’ensemble des surfaces de gamay N en production d’une exploitation comprises dans l’aire parcellaire délimitée de l’AOC « Beaujolais » et hors surfaces délimitées en crus du Beaujolais. Pour une récolte déterminée, et notamment en fonction des caractéristiques du millésime, ces proportions respectives peuvent être diminuées par décision du comité national compétent, prise après avis de l’organisme de défense et de gestion de l’appellation d’origine contrôlée. Cette décision est approuvée par arrêté conjoint des ministres concernés. 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 2.5,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "gobelet",
+     "eventail",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 8,
+    "irrigation": "interdite",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. Ces vignes présentent un écartement, entre les rangs, inférieur ou égal à 2,50 mètres et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. 4 Publié au BO Agri du MAASA le 20 août 2026 DISPOSITIONS PARTICULIERES Sous",
+    "ecartement_rangs_max_m": "à la plantation de 5000 pieds par hectare. Ces vignes présentent un écartement, entre les rangs, inférieur ou égal à 2,50 mètres et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. 4 Publié au BO Agri du MAASA le 20 août 2026 DISPOSITIONS PARTICULIERES Sous réserve du respect de la densité minimale de 5000 pieds par hectare, et à des fins de mécanis",
+    "modes_taille": "Règles de taille La taille est achevée le 15 mai. Les vins proviennent des vignes taillées selon les dispositions suivantes : COULEUR DES VINS REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un courson à 2 yeux francs au maximum ; Vins blancs - soit en taille dite «taille à queue du Mâconnais » : chaque pied porte un long bois à 12 yeux francs maximum et un courson à 2 yeux francs maximum. Avec un maximum de 10 yeux francs par pied : - soit en taille courte (c",
+    "yeux_max_par_pied": "antes : COULEUR DES VINS REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et un courson à 2 yeux francs au maximum ; Vins blancs - soit en taille dite «taille à queue du Mâconnais » : chaque pied porte un long bois à 12 yeux francs maximum et un courson à 2 yeux francs maximum. Avec un maximum de 10 yeux fra",
+    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L'irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l’article D. 645-6 du code rural et de l",
+    "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - Les vins ne dépassen"
+   }
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Beaujolais », non restreints à la dénomination « Beaujolais-Villages »."

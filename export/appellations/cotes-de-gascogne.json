@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18ef21a89bac3dac2a5f77691018e01a409f80eb5a17844bd496351998c5e4c3",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -40,6 +40,14 @@
  "champs": {
   "segment": "sans_chapitre",
   "sections_trouvees": [],
+  "regles": {
+   "valeurs": {
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "enrichissement": ") pas été élaboré(s) à partir de vendanges ou moûts enrichis (copie du cahier d’enrichissement…), − le cas échéant, déclaration des surfaces en cépages blancs mises en œuvre pour la production de vins rosés. Tous les opérateurs ayant recours à la pratique de l’édulcoration doivent fournir annuellement une copie du registre reprenant les diverses opérat"
+   }
+  },
   "portee": "appellation"
  }
 }

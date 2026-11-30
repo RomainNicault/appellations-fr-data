@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -312,6 +312,28 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 50 Vins rouges 40 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 50 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 40 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 60 Vins rouges 48 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 60 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 48 3°- Rendement maximum de production Un rendement maximum de production est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, à 77 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées, y compris celle livrée aux usages industriels prévue à l'article D. 645-14 du code rural et de la pêche maritime. Publié au BO Agri du MAASA le 15 janvier 2026 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80% de l'encépagement de chaque parcelle en cause. Appellations visées à l’article I complétées par les mentions « vendanges tardives » ou « sélection de grains nobles » - des parcelles de jeunes vignes qu'à partir de la 9ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 8ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause. 5°- Dispositions particulières Pas de disposition particulière complémentaire."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5500,
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple"
+    ],
+    "yeux_max_par_pied": 18,
+    "irrigation": "interdite",
+    "enrichissement": "interdit",
+    "elevage_min_mois": 11
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oduction plus restrictives que l’appellation d’origine contrôlée « Alsace ». La densité minimum de plantation est de 5500 pieds par hectare. Les raisins sont récoltés manuellement. Les vins bénéficiant des mentions « Vendanges tardives » et « Sélection de grains nobles » sont issus de raisins surmûris et fragiles également récoltés manuellement. Ce sont des vins qui doivent respecter",
+    "vendange_manuelle": "tions d’origine des vins d’Alsace. b) – Les vins sont issus de raisins récoltés manuellement. c) - Les récipients de transport de la vendange doivent être abrités des intempéries. Un lavage après chaque vidange des récipients de vendange est obligatoire. 2° - Maturité du raisin a) – Les richesses en sucre des raisins et les titres alcoométriques volu",
+    "modes_taille": "Règles de taille. Pour les vins blancs, les vignes sont taillées en taille Guyot simple ou double avec un maximum par pied de 18 yeux francs. Pour les vins rouges, les vignes sont taillées en taille Guyot simple ou double avec un maximum par pied de 14 yeux francs. c) - Règles de palissage et hauteur de feuillage. Le feuillage est palissé en espalier. La hauteur de feuillage palissé ne peut être inférieure à 0,675 fois l’écartement entre les rangs. Cette hauteur est mesurée entre le fil d’attache et la limite s",
+    "yeux_max_par_pied": "vignes plantées avant le 1 er septembre 2000. Ces vignes sont conduites avec un maximum de 18 yeux francs par pied. Pour les règles de taille, les vignes continuent à bénéficier, pour leur récolte, du droit à l'appellation d'origine contrôlée jusqu'à leur arrachage et au plus tard jusqu'à la récolte 2033 incluse. Pour les règles de densité de plantation et",
+    "irrigation": "ini par l’arrêté en vigueur relatif à la lutte contre la flavescence dorée. 3°- Irrigation L'irrigation est interdite. VII - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l'article D. 645-6 du code rural et de la",
+    "enrichissement": "ot noir rentre dans la seule production de vins rouges. Pour les vins rouges, l’enrichissement est interdit. Ces vins sont commercialisés après un élevage minimum de 11 mois. Depuis la loi du 5 juillet 1972, les vins sont obligatoirement mis en bouteille au sein des départements du Bas-Rhin et du Haut-Rhin et traditionnellement dans la flûte du type « Vin du Rhin »",
+    "elevage_min_mois": "sont des vins qui doivent respecter un élevage minimum de 18 mois. 2°- Informations sur la qualité et les caractéristiques des produits Vins blancs de garde par excellence, les vins issus de l’appellation « Alsace grand cru Altenberg de Bergheim » se caractérisent"
+   }
   },
   "portee": "appellation"
  }

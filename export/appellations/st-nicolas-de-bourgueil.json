@@ -10,7 +10,7 @@
   "id_appellation": "108",
   "appellation": "Saint-Nicolas-de-Bourgueil"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -119,6 +119,32 @@
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 58 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 67 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : Publié au BO Agri du MAASA le 5 novembre 2026 - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivante celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 1ère année suivante celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vignes ayant fait l’objet d’un sur greffage, au plus tôt la 1 ère année suivante celle au cours de laquelle le sur greffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le sur greffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4500,
+    "degre_naturel_min_pct": {
+     "min": 10.5,
+     "max": 10.5
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 11,
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4500 pieds à l’hectare, avec un écartement entre les rangs de 2,10 mètres maximum. L’écartement entre les pieds sur un même rang est supérieur ou égal à 1 mètre. b) - Règles de taille Les vignes sont taillées, avant le 1er mai, selon les techniques suivantes : - taille",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 10,5 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 58 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 67 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut êt",
+    "vendange_manuelle": "Les raisins destinés à une vinification par macération carbonique sont récoltés manuellement. 2°- Maturité du raisin a) - Richesse en sucre des raisins Ne peuvent pas être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure : - à 180 grammes par litre de moût pour les vins rouges ; - à 171 grammes par litre",
+    "modes_taille": "Règles de taille Les vignes sont taillées, avant le 1er mai, selon les techniques suivantes : - taille Guyot simple avec un maximum de 11 yeux francs par pied dont un maximum de 7 yeux francs sur le long bois et 1 ou 2 coursons taillés à 2 yeux francs maximum ; - taille Guyot double, avec 2 baguettes portant au maximum 4 yeux francs chacune et 1 ou 2 coursons taillés à 1ou 2 yeux francs et un maximum de 12 yeux francs par pied. - taille à courson (conduite en cordon de Royat), avec un maximum de 2 yeux francs p",
+    "yeux_max_par_pied": "vant le 1er mai, selon les techniques suivantes : - taille Guyot simple avec un maximum de 11 yeux francs par pied dont un maximum de 7 yeux francs sur le long bois et 1 ou 2 coursons taillés à 2 yeux francs maximum ; - taille Guyot double, avec 2 baguettes portant au maximum 4 yeux francs chacune et 1 ou 2 coursons taillés à 1ou 2 yeux francs et un maximu",
+    "enrichissement": "mélange dans des préparations, est interdite. - Les techniques soustractives d’enrichissement sont autorisées pour les vins rouges, et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 %. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique total de 13 %. f) - Matériel interdit Toute acq"
+   }
   },
   "portee": "appellation"
  }

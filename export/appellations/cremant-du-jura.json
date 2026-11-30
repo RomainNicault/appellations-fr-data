@@ -10,7 +10,7 @@
   "id_appellation": "176",
   "appellation": "Crémant du Jura"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -236,6 +236,38 @@
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 78 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 74 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs supérieurs à 1,6 mètre et inférieur ou égal à 2 mètres. c) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée « Crémant du Jura » sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Côtes du Jura » (vins blancs) pour la récolte considérée, si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée « Crémant du Jura ». d) - Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface (égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 2,75 mètres carrés par pied) et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N × 2,75) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 2,75 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 90 hectolitres par hectare pour les parcelles de vignes avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 80 hectolitres par hectare pour les parcelles de vignes avec un écartement moyen entre les rangs supérieurs à 1,6 mètre et inférieur ou égal à 2 mètres. 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 4/14 Publié au BO du MAA le 5 décembre 2019 Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé entre 0% et 10% de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 5000,
+    "ecartement_rangs_max_m": 1.6,
+    "degre_naturel_min_pct": {
+     "min": 9.0,
+     "max": 9.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "cordon de royat",
+     "taille courte",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 20,
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.0,
+    "elevage_min_mois": 12
+   },
+   "brut": {
+    "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare, à l’exception des vignes plantées en terrasses. - Pour les vignes qui ne sont pas plantées en terrasses et pour les terrasses avec au moins deux rangs de vigne, chaque pied dispose d’une superficie maximale de 2 mètres carrés. Cette superficie es",
+    "ecartement_rangs_max_m": "78 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 74 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs supérieurs à 1,6 mètre et inférieur ou égal à 2 mètres. c) - En l’",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 78 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 74 hectolitres par hectare pour les parcelles de vigne",
+    "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. Les raisins ne peuvent être transportés que dans des récipients non étanches dans des conditions permettant de préserver l’intégrité des raisins ainsi que l’élimination des jus d’autopressurage. 2°",
+    "modes_taille": "Règles de taille - Les vignes sont taillées soit en taille Guyot simple ou double, soit en taille courte (conduite en cordon de Royat), avec un maximum de 20 yeux francs par pied et 120000 yeux francs par hectare ; - En taille Guyot simple ou double, le nombre d’yeux francs est de 10 au plus sur le long bois, avec un maximum de 2 coursons de renouvellement à 2 yeux francs. c) - Règles de palissage et de hauteur de feuillage Ecartement moyen entre rangs Règle de palissage et hauteur de feuillage Vignes avec un é",
+    "yeux_max_par_pied": "simple ou double, soit en taille courte (conduite en cordon de Royat), avec un maximum de 20 yeux francs par pied et 120000 yeux francs par hectare ; - En taille Guyot simple ou double, le nombre d’yeux francs est de 10 au plus sur le long bois, avec un maximum de 2 coursons de renouvellement à 2 yeux francs. c) - Règles de palissage et de hauteur de feui",
+    "enrichissement": "ologique, seuls ou en mélange dans des préparations, est interdite ; - En cas d’enrichissement des moûts, les vins ne dépassent pas, après prise de mousse, et avant dégorgement, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie La capacité de cuverie de vinification est au moins équivalente à 1,2 fois le volume de vin de la décla",
+    "degre_total_max_pct": "ûts, les vins ne dépassent pas, après prise de mousse, et avant dégorgement, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie La capacité de cuverie de vinification est au moins équivalente à 1,2 fois le volume de vin de la déclaration de récolte ou de production de l’année précédente, à surface égale. f) - Entretien global du chai (sol et murs) et du matér",
+    "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. b) - Période au cours de laquelle les vins ne peuvent circuler entre entrepositaires agréés - Les vins de base peuvent circuler entre entrepositaires agréés au"
+   }
   },
   "portee": "appellation"
  }

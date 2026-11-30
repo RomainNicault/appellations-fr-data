@@ -10,7 +10,7 @@
   "id_appellation": "41",
   "appellation": "Irouléguy"
  },
- "date_export": "2026-11-30T14:53:01+00:00",
+ "date_export": "2026-11-30T15:17:36+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -194,6 +194,33 @@
     ]
    },
    "brut": "1°- Rendement a)- Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. b)- Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés, et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N * 3)* (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied, ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordée aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, -des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, -des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80% de l’encépagement de chaque parcelle en cause. 4 Publié au BO du MASA le 7 mars 2024"
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 4000,
+    "degre_naturel_min_pct": {
+     "min": 11.0,
+     "max": 11.0
+    },
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "guyot double",
+     "cordon de royat",
+     "taille courte",
+     "cordon"
+    ],
+    "irrigation": "autorisee",
+    "enrichissement": "encadre"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a)- Densité de plantation - Les vignes présentent une densité minimale de 4 000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieurs à 2,50 mètres. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre. Ces dispositions ne s’appliquent pas aux parcelles de vigne plantées en terr",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 11%. VIII. – Rendement. – Entrée en production 1°- Rendement a)- Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. b)- Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de",
+    "vendange_manuelle": "ne maturité b)- Dispositions particulières de récolte Les raisins sont récoltés manuellement 2°- Maturité du raisin a)- Richesse en sucre des raisins Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieur à : -189 grammes par litre de moût, pour le cépage tannat N ; - 180 grammes par litre de mo",
+    "modes_taille": "Règles de taille Les vignes sont taillées soit en taille Guyot simple, Guyot double ou en taille courte (conduite en cordon de Royat). Le nombre maximum d’yeux franc par pied à la taille et par cépage est de : CEPAGES NOIRS Cabernet franc N 16 Cabernet sauvignon N 16 Tannat N 12 CEPAGES BLANCS Courbu B 16 Gros manseng B 12 Petit courbu B 16 Petit manseng B 16 c)- Règles de palissage et de hauteur de feuillage - les vignes sont obligatoirement conduites en « palissage plan relevé ». - la hauteur de feuillage pal",
+    "irrigation": "et tannat N ; -8 500 kilogrammes par hectare pour les autres cépages. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne des parcelles irriguées est fixée à 8 000 kilogrammes par hectare. Cette charge correspond au nombre maximum de grappes par pie",
+    "enrichissement": "élange dans des préparations, est interdite. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique total de 13,5 %. e) - Matériel interdit L’utilisation de pressoirs continus est interdite. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie supérieure ou égale à 1,5 fois le volume moyen déclaré en appe"
+   }
   },
   "portee": "appellation"
  }
