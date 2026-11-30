@@ -64,13 +64,28 @@ def regenerer(dest, tolerance=3):
     return rapport
 
 
-def rafraichir():
+def retenus(chemin):
+    with open(chemin, encoding='utf-8') as f:
+        return sum(1 for ligne in f if json.loads(ligne).get('retenu'))
+
+
+def rafraichir(tolerance=3):
+    """Rejoue les passes 1 et 2 au BO Agri dans des fichiers `.nouveau` ; ne remplace les résultats que si la collecte n'en perd pas plus de `tolerance`."""
     BO_DIR.mkdir(parents=True, exist_ok=True)
-    bo.FRAIS[0] = True
     p1, p2 = BO_DIR / 'passe1.jsonl', BO_DIR / 'passe2.jsonl'
-    passe1.main(['passe1', str(donnee('tous.json')), str(p1)])
-    sys.argv = ['passe2', str(p1), str(p2)]
+    n1, n2 = p1.with_name('passe1.jsonl.nouveau'), p2.with_name('passe2.jsonl.nouveau')
+    bo.FRAIS[0] = True
+    if bo.search('Pommard') is None:
+        sys.exit('BO Agri injoignable : collecte annulée, résultats précédents conservés.')
+    passe1.main(['passe1', str(donnee('tous.json')), str(n1)])
+    sys.argv = ['passe2', str(n1), str(n2)]
     passe2.main_cli()
+    avant = retenus(p1) + (retenus(p2) if p2.exists() else 0)
+    apres = retenus(n1) + retenus(n2)
+    if apres < avant - tolerance:
+        sys.exit(f"collecte refusée : {apres} cahiers retenus contre {avant} avant ; résultats précédents conservés ({n1.name}, {n2.name} à examiner). Réseau BO Agri injoignable ?")
+    n1.replace(p1)
+    n2.replace(p2)
 
 
 def main(argv=None):
