@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from cahiers_aop import BO_DIR
+from cahiers_aop import BO_DIR, donnee
 from cahiers_aop import bo as M
 
 
@@ -17,9 +17,9 @@ def full(nom):
 
 
 def main(argv):
-    src = Path(argv[1]) if len(argv) > 1 else BO_DIR / 'tous.json'
+    src = Path(argv[1]) if len(argv) > 1 else donnee('tous.json')
     out = Path(argv[2]) if len(argv) > 2 else BO_DIR / 'passe1.jsonl'
-    J = json.loads((BO_DIR / 'jointure.json').read_text())
+    J = json.loads(donnee('jointure.json').read_text())
     rows = json.loads(src.read_text())
     with out.open('w') as f:
         for r in rows:

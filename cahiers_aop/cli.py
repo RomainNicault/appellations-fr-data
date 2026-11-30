@@ -9,10 +9,11 @@ import argparse
 import csv
 import datetime
 import json
+import shutil
 import sys
 from pathlib import Path
 
-from cahiers_aop import BO_DIR, EXPORT, ROOT
+from cahiers_aop import BO_DIR, EXPORT, ROOT, donnee
 from cahiers_aop import bo, exporter, passe1, passe2
 
 CLES = ('statut', 'pdf_sha256', 'date_acte', 'bo_uuid')
@@ -36,15 +37,25 @@ def comparer(avant, apres):
     return dict(nouvelles=sorted(apres.keys() - avant.keys()), disparues=sorted(avant.keys() - apres.keys()), modifies=modifies)
 
 
-def regenerer(dest):
+def regenerer(dest, tolerance=3):
     dest = Path(dest)
+    if not (BO_DIR / 'passe1.jsonl').exists():
+        sys.exit(f"{BO_DIR / 'passe1.jsonl'} absent : lancer d'abord « cahiers-aop rafraichir » (premier remplissage du cache).")
     avant = lire_index(dest)
-    sys.argv = ['exporter', '--dest', str(dest)]
+    nouveau = dest.with_name(dest.name + '.nouveau')
+    sys.argv = ['exporter', '--dest', str(nouveau)]
     exporter.main()
-    rapport = comparer(avant, lire_index(dest))
+    apres = lire_index(nouveau)
+    perdus = sum(r['statut'] == 'trouve' for r in avant.values()) - sum(r['statut'] == 'trouve' for r in apres.values())
+    if perdus > tolerance:
+        sys.exit(f"{perdus} cahiers trouvés en moins : export refusé, ancien export conservé ({nouveau} à examiner).")
+    rapport = comparer(avant, apres)
+    if dest.exists():
+        shutil.rmtree(dest)
+    nouveau.rename(dest)
     rapport['date'] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
     rep = ROOT / 'changements'
-    rep.mkdir(exist_ok=True)
+    rep.mkdir(parents=True, exist_ok=True)
     (rep / (rapport['date'].replace(':', '') + '.json')).write_text(json.dumps(rapport, ensure_ascii=False, indent=1))
     n = len(rapport['modifies'])
     print(f"{len(rapport['nouvelles'])} nouvelles, {len(rapport['disparues'])} disparues, {n} modifiées")
@@ -54,9 +65,10 @@ def regenerer(dest):
 
 
 def rafraichir():
+    BO_DIR.mkdir(parents=True, exist_ok=True)
     bo.FRAIS[0] = True
     p1, p2 = BO_DIR / 'passe1.jsonl', BO_DIR / 'passe2.jsonl'
-    passe1.main(['passe1', str(BO_DIR / 'tous.json'), str(p1)])
+    passe1.main(['passe1', str(donnee('tous.json')), str(p1)])
     sys.argv = ['passe2', str(p1), str(p2)]
     passe2.main_cli()
 

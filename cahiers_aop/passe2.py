@@ -3,7 +3,7 @@
 Pour chaque échec : relit les résultats BO (nom développé puis appellation mère, en cache),
 garde les « Cahier des charges » dont l'OBJET ne nomme aucune appellation entre guillemets,
 télécharge le PDF et cherche dans tout le texte un titre de cahier qui nomme la cible.
-Sortie : passe2.jsonl. Même tunnel NAS et même rythme (3 s) que la passe 1.
+Sortie : passe2.jsonl. Même réseau et même rythme (3 s) que la passe 1.
 Usage : python -m cahiers_aop.passe2 [PASSE1.jsonl] [PASSE2.jsonl] (défauts sous CAHIERS_ROOT/bo)
 """
 import json, re, subprocess, sys

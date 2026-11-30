@@ -10,13 +10,13 @@ Source unique : Bulletin officiel du ministère de l'Agriculture (BO Agri). PDF 
 | `schema_version` | Version du schéma (1). |
 | `slug`, `nom`, `appellation_id`, `douanes` | Identité de l'appellation (`appellation_id` : identifiant opaque du projet Laureati). |
 | `siqo` | `id_appellation` et libellé de l'appellation au référentiel INAO SIQO (jointure par code douane), ou `null`. |
-| `statut` | `trouve`, `a_verifier` (PDF en tête de procédure nationale d'opposition) ou `manquant`. |
-| `motif_code`, `motif` | Pour `manquant` : `hors_aop`, `mention`, `passe2_non_executee`, `passe2_sans_titre`. |
+| `statut` | `trouve`, `a_verifier` (PDF en tête de procédure nationale d'opposition, ou PDF retenu inutilisable)  ou `manquant`. |
+| `motif_code`, `motif` | Pour `a_verifier` : `pno_en_tete`, `pdf_inexploitable`. Pour `manquant` : `hors_aop`, `mention`, `passe2_non_executee`, `passe2_sans_titre`. |
 | `cahier.methode` | `passe1_objet_bo` (OBJET de la liste BO nommant l'appellation) `passe2_titre_pdf` (titre ou chapitre I du PDF) ou `source_hors_bo` (copie tierce déclarée dans `data/hors-bo.jsonl`, avec `source` et `fichier` ; texte éventuellement issu d'un OCR). |
 | `cahier.recherche`, `cahier.via` | Terme cherché ; `nom` ou `mere` (appellation mère d'une dénomination complémentaire). |
 | `cahier.bo_uuid`, `page_url`, `pdf_url` | Document BO retenu. |
 | `cahier.type_bo`, `date_bo`, `objet`, `groupe` | Type BO (« Cahier des charges », parfois « Avis »), date BO, OBJET, cahier groupé. |
-| `cahier.acte` | `date` (homologation), `date_source` (`legifrance_ou_objet`, `titre_pdf` ou `date_bo` par défaut), liens `legifrance`. |
+| `cahier.acte` | `date` (homologation), `date_source` (`legifrance_ou_objet`, `titre_pdf` ou `date_bo` par défaut ; `date` peut être nul, l'index prend alors la date BO), liens `legifrance`. |
 | `cahier.nom_en_tete_pdf`, `pno_en_tete_pdf` | Contrôles du PDF : nom en tête ; mention de procédure nationale d'opposition. |
 | `cahier.pdf` | `sha256`, `taille_octets`, `pages`. |
 | `champs.portee`, `avertissement` | `appellation`, ou `appellation_mere` : dénomination complémentaire décrite par le cahier entier de son appellation mère, non restreint. |

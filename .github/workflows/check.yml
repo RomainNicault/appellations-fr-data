@@ -8,10 +8,18 @@ permissions:
 jobs:
   export:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - run: python tests/check_export.py
-      - run: pip install . && python -c "import cahiers_aop.cli"
+      - run: pip install .
+      - name: paquet installé, données embarquées
+        run: |
+          cd "$RUNNER_TEMP"
+          python -c "import json, cahiers_aop as c; assert len(json.loads(c.JOINTURES.read_text())) == 307; assert c.donnee('jointure.json').exists(); assert c.donnee('tous.json').exists()"
+          cahiers-aop --help

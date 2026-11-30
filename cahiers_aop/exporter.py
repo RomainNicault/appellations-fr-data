@@ -1,7 +1,7 @@
 """Export des cahiers des charges : un JSON par appellation + index.csv + SCHEMA.md.
 
 Entrées (lecture seule, aucun réseau) sous CAHIERS_ROOT/bo : passe1.jsonl, passe2.jsonl,
-hors-bo.jsonl (sources hors BO, fichiers sous CAHIERS_ROOT), jointure.json, cache-pdf/ ; identité des appellations : data/appellations.json du dépôt.
+hors-bo.jsonl (sources hors BO, fichiers sous CAHIERS_ROOT), jointure.json, cache-pdf/ ; identité des appellations : cahiers_aop/data/ (copies embarquées de jointure.json et appellations.json, remplaçables sous CAHIERS_ROOT/bo).
 Le texte intégral des PDF n'est pas publié : champs structurés, sections brutes et liens BO.
 Sortie : CAHIERS_ROOT/export (écrite en .part puis basculée).
 Usage : python -m cahiers_aop.exporter [--dest DIR]
@@ -9,7 +9,7 @@ Usage : python -m cahiers_aop.exporter [--dest DIR]
 import argparse, csv, datetime, hashlib, json, os, re, shutil, subprocess
 from pathlib import Path
 
-from cahiers_aop import BO_DIR, CACHE, EXPORT, JOINTURES, ROOT
+from cahiers_aop import BO_DIR, CACHE, EXPORT, JOINTURES, ROOT, donnee
 from cahiers_aop import champs as CHM
 
 BOT = BO_DIR
@@ -86,10 +86,10 @@ def main():
     (part / 'appellations').mkdir(parents=True)
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
     ident = {j['slug']: j for j in json.loads(JOINT.read_text())}
-    siqo = json.loads((BO_DIR / 'jointure.json').read_text())
+    siqo = json.loads(donnee('jointure.json').read_text())
     p1 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe1.jsonl'))}
     p2 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe2.jsonl'))} if (BOT / 'passe2.jsonl').exists() else {}
-    hb_path = JOINTURES.with_name('hors-bo.jsonl')
+    hb_path = donnee('hors-bo.jsonl')
     hb = {r['slug']: r for r in map(json.loads, hb_path.read_text().splitlines()) if (ROOT / r['fichier']).exists()} if hb_path.exists() else {}
     rows = []
     for slug in sorted(ident):
@@ -140,6 +140,9 @@ def main():
                 else:
                     champs['portee'] = 'appellation'
             rec.update(statut='trouve', motif=None, cahier=cahier, champs=champs)
+            if not info:
+                rec.update(statut='a_verifier', motif_code='pdf_inexploitable',
+                           motif="Un document BO est retenu mais son PDF n'a pas pu être téléchargé ou lu : aucun champ extrait.")
             if cahier.get('pno_en_tete_pdf'):
                 # Une procédure nationale d'opposition porte un projet de modification : jamais une preuve de vigueur.
                 rec.update(statut='a_verifier', motif_code='pno_en_tete',

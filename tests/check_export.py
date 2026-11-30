@@ -13,11 +13,11 @@ for r in index:
         erreurs.append(f"fiche absente : {r['slug']}")
         continue
     d = json.loads(f.read_text())
-    if 'texte_integral' in d:
+    if 'texte_integral' in json.dumps(d):
         erreurs.append(f"texte intégral publié : {r['slug']}")
     if d['schema_version'] != 1 or d['statut'] != r['statut']:
         erreurs.append(f"incohérence index/fiche : {r['slug']}")
-    if d['statut'] == 'trouve' and not (d['cahier'] or {}).get('pdf_url', '').startswith('http'):
+    if d['statut'] == 'trouve' and (not (d['cahier'] or {}).get('pdf_url', '').startswith('http') or not (d['cahier'].get('pdf') or {}).get('sha256')):
         erreurs.append(f"lien PDF absent : {r['slug']}")
 if len(list((RACINE / 'appellations').glob('*.json'))) != len(index):
     erreurs.append('nombre de fiches différent de l\'index')

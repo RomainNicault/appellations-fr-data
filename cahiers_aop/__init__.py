@@ -14,4 +14,12 @@ BO_DIR = ROOT / 'bo'
 CACHE = BO_DIR / 'cache-pdf'
 EXPORT = Path(os.environ.get('CAHIERS_EXPORT', ROOT / 'export'))
 SOCKS = os.environ.get('CAHIERS_SOCKS', '')
-JOINTURES = PACKAGE.parent / 'data' / 'appellations.json'
+DATA = PACKAGE / 'data'
+JOINTURES = DATA / 'appellations.json'
+
+
+def donnee(nom):
+    """Fichier d'entrée : celui de CAHIERS_ROOT/bo s'il existe, sinon la copie embarquée dans le paquet."""
+    local = BO_DIR / nom
+    return local if local.exists() else DATA / nom
+

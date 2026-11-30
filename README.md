@@ -18,9 +18,9 @@ Usages : cartes et fiches d'appellations, comparateurs de cépages ou de rendeme
 | `export/appellations/<slug>.json` | Fiche complète : document BO retenu, acte d'homologation, et champs extraits (`valeurs` analysées et `brut` de la section d'origine). |
 | `export/SCHEMA.md` | Description de chaque champ et limites connues. |
 | `cahiers_aop/` | Code de collecte (BO Agri), d'extraction et d'export. |
-| `data/` | Liste des 307 appellations et sources complémentaires hors BO. |
+| `cahiers_aop/data/` | Liste des 307 appellations, jointure avec le référentiel INAO SIQO, source complémentaire hors BO (Pierrevert). |
 
-Couverture : 307 appellations suivies, 304 avec un cahier trouvé (3 produits hors AOP viticole). Le texte intégral des PDF n'est pas republié : le champ `pdf_url` pointe vers le BO Agri et `pdf.sha256` permet de vérifier le document.
+Couverture : 307 appellations suivies, 302 avec un cahier exploitable, 2 à vérifier (document BO retenu mais PDF illisible : `a_verifier`), 3 produits hors AOP viticole sans cahier. Le texte intégral des PDF n'est pas republié : le champ `pdf_url` pointe vers le BO Agri et `pdf.sha256` permet de vérifier le document.
 
 ## Exemple
 
@@ -40,14 +40,24 @@ L'extraction est automatique, par règles, sur le texte des PDF. Mesure du 2026-
 ```bash
 pip install .            # Python 3.10+, poppler-utils (pdftotext)
 export CAHIERS_ROOT=donnees
-cahiers-aop regenerer    # reconstruit l'export, signale les cahiers nouveaux, disparus ou modifiés
-cahiers-aop rafraichir   # interroge le BO Agri (3 s entre requêtes), puis régénère
+cahiers-aop rafraichir   # premier remplissage : interroge le BO Agri (3 s entre requêtes, plus d'une heure), puis exporte
+cahiers-aop regenerer    # ensuite : rebuild hors réseau depuis le cache, rapport des cahiers nouveaux, disparus ou modifiés
 ```
 
-`CAHIERS_SOCKS=hôte:port` fait passer les requêtes par un proxy SOCKS si le BO bloque votre réseau.
+`regenerer` refuse un export qui perd plus de 3 cahiers trouvés et garde l'ancien. `CAHIERS_SOCKS=hôte:port` fait passer les requêtes par un proxy SOCKS si le BO bloque votre réseau. Le dépôt ne contient pas les PDF : ils sont téléchargés dans `CAHIERS_ROOT/bo/cache-pdf/`.
+
+## Limites à connaître
+
+- Source : le Bulletin officiel, sauf Pierrevert (copie tierce du texte officiel, `methode: source_hors_bo`). Le PDF officiel prime toujours.
+- `acte.date` est vide pour 54 fiches : `date_acte` de l'index prend alors la date de publication au BO (`date_source: date_bo`).
+- Les sections `brut` peuvent être tronquées ou bruitées par l'extraction.
+
+## Projets voisins
+
+[Open Wine Map](https://github.com/devloed-com/open-wine-map) (carte et wiki des appellations européennes, pipeline INAO/BO Agri, MIT) et [Open Wine Atlas](https://github.com/doma17-wc/open-wine-atlas) (contours) couvrent d'autres besoins. Ici : les fiches de cahiers en données, versionnées, avec détection des cahiers modifiés.
 
 ## Licence et source
 
-Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « cahiers-aop, d'après les cahiers des charges du BO Agri, date de l'export dans `date_export` ».
+Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « Cahiers des charges AOP, ministère de l'Agriculture (BO Agri), via vins-cahiers-aop, mise à jour du `date_export` de la fiche ». Le code du dépôt est publié sous la même licence.
 
 Projet de [Romain Nicault](https://github.com/RomainNicault), issu de la base de vignerons Laureati.
