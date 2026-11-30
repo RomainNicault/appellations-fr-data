@@ -2,7 +2,7 @@
 
 **Données ouvertes sur les appellations françaises, en fichiers structurés.** Le dépôt commence par les cahiers des charges des AOP viticoles ; il a vocation à accueillir aussi cidres, poirés, eaux-de-vie, dates de création, surfaces et volumes de production.
 
-À ce jour, pour chaque appellation viticole : Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, règles de production (densité, degré minimum, taille, irrigation, élevage), avec le lien vers le texte officiel.
+À ce jour, pour chaque appellation viticole : aire géographique, cépages, rendements, couleurs et types de vin, règles de production (densité, degré minimum, taille, irrigation, élevage), avec le lien vers le texte officiel.
 
 *French wine appellation (AOP) specifications as open, machine-readable data: one JSON file per appellation, plus a CSV index and the Python tool that rebuilds them from the French agriculture ministry's official bulletin.*
 
