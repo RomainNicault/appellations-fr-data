@@ -11,6 +11,7 @@ import unicodedata
 from pathlib import Path
 
 from cahiers_aop import DATA, EXPORT
+from cahiers_aop.aires import norm as norm_aire
 
 COULEURS = ('rouge', 'rose', 'blanc', 'gris', 'effervescent')
 INCONNUE = 'non_renseignee'
@@ -104,11 +105,12 @@ def ajouter_contrainte(lignes):
     return lignes
 
 
+COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 'aire_source')
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
             'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'date_creation', 'date_creation_approximative',
-            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', 'contrainte_score', 'contrainte_composantes')
+            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, 'contrainte_score', 'contrainte_composantes')
 
 
 def dates_creation(faits):
@@ -120,11 +122,21 @@ def dates_creation(faits):
     return out
 
 
+def aire_de(nom, mere, aires):
+    """Étendue INAO de l'aire : par nom de l'appellation, sinon de l'appellation mère."""
+    for cle, source in ((norm_aire(nom), 'nom'), (norm_aire(mere or ''), 'mere')):
+        if cle in aires:
+            return aires[cle], source
+    return None, None
+
+
 def construire_lignes(export=EXPORT):
     identite = lire_json('appellations.json')
     faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
     dates = dates_creation(faits)
     exclues = lire_json('faits_mesures_exclues.json')
+    aires = lire_json('aires_etendue.json')
+    jointure = lire_json('jointure.json')
     lignes = []
     for appellation in sorted(identite, key=lambda j: j['slug']):
         ident, slug = appellation['appellation_id'], appellation['slug']
@@ -138,6 +150,8 @@ def construire_lignes(export=EXPORT):
         couleurs_cahier = {couleur_de(c) for c in ((champs or {}).get('couleurs_types') or {}).get('valeurs', {}).get('couleurs', [])} - {None}
         couleurs = couleurs_cahier | set(app_siqo.get('couleurs', {})) | {c for c, v in volumes.items() if v}
         d = dates.get(ident)
+        apps = jointure.get(slug, {}).get('apps', [])
+        aire, aire_source = aire_de(appellation['nom'], apps[0][1] if len(apps) == 1 else None, aires)
         rg = ((champs or {}).get('regles') or {}).get('valeurs') or {}
         n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
@@ -166,7 +180,9 @@ def construire_lignes(export=EXPORT):
                 'date_creation': d and d['date'], 'date_creation_approximative': int(d['approximative']) if d else None,
                 'date_creation_source': d and d['source'], 'surface_moy_ha': nombre(rf.get('surface_moy_ha')) if rf else None,
                 'volume_moy_hl': volumes.get(c) or None, 'campagnes': camp or None,
-                'qualite': json.dumps(qualite, ensure_ascii=False)})
+                'qualite': json.dumps(qualite, ensure_ascii=False),
+                'aire_diametre_km': aire and aire['diametre_km'], 'aire_departements': aire and aire['departements'],
+                'aire_communes_inao': aire and aire['communes'], 'aire_source': aire_source})
     return ajouter_contrainte(lignes)
 
 

@@ -57,6 +57,7 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `date_creation`, `date_creation_approximative`, `date_creation_source` | Première reconnaissance, ISO jour ou année ; approximative signalée | appellation |
 | `surface_moy_ha` | Surface moyenne déclarée (Douanes, campagnes publiques) | appellation seulement |
 | `volume_moy_hl`, `campagnes` | Volume annuel moyen par couleur (Douanes) ; vide pour le gris et quand la répartition est exclue | couleur |
+| `aire_diametre_km`, `aire_departements`, `aire_communes_inao`, `aire_source` | Étendue de l'aire d'après la liste officielle des communes de l'INAO (data.gouv.fr) et les centres de communes (geo.api.gouv.fr) : plus grande distance entre deux centres de communes, nombre de départements et de communes ; `aire_source` : `nom` (aire de l'appellation) ou `mere` (aire de l'appellation mère) ; vide si aucune aire n'est rattachée. Préférer ces colonnes à `n_communes`, extrait du cahier et parfois incomplet. | appellation |
 | `qualite` | Provenance et grain de chaque valeur (JSON) | |
 | `contrainte_score`, `contrainte_composantes` | Indice de contrainte et rangs par composante | |
 
