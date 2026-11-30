@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: ${{ matrix.python-version }}
       - run: python tests/check_export.py
+      - run: pip install . && python -m unittest discover tests
       - run: pip install .
       - name: paquet installé, données embarquées
         run: |

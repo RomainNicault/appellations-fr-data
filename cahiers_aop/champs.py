@@ -274,6 +274,9 @@ def regles(seg):
     ancre = re.search(r'volumiques?\s+naturels?\s+minimum', k, re.I)
     if ancre:
         zone = k[ancre.start():ancre.start() + 700]
+        coupe = re.search(r'enrichissement|rendements?|\b[IVX]{1,5}\s*[.\-–]\s*[A-ZÉ]', zone[40:])
+        if coupe:
+            zone = zone[:40 + coupe.start()]
         nombres = [_nb(x) for x in re.findall(NOMBRE, zone) if 7 <= _nb(x) <= 18]
         if nombres:
             valeurs['degre_naturel_min_pct'] = dict(min=min(nombres), max=max(nombres))

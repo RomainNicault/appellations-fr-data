@@ -58,6 +58,10 @@ cahiers-aop regenerer    # ensuite : rebuild hors réseau depuis le cache, rappo
 
 [Open Wine Map](https://github.com/devloed-com/open-wine-map) (carte et wiki des appellations européennes, pipeline INAO/BO Agri, MIT) et [Open Wine Atlas](https://github.com/doma17-wc/open-wine-atlas) (contours) couvrent d'autres besoins. Ici : les fiches de cahiers en données, versionnées, avec détection des cahiers modifiés.
 
+## Contribuer
+
+Une erreur dans une fiche, une source manquante, une règle d'extraction à améliorer : voir [CONTRIBUTING.md](CONTRIBUTING.md). On corrige les sources et le code, jamais les fichiers générés de `export/`.
+
 ## Licence et source
 
 Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « Cahiers des charges AOP, ministère de l'Agriculture (BO Agri), via appellations-fr-data, mise à jour du `date_export` de la fiche ». Le code du dépôt est publié sous la même licence.
