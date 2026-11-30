@@ -16,6 +16,14 @@ class CepagesTest(unittest.TestCase):
             {'contexte': 'blancs', 'couleurs': ['blanc'], 'principaux': [{'nom': 'viognier', 'couleur_baie': 'B'}]}]}}
         self.assertEqual(table.cepages_couleur(champs, 'rouge'), ['syrah'])
 
+    def test_mesures_douanes_par_couleur(self):
+        produits = {'1R411': {'2023': [100.0, 3000.0], '2024': [120.0, 3600.0]}, '1R412': {'2024': [10.0, 200.0]}, '1B300': {'2024': [5.0, 150.0]}}
+        codes = {'215': {'1R411': 'base', '1R412': 'denomination', '1B300': 'base'}}
+        m = table.mesures_douanes('215', 'rouge', codes, produits)
+        self.assertEqual(m['campagnes'], '2023|2024')
+        self.assertEqual(m['surface'], 115.0)
+        self.assertEqual(table.mesures_douanes('215', 'gris', codes, produits), None)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -58,6 +58,7 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `surface_moy_ha` | Surface moyenne déclarée (Douanes, campagnes publiques) | appellation seulement |
 | `volume_moy_hl`, `campagnes` | Volume annuel moyen par couleur (Douanes) ; vide pour le gris et quand la répartition est exclue | couleur |
 | `aire_diametre_km`, `aire_departements`, `aire_communes_inao`, `aire_source` | Étendue de l'aire d'après la liste officielle des communes de l'INAO (data.gouv.fr) et les centres de communes (geo.api.gouv.fr) : plus grande distance entre deux centres de communes, nombre de départements et de communes ; `aire_source` : `nom` (aire de l'appellation) ou `mere` (aire de l'appellation mère) ; vide si aucune aire n'est rattachée. Préférer ces colonnes à `n_communes`, extrait du cahier et parfois incomplet. | appellation |
+| `surface_couleur_ha`, `volume_couleur_hl`, `rendement_effectif_hl_ha`, `douanes_campagnes`, `douanes_perimetre` | Surface en production et volume total produit par couleur (Douanes, déclarations de récolte, moyenne des campagnes publiées), rattachés par code produit INAO/Douanes : appellation et ses dénominations (premiers crus...) réunies ; rendement effectif = volume divisé par surface de la même couleur. Vides pour le gris, l'effervescent et les produits soumis au secret statistique. Les volumes comprennent les volumes non commercialisables. | couleur |
 | `qualite` | Provenance et grain de chaque valeur (JSON) | |
 | `contrainte_score`, `contrainte_composantes` | Indice de contrainte et rangs par composante | |
 

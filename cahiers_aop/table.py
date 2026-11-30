@@ -105,12 +105,13 @@ def ajouter_contrainte(lignes):
     return lignes
 
 
+COLONNES_DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'douanes_campagnes', 'douanes_perimetre')
 COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 'aire_source')
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
             'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'date_creation', 'date_creation_approximative',
-            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, 'contrainte_score', 'contrainte_composantes')
+            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes')
 
 
 def dates_creation(faits):
@@ -120,6 +121,28 @@ def dates_creation(faits):
         out.setdefault(ligne['appellation_id'], {'date': ligne['date'], 'approximative': bool(ligne['approximative']) or len(ligne['date']) == 4,
                                                  'source': ligne['source']})
     return out
+
+
+LETTRE_COULEUR = {'blanc': 'B', 'rouge': 'R', 'rose': 'S'}
+
+
+def mesures_douanes(id_siqo, couleur, siqo_codes, produits):
+    """Surface et volume moyens par couleur : somme des produits de l'appellation et de ses dénominations, moyenne des campagnes publiées."""
+    lettre = LETTRE_COULEUR.get(couleur)
+    codes = [c for c in siqo_codes.get(id_siqo, {}) if lettre and c[1] == lettre]
+    par_campagne = {}
+    for c in codes:
+        for camp, (surface, volume) in (produits.get(c) or {}).items():
+            tot = par_campagne.setdefault(camp, [0.0, 0.0])
+            tot[0] += surface
+            tot[1] += volume
+    if not par_campagne:
+        return None
+    n = len(par_campagne)
+    surface = sum(t[0] for t in par_campagne.values()) / n
+    volume = sum(t[1] for t in par_campagne.values()) / n
+    return dict(surface=round(surface, 1), volume=round(volume), campagnes='|'.join(sorted(par_campagne)),
+                rendement=round(volume / surface, 1) if surface > 0 else None)
 
 
 def aire_de(nom, mere, aires):
@@ -137,6 +160,7 @@ def construire_lignes(export=EXPORT):
     exclues = lire_json('faits_mesures_exclues.json')
     aires = lire_json('aires_etendue.json')
     jointure = lire_json('jointure.json')
+    siqo_codes, produits = lire_json('siqo_codes.json'), lire_json('douanes_produits.json')
     lignes = []
     for appellation in sorted(identite, key=lambda j: j['slug']):
         ident, slug = appellation['appellation_id'], appellation['slug']
@@ -151,6 +175,7 @@ def construire_lignes(export=EXPORT):
         couleurs = couleurs_cahier | set(app_siqo.get('couleurs', {})) | {c for c, v in volumes.items() if v}
         d = dates.get(ident)
         apps = jointure.get(slug, {}).get('apps', [])
+        id_siqo = (fiche.get('siqo') or {}).get('id_appellation')
         aire, aire_source = aire_de(appellation['nom'], apps[0][1] if len(apps) == 1 else None, aires)
         rg = ((champs or {}).get('regles') or {}).get('valeurs') or {}
         n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
@@ -161,6 +186,7 @@ def construire_lignes(export=EXPORT):
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
                                                           ('douanes', bool(volumes.get(c)))) if ok],
                        'rendement': 'couleur' if rend['rendement'] is not None else 'absent_ou_ambigu'}
+            dm = mesures_douanes(id_siqo, c, siqo_codes, produits)
             camp = (rf or {}).get(f'campagnes_{c}') or (rf or {}).get('campagnes') or ''
             lignes.append({
                 'appellation_id': ident, 'couleur': c, 'slug': slug, 'nom': fiche.get('nom') or appellation['nom'],
@@ -182,7 +208,10 @@ def construire_lignes(export=EXPORT):
                 'volume_moy_hl': volumes.get(c) or None, 'campagnes': camp or None,
                 'qualite': json.dumps(qualite, ensure_ascii=False),
                 'aire_diametre_km': aire and aire['diametre_km'], 'aire_departements': aire and aire['departements'],
-                'aire_communes_inao': aire and aire['communes'], 'aire_source': aire_source})
+                'aire_communes_inao': aire and aire['communes'], 'aire_source': aire_source,
+                'surface_couleur_ha': dm and dm['surface'], 'volume_couleur_hl': dm and dm['volume'],
+                'rendement_effectif_hl_ha': dm and dm['rendement'], 'douanes_campagnes': dm and dm['campagnes'],
+                'douanes_perimetre': 'appellation_et_denominations' if dm else None})
     return ajouter_contrainte(lignes)
 
 
