@@ -39,5 +39,7 @@ with (RACINE / 'appellation_couleur.csv').open(newline='') as _f:
     _cles = [(r['appellation_id'], r['couleur']) for r in _lecteur]
     if len(_cles) != len(set(_cles)):
         erreurs.append('clé appellation_id × couleur dupliquée')
+if not (RACINE / 'inventaire.csv').exists():
+    erreurs.append('inventaire.csv absent')
 print(len(index), 'appellations,', len(erreurs), 'erreur(s)')
 sys.exit(1 if erreurs else 0)

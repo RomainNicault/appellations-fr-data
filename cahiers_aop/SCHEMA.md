@@ -74,3 +74,7 @@ Table longue de provenance : une ligne par valeur de `appellation_couleur.csv`. 
 ## Contrat de consommation
 
 `cahiers_aop/data/contrat.json` liste les colonnes stables de `appellation_couleur.csv` avec leur type (`texte`, `entier`, `reel`, `json`), la clé (`appellation_id`, `couleur`) et une version sémantique. Ajouter une colonne change la version mineure ; retirer, renommer ou retyper une colonne change la version majeure et doit d'abord figurer dans `deprecie` pendant une version mineure. Un consommateur qui épingle une révision peut vérifier ce fichier avant de monter l'épingle.
+
+## inventaire.csv
+
+Inventaire des appellations de boissons publiées par l'INAO (référentiel SIQO du 2025-12-31) : 501 appellations, dont AOP, IGP et mentions géographiques. Colonnes : `id_appellation_inao`, `appellation`, `secteur` (`vin`, `cidre-poire`, `spiritueux`), `signe`, `delegation_inao`, `categories` (JSON : catégorie INAO et nombre de produits), `produits`, `aire_communes_inao` et `aire_diametre_km` (quand une aire est rattachée par le nom), `perimetre_dans_le_depot` (1 si l'appellation a une fiche et des lignes dans `appellation_couleur.csv`), `slug`. Sert à mesurer ce que le dépôt couvre ; un libellé d'artefact (`-------LR`) est conservé tel que publié par l'INAO.

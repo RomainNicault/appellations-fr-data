@@ -57,6 +57,20 @@ def lire_siqo(chemin):
     return par_app
 
 
+def inventaire_siqo(chemin):
+    """Appellations publiées du secteur boissons de l'INAO : libellé, signe, délégation, catégories et nombre de produits."""
+    out = {}
+    with open(chemin, encoding='utf-8-sig', newline='') as f:
+        for r in csv.DictReader(f):
+            if r['secteur'].upper() != 'VITICOLE' or r['lib_etat'] != 'Publié':
+                continue
+            a = out.setdefault(r['id_appellation'], dict(appellation=r['appellation'], signe=r['signe_fr'].strip() or r['signe_ue'].strip(),
+                                                         delegation=r['delegation_territoriale_inao'], categories={}, produits=0))
+            a['categories'][r['categorie']] = a['categories'].get(r['categorie'], 0) + 1
+            a['produits'] += 1
+    return out
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(prog='cahiers-aop douanes')
     ap.add_argument('--fichier', action='append', required=True, help='CAMPAGNE=fichier (ex. 2024=douane-2024.xlsx)')
@@ -70,6 +84,7 @@ def main(argv=None):
     (DATA / 'douanes_produits.json').write_text(json.dumps(produits, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     siqo = lire_siqo(a.siqo)
     (DATA / 'siqo_codes.json').write_text(json.dumps(siqo, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    (DATA / 'siqo_inventaire.json').write_text(json.dumps(inventaire_siqo(a.siqo), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     print(len(produits), 'codes Douanes,', len(siqo), 'appellations SIQO')
 
 

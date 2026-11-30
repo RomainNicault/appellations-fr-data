@@ -311,6 +311,8 @@ def main(argv=None):
     from cahiers_aop import faits
     with chemin.open(encoding='utf-8', newline='') as f:
         n_faits = faits.ecrire(list(csv.DictReader(f)), a.export)
+    from cahiers_aop import inventaire
+    print(inventaire.ecrire(a.export), 'appellations INAO ->', Path(a.export) / 'inventaire.csv')
     print(n_faits, 'faits ->', Path(a.export) / 'faits.csv')
     print(len(lignes), 'lignes,', len({r['appellation_id'] for r in lignes}), 'appellations ->', chemin)
 

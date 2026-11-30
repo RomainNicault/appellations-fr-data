@@ -1,0 +1,502 @@
+id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produits,aire_communes_inao,aire_diametre_km,perimetre_dans_le_depot,slug
+609,-------LR,cidre-poire,LR,8 Ouest,"{""Cidre"": 1}",1,,,0,
+746,Absinthe de Pontarlier,spiritueux,IG,2 Centre-Est,"{""Liqueur"": 1}",1,,,0,
+941,Agenais,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 1}",7,,,0,
+291,Ajaccio,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,36,57.2,1,ajaccio
+126,Aloxe-Corton,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 32}",32,3,5.0,1,aloxe-corton
+871,Alpes-Maritimes,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+869,Alpes-de-Haute-Provence,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+887,Alpilles,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+1187,Alsace grand cru Altenberg de Bergbieten,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1188,Alsace grand cru Altenberg de Bergheim,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 4, ""Vin de sélection de grains nobles"": 3, ""Vin de vendanges tardives"": 3}",10,47,94.6,0,
+1189,Alsace grand cru Altenberg de Wolxheim,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 6, ""Vin de vendanges tardives"": 4}",15,47,94.6,0,
+1190,Alsace grand cru Brand,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1191,Alsace grand cru Bruderthal,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1192,Alsace grand cru Eichberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1193,Alsace grand cru Engelberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1194,Alsace grand cru Florimont,vin,AOC,1 Nord-Est,"{""Vin de sélection de grains nobles"": 6, ""Vin tranquille"": 4, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1195,Alsace grand cru Frankstein,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1196,Alsace grand cru Froehn,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1197,Alsace grand cru Furstentum,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1198,Alsace grand cru Geisberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1199,Alsace grand cru Gloeckelberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1200,Alsace grand cru Goldert,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1201,Alsace grand cru Hatschbourg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1202,Alsace grand cru Hengst,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1203,Alsace grand cru Kaefferkopf,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 8}",8,47,94.6,0,
+1204,Alsace grand cru Kanzlerberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1205,Alsace grand cru Kastelberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 6, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 4}",15,47,94.6,0,
+1206,Alsace grand cru Kessler,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1207,Alsace grand cru Kirchberg de Barr,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1208,Alsace grand cru Kirchberg de Ribeauvillé,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1209,Alsace grand cru Kitterlé,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1210,Alsace grand cru Mambourg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1211,Alsace grand cru Mandelberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 4, ""Vin de sélection de grains nobles"": 6, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1212,Alsace grand cru Marckrain,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1213,Alsace grand cru Moenchberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1214,Alsace grand cru Muenchberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1215,Alsace grand cru Ollwiller,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1216,Alsace grand cru Osterberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1217,Alsace grand cru Pfersigberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1218,Alsace grand cru Pfingstberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1219,Alsace grand cru Praelatenberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1220,Alsace grand cru Rangen,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1221,Alsace grand cru Rosacker,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1222,Alsace grand cru Saering,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1223,Alsace grand cru Schlossberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1224,Alsace grand cru Schoenenbourg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1225,Alsace grand cru Sommerberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1226,Alsace grand cru Sonnenglanz,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1227,Alsace grand cru Spiegel,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1228,Alsace grand cru Sporen,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1229,Alsace grand cru Steinert,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1230,Alsace grand cru Steingrubler,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1231,Alsace grand cru Steinklotz,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1232,Alsace grand cru Vorbourg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1233,Alsace grand cru Wiebelsberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1234,Alsace grand cru Wineck-Schlossberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1235,Alsace grand cru Winzenberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1236,Alsace grand cru Zinnkoepfle,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 5, ""Vin de sélection de grains nobles"": 5, ""Vin de vendanges tardives"": 5}",15,47,94.6,0,
+1237,Alsace grand cru Zotzenberg,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 4, ""Vin de sélection de grains nobles"": 3, ""Vin de vendanges tardives"": 3}",10,47,94.6,0,
+1,Alsace ou Vin d'Alsace,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 65, ""Vin de sélection de grains nobles"": 15, ""Vin de vendanges tardives"": 15}",95,,,0,
+76,Anjou,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3, ""Vin primeur"": 1, ""Vin mousseux"": 2}",6,150,97.5,1,anjou
+124,Anjou Brissac,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,10,15.8,1,anjou-brissac
+79,Anjou Villages,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,46,62.6,1,anjou-villages
+77,Anjou-Coteaux de la Loire,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,10,25.3,0,
+127,Arbois,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 6, ""Vin de paille"": 2, ""Vin jaune"": 2}",10,12,12.7,1,arbois
+872,Ardèche,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
+875,Ariège,vin,IGP,4 Occitanie,"{""Vin tranquille"": 9, ""Vin de raisins surmuris"": 3, ""Vin primeur"": 9}",21,,,0,
+1075,Armagnac,spiritueux,AOC,5 Aquitaine - Poitou-Charentes,"{""Eaux-de-vie de vin"": 5}",5,289,91.5,0,
+864,Atlantique,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+876,Aude,vin,IGP,4 Occitanie,"{""Vin tranquille"": 30, ""Vin primeur"": 30}",60,,,0,
+129,Auxey-Duresses,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 22}",22,1,0.0,1,auxey-duresses
+884,Aveyron,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+292,Bandol,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,8,13.5,1,bandol
+302,Banyuls,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 11}",11,4,9.2,0,
+303,Banyuls grand cru,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 4}",4,,,0,
+8,Barsac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,1,0.0,1,barsac
+1032,Beaujolais,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 97, ""Vin primeur"": 64}",161,96,50.0,1,beaujolais
+1097,Beaumes de Venise,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,4,6.0,1,beaumes-de-venise
+134,Beaune,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 88}",88,1,0.0,1,beaune
+293,Bellet ou Vin de Bellet,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,,,1,bellet
+10,Bergerac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,90,67.2,1,bergerac
+135,Bienvenues-Bâtard-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+136,Blagny,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 9}",9,2,2.9,0,
+137,Bonnes-Mares,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,1.8,0,
+80,Bonnezeaux,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 1}",1,1,0.0,1,bonnezeaux
+14,Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 8}",8,501,155.2,1,bordeaux
+585,Bordeaux supérieur,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,501,155.2,1,bordeaux-superieur
+138,Bourgogne,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 40}",40,315,235.4,1,bourgogne-cotes-d-auxerre
+144,Bourgogne Passe-tout-grains,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,386,258.6,0,
+140,Bourgogne aligoté,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1, ""Vin primeur"": 1}",2,301,226.8,1,bourgogne-aligote
+141,Bourgogne mousseux,vin,AOC,2 Centre-Est,"{""Vin mousseux"": 1}",1,386,258.6,0,
+81,Bourgueil,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,8,16.1,1,bourgueil
+1098,Boutenac,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,10,13.9,1,corbieres-boutenac
+245,Bouzeron,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,2.0,1,bouzeron
+145,Brouilly,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,6,6.9,1,brouilly
+1019,Brulhois,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,22,38.4,1,brulhois
+674,Bugey,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 9, ""Vin mousseux \""Méthode ancestrale\"""": 1, ""Vin mousseux"": 3, ""Vin pétillant"": 3}",16,68,63.6,1,bugey
+19,Buzet,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,27,32.9,1,buzet
+130,Bâtard-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,3.0,0,
+9,Béarn,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,82,78.7,1,bearn
+264,Cabardès,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,18,22.2,1,cabardes
+82,Cabernet d'Anjou,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin primeur"": 1}",2,,,1,cabernet-d-anjou
+20,Cadillac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,22,21.5,1,cadillac
+21,Cahors,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,45,42.2,1,cahors
+819,Cairanne,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,1,0.0,1,cairanne
+330,Calvados,spiritueux,AOC,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,1573,276.2,0,
+888,Calvados,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,1573,276.2,0,
+335,Calvados Domfontais,spiritueux,AOC,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,,,0,
+331,Calvados Pays d'Auge,spiritueux,AOC,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,281,76.0,0,
+22,Canon Fronsac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,2,1.9,1,canon-fronsac
+294,Cassis,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,1,0.0,1,cassis
+818,Cassis de Bourgogne,spiritueux,IG,2 Centre-Est,"{""Crème de cassis"": 1}",1,,,0,
+1040,Cassis de Dijon,spiritueux,IG,2 Centre-Est,"{""Crème de cassis"": 1}",1,,,0,
+1146,Cassis de Saintonge,spiritueux,IG,5 Aquitaine - Poitou-Charentes,"{""Crème de cassis"": 1}",1,,,0,
+146,Chablis,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 42}",42,17,20.2,1,chablis
+147,Chablis Grand Cru,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 8}",8,1,0.0,1,chablis-grand-cru
+148,Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+149,Chambertin-Clos de Bèze,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+150,Chambolle-Musigny,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 26}",26,1,0.0,0,
+5,Champagne,vin,AOC,1 Nord-Est,"{""Vin mousseux"": 4}",4,635,177.9,1,champagne
+151,Chapelle-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+889,Charentais,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 19, ""Vin primeur"": 17}",36,,,0,
+152,Charlemagne,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,1.4,0,
+153,Charmes-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+154,Chassagne-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 114}",114,2,2.5,1,chassagne-montrachet
+157,Chevalier-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+84,Cheverny,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,24,40.8,1,cheverny
+85,Chinon,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,26,30.7,1,chinon
+158,Chiroubles,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,chiroubles
+159,Chorey-lès-Beaune,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,1,0.0,1,chorey-les-beaune
+155,Château-Chalon,vin,AOC,2 Centre-Est,"{""Vin jaune"": 1}",1,4,5.5,1,chateau-chalon
+266,Château-Grillet,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,2,2.0,0,
+836,Châteaumeillant,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,7,26.3,1,chateaumeillant
+267,Châteauneuf-du-Pape,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,5,13.0,1,chateauneuf-du-pape
+268,Châtillon-en-Diois,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,11,17.6,0,
+156,Chénas,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,4.0,1,chenas
+848,Cidre Cotentin ou Cotentin,cidre-poire,AOC,8 Ouest,"{""Cidre"": 1}",1,336,130.9,0,
+553,Cidre de Bretagne ou Cidre breton,cidre-poire,IGP,8 Ouest,"{""Cidre"": 1}",1,,,0,
+494,Cidre de Normandie ou Cidre normand,cidre-poire,IGP,8 Ouest,"{""Cidre"": 1}",1,,,0,
+1240,Cidre du Perche ou Perche,cidre-poire,AOC,8 Ouest,"{""Cidre"": 1}",1,112,66.7,0,
+877,Cité de Carcassonne,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+252,Clairette de Bellegarde,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,clairette-de-bellegarde
+269,Clairette de Die,vin,AOC,3 Sud-Est,"{""Vin mousseux"": 1, ""Vin mousseux \""Méthode ancestrale\"""": 1}",2,30,37.7,1,clairette-de-die
+253,Clairette du Languedoc,vin,AOC,4 Occitanie,"{""Vin tranquille"": 24, ""Vin de liqueur"": 12}",36,11,20.8,1,clairette-du-languedoc
+164,Clos Saint-Denis,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+161,Clos de Tart,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+162,Clos de Vougeot ou Clos Vougeot,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,,,0,
+160,Clos de la Roche,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+163,Clos des Lambrays,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+320,Cognac ou Eau-de-vie de Cognac ou Eau-de-vie des Charentes,spiritueux,AOC,5 Aquitaine - Poitou-Charentes,"{""Eaux-de-vie de vin"": 8}",8,764,174.2,0,
+874,Collines Rhodaniennes,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+254,Collioure,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,4,9.2,1,collioure
+861,Comté Tolosan,vin,IGP,4 Occitanie,"{""Vin tranquille"": 23, ""Vin mousseux"": 14, ""Vin primeur"": 21, ""Vin de raisins surmuris"": 5}",63,,,0,
+862,Comtés Rhodaniens,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3}",3,,,0,
+270,Condrieu,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,7,13.8,1,condrieu
+255,Corbières,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,87,55.9,1,corbieres
+271,Cornas,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,cornas
+333,Cornouaille,cidre-poire,AOC,8 Ouest,"{""Cidre"": 1}",1,38,77.2,0,
+1168,Corrèze,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 4, ""Vin de paille"": 1}",5,24,46.9,0,
+165,Corton,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 26}",26,3,5.0,1,corton
+166,Corton-Charlemagne,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,3,5.0,0,
+256,Costières de Nîmes,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,24,38.8,1,costieres-de-nimes
+1027,Coteaux Bourguignons ou Bourgogne grand ordinaire ou Bourgogne ordinaire,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 1}",4,,,1,coteaux-bourguignons
+6,Coteaux champenois,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 3}",3,635,177.9,1,coteaux-champenois
+295,Coteaux d'Aix-en-Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,49,89.0,1,coteaux-d-aix-en-provence
+840,Coteaux d'Ancenis,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,22,39.1,1,coteaux-d-ancenis
+993,Coteaux d'Ensérune,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 2, ""Vin sur lie"": 1}",6,,,0,
+996,Coteaux de Béziers,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+945,Coteaux de Coiffy,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin mousseux"": 2, ""Vin primeur"": 3}",8,,,0,
+273,Coteaux de Die,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,31,37.7,0,
+939,Coteaux de Glanes,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+881,Coteaux de Narbonne,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+882,Coteaux de Peyriac,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
+87,Coteaux de Saumur,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,31,30.0,1,coteaux-de-saumur
+950,Coteaux de Tannay,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 3, ""Vin mousseux"": 3, ""Vin primeur"": 3}",9,,,0,
+1024,Coteaux de l'Ain,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 15, ""Vin mousseux"": 15, ""Vin primeur"": 15}",45,,,0,
+86,Coteaux de l'Aubance,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 1, ""Vin de sélection de grains nobles"": 1}",2,10,15.8,1,coteaux-de-l-aubance
+896,Coteaux de l'Auxois,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin mousseux"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",12,,,0,
+903,Coteaux des Baronnies,vin,IGP,3 Sud-Est,"{""Vin primeur"": 3, ""Vin tranquille"": 3}",6,,,0,
+893,Coteaux du Cher et de l'Arnon,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 3}",3,,,0,
+125,Coteaux du Giennois,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,14,44.6,1,coteaux-du-giennois
+88,Coteaux du Layon,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 8, ""Vin de sélection de grains nobles"": 7}",15,27,40.2,1,coteaux-du-layon-chaume
+89,Coteaux du Loir,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,21,32.8,1,coteaux-du-loir
+172,Coteaux du Lyonnais,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,49,37.7,1,coteaux-du-lyonnais
+909,Coteaux du Pont du Gard,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",9,,,0,
+688,Coteaux du Quercy,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,38,58.7,1,coteaux-du-quercy
+469,Coteaux du Vendômois,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,27,34.4,0,
+582,Coteaux varois en Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,28,50.6,1,coteaux-varois-en-provence
+1164,Coulée de Serrant,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,1,0.0,0,
+90,Cour-Cheverny,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,11,17.2,1,cour-cheverny
+178,Criots-Bâtard-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+280,Crozes-Hermitage ou Crozes-Ermitage,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,,,1,crozes-hermitage
+2,Crémant d'Alsace,vin,AOC,1 Nord-Est,"{""Vin mousseux \""Crémant\"""": 8}",8,129,150.5,1,cremant-d-alsace
+31,Crémant de Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin mousseux \""Crémant\"""": 2}",2,501,155.2,1,cremant-de-bordeaux
+175,Crémant de Bourgogne,vin,AOC,2 Centre-Est,"{""Vin mousseux \""Crémant\"""": 2}",2,390,258.6,1,cremant-de-bourgogne
+279,Crémant de Die,vin,AOC,3 Sud-Est,"{""Vin mousseux \""Crémant\"""": 1}",1,30,37.7,1,cremant-de-die
+250,Crémant de Limoux,vin,AOC,4 Occitanie,"{""Vin mousseux \""Crémant\"""": 2}",2,41,27.2,1,cremant-de-limoux
+91,Crémant de Loire,vin,AOC,7 Val de Loire,"{""Vin mousseux \""Crémant\"""": 2}",2,321,218.4,1,cremant-de-loire
+176,Crémant du Jura,vin,AOC,2 Centre-Est,"{""Vin mousseux \""Crémant\"""": 2}",2,109,76.6,1,cremant-du-jura
+23,Cérons,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,3,4.7,0,
+906,Cévennes,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",9,,,0,
+272,Côte Rôtie,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,3,4.3,0,
+957,Côte Vermeille,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin de raisins surmuris"": 3}",9,,,0,
+167,Côte de Beaune,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,1,0.0,1,cote-de-beaune
+168,Côte de Beaune-Villages,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,16,27.1,0,
+169,Côte de Brouilly,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,4,4.6,1,cote-de-brouilly
+171,Côte de Nuits-Villages ou Vins fins de la Côte de Nuits,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,,,1,cote-de-nuits-villages
+170,Côte roannaise,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,14,29.7,0,
+956,Côtes Catalanes,vin,IGP,4 Occitanie,"{""Vin tranquille"": 12, ""Vin primeur"": 6}",18,,,0,
+837,Côtes d'Auvergne,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 8}",8,59,57.2,1,cotes-d-auvergne
+12,Côtes de Bergerac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,90,67.2,1,cotes-de-bergerac
+685,Côtes de Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 10, ""Vin de triees successives"": 2}",12,111,93.0,1,sainte-foy-bordeaux
+25,Côtes de Bordeaux-Saint-Macaire,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2, ""Vin de triees successives"": 1}",3,10,11.4,0,
+18,"Côtes de Bourg, Bourg et Bourgeais",vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,15,12.5,1,cotes-de-bourg
+27,Côtes de Duras,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 4}",4,15,17.6,1,cotes-de-duras
+917,Côtes de Gascogne,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin primeur"": 6, ""Vin tranquille"": 6, ""Vin de raisins surmuris"": 2}",14,,,0,
+947,Côtes de Meuse,vin,IGP,1 Nord-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+731,Côtes de Millau,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,17,44.1,0,
+28,Côtes de Montravel,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,13,16.1,1,cotes-de-montravel
+297,Côtes de Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 14}",14,84,145.4,1,cotes-de-provence-pierrefeu
+1001,Côtes de Thau,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
+1002,Côtes de Thongue,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin mousseux"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",12,,,0,
+4,Côtes de Toul,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 3}",3,8,16.9,1,cotes-de-toul
+949,Côtes de la Charité,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 3}",3,,,0,
+243,Côtes du Forez,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,17,32.9,1,cotes-du-forez
+173,Côtes du Jura,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin de paille"": 1, ""Vin jaune"": 1}",5,100,76.6,1,cotes-du-jura
+938,Côtes du Lot,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 5, ""Vin pétillant"": 1}",12,,,0,
+30,Côtes du Marmandais,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,27,29.1,1,cotes-du-marmandais
+275,Côtes du Rhône,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 2}",5,172,186.3,1,cotes-du-rhone
+276,Côtes du Rhône Villages,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 44}",44,95,76.6,1,cotes-du-rhone-villages
+258,Côtes du Roussillon,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,117,61.9,1,cotes-du-roussillon
+259,Côtes du Roussillon Villages,vin,AOC,4 Occitanie,"{""Vin tranquille"": 6}",6,36,40.6,1,cotes-du-roussillon-villages
+966,Côtes du Tarn,vin,IGP,4 Occitanie,"{""Vin tranquille"": 9, ""Vin de raisins surmuris"": 3, ""Vin primeur"": 9}",21,,,0,
+289,Côtes du Vivarais,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,14,33.0,1,cotes-du-vivarais
+1120,Domfront,cidre-poire,AOC,8 Ouest,"{""Poiré"": 1}",1,42,39.1,0,
+901,Drôme,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 9, ""Vin primeur"": 9}",18,,,0,
+828,Duché d'Uzès,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,77,52.4,1,duche-d-uzes
+398,Eau-de-vie de cidre de Bretagne,spiritueux,AOC,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,346,234.9,0,
+397,Eau-de-vie de cidre de Normandie,spiritueux,IG,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,,,0,
+399,Eau-de-vie de cidre du Maine,spiritueux,AOC,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,62,60.6,0,
+372,Eau-de-vie de vin de la Marne ou Fine champenoise,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+393,Eau-de-vie de vin des côtes-du-rhône ou Fine des côtes-du-rhône,spiritueux,IG,3 Sud-Est,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+1159,Eau-de-vie de vin originaire du Bugey ou Fine du Bugey,spiritueux,IG,2 Centre-Est,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+1151,Eau-de-vie de vin originaire du Languedoc ou Fine du Languedoc ou Eau-de-vie de vin du Lan,spiritueux,IG,4 Occitanie,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+400,Eaux-de-vie de poiré de Normandie,spiritueux,IG,8 Ouest,"{""Eaux-de-vie de cidre et de poiré"": 1}",1,,,0,
+179,Echezeaux,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+1016,Entraygues - Le Fel,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,8,21.0,0,
+32,Entre-deux-Mers,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,133,61.7,1,entre-deux-mers
+1017,Estaing,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,3,7.9,1,estaing
+1268,Euskal Sagardoa ou Sidra Del País Vasco ou Cidre Du Pays Basque ou Cidre Du Pays Basque-Eu,cidre-poire,AOP,5 Aquitaine - Poitou-Charentes,"{""Cidre"": 1}",1,,,0,
+260,Faugères,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,7,10.4,1,faugeres
+1028,Fiefs Vendéens,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 15}",15,,,0,
+376,Fine Bordeaux,spiritueux,IG,5 Aquitaine - Poitou-Charentes,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+390,Fine Faugères ou Eau-de-vie de Faugères,spiritueux,IG,4 Occitanie,"{""Eaux-de-vie de vin"": 1}",1,,,0,
+1089,Fine de Bourgogne,spiritueux,AOC,2 Centre-Est,"{""Eaux-de-vie de vin"": 1}",1,387,258.6,0,
+261,Fitou,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,9,26.1,1,fitou
+180,Fixin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 16}",16,2,1.3,1,fixin
+181,Fleurie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,fleurie
+319,Floc de Gascogne,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de liqueur"": 2}",2,289,91.5,0,
+1136,Framboise d’Alsace,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,,,0,
+959,Franche-Comté,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 31, ""Vin mousseux"": 29, ""Vin primeur"": 30}",90,,,0,
+33,Fronsac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,7,7.8,1,fronsac
+29,Fronton,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,20,21.3,1,fronton
+34,Gaillac,vin,AOC,4 Occitanie,"{""Vin tranquille"": 4, ""Vin primeur"": 2, ""Vin mousseux"": 2, ""Vin mousseux \""Méthode ancestrale\"""": 1, ""Vin de vendanges tardives"": 1}",10,73,50.7,1,gaillac
+36,Gaillac premières côtes,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,64,46.0,1,gaillac-premieres-cotes
+905,Gard,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+1030,Genièvre Flandre-Artois,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,,,0,
+1157,Genièvre ou Jenever ou Genever,spiritueux,IG,1 Nord-Est,"{""Boissons aromatisées baies de genévrier"": 1}",1,,,0,
+915,Gers,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",9,,,0,
+182,Gevrey-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 28}",28,2,2.4,1,gevrey-chambertin
+281,Gigondas,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,1,0.0,1,gigondas
+183,Givry,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 80}",80,3,8.1,1,givry
+305,Grand Roussillon,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 4}",4,98,67.4,0,
+184,Grands-Echezeaux,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+37,Graves,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,42,55.9,1,graves
+38,Graves de Vayres,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,2,3.6,1,graves-de-vayres
+855,Graves supérieures,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,,,0,
+1013,Grignan-les-Adhémar,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,21,26.8,1,grignan-les-adhemar
+185,Griotte-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+843,Gros Plant du Pays Nantais,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin sur lie"": 1}",2,85,78.0,1,gros-plant-du-pays-nantais
+1265,Grés de Montpellier,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,45,56.6,0,
+1154,Génépi des Alpes,spiritueux,IG,2 Centre-Est,"{""Liqueur"": 1}",1,,,0,
+40,Haut-Montravel,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,13,16.1,1,haut-montravel
+39,Haut-Médoc,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,29,45.3,1,haut-medoc
+1018,Haut-Poitou,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,31,34.0,1,haut-poitou
+985,Haute Vallée de l'Aude,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+1004,Haute Vallée de l'Orb,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",9,,,0,
+944,Haute-Marne,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+980,Haute-Vienne,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+870,Hautes-Alpes,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin mousseux"": 3, ""Vin primeur"": 3}",9,,,0,
+282,Hermitage ou Ermitage ou l'Hermitage ou l'Ermitage,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2, ""Vin de paille"": 1}",3,,,1,hermitage
+895,Ile de Beauté,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+247,Irancy,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,3,7.1,1,irancy
+41,Irouléguy,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,15,27.6,1,irouleguy
+929,Isère,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 12}",12,,,0,
+92,Jasnières,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,2,6.7,1,jasnieres
+186,Juliénas,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,4,4.4,1,julienas
+42,Jurançon,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1, ""Vin tranquille"": 1, ""Vin de vendanges tardives"": 1}",3,25,32.1,1,jurancon
+673,Kirsch de Fougerolles,spiritueux,AOC,2 Centre-Est,"{""Eaux-de-vie de fruits"": 1}",1,11,16.8,0,
+1138,Kirsch d’Alsace,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,,,0,
+187,L'Etoile,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1, ""Vin jaune"": 1, ""Vin de paille"": 1}",3,4,3.9,1,l-etoile
+831,La Clape,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,6,14.6,1,la-clape
+189,La Grande Rue,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+265,La Livinière,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,6,13.8,1,minervois-la-liviniere
+190,La Romanée,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+191,La Tâche,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+192,Ladoix,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 20}",20,1,0.0,1,ladoix
+44,Lalande-de-Pomerol,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,2,2.3,1,lalande-de-pomerol
+932,Landes,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 15, ""Vin de raisins surmuris"": 5, ""Vin mousseux"": 14, ""Vin primeur"": 15}",49,,,0,
+257,Languedoc,vin,AOC,4 Occitanie,"{""Vin tranquille"": 15, ""Vin primeur"": 2}",17,530,206.0,1,cabrieres
+193,Latricières-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+1267,Laudun,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,3,8.1,0,
+1015,Lavilledieu,vin,IGP,4 Occitanie,"{""Vin tranquille"": 2}",2,,,0,
+1009,Le Pays Cathare,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+301,Les Baux de Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,7,14.6,1,les-baux-de-provence
+251,Limoux,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2, ""Vin mousseux"": 2}",4,41,27.2,1,blanquette-de-limoux
+283,Lirac,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,4,6.6,1,lirac
+45,Listrac-Médoc,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,listrac-medoc
+1246,Lorraine,vin,IGP,1 Nord-Est,"{""Vin mousseux"": 3}",3,,,0,
+46,Loupiac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,1,0.0,1,loupiac
+854,Luberon,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,36,49.4,1,luberon
+47,Lussac Saint-Emilion,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,lussac-st-emilion
+244,Macvin du Jura,vin,AOC,2 Centre-Est,"{""Vin de liqueur"": 3}",3,139,96.5,0,
+48,Madiran,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,37,18.4,1,madiran
+608,Malepère,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,39,31.0,1,malepere
+198,Maranges,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 18}",18,3,3.0,1,maranges
+1091,Marc d'Alsace,spiritueux,AOC,1 Nord-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,119,150.5,0,
+379,Marc d'Auvergne,spiritueux,IG,7 Val de Loire,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+1092,Marc de Bourgogne,spiritueux,AOC,2 Centre-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,386,258.6,0,
+373,Marc de Champagne ou Marc champenois ou Eau-de-vie de marc champenois,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+1153,Marc de Provence ou Eau-de-vie de marc de Provence,spiritueux,IG,3 Sud-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+389,Marc de Savoie,spiritueux,IG,2 Centre-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+394,Marc des Côtes du Rhône ou Eau-de-vie de marc des Côtes du Rhône,spiritueux,IG,3 Sud-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+1150,Marc du Bugey,spiritueux,IG,2 Centre-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+1074,Marc du Jura,spiritueux,AOC,2 Centre-Est,"{""Eaux-de-vie de marc de raisin"": 1}",1,252,97.5,0,
+1141,Marc du Languedoc ou Eau-de-vie de marc du Languedoc,spiritueux,IG,4 Occitanie,"{""Eaux-de-vie de marc de raisin"": 1}",1,,,0,
+51,Marcillac,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,11,20.1,1,marcillac
+52,Margaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,5,7.6,1,margaux
+199,Marsannay,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3}",3,3,4.4,1,marsannay
+972,Maures,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+306,Maury,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 10, ""Vin tranquille"": 1}",11,4,17.4,1,maury
+201,Mazis-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+202,Mazoyères-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+93,Menetou-Salon,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,10,18.9,1,menetou-salon
+203,Mercurey,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 68}",68,2,3.6,1,mercurey
+204,Meursault,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 33}",33,1,0.0,1,meursault
+262,Minervois,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,61,44.8,1,minervois
+1135,Mirabelle d'Alsace,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,,,0,
+1035,Mirabelle de Lorraine,spiritueux,AOC,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,1044,175.4,0,
+54,Monbazillac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,5,8.4,1,monbazillac
+970,Mont Caume,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+55,Montagne-Saint-Emilion,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,montagne-st-emilion
+205,Montagny,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 51}",51,4,4.9,1,montagny
+206,Monthélie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 34}",34,1,0.0,1,monthelie
+94,Montlouis-sur-Loire,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin mousseux"": 1, ""Vin pétillant"": 1}",3,3,5.9,1,montlouis-sur-loire
+207,Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,3.0,0,
+56,Montravel,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,15,21.2,1,montravel
+208,Morey-Saint-Denis,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 44}",44,1,0.0,1,morey-st-denis
+209,Morgon,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,morgon
+690,Moselle,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 3}",3,19,77.1,1,moselle
+210,Moulin-à-Vent,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,4.0,1,moulin-a-vent
+57,Moulis ou Moulis-en-Médoc,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,,,1,moulis
+97,Muscadet,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin primeur"": 1, ""Vin sur lie"": 1}",3,79,79.3,1,muscadet
+98,Muscadet Coteaux de la Loire,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin sur lie"": 1}",2,22,36.3,1,muscadet-coteaux-de-la-loire
+99,Muscadet Côtes de Grandlieu,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin sur lie"": 1}",2,18,32.2,1,muscadet-cotes-de-grandlieu
+100,Muscadet Sèvre et Maine,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 8, ""Vin sur lie"": 1}",9,23,23.5,1,muscadet-sevre-et-maine
+308,Muscat de Beaumes-de-Venise,vin,AOC,3 Sud-Est,"{""Vin doux naturel"": 3}",3,2,2.9,1,muscat-de-beaumes-de-venise
+304,Muscat de Frontignan ou Frontignan ou Vin de Frontignan,vin,AOC,4 Occitanie,"{""Vin de liqueur"": 1, ""Vin doux naturel"": 1}",2,2,5.9,0,
+309,Muscat de Lunel,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 1}",1,4,4.7,0,
+310,Muscat de Mireval,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 1}",1,2,3.6,0,
+307,Muscat de Rivesaltes,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 2}",2,98,67.4,0,
+311,Muscat de Saint-Jean-de-Minervois,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 1}",1,1,0.0,0,
+312,Muscat du Cap Corse,vin,AOC,3 Sud-Est,"{""Vin doux naturel"": 1}",1,17,38.6,0,
+211,Musigny,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,1,0.0,0,
+583,Mâcon,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 72, ""Vin primeur"": 27}",99,91,46.2,1,macon
+863,Méditerranée,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 9, ""Vin mousseux"": 9, ""Vin primeur"": 9}",27,,,0,
+53,Médoc,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,52,78.9,1,medoc
+212,Nuits-Saint-Georges,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 86}",86,2,5.5,1,nuits-st-georges
+600,Orléans,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,13,35.3,0,
+598,Orléans-Cléry,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,5,10.7,0,
+49,Pacherenc du Vic-Bilh,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1, ""Vin tranquille"": 1}",2,37,18.4,1,pacherenc-du-vic-bilh
+298,Palette,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,3,10.5,0,
+299,Patrimonio,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,7,15.1,1,patrimonio
+59,Pauillac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,5,10.8,1,pauillac
+1128,Pays d'Auge,cidre-poire,AOC,8 Ouest,"{""Cidre"": 2}",2,250,76.0,0,
+919,Pays d'Hérault,vin,IGP,4 Occitanie,"{""Vin primeur"": 47, ""Vin tranquille"": 46, ""Vin pétillant"": 1}",94,,,0,
+859,Pays d'Oc,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 2, ""Vin sur lie"": 2, ""Vin de raisins surmuris"": 5}",15,,,0,
+1169,Pays de Brive,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3, ""Vin de raisins surmuris"": 2, ""Vin primeur"": 3}",8,,,0,
+885,Pays des Bouches-du-Rhône,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
+213,Pernand-Vergelesses,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 17}",17,1,0.0,1,pernand-vergelesses
+61,Pessac-Léognan,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,10,18.7,1,pessac-leognan
+214,Petit Chablis,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,17,20.2,1,petit-chablis
+833,Pic Saint-Loup,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,17,23.9,1,pic-st-loup
+733,Picpoul de Pinet,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,6,11.4,1,picpoul-de-pinet
+290,Pierrevert,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,11,32.8,1,pierrevert
+329,Pineau des Charentes,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de liqueur"": 9}",9,764,174.2,0,
+62,Pomerol,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,8,13.0,1,pomerol
+215,Pommard,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 30}",30,1,0.0,1,pommard
+482,Pommeau de Bretagne,spiritueux,AOC,8 Ouest,"{""Autres boissons spiritueuses"": 1}",1,349,234.9,0,
+332,Pommeau de Normandie,spiritueux,AOC,8 Ouest,"{""Autres boissons spiritueuses"": 1}",1,1573,276.2,0,
+671,Pommeau du Maine,spiritueux,AOC,8 Ouest,"{""Autres boissons spiritueuses"": 1}",1,141,63.4,0,
+216,Pouilly-Fuissé,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 25}",25,4,7.4,1,pouilly-fuisse
+101,Pouilly-Fumé ou Blanc Fumé de Pouilly,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,,,1,pouilly-fume
+217,Pouilly-Loché,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3}",3,,,1,pouilly-loche
+218,Pouilly-Vinzelles,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 5}",5,2,7.1,1,pouilly-vinzelles
+102,Pouilly-sur-Loire,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,,,1,pouilly-sur-loire
+64,Premières Côtes de Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,39,42.3,1,premieres-cotes-de-bordeaux
+65,Puisseguin Saint-Emilion,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,puisseguin-st-emilion
+219,Puligny-Montrachet,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 35}",35,1,0.0,1,puligny-montrachet
+951,Puy-de-Dôme,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+60,Pécharmant,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,4,8.2,1,pecharmant
+900,Périgord,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin primeur"": 9, ""Vin tranquille"": 6, ""Vin de vendanges tardives"": 3}",18,,,0,
+103,Quarts de Chaume,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 1}",1,1,0.0,1,quarts-de-chaume
+1137,Quetsch d’Alsace,spiritueux,IG,1 Nord-Est,"{""Eaux-de-vie de fruits"": 1}",1,,,0,
+104,Quincy,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,2,5.3,1,quincy
+313,Rasteau,vin,AOC,3 Sud-Est,"{""Vin doux naturel"": 11, ""Vin tranquille"": 1}",12,3,6.3,1,rasteau
+1148,Ratafia de Champagne ou Ratafia champenois,spiritueux,IG,1 Nord-Est,"{""Liqueur"": 1}",1,,,0,
+105,Reuilly,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,6,13.6,1,reuilly
+1143,Rhum de La Réunion ou Rhum de Réunion ou Rhum Réunion ou Rhum de l'Ile de La Réunion,spiritueux,IG,8 Ouest,"{""Rhum"": 1}",1,,,0,
+1145,Rhum de la Guadeloupe,spiritueux,IG,8 Ouest,"{""Rhum"": 2}",2,,,0,
+1144,Rhum de la Guyane ou Rhum de Guyane ou Rhum Guyane,spiritueux,IG,8 Ouest,"{""Rhum"": 1}",1,,,0,
+336,Rhum de la Martinique,spiritueux,AOC,8 Ouest,"{""Rhum"": 1}",1,34,58.4,0,
+1140,Rhum de sucrerie de la Baie du Galion ou Rhum de la Baie du Galion ou Rhum Baie du Galion,spiritueux,IG,8 Ouest,"{""Rhum"": 1}",1,,,0,
+1139,Rhum des Antilles françaises,spiritueux,IG,8 Ouest,"{""Rhum"": 1}",1,,,0,
+1142,Rhum des départements français d'outre-mer ou Rhum de l'outre-mer français,spiritueux,IG,8 Ouest,"{""Rhum"": 1}",1,,,0,
+221,Richebourg,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+314,Rivesaltes,vin,AOC,4 Occitanie,"{""Vin doux naturel"": 7}",7,94,60.8,1,rivesaltes-grenat
+222,Romanée-Conti,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+223,Romanée-Saint-Vivant,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+66,Rosette,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,6,11.7,1,rosette
+106,Rosé d'Anjou,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin primeur"": 1}",2,,,1,rose-d-anjou
+107,Rosé de Loire,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,292,206.6,1,rose-de-loire
+7,Rosé des Riceys,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 1}",1,8,17.4,0,
+234,Roussette de Savoie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 5}",5,52,112.8,1,roussette-de-savoie
+675,Roussette du Bugey,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3}",3,68,63.6,1,roussette-de-bugey
+224,Ruchottes-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
+225,Rully,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 50}",50,2,3.4,1,rully
+220,Régnié,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,2,2.2,1,regnie
+1260,Sable de Camargue,vin,AOC,4 Occitanie,"{""Vin tranquille"": 4}",4,14,77.0,1,sable-de-camargue
+226,Saint-Amour,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,st-amour
+227,Saint-Aubin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 64}",64,1,0.0,1,st-aubin
+478,Saint-Bris,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,5,8.1,1,st-bris
+263,Saint-Chinian,vin,AOC,4 Occitanie,"{""Vin tranquille"": 5}",5,20,22.7,1,st-chinian
+67,Saint-Emilion,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,9,11.6,1,st-emilion
+68,Saint-Emilion grand cru,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,9,11.6,0,
+69,Saint-Estèphe,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,st-estephe
+70,Saint-Georges-Saint-Emilion,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,st-georges-st-emilion
+1003,Saint-Guilhem-le-Désert,vin,IGP,4 Occitanie,"{""Vin primeur"": 9, ""Vin tranquille"": 9, ""Vin de raisins surmuris"": 9}",27,,,0,
+284,Saint-Joseph,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,26,55.1,1,st-joseph
+71,Saint-Julien,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,4,10.4,1,st-julien
+741,Saint-Mont,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,46,36.8,1,st-mont
+108,Saint-Nicolas-de-Bourgueil,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,1,0.0,1,st-nicolas-de-bourgueil
+677,Saint-Pourçain,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,19,28.9,1,st-pourcain
+285,Saint-Péray,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1, ""Vin mousseux"": 1}",2,2,5.2,1,st-peray
+228,Saint-Romain,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,1,0.0,1,st-romain
+686,Saint-Sardos,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2}",2,23,21.1,1,st-sardos
+229,Saint-Véran,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,7,9.4,1,st-veran
+72,Sainte-Croix-du-Mont,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,1,0.0,1,ste-croix-du-mont
+897,Sainte-Marie-la-Blanche,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+109,Sancerre,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,14,22.0,1,sancerre
+230,Santenay,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 28}",28,2,2.5,1,santenay
+110,Saumur,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 4, ""Vin mousseux"": 2, ""Vin primeur"": 1}",7,,,1,saumur
+122,Saumur-Champigny,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,8,12.0,1,saumur-champigny
+74,Saussignac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,4,5.7,1,saussignac
+75,Sauternes,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin de triees successives"": 1}",1,5,7.9,1,sauternes
+112,Savennières,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,3,7.9,1,savennieres
+1034,Savennières Roche aux Moines,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 2}",2,1,0.0,0,
+231,Savigny-lès-Beaune,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 48}",48,1,0.0,1,savigny-les-beaune
+960,Saône-et-Loire,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+232,Seyssel,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2, ""Vin mousseux"": 1}",3,3,4.9,1,seyssel
+287,Tavel,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,2,7.0,1,tavel
+1042,Terrasses du Larzac,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,32,51.9,1,terrasses-du-larzac
+1182,Terres du Midi,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+942,Thézac-Perricard,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin de raisins surmuris"": 1, ""Vin primeur"": 1}",5,,,0,
+113,Touraine,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 14, ""Vin mousseux"": 2, ""Vin primeur"": 1}",17,143,112.3,1,touraine-oisly
+123,Touraine Noble Joué,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,5,11.5,0,
+1020,Tursan,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,36,26.8,1,tursan
+935,Urfé,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 4, ""Vin de raisins surmuris"": 3, ""Vin mousseux"": 3}",10,,,0,
+288,Vacqueyras,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,2,5.1,1,vacqueyras
+865,Val de Loire,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 63, ""Vin primeur"": 57}",120,,,0,
+564,Valençay,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,233,110.4,1,valencay
+991,Vallée du Paradis,vin,IGP,4 Occitanie,"{""Vin tranquille"": 5, ""Vin primeur"": 3}",8,,,0,
+1025,Vallée du Torgan,vin,IGP,4 Occitanie,"{""Vin tranquille"": 5, ""Vin primeur"": 5}",10,,,0,
+969,Var,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 13, ""Vin mousseux"": 13, ""Vin primeur"": 13}",39,,,0,
+975,Vaucluse,vin,IGP,3 Sud-Est,"{""Vin tranquille"": 9, ""Vin primeur"": 9}",18,,,0,
+278,Ventoux,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,51,52.3,1,ventoux
+1008,Vicomté d'Aumelas,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
+300,Vin de Corse ou Corse,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 18}",18,182,175.2,1,vin-de-corse
+235,Vin de Savoie ou Savoie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 22, ""Vin mousseux"": 2}",24,,,1,vin-de-savoie-chignin
+1023,Vin des Allobroges,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 5, ""Vin mousseux"": 2}",7,,,0,
+1130,Vinsobres,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,vinsobres
+246,Viré-Clessé,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,4,11.5,1,vire-clesse
+240,Volnay,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 31}",31,2,3.0,1,volnay
+241,Vosne-Romanée,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 16}",16,2,1.4,1,vosne-romanee
+242,Vougeot,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 12}",12,1,0.0,0,
+119,Vouvray,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1, ""Vin mousseux"": 1, ""Vin pétillant"": 1}",3,8,16.9,1,vouvray
+1170,Vézelay,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,4,7.9,0,
+1147,Whisky breton ou Whisky de Bretagne,spiritueux,AOC,8 Ouest,"{""Whisky ou Whiskey"": 1}",1,1320,302.1,0,
+1152,Whisky d'Alsace ou Whisky alsacien ,spiritueux,IG,1 Nord-Est,"{""Whisky ou Whiskey"": 1}",1,,,0,
+981,Yonne,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
+1185,Île-de-France,vin,IGP,1 Nord-Est,"{""Vin tranquille"": 18, ""Vin primeur"": 18}",36,,,0,
