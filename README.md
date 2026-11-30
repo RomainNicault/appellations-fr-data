@@ -1,6 +1,8 @@
-# vins-cahiers-aop
+# appellations-fr-data
 
-**Cahiers des charges des AOP viticoles françaises, en données structurées.** Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, règles de production (densité, degré minimum, taille, irrigation, élevage), avec le lien vers le texte officiel.
+**Données ouvertes sur les appellations françaises, en fichiers structurés.** Le dépôt commence par les cahiers des charges des AOP viticoles ; il a vocation à accueillir aussi cidres, poirés, eaux-de-vie, dates de création, surfaces et volumes de production.
+
+À ce jour, pour chaque appellation viticole : Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, règles de production (densité, degré minimum, taille, irrigation, élevage), avec le lien vers le texte officiel.
 
 *French wine appellation (AOP) specifications as open, machine-readable data: one JSON file per appellation, plus a CSV index and the Python tool that rebuilds them from the French agriculture ministry's official bulletin.*
 
@@ -58,6 +60,6 @@ cahiers-aop regenerer    # ensuite : rebuild hors réseau depuis le cache, rappo
 
 ## Licence et source
 
-Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « Cahiers des charges AOP, ministère de l'Agriculture (BO Agri), via vins-cahiers-aop, mise à jour du `date_export` de la fiche ». Le code du dépôt est publié sous la même licence.
+Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « Cahiers des charges AOP, ministère de l'Agriculture (BO Agri), via appellations-fr-data, mise à jour du `date_export` de la fiche ». Le code du dépôt est publié sous la même licence.
 
 Projet de [Romain Nicault](https://github.com/RomainNicault), issu de la base de vignerons Laureati.
