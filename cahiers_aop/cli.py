@@ -69,6 +69,27 @@ def retenus(chemin):
         return sum(1 for ligne in f if json.loads(ligne).get('retenu'))
 
 
+def reporter(nouveau, precedent):
+    """Reporte les résultats précédents des appellations dont la collecte n'a rien retrouvé : le classement du BO varie, un cahier déjà retenu n'est pas perdu."""
+    if not precedent.exists():
+        return []
+    def lire(f):
+        with open(f, encoding='utf-8') as h:
+            return [json.loads(ligne) for ligne in h]
+    anciens = {r['slug']: r for r in lire(precedent)}
+    lignes, reportes = [], []
+    for r in lire(nouveau):
+        a = anciens.get(r['slug'])
+        if a and a.get('retenu') and not r.get('retenu'):
+            r = dict(a, reporte=True)
+            reportes.append(r['slug'])
+        lignes.append(r)
+    with open(nouveau, 'w', encoding='utf-8') as h:
+        for r in lignes:
+            h.write(json.dumps(r, ensure_ascii=False) + '\n')
+    return reportes
+
+
 def rafraichir(tolerance=3):
     """Rejoue les passes 1 et 2 au BO Agri dans des fichiers `.nouveau` ; ne remplace les résultats que si la collecte n'en perd pas plus de `tolerance`."""
     BO_DIR.mkdir(parents=True, exist_ok=True)
@@ -81,6 +102,9 @@ def rafraichir(tolerance=3):
     sys.argv = ['passe2', str(n1), str(n2)]
     passe2.main_cli()
     avant = retenus(p1) + (retenus(p2) if p2.exists() else 0)
+    reportes = reporter(n1, p1) + reporter(n2, p2)
+    if reportes:
+        print(len(reportes), 'résultats reportés de la collecte précédente :', ', '.join(sorted(reportes)))
     apres = retenus(n1) + retenus(n2)
     if apres < avant - tolerance:
         sys.exit(f"collecte refusée : {apres} cahiers retenus contre {avant} avant ; résultats précédents conservés ({n1.name}, {n2.name} à examiner). Réseau BO Agri injoignable ?")
