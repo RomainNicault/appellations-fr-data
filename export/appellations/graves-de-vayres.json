@@ -1,0 +1,180 @@
+{
+ "schema_version": 1,
+ "slug": "graves-de-vayres",
+ "nom": "Graves de Vayres",
+ "appellation_id": "appellation:8c7ae162c906f516026aa5d51131d182c7c369d839bf9f62041700c94263e10f",
+ "douanes": [
+  "131"
+ ],
+ "siqo": {
+  "id_appellation": "38",
+  "appellation": "Graves de Vayres"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Graves de Vayres",
+  "via": "nom",
+  "bo_uuid": "b95a5c69-3578-4b76-a133-59f4f90fc014",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b95a5c69-3578-4b76-a133-59f4f90fc014",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b95a5c69-3578-4b76-a133-59f4f90fc014/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-11-26",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Graves de Vayres », homologué par l’arrêté du 26 novembre 2025 (AGRT2525803A)",
+  "groupe": false,
+  "acte": {
+   "date": "2025-11-26",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Graves de Vayres »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/11/26/AGRT2525803A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "aacb7a95911237dc1d28f15c2c8358c9abb66893402aef327dd433d534cca816",
+   "taille_octets": 321405,
+   "pages": 14
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Graves de Vayres » est réservée aux vins tranquilles rouges et blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Arveyres",
+     "Vayres"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er janvier 2024 : Arveyres et Vayres."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Vins rouges : - Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N, petit verdot N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Vins blancs : Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : merlot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "merlot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement : 1 Publié au BO Agri du MAASA le 11 décembre 2025 Les vins sont issus des cépages suivants : a) - Vins rouges : - Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N, petit verdot N. b) - Vins blancs : Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : merlot blanc B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 53.0
+     },
+     {
+      "libelle": "Vins blancs (secs)",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins blancs (autres)",
+      "hl_ha": 50.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "Vins blancs (secs)",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "Vins blancs (autres)",
+      "hl_ha": 55.0
+     }
+    ]
+   },
+   "brut": "1° - Rendement : Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT Vins rouges 53 Vins blancs (secs) 55 Vins blancs (autres) 50 2° - Rendement butoir : Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT Vins rouges 65 Vins blancs (secs) 72 Vins blancs (autres) 55 4 Publié au BO Agri du MAASA le 11 décembre 2025 3° - Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

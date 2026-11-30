@@ -1,0 +1,42 @@
+# Export des cahiers des charges AOP - schéma v1
+
+Un fichier `appellations/<slug>.json` par appellation (307), plus `index.csv` (une ligne par appellation).
+Source unique : Bulletin officiel du ministère de l'Agriculture (BO Agri). PDF et texte intégral non redistribués : `pdf_url` et `pdf.sha256` servent de preuve, les sections utiles restent dans les champs `brut`. Licence Ouverte Etalab 2.0.
+
+## Champs d'un JSON
+
+| Champ | Contenu |
+|---|---|
+| `schema_version` | Version du schéma (1). |
+| `slug`, `nom`, `appellation_id`, `douanes` | Identité de l'appellation (`appellation_id` : identifiant opaque du projet Laureati). |
+| `siqo` | `id_appellation` et libellé de l'appellation au référentiel INAO SIQO (jointure par code douane), ou `null`. |
+| `statut` | `trouve`, `a_verifier` (PDF en tête de procédure nationale d'opposition) ou `manquant`. |
+| `motif_code`, `motif` | Pour `manquant` : `hors_aop`, `mention`, `passe2_non_executee`, `passe2_sans_titre`. |
+| `cahier.methode` | `passe1_objet_bo` (OBJET de la liste BO nommant l'appellation) `passe2_titre_pdf` (titre ou chapitre I du PDF) ou `source_hors_bo` (copie tierce déclarée dans `data/hors-bo.jsonl`, avec `source` et `fichier` ; texte éventuellement issu d'un OCR). |
+| `cahier.recherche`, `cahier.via` | Terme cherché ; `nom` ou `mere` (appellation mère d'une dénomination complémentaire). |
+| `cahier.bo_uuid`, `page_url`, `pdf_url` | Document BO retenu. |
+| `cahier.type_bo`, `date_bo`, `objet`, `groupe` | Type BO (« Cahier des charges », parfois « Avis »), date BO, OBJET, cahier groupé. |
+| `cahier.acte` | `date` (homologation), `date_source` (`legifrance_ou_objet`, `titre_pdf` ou `date_bo` par défaut), liens `legifrance`. |
+| `cahier.nom_en_tete_pdf`, `pno_en_tete_pdf` | Contrôles du PDF : nom en tête ; mention de procédure nationale d'opposition. |
+| `cahier.pdf` | `sha256`, `taille_octets`, `pages`. |
+| `champs.portee`, `avertissement` | `appellation`, ou `appellation_mere` : dénomination complémentaire décrite par le cahier entier de son appellation mère, non restreint. |
+| `champs.segment` | `unique`, `groupe_isole` (cahier isolé dans un PDF groupé), `groupe_non_isole`, `sans_chapitre`. |
+| `champs.sections_trouvees` | Sections du chapitre I repérées : `couleur`, `aires`, `encepagement`, `rendements`. |
+| `champs.couleurs_types` | `valeurs` : `couleurs` (blanc, rouge, rose, gris), `types` (tranquille, mousseux, doux…) ; `brut` : texte de la section III. |
+| `champs.aire_geographique` | `valeurs` : `departements`, `communes`, `n_communes` ; `brut` : section IV 1°. |
+| `champs.encepagement` | `valeurs` : blocs `{contexte, couleurs, principaux, accessoires, complementaires, cepages}`, `sous_convention` (variétés d'intérêt à fin d'adaptation), chaque cépage `{nom, couleur_baie}` (N, B, G, Rs, Rg) ; `brut` : section V 1°. |
+| `champs.rendements` | `valeurs` : `rendement` et `rendement_butoir`, listes `{libelle, hl_ha}` ; `brut` : section VIII. |
+| `date_export` | Horodatage UTC de l'export. |
+
+Chaque champ garde `brut` : en cas de doute, la section d'origine prime sur `valeurs`.
+
+## Limites connues
+
+- « Dernier cahier » = document BO le plus récent nommant l'appellation ; aucun recoupement INAO ni Légifrance exhaustif.
+- Cahier groupé : le PDF couvre plusieurs appellations ; `champs` porte sur le segment isolé de l'appellation.
+- Extraction par règles sur `pdftotext -layout` : libellés de rendement parfois bruités ; communes absentes si l'aire est rédigée sans liste.
+- Justesse mesurée le 2026-11-27 sur 20 cahiers relus contre le PDF (5 champs chacun) : 13 cahiers propres à leur appellation, 65 verdicts : 71 % justes, 17 % partiels, 6 % faux, 5 % absents ; 7 dénominations de portée `appellation_mere`. Erreurs résiduelles : communes à restriction partielle ou découpées, catégories de rendement fusionnées dans certains tableaux.
+
+## index.csv
+
+Une ligne par appellation : `slug`, `nom`, `statut`, `motif_code`, `date_acte`, `date_source`, `methode`, `via`, `bo_uuid`, `pdf_sha256`, `pdf_url`, puis un résumé des champs : `champs_segment`, `couleurs`, `n_communes`, `n_cepages`, `n_rendements`, `n_butoirs`.

@@ -1,0 +1,274 @@
+{
+ "schema_version": 1,
+ "slug": "minervois",
+ "nom": "Minervois",
+ "appellation_id": "appellation:d116eeb851fe42bd17cc8897d67320cd104e824f40d2c7db53cf65250bad06b9",
+ "douanes": [
+  "517"
+ ],
+ "siqo": {
+  "id_appellation": "262",
+  "appellation": "Minervois"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Minervois",
+  "via": "nom",
+  "bo_uuid": "cc1cf391-d666-49f9-81cc-7ca4a90414cd",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-cc1cf391-d666-49f9-81cc-7ca4a90414cd",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-cc1cf391-d666-49f9-81cc-7ca4a90414cd/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2020-12-07",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Minervois »",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 7 décembre 2020 - AGRT2030740A",
+     "url": "https://www.legifrance.gouv.fr/download/pdf?id=raRlE9gofcET7O-TJmpU4LCAPWhIlYyxAthOcudZS9E="
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "025f2c4a62fd2ea2732778b925cf1ba1e686decc3a4a577f8d9de3acce5e2b0c",
+   "taille_octets": 635915,
+   "pages": 13
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Minervois » est réservée aux vins tranquilles blancs, rosés et rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude",
+     "Hérault"
+    ],
+    "communes": [
+     "Aigues-Vives",
+     "Argeliers",
+     "Argens-Minervois",
+     "Azille",
+     "Badens",
+     "Bagnoles",
+     "Bize-Minervois",
+     "Blomac",
+     "Bouilhonnac",
+     "Cabrespine",
+     "Castelnau-d’Aude",
+     "Caunes-Minervois",
+     "Ginestas",
+     "Homps",
+     "Laure-Minervois",
+     "Limousis",
+     "Mailhac",
+     "Malves-en-Minervois",
+     "Marseillette",
+     "Mirepeisset",
+     "Paraza",
+     "Pépieux",
+     "Peyriac-Minervois",
+     "Pouzols-Minervois",
+     "Puichéric",
+     "La Redorte",
+     "Rieux-Minervois",
+     "Roquecourbe-Minervois",
+     "Roubia",
+     "Rustiques",
+     "Saint-Couat-d’Aude",
+     "Saint-Frichoux",
+     "Saint-Nazaired’Aude",
+     "Sainte-Valière",
+     "Sallèles-Cabardès",
+     "Salsigne",
+     "Tourouzelle",
+     "Trassanel",
+     "Trausse",
+     "Trèbes",
+     "Ventenac-en-Minervois",
+     "Villalier",
+     "Villarzel-Cabardès",
+     "Villegly",
+     "Villeneuve-Minervois",
+     "Agel",
+     "Aigne",
+     "Azillanet",
+     "Beaufort",
+     "Cassagnoles",
+     "La Caunette",
+     "Cesseras",
+     "Félines-Minervois",
+     "La Livinière",
+     "Minerve",
+     "Montouliers",
+     "Olonzac",
+     "Oupia",
+     "Saint-Jean-de-Minervois",
+     "Siran"
+    ],
+    "n_communes": 60
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, et l’élaboration des vins, sont assurés sur le territoire des communes suivantes : - Département de l’Aude : Aigues-Vives, Argeliers, Argens-Minervois, Azille, Badens, Bagnoles, Bize-Minervois, Blomac, Bouilhonnac, Cabrespine, Castelnau-d’Aude, Caunes-Minervois, Ginestas, Homps, Laure-Minervois, Limousis, Mailhac, Malves-en-Minervois, Marseillette, Mirepeisset, Paraza, Pépieux, Peyriac-Minervois, Pouzols-Minervois, Puichéric, La Redorte, Rieux-Minervois, Roquecourbe-Minervois, Roubia, Rustiques, Saint-Couat-d’Aude, Saint-Frichoux, Saint- Nazaired’Aude, Sainte-Valière, Sallèles-Cabardès, Salsigne, Tourouzelle, Trassanel, Trausse, Trèbes, Ventenac-en-Minervois, Villalier, Villarzel-Cabardès, Villegly, Villeneuve-Minervois. - Département de l’Hérault : Agel, Aigne, Aigues-Vives, Azillanet, Beaufort, Cassagnoles, La Caunette, Cesseras, Félines-Minervois, La Livinière, Minerve, Montouliers, Olonzac, Oupia, Saint-Jean-de- Minervois, Siran."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS ENCÉPAGEMENT - Cépages principaux : grenache N, lledoner pelut N,mourvèdre N, syrah N ; Vins rouges - Cépages accessoires :",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "maccabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "rivairenc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "maccabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS ENCÉPAGEMENT - Cépages principaux : grenache N, lledoner pelut N,mourvèdre N, syrah N ; Vins rouges - Cépages accessoires : carignan N, cinsaut N, piquepoul noir N, rivairenc N, terret noir N. - Cépages principaux : grenache N, lledoner pelut N, mourvèdre N, syrah N ; - Cépages accessoires : bourboulenc B, carignan N, cinsaut N, clairette B, Vins rosés grenache blanc B, grenache gris G, maccabeu B, marsanne B, piquepoul blanc B, piquepoul noir N, rivairenc N, roussanne B, terret blanc B, terret noir N, vermentino B. - Cépages principaux : bourboulenc B, grenache blanc B, maccabeu B, marsanne B, roussanne B, vermentino B ; Vins blancs - Cépages accessoires : clairette B,grenache gris G, muscat à petits grains B, piquepoul blanc B, terret blanc B, viognier blanc B. Publié au BO du MAA le 10 décembre 2020"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "Publié au BO du MAA le 10 décembre 2020 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 48 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

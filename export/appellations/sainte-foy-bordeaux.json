@@ -1,0 +1,194 @@
+{
+ "schema_version": 1,
+ "slug": "sainte-foy-bordeaux",
+ "nom": "Sainte-Foy-Bordeaux",
+ "appellation_id": "appellation:06c475326afb1fe8c577a179da273d74775a16c1256c32c7ac7f74312ab05380",
+ "douanes": [
+  "168"
+ ],
+ "siqo": {
+  "id_appellation": "685",
+  "appellation": "Côtes de Bordeaux"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Sainte-Foy-Bordeaux",
+  "via": "nom",
+  "bo_uuid": "f3fb40ea-ae25-4772-b623-dc91771e9313",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f3fb40ea-ae25-4772-b623-dc91771e9313",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f3fb40ea-ae25-4772-b623-dc91771e9313/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2014-12-01",
+  "objet": "Cahier des charges de l'appellation d'origine protégée \" Sainte-Foy-Bordeaux \"",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Décret n° 2014-1430",
+     "url": "http://www.legifrance.gouv.fr/jopdf/common/jo_pdf.jsp?numJO=0&dateJO=20141203&numTexte=37&pageDebut=20134&pageFin=20135"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "c490d107f4d0dbdc9eeca01263cdf4f83f6d929760d5f96c5e24db570a1406fa",
+   "taille_octets": 153525,
+   "pages": 15
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation « Sainte-Foy-Bordeaux » est réservée aux vins tranquilles blancs et rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Caplong",
+     "Eynesse",
+     "Gensac",
+     "Landerrouat",
+     "Les Lèves-et-Thoumeyragues",
+     "Ligueux",
+     "Margueron",
+     "Massugas",
+     "Pellegrue",
+     "Pessac-sur-Dordogne",
+     "Pineuilh",
+     "Riocaud",
+     "La Roquille",
+     "Saint-André-et-Appelles",
+     "Saint-Avit-de-Soulège",
+     "Saint-Avit-Saint-Nazaire",
+     "Saint-Philippe-du-Seignal",
+     "Saint-Quentin-de-Caplong",
+     "Sainte-Foy-la-Grande"
+    ],
+    "n_communes": 19
+   },
+   "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde : Caplong, Eynesse, Gensac, Landerrouat, Les Lèves-et-Thoumeyragues, Ligueux, Margueron, Massugas, Pellegrue, Pessac-sur-Dordogne, Pineuilh, Riocaud, La Roquille, Saint-André-et-Appelles, Saint-Avit-de-Soulège, Saint-Avit-Saint-Nazaire, Saint-Philippe-du-Seignal, Saint-Quentin-de-Caplong et Sainte-Foy-la-Grande."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Vins rouges. - cépages principaux : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec) et merlot N ; - cépages accessoires : carmenère N et petit verdot N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Vins blancs. - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépages accessoires : colombard B et ugni blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "colombard",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1° Encépagement : a) - Vins rouges. - cépages principaux : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec) et merlot N ; - cépages accessoires : carmenère N et petit verdot N. b) - Vins blancs. - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépages accessoires : colombard B et ugni blanc B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "les vins blancs liquoreux ",
+      "hl_ha": 37.0
+     },
+     {
+      "libelle": "les vins blancs moelleux ",
+      "hl_ha": 45.0
+     },
+     {
+      "libelle": "les vins rouges ",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "les vins blancs secs",
+      "hl_ha": 60.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 37 hectolitres par hectare pour les vins blancs liquoreux ; - 45 hectolitres par hectare pour les vins blancs moelleux ; - 50 hectolitres par hectare pour les vins rouges ; - 60 hectolitres par hectare pour les vins blancs secs. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres par hectare pour les vins blancs liquoreux ; - 55 hectolitres par hectare pour les vins blancs moelleux ; 4 Publié au BO-AGRI le 4 décembre 2014 - 65 hectolitres par hectare pour les vins rouges ; - 72 hectolitres par hectare pour les vins blancs secs. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

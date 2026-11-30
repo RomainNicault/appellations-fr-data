@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "slug": "cotes-du-jura",
+ "nom": "Côtes du Jura",
+ "appellation_id": "appellation:107d81d5d7e7c177de672dab44d67efa8c77148fbf206cc218bcbf27f27f5f1d",
+ "douanes": [
+  "1B264",
+  "1B264L*",
+  "1R264",
+  "1S264"
+ ],
+ "siqo": {
+  "id_appellation": "173",
+  "appellation": "Côtes du Jura"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Côtes du Jura",
+  "via": "mere",
+  "bo_uuid": "40d171ab-4187-40be-86f4-fcc155a4eca8",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-40d171ab-4187-40be-86f4-fcc155a4eca8",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-40d171ab-4187-40be-86f4-fcc155a4eca8/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2022-09-20",
+  "objet": "Cahier des charges de l'AOP Côtes du Jura, homologué par arrêté du 20 septembre 2022, publié au JORF du 25 septembre 2022 (AGRT2222482A)",
+  "groupe": null,
+  "acte": {
+   "date": "2022-09-20",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "cotes du jura",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "2f6820268aba3d48c23500a1d63e019a568a77e92cd07749d0ca4668a67d9b4e",
+   "taille_octets": 460497,
+   "pages": 13
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Côtes du Jura » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Jura"
+    ],
+    "communes": [
+     "Abergement-le-Grand",
+     "Abergement-le-Petit",
+     "Aiglepierre",
+     "Arbois",
+     "Arlay",
+     "Les Arsures",
+     "Augea",
+     "Aumont",
+     "Balanod",
+     "Baume-les-Messieurs",
+     "Beaufort-Orbagna",
+     "Bersaillin",
+     "Blois-sur-Seille",
+     "Brainans",
+     "Buvilly",
+     "Césancey",
+     "La Chailleuse",
+     "Champagne-sur-Loue",
+     "La Chapelle-sur-Furieuse",
+     "Château-Chalon",
+     "Chevreaux",
+     "Chille",
+     "Chilly-le-Vignoble",
+     "Conliège",
+     "Courbouzon",
+     "Cousance",
+     "Cramans",
+     "Cuisia",
+     "Darbonnay",
+     "Digna",
+     "Domblans",
+     "L’Etoile",
+     "Frébuans",
+     "Frontenay",
+     "Gevingey",
+     "Gizia",
+     "Grange-de-Vaivre",
+     "Grozon",
+     "Ladoye-sur-Seille",
+     "Lavigny",
+     "Lons-le-Saunier",
+     "Le Louverot",
+     "Macornay",
+     "Mantry",
+     "Marnoz",
+     "Mathenay",
+     "Maynal",
+     "Menétru-le-Vignoble",
+     "Mesnay",
+     "Messia-sur-Sorne",
+     "Miéry",
+     "Moiron",
+     "Molamboz",
+     "Monay",
+     "Montagna-le-Reconduit",
+     "Montaigu",
+     "Montain",
+     "Montholier",
+     "Montigny-lès-Arsures",
+     "Montmorot",
+     "Mouchard",
+     "Nevy-sur-Seille",
+     "Pagnoz",
+     "Pannessières",
+     "Passenans",
+     "Perrigny",
+     "Le Pin",
+     "Plainoiseau",
+     "Les Planches-près-Arbois",
+     "Poligny",
+     "Port-Lesney",
+     "Pretin",
+     "Pupillin",
+     "Quintigny",
+     "Revigny",
+     "Rotalier",
+     "Ruffey-sur-Seille",
+     "Saint-Amour",
+     "Saint-Cyr-Montmalin",
+     "Saint-Didier",
+     "Saint-Lamain",
+     "Saint-Lothain",
+     "Sainte-Agnès",
+     "Salins-les-Bains",
+     "Sellières",
+     "Toulouse-le-Château",
+     "Tourmont",
+     "Trenal",
+     "Les Trois-Châteaux",
+     "Vadans",
+     "Val-Sonnette",
+     "Vaux-sur-Poligny",
+     "Vernantois",
+     "Le Vernois",
+     "Villeneuve-sous-Pymont",
+     "Villette-lès-Arbois",
+     "Voiteur"
+    ],
+    "n_communes": 97
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu sur le territoire des communes suivantes du département du Jura, sur la base du code officiel géographique de l’année 2021 : Abergement-le-Grand, Abergement-le-Petit, Aiglepierre, Arbois, Arlay, Les Arsures, Augea, Aumont, Balanod, Baume-les-Messieurs, Beaufort-Orbagna, Bersaillin, Blois-sur-Seille, Brainans, Buvilly, Césancey, La Chailleuse (uniquement pour la partie correspondant au territoire de l’ancienne commune de Saint-Laurent-la-Roche), Champagne-sur-Loue, La Chapelle-sur-Furieuse, Château- Chalon, Chevreaux, Chille, Chilly-le-Vignoble, Conliège, Courbouzon, Cousance, Cramans, Cuisia, Darbonnay, Digna, Domblans, L’Etoile, Frébuans, Frontenay, Gevingey, Gizia, Grange-de-Vaivre, Grozon, Ladoye-sur-Seille, Lavigny, Lons-le-Saunier, Le Louverot, Macornay, Mantry, Marnoz, Mathenay, Maynal, Menétru-le-Vignoble, Mesnay, Messia-sur-Sorne, Miéry, Moiron, Molamboz, Monay, Montagna-le-Reconduit, Montaigu, Montain, Montholier, Montigny-lès-Arsures, Montmorot, Mouchard, Nevy-sur-Seille, Pagnoz, Pannessières, Passenans, Perrigny, Le Pin, Plainoiseau, Les Planches-près-Arbois, Poligny, Port-Lesney, Pretin, Pupillin, Quintigny, Revigny, Rotalier, Ruffey- sur-Seille, Saint-Amour, Saint-Cyr-Montmalin, Saint-Didier, Saint-Lamain, Saint-Lothain, Sainte- Agnès, Salins-les-Bains, Sellières, Toulouse-le-Château, Tourmont, Trenal (uniquement pour la partie correspondant au territoire de l’ancienne commune de Trenal), Les Trois-Châteaux, Vadans, Val- Sonnette (uniquement pour la partie correspondant aux territoires des anciennes communes de Grusse, Vercia et Vincelles), Vaux-sur-Poligny, Vernantois, Le Vernois, Villeneuve-sous-Pymont, Villette- lès-Arbois, Voiteur. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO. Publié au BO du MASA le 29 septembre 2022"
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : chardonnay B, savagnin B ; - cépages accessoires : pinot noir N, poulsard N (appelé localement ploussard), trousseau N ; -",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "trousseau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "les variétés aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "enfariné",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gringet",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussane",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sacy",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : pinot noir N, poulsard N (appelé localement ploussard), trousseau N ; - cépages accessoires : chardonnay B, savag",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "trousseau",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "les variétés béclan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "enfariné",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "franc noir de haute-saône",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins susceptibles de bénéficier de la mention « vin de paille » sont issus des cépages suivants : chardonnay B, poulsard N (appelé localement ploussard), savagnin B, trousseau N.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "trousseau",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "d) - Les vins susceptibles de bénéficier de la mention « vin jaune » sont issus du cépage savagnin B et des variétés enfariné N, gringet B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateu",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "des variétés enfariné",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gringet",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : chardonnay B, savagnin B ; - cépages accessoires : pinot noir N, poulsard N (appelé localement ploussard), trousseau N ; - et les variétés aligoté B, chenin B, enfariné N, gringet B, marsanne B, roussane B, sacy B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 3 juin 2021. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : pinot noir N, poulsard N (appelé localement ploussard), trousseau N ; - cépages accessoires : chardonnay B, savagnin B ; - et les variétés béclan N, enfariné N, franc noir de Haute-Saône N, gamay N, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une Publié au BO du MASA le 29 septembre 2022 convention conforme à la convention cadre approuvée par le comité national compétent le 3 juin 2021. c) - Les vins susceptibles de bénéficier de la mention « vin de paille » sont issus des cépages suivants : chardonnay B, poulsard N (appelé localement ploussard), savagnin B, trousseau N. d) - Les vins susceptibles de bénéficier de la mention « vin jaune » sont issus du cépage savagnin B et des variétés enfariné N, gringet B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 3 juin 2021."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "pour les vins rouges et rosés",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "pour les vins susceptibles de bénéficier de la mention « vin de paille »",
+      "hl_ha": 20.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "pour les vins rouges et rosés",
+      "hl_ha": 66.0
+     },
+     {
+      "libelle": "pour les vins susceptibles de bénéficier de la mention « vin de paille »",
+      "hl_ha": 20.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 60 hectolitres par hectare. b) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges et rosés, à 55 hectolitres par hectare. c) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la mention « vin de paille », à 20 hectolitres par hectare. d) - Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface (égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 2,75 mètres carrés par pied) et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N × 2,75) × (R/10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 2,75 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 78 hectolitres par hectare. b) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges et rosés, à 66 hectolitres par hectare. c) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la mention « vin de paille », à 20 hectolitres par hectare. 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières Si, pour une même superficie déterminée de vignes en production, il est revendiqué à la fois l’appellation d’origine contrôlée « Côtes du Jura » et l’appellation d’origine contrôlée «Côtes du Jura» complétée par la mention « vin de paille », la quantité déclarée dans l’appellation d’origine contrôlée «Côtes du Jura » ne doit pas être supérieure à la différence entre celle susceptible d’être revendiquée Publié au BO du MASA le 29 septembre 2022 dans cette appellation d’origine contrôlée et celle déclarée dans l’appellation d’origine contrôlée complétée de la mention « vin de paille » affectée d’un coefficient k égal au quotient du rendement autorisé pour l’appellation d’origine contrôlée « Côtes du Jura » (vins blancs) par le rendement autorisé pour les vins susceptibles de bénéficier de la mention « vin de paille »."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Côtes du Jura », non restreints à la dénomination « Côtes du Jura »."
+ }
+}

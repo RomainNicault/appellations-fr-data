@@ -1,0 +1,832 @@
+{
+ "schema_version": 1,
+ "slug": "bordeaux-clairet",
+ "nom": "Bordeaux Clairet",
+ "appellation_id": "appellation:37b407693e18ea93f2c2f15aa66c8ea2b12421de327605679d025437298d3e7e",
+ "douanes": [
+  "1R105S1",
+  "1S105S01"
+ ],
+ "siqo": null,
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Bordeaux",
+  "via": "mere",
+  "bo_uuid": "b4abea2e-df6b-4d43-96b2-ec396770aa24",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b4abea2e-df6b-4d43-96b2-ec396770aa24",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b4abea2e-df6b-4d43-96b2-ec396770aa24/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-05-13",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Bordeaux »",
+  "groupe": null,
+  "acte": {
+   "date": "2026-05-13",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": null,
+   "noms": "bordeaux",
+   "ancre": "rattachement"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "da53fed1ce3ce538b7d415cc1bf811487e2c8621849dbb589b443bc9b4505248",
+   "taille_octets": 3588063,
+   "pages": 55
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Bordeaux » est réservée aux vins tranquilles blancs, rosés, ou rouges. 2°- La mention « claret » est réservée aux vins rouge clair. 3°- La mention « clairet » est réservée aux vins rosé foncé. 4°- La dénomination géographique « Haut-Benauge » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Abzac",
+     "Aillas",
+     "Ambarès-et-Lagrave",
+     "Ambès",
+     "Anglade",
+     "Arbanats",
+     "Arcins",
+     "Arsac",
+     "Artigues-près-Bordeaux",
+     "Arveyres",
+     "Asques",
+     "Aubiac",
+     "Auriolles",
+     "Auros",
+     "Avensan",
+     "Ayguemorte-les-Graves",
+     "Bagas",
+     "Baigneaux",
+     "Barie",
+     "Baron",
+     "Barsac",
+     "Bassanne",
+     "Bassens",
+     "Baurech",
+     "Bayas",
+     "Bayon-sur-Gironde",
+     "Bazas",
+     "Beautiran",
+     "Bégadan",
+     "Bègles",
+     "Béguey",
+     "Bellebat",
+     "Bellefond",
+     "Belvès-de-Castillon",
+     "Bernos-Beaulac",
+     "Berson",
+     "Berthez",
+     "Beychac-et-Caillau",
+     "Bieujac",
+     "Birac",
+     "Blaignac",
+     "Blaignan-Prignac",
+     "Blanquefort",
+     "Blasimon",
+     "Blaye",
+     "Blésignac",
+     "Bommes",
+     "Bonnetan",
+     "Bonzac",
+     "Bordeaux",
+     "Bossugan",
+     "Bouliac",
+     "Bourdelles",
+     "Bourg",
+     "Branne",
+     "Brannens",
+     "Braud-et-Saint-Louis",
+     "Brouqueyran",
+     "Bruges",
+     "Budos",
+     "Cabanac-et-Villagrains",
+     "Cabara",
+     "Cadarsac",
+     "Cadaujac",
+     "Cadillac-sur-Garonne",
+     "Cadillac-en-Fronsadais",
+     "Camarsac",
+     "Cambes",
+     "Camblanes-et-Meynac",
+     "Camiac-et-Saint-Denis",
+     "Camiran",
+     "Camps-sur-l’Isle",
+     "Campugnan",
+     "Canéjan",
+     "Capian",
+     "Caplong",
+     "Carbon-Blanc",
+     "Cardan",
+     "Carignan-de-Bordeaux",
+     "Cars",
+     "Cartelègue",
+     "Casseuil",
+     "Castelmoron-d’Albret",
+     "Castelnau-de-Médoc",
+     "Castelviel",
+     "Castets",
+     "Castillon",
+     "Castillon-la-Bataille",
+     "Castres-Gironde",
+     "Caudrot",
+     "Caumont",
+     "Cauvignac",
+     "Cavignac",
+     "Cazats",
+     "Cazaugitat",
+     "Cénac",
+     "Cenon",
+     "Cérons",
+     "Cessac",
+     "Cestas",
+     "Cézac",
+     "Chamadelle",
+     "Cissac-Médoc",
+     "Civrac-de-Blaye",
+     "Civrac-sur-Dordogne",
+     "Civrac-en-Médoc",
+     "Cleyrac",
+     "Coimères",
+     "Coirac",
+     "Comps",
+     "Coubeyrac",
+     "Couquèques",
+     "Courpiac",
+     "Cours-de-Monségur",
+     "Cours-les-Bains",
+     "Coutras",
+     "Coutures",
+     "Créon",
+     "Croignon",
+     "Cubnezais",
+     "Cubzac-les-Ponts",
+     "Cudos",
+     "Cursan",
+     "Cussac-Fort-Médoc",
+     "Daignac",
+     "Dardenac",
+     "Daubèze",
+     "Dieulivol",
+     "Donnezac",
+     "Donzac",
+     "Doulezon",
+     "Escoussans",
+     "1 / 55 Publié au BO Agri du MAASA le 21 mai 2026 Espiet",
+     "Etauliers",
+     "Eynesse",
+     "Eyrans",
+     "Eysines",
+     "Faleyras",
+     "Fargues",
+     "Fargues-Saint-Hilaire",
+     "Flaujagues",
+     "Floirac",
+     "Floudès",
+     "Fontet",
+     "Fossés-et-Baleyssac",
+     "Fours",
+     "Francs",
+     "Fronsac",
+     "Frontenac",
+     "Gabarnac",
+     "Gaillan-en-Médoc",
+     "Gajac",
+     "Galgon",
+     "Gans",
+     "Gardegan-et-Tourtirac",
+     "Gauriac",
+     "Gauriaguet",
+     "Générac",
+     "Génissac",
+     "Gensac",
+     "Gironde-sur-Dropt",
+     "Gornac",
+     "Gours",
+     "Gradignan",
+     "Grayan-et-l’Hôpital",
+     "Grézillac",
+     "Grignols",
+     "Guillac",
+     "Guillos",
+     "Guîtres",
+     "Haux",
+     "Hure",
+     "Illats",
+     "Isle-Saint-Georges",
+     "Izon",
+     "Jau-Dignac-et-Loirac",
+     "Jugazan",
+     "Juillac",
+     "La Brède",
+     "La Lande-de-Fronsac",
+     "La Réole",
+     "La Rivière",
+     "La Roquille",
+     "La Sauve",
+     "Labarde",
+     "Labescau",
+     "Ladaux",
+     "Lados",
+     "Lagorce",
+     "Lalande-de-Pomerol",
+     "Lamarque",
+     "Lamothe-Landerron",
+     "Landerrouat",
+     "Landerrouet-sur-Ségur",
+     "Landiras",
+     "Langoiran",
+     "Langon",
+     "Lansac",
+     "Lapouyade",
+     "Laroque",
+     "Laruscade",
+     "Latresne",
+     "Lavazan",
+     "Le Bouscat",
+     "Le Fieu",
+     "Le Haillan",
+     "Le Nizan",
+     "Le Pian-Médoc",
+     "Le Pian-sur-Garonne",
+     "Le Pout",
+     "Le Puy",
+     "Le Taillan-Médoc",
+     "Le Tourne",
+     "Le Verdon-sur-Mer",
+     "Léogeats",
+     "Léognan",
+     "Les Artigues-de-Lussac",
+     "Les Billaux",
+     "Les Eglisottes-et-Chalaures",
+     "Les Esseintes",
+     "Les Lèves-et-Thoumeyragues",
+     "Les Peintures",
+     "Les Salles",
+     "Lesparre-Médoc",
+     "Lestiac-sur-Garonne",
+     "Libourne",
+     "Lignan-de-Bazas",
+     "Lignan-de-Bordeaux",
+     "Ligueux",
+     "Listrac-de-Durèze",
+     "Listrac-Médoc",
+     "Lormont",
+     "Loubens",
+     "Loupes",
+     "Loupiac",
+     "Loupiac-de-la-Réole",
+     "Ludon-Médoc",
+     "Lugaignac",
+     "Lugasson",
+     "Lugon-et-l’Ile-du-Carnay",
+     "Lussac",
+     "Macau",
+     "Madirac",
+     "Maransin",
+     "Marcenais",
+     "Margaux-Cantenac",
+     "Margueron",
+     "Marimbault",
+     "Marions",
+     "Marsas",
+     "Martignas-sur-Jalle",
+     "Martillac",
+     "Martres",
+     "Masseilles",
+     "Massugas",
+     "Mauriac",
+     "Mazères",
+     "Mazion",
+     "Mérignac",
+     "Mérignas",
+     "Mesterrieux",
+     "Mombrier",
+     "Mongauzy",
+     "Monprimblanc",
+     "Monségur",
+     "Montagne",
+     "Montagoudin",
+     "Montignac",
+     "Montussan",
+     "Morizès",
+     "Mouillac",
+     "Mouliets-et-Villemartin",
+     "Moulis-en-Médoc",
+     "Moulon",
+     "Mourens",
+     "Naujac-sur-Mer",
+     "Naujan-et-Postiac",
+     "Néac",
+     "Nérigean",
+     "Neuffons",
+     "Noaillac",
+     "Noaillan",
+     "Omet",
+     "Ordonnac",
+     "Paillet",
+     "Parempuyre",
+     "Pauillac",
+     "Pellegrue",
+     "Périssac",
+     "Pessac",
+     "Pessac-sur-Dordogne",
+     "Petit-Palais-et-Cornemps",
+     "Peujard",
+     "Pineuilh",
+     "Plassac",
+     "Pleine-Selve",
+     "Podensac",
+     "Pomerol",
+     "Pompéjac",
+     "Pompignac",
+     "Pondaurat",
+     "Porchères",
+     "Porte-de-Benauge",
+     "Portets",
+     "Préchac",
+     "Preignac",
+     "Prignac-et-Marcamps",
+     "Pugnac",
+     "Puisseguin",
+     "Pujols",
+     "Pujols-sur-Ciron",
+     "Puybarban",
+     "Puynormand",
+     "Queyrac",
+     "Quinsac",
+     "Rauzan",
+     "Reignac",
+     "Rimons",
+     "Riocaud",
+     "Rions",
+     "Roaillan",
+     "Romagne",
+     "Roquebrune",
+     "Ruch",
+     "Sablons",
+     "Sadirac",
+     "Saillans",
+     "Saint-Aignan",
+     "Saint-André-de-Cubzac",
+     "Saint-André-du-Bois",
+     "Saint-André-et-Appelles",
+     "Saint-Androny",
+     "Saint-Antoine-du-Queyret",
+     "Saint-Antoine-sur-l’Isle",
+     "Saint-Aubin-de-Blaye",
+     "Saint-Aubin-de-Branne",
+     "Saint-Aubin-de-Médoc",
+     "Saint-Avit-de-Soulège",
+     "Saint-Avit-Saint-Nazaire",
+     "Saint-Brice",
+     "Saint-Caprais-de-Bordeaux",
+     "Saint-Christoly-de-Blaye",
+     "Saint-Christoly-Médoc",
+     "Saint-Christophe-de-Double",
+     "Saint-Christophe-des-Bardes",
+     "Saint-Cibard",
+     "Saint-Ciers-d’Abzac",
+     "Saint-Ciers-de-Canesse",
+     "Saint-Ciers-sur-Gironde",
+     "Sainte-Colombe",
+     "Saint-Côme",
+     "Sainte-Croix-du-Mont",
+     "Saint-Denis-de-Pile",
+     "Saint-Emilion",
+     "Saint-Estèphe",
+     "Saint-Etienne-de-Lisse",
+     "Sainte-Eulalie",
+     "Saint-Exupéry",
+     "Saint-Félix-de-Foncaude",
+     "Saint-Ferme",
+     "Sainte-Florence",
+     "Sainte-Foy-la-Grande",
+     "Sainte-Foy-la-Longue",
+     "Sainte-Gemme",
+     "Saint-Genès-de-Blaye",
+     "Saint-Genès-de-Castillon",
+     "Saint-Genès-de-Fronsac",
+     "Saint-Genès-de-Lombaud",
+     "Saint-Germain-de-Grave",
+     "Saint-Germain-de-la-Rivière",
+     "Saint-Germain-d’Esteuil",
+     "Saint-Germain-du-Puch",
+     "Saint-Gervais",
+     "Saint-Girons-d’Aiguevives",
+     "Sainte-Hélène",
+     "Saint-Hilaire-de-la-Noaille",
+     "Saint-Hilaire-du-Bois",
+     "Saint-Hippolyte",
+     "Saint-Jean-de-Blaignac",
+     "Saint-Jean-d’Illac",
+     "Saint-Julien-Beychevelle",
+     "Saint-Laurent-d’Arce",
+     "Saint-Laurent-des-Combes",
+     "Saint-Laurent-du-Bois",
+     "Saint-Laurent-du-Plan",
+     "Saint-Laurent-Médoc",
+     "Saint-Léon",
+     "Saint-Loubert",
+     "Saint-Loubès",
+     "Saint-Louis-de-Montferrand",
+     "Saint-Macaire",
+     "Saint-Magne-de-Castillon",
+     "Saint-Maixant",
+     "Saint-Mariens",
+     "Saint-Martial",
+     "Saint-Martin-de-Laye",
+     "Saint-Martin-de-Lerm",
+     "Saint-Martin-de-Sescas",
+     "Saint-Martin-du-Bois",
+     "Saint-Martin-du-Puy",
+     "Saint-Martin-Lacaussade",
+     "Saint-Médard-de-Guizières",
+     "Saint-Médard-d’Eyrans",
+     "Saint-Médard-en-Jalles",
+     "Saint-Michel-de-Fronsac",
+     "Saint-Michel-de-Lapujade",
+     "Saint-Michel-de-Rieufret",
+     "Saint-Morillon",
+     "Saint-Palais",
+     "Saint-Pardon-de-Conques",
+     "Saint-Paul",
+     "Saint-Pey-d’Armens",
+     "Saint-Pey-de-Castets",
+     "Saint-Philippe-d’Aiguille",
+     "Saint-Philippe-du-Seignal",
+     "Saint-Pierre-d’Aurillac",
+     "Saint-Pierre-de-Bat",
+     "Saint-Pierre-de-Mons",
+     "Saint-Quentin-de-Baron",
+     "Saint-Quentin-de-Caplong",
+     "Sainte-Radegonde",
+     "Saint-Romain-la-Virvée",
+     "Saint-Sauveur",
+     "Saint-Sauveur-de-Puynormand",
+     "Saint-Savin",
+     "Saint-Selve",
+     "Saint-Seurin-de-Bourg",
+     "Saint-Seurin-de-Cadourne",
+     "Saint-Seurin-de-Cursac",
+     "Saint-Seurin-sur-l’Isle",
+     "Saint-Sève",
+     "Saint-Sulpice-de-Faleyrens",
+     "Saint-Sulpice-de-Guilleragues",
+     "Saint-Sulpice-de-Pommiers",
+     "Saint-Sulpice-et-Cameyrac",
+     "Sainte-Terre",
+     "Saint-Trojan",
+     "Saint-Vincent-de-Paul",
+     "Saint-Vincent-de-Pertignas",
+     "Saint-Vivien-de-Blaye",
+     "Saint-Vivien-de-Médoc",
+     "Saint-Vivien-de-Monségur",
+     "Saint-Yzan-de-Soudiac",
+     "Saint-Yzans-de-Médoc",
+     "Salaunes",
+     "Salleboeuf",
+     "Samonac",
+     "Saucats",
+     "Saugon",
+     "Sauternes",
+     "Sauveterre-de-Guyenne",
+     "Sauviac",
+     "Savignac",
+     "Savignac-de-l’Isle",
+     "Semens",
+     "Sendets",
+     "Sigalens",
+     "Sillas",
+     "Soulac-sur-Mer",
+     "Soulignac",
+     "Soussac",
+     "Soussans",
+     "Tabanac",
+     "Taillecavat",
+     "Talais",
+     "Talence",
+     "Targon",
+     "Tarnès",
+     "Tauriac",
+     "Tayac",
+     "Teuillac",
+     "Tizac-de-Curton",
+     "Tizac-de-Lapouyade",
+     "Toulenne",
+     "Tresses",
+     "Uzeste",
+     "Val-de-Livenne",
+     "Val de Virvée",
+     "Valeyrac",
+     "Vayres",
+     "Vendays-Montalivet",
+     "Vensac",
+     "Vérac",
+     "Verdelais",
+     "Vertheuil",
+     "Vignonet",
+     "Villandraut",
+     "Villegouge",
+     "Villenave-de-Rions",
+     "Villenave-d’Ornon",
+     "Villeneuve",
+     "Virelade",
+     "Virsac",
+     "Yvrac",
+     "la partie de la commune de Porte-de-Benauge correspondant au territoire de l’ancienne commune de Porte-de-Benauge avant sa fusion avec Saint-Génis-du-Bois au 1er janvier 2025"
+    ],
+    "n_communes": 495
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification, l’élaboration, l’élevage et l’édulcoration des vins sont assurés sur le territoire des communes suivantes du département de la Gironde tel que reconnu par le décret du 14 novembre 1936 sur la base du code officiel géographique en date du 1er janvier 2025 : Abzac, Aillas, Ambarès-et-Lagrave, Ambès, Anglade, Arbanats, Arcins, Arsac, Artigues-près-Bordeaux, Arveyres, Asques, Aubiac, Auriolles, Auros, Avensan, Ayguemorte-les-Graves, Bagas, Baigneaux, Barie, Baron, Barsac, Bassanne, Bassens, Baurech, Bayas, Bayon-sur-Gironde, Bazas, Beautiran, Bégadan, Bègles, Béguey, Bellebat, Bellefond, Belvès-de-Castillon, Bernos-Beaulac, Berson, Berthez, Beychac-et-Caillau, Bieujac, Birac, Blaignac, Blaignan-Prignac, Blanquefort, Blasimon, Blaye, Blésignac, Bommes, Bonnetan, Bonzac, Bordeaux, Bossugan, Bouliac, Bourdelles, Bourg, Branne, Brannens, Braud-et-Saint-Louis, Brouqueyran, Bruges, Budos, Cabanac-et-Villagrains, Cabara, Cadarsac, Cadaujac, Cadillac-sur-Garonne, Cadillac-en-Fronsadais, Camarsac, Cambes, Camblanes-et-Meynac, Camiac-et- Saint-Denis, Camiran, Camps-sur-l’Isle, Campugnan, Canéjan, Capian, Caplong, Carbon-Blanc, Cardan, Carignan-de-Bordeaux, Cars, Cartelègue, Casseuil, Castelmoron-d’Albret, Castelnau-de-Médoc, Castelviel, Castets et Castillon, Castillon-la-Bataille, Castres-Gironde, Caudrot, Caumont, Cauvignac, Cavignac, Cazats, Cazaugitat, Cénac, Cenon, Cérons, Cessac, Cestas, Cézac, Chamadelle, Cissac-Médoc, Civrac-de-Blaye, Civrac- sur-Dordogne, Civrac-en-Médoc, Cleyrac, Coimères, Coirac, Comps, Coubeyrac, Couquèques, Courpiac, Cours- de-Monségur, Cours-les-Bains, Coutras, Coutures, Créon, Croignon, Cubnezais, Cubzac-les-Ponts, Cudos, Cursan, Cussac-Fort-Médoc, Daignac, Dardenac, Daubèze, Dieulivol, Donnezac, Donzac, Doulezon, Escoussans, 1 / 55 Publié au BO Agri du MAASA le 21 mai 2026 Espiet, Etauliers, Eynesse, Eyrans, Eysines, Faleyras, Fargues, Fargues-Saint-Hilaire, Flaujagues, Floirac, Floudès, Fontet, Fossés-et-Baleyssac, Fours, Francs, Fronsac, Frontenac, Gabarnac, Gaillan-en-Médoc, Gajac, Galgon, Gans, Gardegan-et-Tourtirac, Gauriac, Gauriaguet, Générac, Génissac, Gensac, Gironde-sur-Dropt, Gornac, Gours, Gradignan, Grayan-et-l’Hôpital, Grézillac, Grignols, Guillac, Guillos, Guîtres, Haux, Hure, Illats, Isle- Saint-Georges, Izon, Jau-Dignac-et-Loirac, Jugazan, Juillac, La Brède, La Lande-de-Fronsac, La Réole, La Rivière, La Roquille, La Sauve, Labarde, Labescau, Ladaux, Lados, Lagorce, Lalande-de-Pomerol, Lamarque, Lamothe-Landerron, Landerrouat, Landerrouet-sur-Ségur, Landiras, Langoiran, Langon, Lansac, Lapouyade, Laroque, Laruscade, Latresne, Lavazan, Le Bouscat, Le Fieu, Le Haillan, Le Nizan, Le Pian-Médoc, Le Pian-sur- Garonne, Le Pout, Le Puy, Le Taillan-Médoc, Le Tourne, Le Verdon-sur-Mer, Léogeats, Léognan, Les Artigues- de-Lussac, Les Billaux, Les Eglisottes-et-Chalaures, Les Esseintes, Les Lèves-et-Thoumeyragues, Les Peintures, Les Salles, Lesparre-Médoc, Lestiac-sur-Garonne, Libourne, Lignan-de-Bazas, Lignan-de-Bordeaux, Ligueux, Listrac-de-Durèze, Listrac-Médoc, Lormont, Loubens, Loupes, Loupiac, Loupiac-de-la-Réole, Ludon-Médoc, Lugaignac, Lugasson, Lugon-et-l’Ile-du-Carnay, Lussac, Macau, Madirac, Maransin, Marcenais, Margaux- Cantenac, Margueron, Marimbault, Marions, Marsas, Martignas-sur-Jalle, Martillac, Martres, Masseilles, Massugas, Mauriac, Mazères, Mazion, Mérignac, Mérignas, Mesterrieux, Mombrier, Mongauzy, Monprimblanc, Monségur, Montagne, Montagoudin, Montignac, Montussan, Morizès, Mouillac, Mouliets-et-Villemartin, Moulis- en-Médoc, Moulon, Mourens, Naujac-sur-Mer, Naujan-et-Postiac, Néac, Nérigean, Neuffons, Noaillac, Noaillan, Omet, Ordonnac, Paillet, Parempuyre, Pauillac, Pellegrue, Périssac, Pessac, Pessac-sur-Dordogne, Petit-Palais-et- Cornemps, Peujard, Pineuilh, Plassac, Pleine-Selve, Podensac, Pomerol, Pompéjac, Pompignac, Pondaurat, Porchères, Porte-de-Benauge, Portets, Préchac, Preignac, Prignac-et-Marcamps, Pugnac, Puisseguin, Pujols, Pujols-sur-Ciron, Puybarban, Puynormand, Queyrac, Quinsac, Rauzan, Reignac, Rimons, Riocaud, Rions, Roaillan, Romagne, Roquebrune, Ruch, Sablons, Sadirac, Saillans, Saint-Aignan, Saint-André-de-Cubzac, Saint- André-du-Bois, Saint-André-et-Appelles, Saint-Androny, Saint-Antoine-du-Queyret, Saint-Antoine-sur-l’Isle, Saint-Aubin-de-Blaye, Saint-Aubin-de-Branne, Saint-Aubin-de-Médoc, Saint-Avit-de-Soulège, Saint-Avit-Saint- Nazaire, Saint-Brice, Saint-Caprais-de-Bordeaux, Saint-Christoly-de-Blaye, Saint-Christoly-Médoc, Saint- Christophe-de-Double, Saint-Christophe-des-Bardes, Saint-Cibard, Saint-Ciers-d’Abzac, Saint-Ciers-de-Canesse, Saint-Ciers-sur-Gironde, Sainte-Colombe, Saint-Côme, Sainte-Croix-du-Mont, Saint-Denis-de-Pile, Saint- Emilion, Saint-Estèphe, Saint-Etienne-de-Lisse, Sainte-Eulalie, Saint-Exupéry, Saint-Félix-de-Foncaude, Saint- Ferme, Sainte-Florence, Sainte-Foy-la-Grande, Sainte-Foy-la-Longue, Sainte-Gemme, Saint-Genès-de-Blaye, Saint-Genès-de-Castillon, Saint-Genès-de-Fronsac, Saint-Genès-de-Lombaud, Saint-Germain-de-Grave, Saint- Germain-de-la-Rivière, Saint-Germain-d’Esteuil, Saint-Germain-du-Puch, Saint-Gervais, Saint-Girons- d’Aiguevives, Sainte-Hélène, Saint-Hilaire-de-la-Noaille, Saint-Hilaire-du-Bois, Saint-Hippolyte, Saint-Jean-de- Blaignac, Saint-Jean-d’Illac, Saint-Julien-Beychevelle, Saint-Laurent-d’Arce, Saint-Laurent-des-Combes, Saint- Laurent-du-Bois, Saint-Laurent-du-Plan, Saint-Laurent-Médoc, Saint-Léon, Saint-Loubert, Saint-Loubès, Saint- Louis-de-Montferrand, Saint-Macaire, Saint-Magne-de-Castillon, Saint-Maixant, Saint-Mariens, Saint-Martial, Saint-Martin-de-Laye, Saint-Martin-de-Lerm, Saint-Martin-de-Sescas, Saint-Martin-du-Bois, Saint-Martin-du- Puy, Saint-Martin-Lacaussade, Saint-Médard-de-Guizières, Saint-Médard-d’Eyrans, Saint-Médard-en-Jalles, Saint-Michel-de-Fronsac, Saint-Michel-de-Lapujade, Saint-Michel-de-Rieufret, Saint-Morillon, Saint-Palais, Saint-Pardon-de-Conques, Saint-Paul, Saint-Pey-d’Armens, Saint-Pey-de-Castets, Saint-Philippe-d’Aiguille, Saint-Philippe-du-Seignal, Saint-Pierre-d’Aurillac, Saint-Pierre-de-Bat, Saint-Pierre-de-Mons, Saint-Quentin-de- Baron, Saint-Quentin-de-Caplong, Sainte-Radegonde, Saint-Romain-la-Virvée, Saint-Sauveur, Saint-Sauveur-de- Puynormand, Saint-Savin, Saint-Selve, Saint-Seurin-de-Bourg, Saint-Seurin-de-Cadourne, Saint-Seurin-de- Cursac, Saint-Seurin-sur-l’Isle, Saint-Sève, Saint-Sulpice-de-Faleyrens, Saint-Sulpice-de-Guilleragues, Saint- Sulpice-de-Pommiers, Saint-Sulpice-et-Cameyrac, Sainte-Terre, Saint-Trojan, Saint-Vincent-de-Paul, Saint- Vincent-de-Pertignas, Saint-Vivien-de-Blaye, Saint-Vivien-de-Médoc, Saint-Vivien-de-Monségur, Saint-Yzan- de-Soudiac, Saint-Yzans-de-Médoc, Salaunes, Salleboeuf, Samonac, Saucats, Saugon, Sauternes, Sauveterre-de- Guyenne, Sauviac, Savignac, Savignac-de-l’Isle, Semens, Sendets, Sigalens, Sillas, Soulac-sur-Mer, Soulignac, Soussac, Soussans, Tabanac, Taillecavat, Talais, Talence, Targon, Tarnès, Tauriac, Tayac, Teuillac, Tizac-de- Curton, Tizac-de-Lapouyade, Toulenne, Tresses, Uzeste, Val-de-Livenne, Val de Virvée, Valeyrac, Vayres, Vendays-Montalivet, Vensac, Vérac, Verdelais, Vertheuil, Vignonet, Villandraut, Villegouge, Villenave-de-Rions, Villenave-d’Ornon, Villeneuve, Virelade, Virsac, Yvrac. b) - Pour la dénomination géographique « Haut-Benauge », la récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er janvier 2025 : Escoussans, Gornac, Ladaux, Mourens, Saint-Pierre-de-Bat, Soulignac, Targon et la partie de la commune de Porte-de-Benauge correspondant au territoire de l’ancienne commune de Porte-de-Benauge avant sa fusion avec Saint-Génis-du-Bois au 1er janvier 2025. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. 2 / 55 Pub"
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - Cépages principaux : sémillon B, sauvignon B, sauvignon gris G, muscadelle B ; - Cépages accessoires : colombard B, merlot blanc B, ugni blanc ",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "colombard",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "merlot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "variétés floréal",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) – les vins rosés autres que ceux susceptibles de bénéficier de la mention « clairet » sont issus des cépages suivants : - Cépages principaux : cabernet-sauvignon N, cabernet franc N, merlot N, cot ",
+     "couleurs": [
+      "rose"
+     ],
+     "sous_convention": [
+      {
+       "nom": "arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "alvarinho",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins rouges et les vins rosés susceptibles de bénéficier de la mention « clairet » sont issus exclusivement des cépages suivants : - Cabernet-sauvignon N, cabernet franc N, merlot N, cot N (o",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "des variétés arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "d) - Les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge » sont issus exclusivement des cépages suivants : sémillon B, sauvignon B, sauvignon gris G, muscadelle B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - Cépages principaux : sémillon B, sauvignon B, sauvignon gris G, muscadelle B ; - Cépages accessoires : colombard B, merlot blanc B, ugni blanc B Et pour les vins blancs présentant une teneur en sucres résiduels inférieure ou égale à 4 grammes par litre les variétés alvarinho B, floréal B, liliorila B, sauvignac B et souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 2 et 3 juin 2021, sans préjudice des conventions jusqu’alors conclues sous l’empire des formats antérieurs ; Et pour les vins blancs présentant une teneur en sucres résiduels supérieure à 4 grammes/litre, les variétés floréal B, liliorila B, sauvignac B et souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 2 et 3 juin 2021, sans préjudice des conventions jusqu’alors conclues sous l’empire des formats antérieurs. b) – les vins rosés autres que ceux susceptibles de bénéficier de la mention « clairet » sont issus des cépages suivants : - Cépages principaux : cabernet-sauvignon N, cabernet franc N, merlot N, cot N (ou malbec), carmenère N, petit verdot N ; - Cépages accessoires : sémillon B, sauvignon B, sauvignon gris G - Et des variétés suivantes : arinarnoa N, castets N, marselan N, touriga nacional N, vidoc N, alvarinho B, floréal B, liliorila B, sauvignac B et souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 2 et 3 juin 2021, sans préjudice des conventions jusqu’alors conclues sous l’empire des formats antérieurs. c) - Les vins rouges et les vins rosés susceptibles de bénéficier de la mention « clairet » sont issus exclusivement des cépages suivants : - Cabernet-sauvignon N, cabernet franc N, merlot N, cot N (ou malbec), carmenère N, petit verdot N - Et des variétés arinarnoa N, castets N marselan N, touriga nacional N et vidoc N, sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 2 et 3 juin 2021, sans préjudice des conventions jusqu’alors conclues sous l’empire des formats antérieurs. 3 / 55 Publié au BO Agri du MAASA le 21 mai 2026 d) - Les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge » sont issus exclusivement des cépages suivants : sémillon B, sauvignon B, sauvignon gris G, muscadelle B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "pour les vins rosés",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "pour les vins rouges",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge »",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 77.0
+     },
+     {
+      "libelle": "pour les vins rosés",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "pour les vins rouges",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge »",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 67 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés, à 62 hectolitres par hectare. c) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à 60 hectolitres par hectare. d) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge », à 55 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 77 hectolitres par hectare. b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés, à 72 hectolitres par hectare. c) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à 68 hectolitres par hectare. d) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge », à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Bordeaux », non restreints à la dénomination « Bordeaux Clairet »."
+ }
+}

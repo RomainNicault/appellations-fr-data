@@ -1,0 +1,184 @@
+{
+ "schema_version": 1,
+ "slug": "gros-plant-du-pays-nantais",
+ "nom": "Gros Plant du Pays Nantais",
+ "appellation_id": "appellation:1e4ef674b3ea98816451efce26d469d4b66aeb0e96d6a248e020f0ccf264c8a4",
+ "douanes": [
+  "708"
+ ],
+ "siqo": {
+  "id_appellation": "843",
+  "appellation": "Gros Plant du Pays Nantais"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Gros Plant du Pays Nantais",
+  "via": "nom",
+  "bo_uuid": "09352c1a-2ea0-4198-bd39-197c4477e963",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-09352c1a-2ea0-4198-bd39-197c4477e963",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-09352c1a-2ea0-4198-bd39-197c4477e963/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-11-26",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Gros Plant du Pays nantais »- AGRT2524361A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-11-26",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Gros Plant du Pays nantais »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052950748?init=true&page=1&query=+AGRT2524361A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "de831bbb090a95aad37c15d41b42f3399998512ab037a1b2cde95493e6717f89",
+   "taille_octets": 274401,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Gros Plant du Pays nantais », complétée ou non par la mention « sur lie », est réservée aux vins blancs tranquilles."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Loire-Atlantique",
+     "Maine-et-Loire",
+     "Vendée"
+    ],
+    "communes": [
+     "Aigrefeuille-sur-Maine",
+     "Ancenis-Saint-Géréon",
+     "Basse-Goulaine",
+     "La Bernerie-en-Retz",
+     "Le Bignon",
+     "La Boissière-du-Doré",
+     "Bouaye",
+     "Brains",
+     "Carquefou",
+     "Le Cellier",
+     "La Chapelle-Heulin",
+     "Château-Thébaud",
+     "Chaumes-en-Retz",
+     "La Chevrolière",
+     "Clisson",
+     "Corcoué-sur-Logne",
+     "Divatte-sur-Loire",
+     "Geneston",
+     "Gétigné",
+     "Gorges",
+     "La Haie-Fouassière",
+     "Haute-Goulaine",
+     "Le Landreau",
+     "Legé",
+     "La Limouzinière",
+     "Le Loroux-Bottereau",
+     "Maisdon-sur-Sèvre",
+     "Mauves-sur-Loire",
+     "Monnières",
+     "Montbert",
+     "Les Moutiers-en-Retz",
+     "Mouzillon",
+     "Oudon",
+     "Le Pallet",
+     "La Planche",
+     "Pont-Saint-Martin",
+     "Port-Saint-Père",
+     "La Regrippière",
+     "La Remaudière",
+     "Remouillé",
+     "Saint-Aignan-Grandlieu",
+     "Saint-Colomban",
+     "Sainte-Pazanne",
+     "Saint-Fiacre-sur-Maine",
+     "Saint-Hilaire-de-Chaléons",
+     "Saint-Hilaire-de-Clisson",
+     "Saint-Julien-de-Concelles",
+     "Saint-Léger-les-Vignes",
+     "Saint-Lumine-de-Clisson",
+     "Saint-Lumine-de-Coutais",
+     "Saint-Mars-de-Coutais",
+     "Saint-Philbert-de-Grand-Lieu",
+     "Les Sorinières",
+     "Thouaré-sur-Loire",
+     "Vair-sur-Loire",
+     "Vallet",
+     "Vertou",
+     "Vieillevigne",
+     "Villeneuve-en-Retz",
+     "Mauges-sur-Loire",
+     "Montrevault-sur-Èvre",
+     "Orée d’Anjou",
+     "Sèvremoine"
+    ],
+    "n_communes": 63
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production ont lieu dans l’aire géographique approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 20 juin 2018. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2025 : - Département de la Loire-Atlantique : Aigrefeuille-sur-Maine, Ancenis-Saint-Géréon, Basse-Goulaine, La Bernerie-en-Retz, Le Bignon, La Boissière-du-Doré, Bouaye, Brains, Carquefou, Le Cellier, La Chapelle-Heulin, Château-Thébaud, Chaumes-en-Retz (pour le seul territoire de la commune déléguée de Chéméré), La Chevrolière, Clisson, Corcoué-sur-Logne, Divatte-sur-Loire, Geneston, Gétigné, Gorges, La Haie-Fouassière, Haute-Goulaine, Le Landreau, Legé, La Limouzinière, Le Loroux- Bottereau, Maisdon-sur-Sèvre, Mauves-sur-Loire, Monnières, Montbert, Les Moutiers-en-Retz, Mouzillon, Oudon, Le Pallet, La Planche, Pont-Saint-Martin, Port-Saint-Père, La Regrippière, La Remaudière, Remouillé, Saint-Aignan-Grandlieu, Saint-Colomban, Sainte-Pazanne, Saint-Fiacre-sur- Maine, Saint-Hilaire-de-Chaléons, Saint-Hilaire-de-Clisson, Saint-Julien-de-Concelles, Saint-Léger- les-Vignes, Saint-Lumine-de-Clisson, Saint-Lumine-de-Coutais, Saint-Mars-de-Coutais, Saint- Philbert-de-Grand-Lieu, Les Sorinières, Thouaré-sur-Loire, Vair-sur-Loire, Vallet, Vertou, Vieillevigne, Villeneuve-en-Retz. - Département de Maine-et-Loire : Mauges-sur-Loire (pour le seul territoire de la commune déléguée de La Chapelle-Saint-Florent), Montrevault-sur-Èvre (pour le seul territoire de la commune déléguée de La Chaussaire), Orée d’Anjou, Sèvremoine (pour le seul territoire des communes déléguées de Saint- Crespin-sur-Moine, et Tillières). 1 Publié au BO Agri du MAASA le 11 décembre 2025 - Département de la Vendée : Cugand-la-Bernardière pour le seul territoire de la commune déléguée de Cugand, Montaigu-Vendée pour le seul territoire de la commune déléguée de Saint-Hilaire-de-Loulay, Rocheservière, Saint-Étienne-du-Bois, Saint-Philbert-de-Bouaine. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : folle blanche B ; - cépages accessoires : colombard B, montils B.",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "folle blanche",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "colombard",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "montils",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : folle blanche B ; - cépages accessoires : colombard B, montils B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 70.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 75.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que ces parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

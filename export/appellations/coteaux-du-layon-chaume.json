@@ -1,0 +1,123 @@
+{
+ "schema_version": 1,
+ "slug": "coteaux-du-layon-chaume",
+ "nom": "Coteaux du Layon Chaume",
+ "appellation_id": "appellation:c538796831063447e36b63273cad4a4ade730aac73887677df64dce975d09291",
+ "douanes": [
+  "1B212L02"
+ ],
+ "siqo": {
+  "id_appellation": "88",
+  "appellation": "Coteaux du Layon"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Coteaux du Layon",
+  "via": "mere",
+  "bo_uuid": "d26eabb2-cb5c-4667-8a66-121925a37a7c",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-d26eabb2-cb5c-4667-8a66-121925a37a7c/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-12-05",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Coteaux du Layon »- AGRT2527081A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-12-05",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Coteaux du Layon »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053035960"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "894db53b7dd1b1e0c63f712d8c5c5a679af0994b8b9cb0bb6f7a174426b64645",
+   "taille_octets": 356330,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Coteaux du Layon » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Maine-et-Loire"
+    ],
+    "communes": [
+     "Aubigné-sur-Layon",
+     "Beaulieu-sur-Layon",
+     "Bellevigne-en-Layon",
+     "Chalonnes-sur-Loire",
+     "Chaudefonds-sur-Layon",
+     "Chemillé-en-Anjou",
+     "Cléré-sur-Layon",
+     "Doué-en-Anjou",
+     "Lys-Haut-Layon",
+     "Passavant-sur-Layon",
+     "Rochefort-sur-Loire",
+     "Terranjou",
+     "Val-du-Layon"
+    ],
+    "n_communes": 13
+   },
+   "brut": "1°- Aire géographique a) - Toutes les étapes de la production ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes du département de Maine-et-Loire, sur la base du code officiel géographique de 2023 : Aubigné-sur-Layon, Beaulieu-sur-Layon, Bellevigne-en-Layon, Chalonnes-sur-Loire, Chaudefonds- sur-Layon, Chemillé-en-Anjou (pour le seul territoire des communes déléguées de Chanzeaux et La Jumellière), Cléré-sur-Layon, Doué-en-Anjou (pour le seul territoire des communes déléguées de Brigné, Concourson-sur-Layon, Saint-Georges-sur-Layon et Les Verchers-sur-Layon), Lys-Haut-Layon (pour le seul Publié au BO Agri du MAASA le 25 décembre 2025 territoire des communes déléguées de La Fosse-de-Tigné, Nueil-sur-Layon, Tancoigné, Tigné et Trémont), Passavant-sur-Layon, Rochefort-sur-Loire, Terranjou (pour le seul territoire des communes déléguées de Chavagnes et Martigné-Briand), Val-du-Layon. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. b) - Pour les vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume », toutes les étapes de la production ont lieu dans l’aire géographique dont le périmètre englobe le territoire de la commune suivante du département de Maine-et-Loire, sur la base du code officiel géographique de 2023 : Rochefort-sur-Loire. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du cépage chenin B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du cépage chenin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "« Coteaux du Layon » « Coteaux du Layon » suivie du nom de la commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »",
+      "hl_ha": 35.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "« Coteaux du Layon » « Coteaux du Layon » suivie du nom de la commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »",
+      "hl_ha": 30.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT MENTION (hectolitres par hectare) « Coteaux du Layon » 35 « Coteaux du Layon » suivie du nom de la 30 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 25 géographique complémentaire « Chaume » 2°- Rendement butoir Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR MENTION (hectolitres par hectare) « Coteaux du Layon » 40 « Coteaux du Layon » suivie du nom de la 35 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 30 géographique complémentaire « Chaume » 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulières Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Coteaux du Layon », suivie ou non du nom de la commune de provenance des raisins, et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre : - 60 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » affectée d’un coefficient k égal à 1,72 ; - 50 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » suivie du nom de la commune de provenance des raisins affectée d’un coefficient k égal à 1,67. Cette disposition ne s’applique pas aux vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Coteaux du Layon », non restreints à la dénomination « Coteaux du Layon Chaume »."
+ }
+}

@@ -1,0 +1,239 @@
+"""X2 : champs structurés d'un cahier des charges AOP, depuis le texte `pdftotext -layout`.
+
+Chaque champ garde le texte brut de sa section (`brut`) et une analyse (`valeurs`), pour relecture.
+Sections du chapitre I : III couleur et types, IV aires, V encépagement, VIII rendements.
+"""
+import re, unicodedata
+
+ROMAIN = r'(?:XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)'
+# Tirets variés (- – ― − —), simples espaces, ou titre à la ligne suivante (« I. » seul, Champagne).
+SEC = re.compile(r'^[ \t\f]*(' + ROMAIN + r')(?:[ \t]*[.\-–―−—][ \t.\-–―−—]*\n?[ \t]*|[ \t]{2,})([A-ZÉÈÀ][^\n]{2,})$', re.M)
+CHAP1 = re.compile(r'^[ \t\f]*CHAPITRE[ \t]+(?:I[ \t]*er|1[ \t]*er|premier|I|1)[ \t]*$', re.M | re.I)
+CHAP2 = re.compile(r'^[ \t\f]*CHAPITRE[ \t]+(?:II|2)[ \t]*$', re.M | re.I)
+SOUS = re.compile(r'^\s*(\d)\s*°\s*[-–]?\s*(.*)$', re.M)
+COUL = r'(?:N|B|G|Rs|Rg)'
+ITEM = re.compile(r"([a-zà-ÿœA-ZÀ-Ÿ][\wà-ÿœ’'\- ]*?)\s+(" + COUL + r")\b")
+ROLE = re.compile(r'c[ée]pages?\s+(principa(?:l|ux)|accessoires?|compl[ée]mentaires?|secondaires?)\s*:?\s*(.+?)(?=c[ée]pages?\s+(?:principa|accessoire|compl[ée]mentaire|secondaire)|vari[ée]t[ée]s?\s+d.int[ée]r[êe]t|$)', re.S | re.I)
+
+
+def n(x):
+    x = unicodedata.normalize('NFKD', x.casefold().replace('œ', 'oe').replace('æ', 'ae'))
+    x = ''.join(c for c in x if not unicodedata.combining(c))
+    return re.sub(r'\bst\b', 'saint', re.sub(r'\bste\b', 'sainte', ' '.join(re.findall('[a-z0-9]+', x))))
+
+
+def plat(t):
+    return ' '.join(t.replace('\f', ' ').split())
+
+
+def segment(tx, noms):
+    """Isole le cahier de l'appellation dans un PDF éventuellement groupé (chapitre Ier → chapitre II)."""
+    debuts = [m.start() for m in CHAP1.finditer(tx)]
+    if not debuts:
+        return tx, 'sans_chapitre'
+    if len(debuts) == 1:
+        return tx[debuts[0]:], 'unique'
+    cibles = {n(x) for x in noms}
+    for i, d in enumerate(debuts):
+        fin = debuts[i + 1] if i + 1 < len(debuts) else len(tx)
+        tete = n(tx[max(0, d - 1500):d + 2500])
+        m = re.search(r'seuls peuvent pretendre a l appellation d origine (?:controlee|protegee) (.{0,120}?) (?:initialement|les vins|qui )', tete)
+        if m and any(c == m[1] or c in m[1].split(' ou ') for c in cibles):
+            return tx[max(0, d - 1500):fin], 'groupe_isole'
+    return None, 'groupe_non_isole'
+
+
+def sections(seg):
+    ch2 = CHAP2.search(seg)
+    ch1 = seg[:ch2.start()] if ch2 else seg
+    hits = list(SEC.finditer(ch1))
+    out = {}
+    for i, m in enumerate(hits):
+        fin = hits[i + 1].start() if i + 1 < len(hits) else len(ch1)
+        titre = n(m[2])
+        key = ('couleur' if titre.startswith('couleur') else 'aires' if titre.startswith('aire') else
+               'encepagement' if titre.startswith('encepagement') else 'rendements' if titre.startswith('rendement') else None)
+        if key and key not in out:
+            out[key] = ch1[m.end():fin]
+    return out
+
+
+def sous(txt, k):
+    hits = list(SOUS.finditer(txt))
+    for i, m in enumerate(hits):
+        if m[1] == str(k):
+            return txt[m.start():hits[i + 1].start() if i + 1 < len(hits) else len(txt)]
+    return None
+
+
+def couleurs(txt):
+    k = n(txt)
+    c = [x for x, p in (('blanc', r'\bblancs?\b'), ('rouge', r'\brouges?\b'), ('rose', r'\broses?\b'), ('gris', r'\bgris\b')) if re.search(p, k)]
+    t = [x for x, p in (('tranquille', r'\btranquilles?\b'), ('mousseux', r'\bmousseux\b'), ('petillant', r'\bpetillants?\b'),
+                       ('doux', r'\bdoux\b'), ('liquoreux', r'\bliquoreux\b'), ('moelleux', r'\bmoelleux\b'),
+                       ('vin_jaune', r'\bvins? jaunes?\b'), ('vin_de_paille', r'\bvins? de paille\b'), ('vin_doux_naturel', r'\bvins? doux naturels?\b'))
+         if re.search(p, k)]
+    return dict(couleurs=c, types=t)
+
+
+def cepages_liste(s):
+    out = []
+    for m in ITEM.finditer(s):
+        nom = re.sub(r'^.*\bc[ée]pages?\s+', '', m[1].strip(' -,;:'), flags=re.I)
+        nom = re.sub(r'^(?:et|ou|les|le|la|des|du|de|seuls?)\s+', '', nom.strip(), flags=re.I).strip().lower()
+        nom = re.sub(r'\s+', ' ', nom)
+        if 2 < len(nom) < 40 and not re.search(r'\b(?:suivants?|issus|vins?|sont|cepages?|cépages?)\b', nom):
+            code = m[2]
+            if (nom, code) not in out:
+                out.append((nom, code))
+    return [dict(nom=a, couleur_baie=b) for a, b in out]
+
+
+def encepagement(txt):
+    s1 = sous(txt, 1) or txt
+    p = plat(s1)
+    blocs = re.split(r'\s(?=[a-h]\)\s*[-–]?\s)', p)
+    out = []
+    for b in blocs:
+        if not re.search(r'c[ée]page', b, re.I):
+            continue
+        ent = b[:200]
+        roles = {}
+        # Variétés d'intérêt à fin d'adaptation : listées « sous réserve de … convention », hors rôles ordinaires.
+        conv = []
+        for m in re.finditer(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*(.+?)sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", b, re.I):
+            conv += [x for x in cepages_liste(m[1]) if x not in conv]
+        b = re.sub(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*.+?sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", ' ', b, flags=re.I)
+        if conv:
+            roles['sous_convention'] = conv
+        for m in ROLE.finditer(b):
+            r = m[1].lower()
+            r = 'principaux' if r.startswith('princ') else 'accessoires' if r.startswith('access') else 'complementaires'
+            roles.setdefault(r, []).extend(x for x in cepages_liste(m[2]) if x not in roles.get(r, []))
+        if not [k for k in roles if k != 'sous_convention']:
+            lst = [x for x in cepages_liste(b) if x not in conv]
+            if lst:
+                roles['cepages'] = lst
+        if roles:
+            tete = re.split(r'\bissus\b|:', ent, maxsplit=1)[0]
+            out.append(dict(contexte=ent, couleurs=couleurs(tete)['couleurs'], **roles))
+    return out
+
+
+def aires(txt):
+    s1 = sous(txt, 1) or txt
+    # Recoller les coupures de ligne (« Corcoué- sur-Logne ») ; « (partie) » marque une commune partielle.
+    p = re.sub(r'(\w)- (\w)', r'\1-\2', plat(s1))
+    p = re.sub(r'\s*\([^)]*\)', '', p)  # « (partie) », « (pour le seul territoire des communes déléguées…) »
+    deps = re.findall(r'(?i:d[ée]partements?)\s+(?:de\s+la\s+|de\s+l.|du\s+|des\s+|de\s+)([A-ZÉÈ][\w’\'\-]+(?:[ -](?:et-|de-|du-|sur-)?[A-ZÉÈ][\w’\'\-]+)*)', p)
+    communes = []
+    NOM = r"([A-ZÉÈÎÂ][\w’'\-]+(?:[ -][A-ZÉÈ][\w’'\-]+)*)"
+    seule = re.search(r"territoire de la (?:seule )?commune (?:d(?:e la |e l['’]|e |u |’|'))" + NOM, p)
+    if seule:
+        communes.append(seule[1])
+    # « communes de X dans le département … et de Y dans le département … »
+    communes += re.findall(r"(?:\bcommunes? d(?:e |’|')|\bet d(?:e |’|'))" + NOM + r"(?= dans le d[ée]partement)", p)
+    for m in re.finditer(r':\s*([^:]+?)(?=\s*-\s*D[ée]partement\b|\.\s|\.$|$)', p):
+        frag = m[1]
+        avant = p[max(0, m.start() - 160):m.start()]
+        # « et » seulement entre espaces : « Bonneville-et-Saint-Avit-de-Fumadières » reste entier.
+        noms = [x.strip(' ;.') for x in re.split(r',|;|\s+et\s+', frag) if x.strip(' ;.')]
+        mini = 1 if re.search(r'commune suivante|d[ée]partement', avant, re.I) else 2
+        if len(noms) >= mini and all(re.match(r"^[A-ZÉÈÎÂ][\w’'\- ]{1,60}$", x) for x in noms[:3]):
+            communes.extend(x for x in noms if x not in communes)
+    communes = list(dict.fromkeys(communes))
+    return dict(departements=sorted(set(deps)), communes=communes, n_communes=len(communes))
+
+
+NUM = r'(\d{1,3}(?:[,.]\d)?)'
+
+
+def _f(x):
+    return float(x.replace(',', '.')) if x else None
+
+
+DEBUT = re.compile(r'^(?:Vins?\b|AOC\b|AOP\b|Mention\b|D[ée]nomination|Appellation|Les vins|Mo[ûu]ts|Pour les vins)', re.I)
+
+
+def table(s):
+    """Tableau en entrées : un libellé commence par Vins/AOC/Mention… ; les lignes suivantes
+    complètent le libellé ; un ou deux nombres en fin de ligne (rendement, puis butoir) rejoignent l'entrée."""
+    out, cur, ctx = [], None, ''
+    for l in s.splitlines():
+        if re.search(r'COULEUR|RENDEMENT|hectolitres par hectare\)|^\s*MENTION\s*$|Publié au BO|^\s*\d+/\d+\s*$', l):
+            continue
+        if re.search(r'fix[ée]s?\s*[àa]?\s*:\s*$|^\s*\d\s*°', l):
+            cur = None
+            continue
+        m = re.match(r'^(.*?)(?:\s{3,}|^\s*)' + NUM + r'(?:\s{3,}' + NUM + r')?\s*$', l)
+        texte = (m[1] if m else l).strip()
+        texte = re.sub(r'^\d+/\d+\s+', '', texte)
+        if texte and (cur is None or DEBUT.match(texte)):
+            # Une entrée sans nombre suivie d'une autre entrée est un en-tête de groupe (« AOC « Beaune » », « premier cru »).
+            if cur is not None and cur['rendement'] is None and not re.match(r'^Vins?\b', cur['libelle'], re.I):
+                ctx = re.sub(r'^.* / ', '', cur['libelle']); out.remove(cur)
+            elif cur is not None and cur['rendement'] is None:
+                ctx = cur['libelle']; out.remove(cur)
+            cur = dict(libelle=(ctx + ' / ' if ctx and re.match(r'^Vins?\b', texte, re.I) else '') + texte, rendement=None, butoir=None)
+            out.append(cur)
+        elif texte:
+            cur['libelle'] += ' ' + texte
+        if m and cur is None and not texte and not re.search(r'hectolitres?\s+par', l):
+            cur = dict(libelle='général', rendement=None, butoir=None); out.append(cur)
+        if m and cur is not None and not re.search(r'hectolitres?\s+par', l):
+            if cur['rendement'] is None:
+                cur['rendement'], cur['butoir'] = _f(m[2]), _f(m[3])
+            elif cur['butoir'] is None:
+                cur['butoir'] = _f(m[2])
+    return [x for x in out if x['rendement'] is not None]
+
+
+def prose(s, butoir):
+    p = plat(s)
+    mot = r'\brendement butoir' if butoir else r'\brendement(?! butoir)(?! et)'
+    # « est fixé à 60 hl/ha » ou « est fixé, pour les vins blancs, à 60 hectolitres par (l’)hectare ».
+    rx = mot + r'\s+vis[ée][\s\S]{0,220}?fix[ée]s?\s*(?:,\s*(pour [^,]{3,120}),\s*)?[àa]\s+' + NUM + r'\s+hectolitres?\s+par\s+(?:l.)?hectare'
+    out = [dict(libelle=m[1] or 'général (énoncé en texte)', valeur=_f(m[2])) for m in re.finditer(rx, p, re.I)]
+    if out:
+        return out
+    # « est fixé à : - 30 hectolitres de moût à l'hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour … »
+    bloc = re.search(mot + r'\s+vis[ée][\s\S]{0,220}?fix[ée]s?\s*[àa]\s*:\s*((?:-\s*' + NUM + r'\s+hectolitres?[^;.]*[;.]\s*)+)', p, re.I)
+    if not bloc:
+        return out
+    for it in re.finditer(r'-\s*' + NUM + r'\s+hectolitres?\s+(?:de\s+\S+\s+)?(?:par|à)\s+(?:l.)?hectare(?:\s+pour\s+([^;.]{3,120}))?', bloc[1], re.I):
+        out.append(dict(libelle=it[2] or 'général (énoncé en texte)', valeur=_f(it[1])))
+    return out
+
+
+def rendements(txt):
+    s1, s2 = sous(txt, 1) or '', sous(txt, 2) or ''
+    t1 = table(s1)
+    out = dict(rendement=[dict(libelle=x['libelle'], hl_ha=x['rendement']) for x in t1],
+               rendement_butoir=[dict(libelle=x['libelle'], hl_ha=x['butoir']) for x in t1 if x['butoir'] is not None])
+    if not out['rendement_butoir'] and s2:
+        out['rendement_butoir'] = [dict(libelle=x['libelle'], hl_ha=x['rendement']) for x in table(s2)]
+    if not out['rendement']:
+        out['rendement'] = [dict(libelle=x['libelle'], hl_ha=x['valeur']) for x in prose(s1, False)]
+    if not out['rendement_butoir']:
+        out['rendement_butoir'] = [dict(libelle=x['libelle'], hl_ha=x['valeur']) for x in prose(s1 + ' ' + s2, True)]
+    # Sous 10 hl/ha : numéro de page lu dans le tableau, jamais un rendement d'AOP.
+    for k in out:
+        out[k] = [x for x in out[k] if x['hl_ha'] is not None and x['hl_ha'] >= 10]
+    return out
+
+
+def extraire(tx_layout, noms):
+    seg, mode = segment(tx_layout, noms)
+    if seg is None:
+        return dict(segment=mode)
+    s = sections(seg)
+    out = dict(segment=mode, sections_trouvees=sorted(s))
+    if 'couleur' in s:
+        out['couleurs_types'] = dict(valeurs=couleurs(s['couleur']), brut=plat(s['couleur'])[:3000])
+    if 'aires' in s:
+        out['aire_geographique'] = dict(valeurs=aires(s['aires']), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
+    if 'encepagement' in s:
+        out['encepagement'] = dict(valeurs=encepagement(s['encepagement']), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
+    if 'rendements' in s:
+        out['rendements'] = dict(valeurs=rendements(s['rendements']), brut=plat(s['rendements'])[:4000])
+    return out

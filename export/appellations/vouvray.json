@@ -1,0 +1,132 @@
+{
+ "schema_version": 1,
+ "slug": "vouvray",
+ "nom": "Vouvray",
+ "appellation_id": "appellation:4545a716b4196a9b9652e486ebe141ef33c1dee892ff0eaa301d6558ddee5fee",
+ "douanes": [
+  "226"
+ ],
+ "siqo": {
+  "id_appellation": "119",
+  "appellation": "Vouvray"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vouvray",
+  "via": "nom",
+  "bo_uuid": "bf141eb3-e0b2-44aa-aea9-bfb05bdb761c",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bf141eb3-e0b2-44aa-aea9-bfb05bdb761c",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bf141eb3-e0b2-44aa-aea9-bfb05bdb761c/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2023-11-29",
+  "objet": "Cahier des charges de l'AOP Vouvray, homologué par arrêté du 29 novembre 2023, publié au JORF du 6 décembre 2023",
+  "groupe": false,
+  "acte": {
+   "date": "2023-11-29",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 29 novembre 2023 homologuant le cahier des charges de l'appellation d'origine contrôlée « Vouvray »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048514415"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "c31de048d51a4f7a3b177945d4800dd4acf8fef00148d051d8bcbf2ee1484635",
+   "taille_octets": 861744,
+   "pages": 14
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux",
+     "petillant"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Vouvray » est réservée aux vins blancs tranquilles, mousseux et pétillants."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [],
+    "communes": [
+     "Chançay",
+     "Noizay",
+     "Parçay-Meslay",
+     "Reugny",
+     "Rochecorbon",
+     "Tours",
+     "Vernou-sur-Brenne",
+     "Vouvray"
+    ],
+    "n_communes": 8
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins tranquilles, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux et pétillants sont assurés sur le territoire des communes suivantes du département d’Indre-et-Loire (liste établie sur la base du code officiel géographique de l’année 2023) : Chançay, Noizay, Parçay-Meslay, Reugny, Rochecorbon, Tours, Vernou-sur-Brenne, Vouvray."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins sont issus des cépages suivants : - cépage principal : chenin B ; - cépage accessoire : orbois B.",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Sont interdites les plantations et replantations réalisées avec les clones du cépage chenin B suivants : 417 et 278.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins sont issus des cépages suivants : - cépage principal : chenin B ; - cépage accessoire : orbois B. b) - Sont interdites les plantations et replantations réalisées avec les clones du cépage chenin B suivants : 417 et 278."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "pour les vins tranquilles",
+      "hl_ha": 52.0
+     },
+     {
+      "libelle": "pour les vins mousseux ou pétillants",
+      "hl_ha": 65.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux ou pétillants, à 65 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 65 hectolitres par hectare. b) Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux ou pétillants, à 78 hectolitres par hectare. 3 Publié au BO du MASA le 7 décembre 2023 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

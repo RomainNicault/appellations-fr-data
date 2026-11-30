@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "clairette-du-languedoc",
+ "nom": "Clairette du Languedoc",
+ "appellation_id": "appellation:55f8303e060614fd53149027a557b8ccee5faa75d4a86c3874198ae2f892dffe",
+ "douanes": [
+  "491"
+ ],
+ "siqo": {
+  "id_appellation": "253",
+  "appellation": "Clairette du Languedoc"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Clairette du Languedoc",
+  "via": "mere",
+  "bo_uuid": "7b3c14e3-4105-489a-91a6-3e8b7ee78017",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-10-26",
+  "objet": "Cahiers des charges du 26/10/2011",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "clairette du languedoc",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "a73bd7db04f1e484f8e050be2cdf6b7ffec9c2ea0ca3d492054cd5c8e9d8b223",
+   "taille_octets": 1406536,
+   "pages": 172
+  }
+ },
+ "champs": {
+  "segment": "groupe_non_isole",
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Clairette du Languedoc », non restreints à la dénomination « Clairette du Languedoc »."
+ }
+}

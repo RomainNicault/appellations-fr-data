@@ -1,0 +1,256 @@
+{
+ "schema_version": 1,
+ "slug": "vinsobres",
+ "nom": "Vinsobres",
+ "appellation_id": "appellation:bb639e9f6e79e55ec55d4209769c2b0a6873c5baeb960263f3f4e12b73fb210d",
+ "douanes": [
+  "540"
+ ],
+ "siqo": {
+  "id_appellation": "1130",
+  "appellation": "Vinsobres"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vinsobres",
+  "via": "nom",
+  "bo_uuid": "a7519cfc-10aa-429d-b9d8-f3c3e0179aa3",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a7519cfc-10aa-429d-b9d8-f3c3e0179aa3",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a7519cfc-10aa-429d-b9d8-f3c3e0179aa3/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-06-08",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Vinsobres »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-06-08",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Vinsobres »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054229082?fonds=ALL&init=true&page=1&query=AGRT2612264A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "ecc20343e3cb6782945dbfd5db97dab69d4211fa988bdc0ae208b48106e56e5a",
+   "taille_octets": 336515,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "encepagement",
+   "rendements"
+  ],
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Drôme"
+    ],
+    "communes": [
+     "Vinsobres"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l'élaboration et l'élevage des vins sont assurés sur le territoire de la commune de Vinsobres dans le département de la Drôme, sur la base du code officiel géographique au 1er janvier 2024."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N ; - cépages complémentaires : mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (local",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "brun argenté",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscardin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins blancs sont issus des cépages suivants : - cépages principaux : Clairette B, Grenache Blanc B, Marsanne B, Roussanne B, Viognier B ; - cépages accessoires : Bourboulenc B, Clairette Rose",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814 ; - pour le cépage syrah N : les c",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N ; - cépages complémentaires : mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, viognier B. b) - Les vins blancs sont issus des cépages suivants : - cépages principaux : Clairette B, Grenache Blanc B, Marsanne B, Roussanne B, Viognier B ; - cépages accessoires : Bourboulenc B, Clairette Rose Rs, Grenache Gris G, Piquepoul Blanc B, Vermentino B, Ugni Blanc B. c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814 ; - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 38.0
+     },
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 40.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 42.0
+     },
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 44.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins rouges 38 42 Vins blancs 40 44 2°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation et sous réserve du respect des dispositions ci-dessus relatives aux plantations en place et au greffage en place. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

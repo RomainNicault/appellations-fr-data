@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "slug": "vin-de-savoie",
+ "nom": "Vin de Savoie",
+ "appellation_id": "appellation:4bfc84884d15263b5f736b29f40e7f8a60371c84f90697ed8c05e3288ad04e67",
+ "douanes": [
+  "436",
+  "437"
+ ],
+ "siqo": {
+  "id_appellation": "235",
+  "appellation": "Vin de Savoie ou Savoie"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vin de Savoie",
+  "via": "nom",
+  "bo_uuid": "1713c806-226b-49c7-b55f-d02eee72b717",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1713c806-226b-49c7-b55f-d02eee72b717/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2023-06-14",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Vin de Savoie » ou « Savoie » homologué par l'arrêté du 14 juin 2023 publié au JORF du 22 juin 2023 - AGRT2305180A",
+  "groupe": false,
+  "acte": {
+   "date": "2023-06-14",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 14 juin 2023 homologuant le cahier des charges de l'appellation d'origine contrôlée « Vin de Savoie » ou « Savoie »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000047709702?init=true&page=1&query=agrt2305180a&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "8704835953952d2f029a0c0c1032c16b81a74b5b5ed67d272a7a77483ec2cf69",
+   "taille_octets": 832200,
+   "pages": 39
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS COULEUR ET TYPE DE PRODUIT GEOGRAPHIQUES COMPLEMENTAIRES Vins tranquilles blancs, rouges et rosés et vins « Vin de Savoie » ou « Savoie » mousseux de qualité rosés. Vins susceptibles de bénéficier de l’indication Vins mousseux de qualité blancs « Crémant » Dénomination géographique complémentaire Vins tranquilles blancs « Abymes » ou « Les Abymes » 1/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Dénomination géographique complémentaire Vins tranquilles blancs « Apremont » Dénomination géographique complémentaire Vins tranquilles rouges « Arbin » Dénomination géographique complémentaire Vins tranquilles blancs et vins mousseux de qualité « Ayze » blancs Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Chautagne » Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Chignin » Dénomination géographique complémentaire Vins tranquilles blancs « Chignin-Bergeron » Dénomination géographique complémentaire Vins tranquilles blancs « Crépy » Dénomination géographique complémentaire Vins tranquilles blancs « Cruet » Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Jongieux » Dénomination géographique complémentaire Vins tranquilles blancs « Marignan » Dénomination géographique complémentaire Vins tranquilles blancs « Marin » Dénomination géographique complémentaire Vins tranquilles blancs « Montmélian » Dénomination géographique complémentaire Vins tranquilles blancs « Ripaille » Dénomination géographique complémentaire Vins tranquilles rouges « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire Vins tranquilles blancs « Saint-Jeoire-Prieuré »"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Ain",
+     "Haute Savoie",
+     "Haute-Savoie",
+     "Isère",
+     "Savoie"
+    ],
+    "communes": [
+     "Corbonod",
+     "Seyssel",
+     "Chapareillan",
+     "Ayse",
+     "Ballaison",
+     "Bassy",
+     "Bonneville",
+     "Challonges",
+     "Chaumont",
+     "Chessenaz",
+     "Clarafond-Arcine",
+     "Desingy",
+     "2/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Douvaine",
+     "Franclens",
+     "Frangy",
+     "Loisin",
+     "Marignier",
+     "Marin",
+     "Massongy",
+     "Musièges",
+     "Publier",
+     "Sciez",
+     "Thonon-les-Bains",
+     "Usinens",
+     "Vanzy",
+     "Ville-la-Grand",
+     "Douvaine",
+     "Apremont",
+     "Arbin",
+     "Barby",
+     "Billième",
+     "Le Bourget-du-Lac",
+     "Brison-Saint-Innocent",
+     "Challes-les-Eaux",
+     "Chanaz",
+     "Chignin",
+     "Chindrieux",
+     "Cruet",
+     "Entrelacs",
+     "Fréterive",
+     "Jongieux",
+     "Lucey",
+     "Montmélian",
+     "Motz",
+     "Myans",
+     "Porte-de-Savoie",
+     "Ruffieux",
+     "Saint-Alban-Leysse",
+     "Saint-Baldoph",
+     "Saint-Jean-de-Chevelu",
+     "Saint-Jean-de-la-Porte",
+     "Saint-Jeoire-Prieuré",
+     "Saint-Pierre-c) - Vins susceptibles de bénéficier de d'Albigny",
+     "Serrières-en-Chautagne",
+     "Yenne",
+     "Peyrieu",
+     "Porte-Dénomination géographique complémentaire de-Savoie",
+     "Saint-Baldoph Dénomination géographique complémentaire",
+     "Dénomination géographique complémentaire Porte-de-Savoie"
+    ],
+    "n_communes": 59
+   },
+   "brut": "1°- Aire géographique - Département de l’Ain : Corbonod et Seyssel ; - Département de l’Isère : Chapareillan ; - Département de Savoie : Apremont, Arbin, Barby, Billième, Le Bourget-du-Lac, Brison- Saint-Innocent, Challes-les-Eaux, Chanaz, Chignin, Chindrieux, Cruet, Entrelacs a) - La récolte des raisins, la vinification et (uniquement pour la partie correspondante au l’élaboration des vins rouges et rosés, la récolte territoire de l’ancienne commune de Saint- des raisins, la vinification, l’élaboration, Germain-la-Chambotte), Fréterive, Jongieux, l’élevage et le conditionnement des vins Lucey, Montmélian, Motz, Myans, Porte-de- mousseux de qualité rosés ont lieu sur le territoire Savoie, Ruffieux, Saint-Alban-Leysse, Saint- des communes suivantes, sur la base du code Baldoph, Saint-Jean-de-Chevelu, Saint-Jean-de- officiel géographique de l’année 2020 : la-Porte, Saint-Jeoire-Prieuré, Saint-Pierre- d’Albigny, Serrières-en-Chautagne et Yenne ; - Département de Haute-Savoie : Ayse, Ballaison, Bassy, Bonneville, Challonges, Chaumont, Chessenaz, Clarafond-Arcine (uniquement pour la partie correspondante au territoire de l’ancienne commune de Clarafond), Desingy, 2/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Douvaine, Franclens, Frangy, Loisin, Marignier, Marin, Massongy, Musièges, Publier, Sciez, Seyssel, Thonon-les-Bains, Usinens, Vanzy et Ville-la-Grand. - Département de l’Isère : Chapareillan ; - Département de Savoie : Apremont, Arbin, Barby, Billième, Le Bourget-du-Lac, Brison- Saint-Innocent, Challes-les-Eaux, Chanaz, Chignin, Chindrieux, Cruet, Entrelacs (uniquement pour la partie correspondante au territoire de l’ancienne commune de Saint- Germain-la-Chambotte), Fréterive, Jongieux, Lucey, Montmélian, Motz, Myans, Porte-de- b) - La récolte des raisins, la vinification et Savoie, Ruffieux, Saint-Alban-Leysse, Saint- l’élaboration des vins blancs ont lieu sur le Baldoph, Saint-Jean-de-Chevelu, Saint-Jean-de- territoire des communes suivantes, sur la base du la-Porte, Saint-Jeoire-Prieuré, Saint-Pierre- code officiel géographique de l’année 2020 : d’Albigny, Serrières-en-Chautagne et Yenne. - Département de Haute-Savoie : Ayse, Ballaison, Bassy, Bonneville, Challonges, Chaumont, Chessenaz, Clarafond-Arcine (uniquement pour la partie correspondante au territoire de l’ancienne commune de Clarafond), Desingy, Douvaine, Franclens, Frangy, Loisin, Marignier, Marin, Massongy, Musièges, Publier, Sciez, Thonon-les-Bains, Usinens, Vanzy et Ville-la- Grand. 3/39 Publié au BO-AGRI du MASA du 6 juillet 2023 a) - La récolte des raisins, la vinification, l'élaboration, l’élevage et le conditionnement des vins ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2020 : - Département de l'Isère : Chapareillan ; - Département de Savoie : Apremont, Arbin, Barby, Billième, Le Bourget-du-Lac, Brison- Saint-Innocent, Challes-les-Eaux, Chanaz, Chignin, Chindrieux, Cruet, Entrelacs (uniquement pour la partie correspondante au territoire de l’ancienne commune de Saint- Germain-la-Chambotte), Fréterive, Jongieux, Lucey, Montmélian, Motz, Myans, Porte-de- Savoie, Ruffieux, Saint-Alban-Leysse, Saint- Baldoph, Saint-Jean-de-Chevelu, Saint-Jean-de- la-Porte, Saint-Jeoire-Prieuré, Saint-Pierre- c) - Vins susceptibles de bénéficier de d'Albigny, Serrières-en-Chautagne et Yenne. l’indication « Crémant » - Département de Haute-Savoie : Ballaison, Bassy, Challonges, Chaumont, Chessenaz, Clarafond-Arcine (uniquement pour la partie correspondante au territoire de l’ancienne commune de Clarafond), Desingy, Douvaine, Franclens, Frangy, Loisin, Marin, Massongy, Musièges, Publier, Sciez, Thonon-les-Bains, Usinens, Vanzy et Ville-la-Grand ; b) - La vinification, l’élaboration, l’élevage et le conditionnement des vins peuvent également avoir lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2020 : - Département de l’Ain : Corbonod, Seyssel et Peyrieu ; - Département de la Haute Savoie : Seyssel. d) - Pour chacune des dénominations géographiques complémentaires, la récolte des raisins, la vinification, l’élaboration des vins blancs et rouges, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux de qualité blancs, ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2020 : DENOMINATIONS GEOGRAPHIQUES COMMUNES COMPLEMENTAIRES - Département de Savoie : Apremont (partie), Myans, Porte-de-Savoie (uniquement sur une partie Dénomination géographique complémentaire du territoire de l’ancienne commune de Les « Abymes » ou « Les Abymes » Marches) - Département de l’Isère : Chapareillan - Département de Savoie : Apremont (partie), Porte- Dénomination géographique complémentaire de-Savoie (uniquement sur une partie du territoire « Apremont » de l’ancienne commune de Les Marches), Saint- Baldoph (partie) Dénomination géographique complémentaire - Département de Savoie : Arbin, Cruet (partie), « Arbin » Montmélian (partie) 4/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Dénomination géographique complémentaire - Département de Haute-Savoie : Ayse, Bonneville, « Ayze » Marignier Dénomination géographique complémentaire - Département de Savoie : Chindrieux, Motz, « Chautagne » Ruffieux, Serrières-en-Chautagne Dénomination géographique complémentaire - Département de Savoie : Chignin « Chignin » - Département de Savoie : Chignin, Montmélian, Dénomination géographique complémentaire Porte-de-Savoie (uniquement pour la partie « Chignin-Bergeron » correspondante au territoire de l’ancienne commune de Francin) - Département de Haute-Savoie : Ballaison, Dénomination géographique « Crépy » Douvaine, Loisin Dénomination géographique complémentaire - Département de Savoie : Cruet « Cruet » Dénomination géographique complémentaire - Département de Savoie : Billième, Jongieux, « Jongieux » Lucey, Saint-Jean-de-Chevelu, Yenne Dénomination géographique complémentaire - Département de Haute-Savoie : Sciez « Marignan » Dénomination géographique complémentaire - Département de Haute-Savoie : Marin, Publier « Marin » - Département de Savoie : Montmélian, Porte-de- Dénomination géographique complémentaire Savoie (uniquement pour la partie correspondante « Montmélian » au territoire de l’ancienne commune de Francin) Dénomination géographique complémentaire - Département de Haute-Savoie : Thonon-les-Bains « Ripaille » Dénomination géographique complémentaire - Département de Savoie : Saint-Jean-de-la-Porte « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire - Département de Savoie : Saint-Jeoire-Prieuré « Saint-Jeoire-Prieuré » Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS ENCÉPAGEMENT GEOGRAPHIQUES COMPLEMENTAIRES, COULEUR ET TYPE DES VINS - cépages pr",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mondeuse",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "persan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "servanin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "joubertin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "altesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "jacquère",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mondeuse blanche",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "velteliner rouge précoce",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "chasselas",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "gringet",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussette d’ayze",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "verdesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mondeuse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "molette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "variétés suivantes corbeau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "dousset",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "hibou noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mondeuse grise",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "variétés suivantes bia",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "petite sainte-marie",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "variétés suivantes mondeuse grise",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "altesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mondeuse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "velteliner rouge précoce",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "verdesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "saint-jean-de- mondeuse",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "précoce",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "persan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gringet",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussette d’ayze",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marie",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS ENCÉPAGEMENT GEOGRAPHIQUES COMPLEMENTAIRES, COULEUR ET TYPE DES VINS - cépages principaux :gamay N, mondeuse N, pinot N, et : Vins tranquilles rouges et rosés - pour le département de la Savoie : cabernet franc N, cabernet sauvignon N, persan N ; - pour le département de l’Isère : persan N, 7/39 Publié au BO-AGRI du MASA du 6 juillet 2023 étraire de la Dui N, servanin N, joubertin N. - cépages accessoires : les variétés suivantes corbeau N, dousset N, hibou noir N, mondeuse grise G, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépages principaux : aligoté B, altesse B, chardonnay B, jacquère B, mondeuse blanche B, velteliner rouge précoce Rs, et : - pour le département de la Haute-Savoie : chasselas B, gringet B, roussette d’Ayze B ; - pour le département de l’Isère : marsanne B, verdesse B. Vins tranquilles blancs - cépages accessoires : les variétés suivantes bia B, mondeuse grise G, petite sainte-Marie B, pinot gris G, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépages principaux : aligoté B, altesse B, chardonnay B, gamay N, jacquère B, mondeuse B, mondeuse N, pinot N, velteliner rouge précoce Rs, et, dans le département de la Haute-Savoie, chasselas B. - cépages accessoires : les variétés suivantes bia B, Vins mousseux de qualité rosés corbeau N, dousset N, hibou noir N, mondeuse grise G, petite sainte-Marie B, pinot gris G, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur vinificateur et l’élaborateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépages principaux : - cépages blancs : aligoté B, altesse B, chardonnay B, jacquère B, mondeuse blanche B, et pour le seul département de Haute-Savoie, chasselas B et molette B ; - cépages noirs : gamay N, mondeuse N et pinot noir N. -cépages accessoires : - cépages blancs : les variétés suivantes bia B, Vins susceptibles de bénéficier de l’indication petite sainte-Marie B, sous réserve de la signature « Crémant » entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur vinificateur et l’élaborateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépages gris : les variétés suivantes mondeuse grise G, pinot gris G, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur vinificateur et l’élaborateur d’une convention conforme à la convention cadre approuvée 8/39 Publié au BO-AGRI du MASA du 6 juillet 2023 par le comité national compétent le 11 février 2021 - cépages noirs : les variétés suivantes corbeau N, dousset N, hibou noir N, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur vinificateur et l’élaborateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépage principal : jacquère B ; - cépages accessoires : aligoté B, altesse B, chardonnay B, mondeuse B, velteliner rouge précoce Rs, et, dans le département de l’Isère, marsanne B, verdesse B. Dénomination géographique complémentaire Les variétés suivantes bia B, mondeuse grise G, « Abymes » ou « Les Abymes » petite sainte-Marie B, pinot gris G, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépage principal : jacquère B ; - cépages accessoires : aligoté B, altesse B, chardonnay B, mondeuse B, velteliner rouge précoce Rs, les variétés suivantes bia B, mondeuse Dénominations géographiques grise G, petite sainte-Marie B, pinot gris G, sous complémentaires « Apremont », « Cruet », réserve de la signature entre l’INAO, l’ODG, « Montmélian », « Saint-Jeoire-Prieuré » l’opérateur habilité concerné et l’opérateur- vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 Dénominations géographiques complémentaires « Arbin », « Saint-Jean-de- mondeuse N exclusivement la-Porte » Dénomination géographique complémentaire - cépage principal : gringet B ; « Ayze » (vins blancs tranquilles et vins - cépages accessoires : altesse B, roussette d'Ayze blancs mousseux de qualité). B Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » - cépage principal : jacquère B ; - cépages accessoires : aligoté B, altesse B, chardonnay B, mondeuse B, velteliner rouge, précoce Rs, les variétés suivantes bia B, mondeuse grise G, petite sainte-Marie B, pinot gris G, sous Vins blancs tranquilles réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur- vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 - cépages principaux : gamay N, mondeuse N, pinot N; Vins rouges tranquilles - cépages accessoires : cabernet franc N, cabernet sauvignon N, persan N, les variétés suivantes corbeau N, dousset N, hibou noir N, sous réserve 9/39 Publié au BO-AGRI du MASA du 6 juillet 2023 de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 11 février 2021 Dénomination géographique complémentaire roussanne B exclusivement « Chignin-Bergeron » - cépage principal : chasselas B ; - cépages accessoires : aligoté B, altesse B, chardonnay B, gringet B, mon"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins rouges",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins rosés",
+      "hl_ha": 71.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins blancs",
+      "hl_ha": 71.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins mousseux de qualité rosés a) – 78 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ; b) - 74 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5000 pieds par hectare et inférieure à 5500 pieds par hectare ou un écartement entre les rangs inférieur ou égal",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré »",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Arbin », « Saint-Jean-de-la-Porte »",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Ayze » / Vins blancs",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Ayze » / Vins mousseux de qualité blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins blancs",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins rouges",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Chignin-Bergeron»",
+      "hl_ha": 67.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins rouges",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins rosés",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins blancs",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLÉE, / Vins mousseux de qualité rosés a) – 83 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ;",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré »",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Arbin », « Saint-Jean-de-la-Porte »",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Ayze » / Vins blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Ayze » / Vins mousseux de qualité blancs",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins rouges",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Chignin-Bergeron»",
+      "hl_ha": 72.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement prévu à l’article 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS RENDEMENT GEOGRAPHIQUES COMPLEMENTAIRES, (hectolitres par hectare) COULEUR ET TYPE DES VINS Vins rouges 67 Vins rosés 71 Vins blancs 71 16/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Vins mousseux de qualité rosés 75 a) – 78 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ; b) - 74 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5000 pieds par hectare et inférieure à 5500 pieds par hectare ou un écartement entre les rangs inférieur ou égal Vins susceptibles de bénéficier de l’indication à 2,50 mètres et supérieur à 1,70 mètre) ; « Crémant » c) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’indication « Crémant » sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Vin de Savoie » ou « Savoie » (vins blancs) pour la récolte considérée, si celui-ci est inférieur au rendement autorisé pour le bénéfice de l’indication « Crémant » Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », 68 « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré » Dénominations géographiques complémentaires 62 « Arbin », « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire « Ayze » Vins blancs 68 Vins mousseux de qualité blancs 75 Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » Vins blancs 68 Vins rouges 62 Dénomination géographique complémentaire 67 « Chignin-Bergeron» 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS RENDEMENT BUTOIR GEOGRAPHIQUES COMPLEMENTAIRES, (hectolitres par hectare) COULEUR ET TYPE DES VINS Vins rouges 72 17/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Vins rosés 78 Vins blancs 78 Vins mousseux de qualité rosés 78 a) – 83 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5500 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,70 mètre) ; Vins susceptibles de bénéficier de l’indication « Crémant » b) - 80 (Parcelles de vigne présentant une densité à la plantation supérieure ou égale à 5000 pieds par hectare et inférieure à 5500 pieds par hectare ou un écartement entre les rangs inférieur ou égal à 2,50 mètres et supérieur à 1,70 mètre). Dénominations géographiques complémentaires « Abymes » ou « Les Abymes », « Apremont », « Crépy », « Cruet », « Marignan », « Marin », 75 « Montmélian », « Ripaille », « Saint-Jeoire- Prieuré » Dénominations géographiques complémentaires 69 « Arbin », « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire « Ayze » Vins blancs 75 Vins mousseux de qualité blancs 78 Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » Vins blancs 75 Vins rouges 69 Dénomination géographique complémentaire 72 «Chignin-Bergeron» 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant cell"
+  },
+  "portee": "appellation"
+ }
+}

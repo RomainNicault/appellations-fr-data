@@ -1,0 +1,290 @@
+{
+ "schema_version": 1,
+ "slug": "entre-deux-mers-haut-benauge",
+ "nom": "Entre-Deux-Mers Haut-Benauge",
+ "appellation_id": "appellation:95b1d4456690eae369aae7e24af0addd63e0d885950deb863878ed7278865b97",
+ "douanes": [
+  "126"
+ ],
+ "siqo": {
+  "id_appellation": "32",
+  "appellation": "Entre-deux-Mers"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Entre-deux-Mers",
+  "via": "mere",
+  "bo_uuid": "2a9b0e7b-bdce-4f51-8b98-41ca7262b288",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a9b0e7b-bdce-4f51-8b98-41ca7262b288/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-09-02",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Entre-deux-Mers »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-09-02",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 2 septembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Entre-deux-Mers »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054796808?fonds=ALL&init=true&page=1&query=AGRT2621850A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "b9072a8c3a3ce49713acd0d2db768cf23f7cc22129f65f58b9fec1f96dc6a9a0",
+   "taille_octets": 334047,
+   "pages": 15
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Entre-deux-Mers » est réservée aux vins tranquilles rouges et blancs secs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Ambarès-et-Lagrave",
+     "Artigues-près-Bordeaux",
+     "Auriolles",
+     "Bagas",
+     "Baigneaux",
+     "Baron",
+     "Bellebat",
+     "Bellefond",
+     "Beychac-et-Caillau",
+     "Blasimon",
+     "Blésignac",
+     "Bonnetan",
+     "Bossugan",
+     "Branne",
+     "Cabara",
+     "Cadarsac",
+     "Camarsac",
+     "Camiac-et-Saint-Denis",
+     "Camiran",
+     "Casseuil",
+     "Castelmoron-d’Albret",
+     "Castelviel",
+     "Caumont",
+     "Cazaugitat",
+     "Cessac",
+     "Civrac-de-Dordogne",
+     "Cleyrac",
+     "Coirac",
+     "Coubeyrac",
+     "Courpiac",
+     "Cours-de-Monségur",
+     "Coutures-sur-Dropt",
+     "Créon",
+     "Croignon",
+     "Cursan",
+     "Daignac",
+     "Dardenac",
+     "Daubèze",
+     "Dieulivol",
+     "Doulezon",
+     "Escoussans",
+     "Espiet",
+     "Les Esseintes",
+     "Faleyras",
+     "Fargues-Saint-Hilaire",
+     "Flaujagues",
+     "Fossés-et-Baleyssac",
+     "Frontenac",
+     "Génissac",
+     "Gironde-sur-Dropt",
+     "Gornac",
+     "Grézillac",
+     "Guillac",
+     "Izon",
+     "Jugazan",
+     "Juillac",
+     "La Sauve",
+     "Ladaux",
+     "Lamothe-Landerron",
+     "Landerrouet-sur-Ségur",
+     "Lignan-de-Bordeaux",
+     "Listrac-de-Durèze",
+     "Loubens",
+     "Loupes",
+     "Lugaignac",
+     "Lugasson",
+     "Madirac",
+     "Martres",
+     "Mauriac",
+     "Mérignas",
+     "Mesterrieux",
+     "Mongauzy",
+     "Monségur",
+     "Montagoudin",
+     "Montignac",
+     "Montussan",
+     "Morizès",
+     "Mouliets-et-Villemartin",
+     "Moulon",
+     "Mourens",
+     "Naujan-et-Postiac",
+     "Nérigean",
+     "Neuffons",
+     "Pompignac",
+     "Porte-de-Benauge",
+     "Le Pout",
+     "Pujols",
+     "Le Puy",
+     "Rauzan",
+     "La Réole",
+     "Rimons",
+     "Romagne",
+     "Roquebrune",
+     "Ruch",
+     "Sadirac",
+     "Saint-Antoine-du-Queyret",
+     "Saint-Aubin-de-Branne",
+     "Saint-Brice",
+     "Saint-Exupéry",
+     "Saint-Félix-de-Foncaude",
+     "Saint-Ferme",
+     "Saint-Genès-de-Lombaud",
+     "Saint-Genis-du-Bois",
+     "Saint-Germain-du-Puch",
+     "Saint-Hilaire-de-la-Noaille",
+     "Saint-Hilaire-du-Bois",
+     "Saint-Jean-de-Blaignac",
+     "Saint-Léon",
+     "Saint-Loubès",
+     "Saint-Martin-de-Lerm",
+     "Saint-Martin-du-Puy",
+     "Saint-Michel-de-Lapujade",
+     "Saint-Pey-de-Castets",
+     "Saint-Pierre-de-Bat",
+     "Saint-Quentin-de-Baron",
+     "Saint-Sève",
+     "Saint-Sulpice-de-Guilleragues",
+     "Saint-Sulpice-de-Pommiers",
+     "Saint-Sulpice-et-Cameyrac",
+     "Saint-Vincent-de-Pertignas",
+     "Saint-Vivien-de-Monségur",
+     "Sainte-Florence",
+     "Sainte-Gemme",
+     "Sainte-Radegonde",
+     "Sallebœuf",
+     "Sauveterre-de-Guyenne",
+     "Soulignac",
+     "Soussac",
+     "Taillecavat",
+     "Targon",
+     "Tizac-de-Curton",
+     "Tresses"
+    ],
+    "n_communes": 132
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification, l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de la Gironde, situées entre la Garonne et la Dordogne sur la base du code officiel géographique en date du 1er janvier 2025 : Ambarès-et-Lagrave, Artigues-près- Bordeaux, Auriolles, Bagas, Baigneaux, Baron, Bellebat, Bellefond, Beychac-et-Caillau, Blasimon, Blésignac, Bonnetan, Bossugan, Branne, Cabara, Cadarsac, Camarsac, Camiac-et-Saint-Denis, Camiran, Casseuil, Castelmoron-d’Albret, Castelviel, Caumont, Cazaugitat, Cessac, Civrac-de- Dordogne, Cleyrac, Coirac, Coubeyrac, Courpiac, Cours-de-Monségur, Coutures-sur-Dropt, Créon, Croignon, Cursan, Daignac, Dardenac, Daubèze, Dieulivol, Doulezon, Escoussans, Espiet, Les Esseintes, Faleyras, Fargues-Saint-Hilaire, Flaujagues, Fossés-et-Baleyssac, Frontenac, Génissac, Gironde-sur-Dropt, Gornac, Grézillac, Guillac, Izon, Jugazan, Juillac, La Sauve, Ladaux, Lamothe- Landerron, Landerrouet-sur-Ségur, Lignan-de-Bordeaux, Listrac-de-Durèze, Loubens, Loupes, Lugaignac, Lugasson, Madirac, Martres, Mauriac, Mérignas, Mesterrieux, Mongauzy, Monségur, Montagoudin, Montignac, Montussan, Morizès, Mouliets-et-Villemartin, Moulon, Mourens, Naujan- et-Postiac, Nérigean, Neuffons, Pompignac, Porte-de-Benauge, Le Pout, Pujols, Le Puy, Rauzan, La Réole, Rimons, Romagne, Roquebrune, Ruch, Sadirac, Saint-Antoine-du-Queyret, Saint-Aubin-de- Branne, Saint-Brice, Saint-Exupéry, Saint-Félix-de-Foncaude, Saint-Ferme, Saint-Genès-de-Lombaud, Saint-Genis-du-Bois, Saint-Germain-du-Puch, Saint-Hilaire-de-la-Noaille, Saint-Hilaire-du-Bois, Saint-Jean-de-Blaignac, Saint-Léon, Saint-Loubès, Saint-Martin-de-Lerm, Saint-Martin-du-Puy, Saint- Michel-de-Lapujade, Saint-Pey-de-Castets, Saint-Pierre-de-Bat, Saint-Quentin-de-Baron, Saint-Sève, Saint-Sulpice-de-Guilleragues, Saint-Sulpice-de-Pommiers, Saint-Sulpice-et-Cameyrac, Saint- Vincent-de-Pertignas, Saint-Vivien-de-Monségur, Sainte-Florence, Sainte-Gemme, Sainte-Radegonde, Sallebœuf, Sauveterre-de-Guyenne, Soulignac, Soussac, Taillecavat, Targon, Tizac-de-Curton et Tresses. 1 Publié au BO Agri du MAASA le 10 septembre 2026 b) - Pour la dénomination géographique « Haut-Benauge », la récolte des raisins, la vinification, et l’élaboration des vins blancs sont assurées sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er janvier 2025 : Escoussans, Gornac, Ladaux, Mourens, Porte-de-Benauge, Saint-Pierre-de-Bat, Soulignac et Targon."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Vins blancs : Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sémillon B, sauvignon B, sauvignon gris G ; - cépages accessoires : colombard B et ugni b",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "cabernet sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "colombard",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Vins blancs : Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sémillon B, sauvignon B, sauvignon gris G ; - cépages accessoires : colombard B et ugni blanc B. Vins rouges : Les vins sont issus des cépages suivants : - Cépages principaux : cabernet sauvignon N, cabernet franc N, cot N (ou malbec), merlot N, petit verdot N. - Cépage accessoire : carmenère N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement Vin blanc : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. Vin rouge : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Vin blanc : 5 Publié au BO Agri du MAASA le 10 septembre 2026 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. Vin rouge : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Entre-deux-Mers », non restreints à la dénomination « Entre-Deux-Mers Haut-Benauge »."
+ }
+}

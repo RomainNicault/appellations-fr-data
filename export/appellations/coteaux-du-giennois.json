@@ -1,0 +1,161 @@
+{
+ "schema_version": 1,
+ "slug": "coteaux-du-giennois",
+ "nom": "Coteaux du Giennois",
+ "appellation_id": "appellation:33d68948fd13f0d8d5fd1f1cd7ffbb66e1444f5116f57c6be9c86eaeafa26fc2",
+ "douanes": [
+  "197"
+ ],
+ "siqo": {
+  "id_appellation": "125",
+  "appellation": "Coteaux du Giennois"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Coteaux du Giennois",
+  "via": "nom",
+  "bo_uuid": "50d70c3a-38fc-45db-a2f9-697801d2a526",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-50d70c3a-38fc-45db-a2f9-697801d2a526",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-50d70c3a-38fc-45db-a2f9-697801d2a526/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-09-02",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Coteaux du Giennois »- AGRT2617939A",
+  "groupe": false,
+  "acte": {
+   "date": "2026-09-02",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 2 septembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Coteaux du Giennois »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054797956?fonds=ALL&init=true&page=1&query=AGRT2617939A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "afcc24420b4bcc2075e29c099162dd46de0f2ef2eaf57c089361f90c6073ea22",
+   "taille_octets": 287624,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Coteaux du Giennois » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Loiret",
+     "Nièvre"
+    ],
+    "communes": [
+     "Beaulieu-sur-Loire",
+     "Bonny-sur-Loire",
+     "Briare",
+     "Gien",
+     "Ousson-sur-Loire",
+     "Thou",
+     "Alligny-Cosne",
+     "La Celle-sur-Loire",
+     "Cosne-Cours-sur-Loire",
+     "Myennes",
+     "Neuvy-sur-Loire",
+     "Pougny",
+     "Saint-Loup-des-Bois",
+     "Saint-Père"
+    ],
+    "n_communes": 14
+   },
+   "brut": "1° - Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes (liste établie sur la base du code officiel géographique de l’année 2026) : - Département du Loiret : Beaulieu-sur-Loire, Bonny-sur-Loire, Briare, Gien, Ousson-sur-Loire, Thou. - Département de la Nièvre : Alligny-Cosne, La Celle-sur-Loire, Cosne-Cours-sur-Loire, Myennes, Neuvy-sur-Loire, Pougny, Saint-Loup-des-Bois, Saint-Père. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) Les vins blancs sont issus du cépage sauvignon B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) Les vins rouges et rosés sont issus des cépages gamay N et pinot noir N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "cepages": [
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement a) Les vins blancs sont issus du cépage sauvignon B. b) Les vins rouges et rosés sont issus des cépages gamay N et pinot noir N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "Vins rosés",
+      "hl_ha": 63.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 59.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Vins rosés",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 69.0
+     }
+    ]
+   },
+   "brut": "1° - Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 2° - Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 75 Vins rosés 69 Vins rouges 69 4/11 Publié au BO Agri du MAASA le 17 septembre 2026 3° - Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

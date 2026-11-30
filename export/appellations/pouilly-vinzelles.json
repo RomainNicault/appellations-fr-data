@@ -1,0 +1,42 @@
+{
+ "schema_version": 1,
+ "slug": "pouilly-vinzelles",
+ "nom": "Pouilly-Vinzelles",
+ "appellation_id": "appellation:760bd46c07f3d07fbc9ce5e542712856837319013212d023df6dea9fbf519e21",
+ "douanes": [
+  "401"
+ ],
+ "siqo": {
+  "id_appellation": "218",
+  "appellation": "Pouilly-Vinzelles"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Pouilly-Vinzelles",
+  "via": "nom",
+  "bo_uuid": "5a8ac97a-e1f0-44bd-87fd-3e0602b468d2",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a8ac97a-e1f0-44bd-87fd-3e0602b468d2",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a8ac97a-e1f0-44bd-87fd-3e0602b468d2/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-11-18",
+  "objet": "Cahier des charges de l’appellation d'origine protégée « Pouilly-Vinzelles » homologué par l'arrêté du 18 novembre 2024 publié au JORF du 20 novembre 2024",
+  "groupe": false,
+  "acte": {
+   "date": "2024-11-18",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 18 novembre 2024 homologuant le cahier des charges de l'appellation d'origine protégée « Pouilly-Vinzelles »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050613460?init=true&page=1&query=AGRT2422294A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": null,
+  "pno_en_tete_pdf": null,
+  "pdf": null
+ },
+ "champs": null
+}

@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "slug": "rivesaltes-ambre",
+ "nom": "Rivesaltes Ambré",
+ "appellation_id": "appellation:0d7a8471c8a4ba14b586ef5f7d23d441b845bb65196567f281b4ba5e097d591f",
+ "douanes": [],
+ "siqo": null,
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Rivesaltes",
+  "via": "mere",
+  "bo_uuid": "5a1e5e28-f4bf-4626-bbc3-70ee9a4bfc7c",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a1e5e28-f4bf-4626-bbc3-70ee9a4bfc7c",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a1e5e28-f4bf-4626-bbc3-70ee9a4bfc7c/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2023-06-14",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Rivesaltes » homologué par l’arrêté du 14 juin 2023 publié au JORF du 18 juin 2023 (AGRT2307956A)",
+  "groupe": null,
+  "acte": {
+   "date": "2023-06-14",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": null,
+   "noms": "rivesaltes",
+   "ancre": "rattachement"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "c279eacce65aed2b439e3b5243c0736646bc9667c9114689fd37172fc66cf9ab",
+   "taille_octets": 710852,
+   "pages": 15
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rose"
+    ],
+    "types": [
+     "doux",
+     "vin_doux_naturel"
+    ]
+   },
+   "brut": "L'appellation d'origine contrôlée « Rivesaltes » est réservée aux vins doux naturels uniquement élaborés selon les conditions de production fixées pour le bénéfice des mentions « ambré », « grenat », « rosé » ou « tuilé »."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude",
+     "Pyrénées-Orientales"
+    ],
+    "communes": [
+     "Cascatel-des-Corbières",
+     "Caves",
+     "Fitou",
+     "Leucate",
+     "La Palme",
+     "Paziols",
+     "Treilles",
+     "Tuchan",
+     "Villeneuve-les-Corbières",
+     "Argelès-sur-Mer",
+     "Bages",
+     "Baho",
+     "Baixas",
+     "Banyuls-dels-Aspres",
+     "Bélesta",
+     "Le Boulou",
+     "Brouilla",
+     "Cabestany",
+     "Caixas",
+     "Calce",
+     "Camélas",
+     "Canet-en-Roussillon",
+     "Canohès",
+     "Cases-de-Pène",
+     "Cassagnes",
+     "Castelnou",
+     "Céret",
+     "Claira",
+     "Les Cluses",
+     "Corbère",
+     "Corbère-les-Cabanes",
+     "Corneilla-del-Vercol",
+     "Corneilla-la-Rivière",
+     "Elne",
+     "Espira-de-l'Agly",
+     "Estagel",
+     "Fourques",
+     "Ille-sur-Têt",
+     "Laroque-des-Albères",
+     "Latour-Bas-Elne",
+     "Latour-de-France",
+     "Lesquerde",
+     "Llauro",
+     "Llupia",
+     "Maureillas-las-Illas",
+     "Maury",
+     "Millas",
+     "Montauriol",
+     "Montescot",
+     "Montesquieu-des-Albères",
+     "Montner",
+     "Néfiach",
+     "Opoul-Périllos",
+     "Ortaffa",
+     "Palau-del-Vidre",
+     "Passa",
+     "Perpignan",
+     "Peyrestortes",
+     "Pézilla-la-Rivière",
+     "Pia",
+     "Planèzes",
+     "Pollestres",
+     "Ponteilla",
+     "Rasiguères",
+     "Reynès",
+     "Rivesaltes",
+     "Saint-André",
+     "Sainte-Colombe-de-la-Commanderie",
+     "Saint-Estève",
+     "Saint-Féliu-d'Amont",
+     "Saint-Féliu-d'Avall",
+     "Saint-Génis-des-Fontaines",
+     "Saint-Hippolyte",
+     "Saint-Jean-Lasseille",
+     "Saint-Jean-Pla-de-Corts",
+     "Saint-Nazaire",
+     "Saint-Paul-de-Fenouillet",
+     "Saleilles",
+     "Salses-le-Château",
+     "Le Soler",
+     "Sorède",
+     "Tautavel",
+     "Terrats",
+     "Thuir",
+     "Tordères",
+     "Toulouges",
+     "Tresserre",
+     "Trouillas",
+     "Villelongue-dels-Monts",
+     "Villemolaque",
+     "Villeneuve-de-la-Raho",
+     "Villeneuve-la-Rivière",
+     "Vingrau",
+     "Vivès"
+    ],
+    "n_communes": 94
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l'élaboration, l'élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes sur la base du code officiel géographique en date du 1er janvier 2022 : - Département de l'Aude : Cascatel-des-Corbières, Caves, Fitou, Leucate, La Palme, Paziols, Treilles, Tuchan, Villeneuve-les-Corbières ; - Département des Pyrénées-Orientales : Argelès-sur-Mer, Bages, Baho, Baixas, Banyuls-dels-Aspres, Bélesta, Le Boulou, Brouilla, Cabestany, Caixas, Calce, Camélas, Canet-en-Roussillon, Canohès, Cases-de-Pène, Cassagnes, Castelnou, Céret, Claira, Les Cluses, Corbère, Corbère-les-Cabanes, Corneilla-del-Vercol, Corneilla-la-Rivière, Elne, Espira-de-l'Agly, Estagel, Fourques, Ille-sur-Têt, Laroque-des-Albères, Latour-Bas-Elne, Latour-de-France, Lesquerde, Llauro, Llupia, Maureillas-las-Illas, Maury, Millas, Montauriol, Montescot, Montesquieu-des-Albères, Montner, Néfiach, Opoul-Périllos, Ortaffa, Palau-del-Vidre, Passa, Perpignan, Peyrestortes, Pézilla-la-Rivière, Pia, Planèzes, Pollestres, Ponteilla, Rasiguères, Reynès, Rivesaltes, Saint-André, Sainte-Colombe-de-la-Commanderie, Saint-Estève, Saint-Féliu-d'Amont, Saint-Féliu-d'Avall, Saint-Génis-des-Fontaines, Saint-Hippolyte, Saint-Jean- Lasseille, Saint-Jean-Pla-de-Corts, Saint-Nazaire, Saint-Paul-de-Fenouillet, Saleilles, Salses-le-Château, Le Soler, Sorède, Tautavel, Terrats, Thuir, Tordères, Toulouges, Tresserre, Trouillas, Villelongue-dels-Monts, Villemolaque, Villeneuve-de-la-Raho, Villeneuve-la-Rivière, Vingrau, Vivès. 1/15 Publié au BO du MASA le 6 juillet 2023"
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : MENTIONS ENCEPAGEMENT Vins susceptibles de bénéficier de la mention Grenache N « grenat » - cépages principaux : grenache blanc B, grenache ",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "tourbat",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "muscat à petits grains",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat d'alexandrie",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : MENTIONS ENCEPAGEMENT Vins susceptibles de bénéficier de la mention Grenache N « grenat » - cépages principaux : grenache blanc B, grenache gris G, grenache N, macabeu B et tourbat B (dénommé localement Vins susceptibles de bénéficier de la mention malvoisie du Roussillon); « ambré », « rosé » ou « tuilé ». - cépages accessoires : muscat à petits grains B et muscat d'Alexandrie B (dénommé localement muscat romain)."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres de moût par hectare. 2°- Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres de moût par hectare. 4/15 Publié au BO du MASA le 6 juillet 2023 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Rivesaltes », non restreints à la dénomination « Rivesaltes Ambré »."
+ }
+}

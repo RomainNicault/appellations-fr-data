@@ -1,0 +1,53 @@
+# vins-cahiers-aop
+
+**Cahiers des charges des AOP viticoles françaises, en données structurées.** Pour chaque appellation : aire géographique, cépages, rendements, couleurs et types de vin, avec le lien vers le texte officiel.
+
+*French wine appellation (AOP) specifications as open, machine-readable data: one JSON file per appellation, plus a CSV index and the Python tool that rebuilds them from the French agriculture ministry's official bulletin.*
+
+## Pourquoi
+
+Les cahiers des charges AOP sont publiés en PDF au Bulletin officiel du ministère de l'Agriculture (BO Agri), un document par appellation ou par groupe d'appellations. Les retrouver, savoir lequel est en vigueur et en extraire les règles demande un travail manuel. Ce dépôt le fait une fois et le tient à jour.
+
+Usages : cartes et fiches d'appellations, comparateurs de cépages ou de rendements, outils de cave, recherche sur le vignoble français.
+
+## Contenu
+
+| Chemin | Rôle |
+|---|---|
+| `export/index.csv` | Une ligne par appellation : statut, date d'acte, lien du PDF officiel, empreinte du PDF, résumé des champs. |
+| `export/appellations/<slug>.json` | Fiche complète : document BO retenu, acte d'homologation, et champs extraits (`valeurs` analysées et `brut` de la section d'origine). |
+| `export/SCHEMA.md` | Description de chaque champ et limites connues. |
+| `cahiers_aop/` | Code de collecte (BO Agri), d'extraction et d'export. |
+| `data/` | Liste des 307 appellations et sources complémentaires hors BO. |
+
+Couverture : 307 appellations suivies, 304 avec un cahier trouvé (3 produits hors AOP viticole). Le texte intégral des PDF n'est pas republié : le champ `pdf_url` pointe vers le BO Agri et `pdf.sha256` permet de vérifier le document.
+
+## Exemple
+
+```python
+import json
+fiche = json.load(open("export/appellations/pomerol.json"))
+fiche["cahier"]["acte"]["date"]                          # 2021-10-12
+fiche["champs"]["rendements"]["valeurs"]["rendement"]    # [{'libelle': 'général (énoncé en texte)', 'hl_ha': 49.0}]
+```
+
+## Fiabilité
+
+L'extraction est automatique, par règles, sur le texte des PDF. Mesure du 2026-11-27 sur 20 cahiers relus à la main (5 champs chacun) : 71 % de champs justes, 17 % partiels, 6 % faux, 5 % absents. Les erreurs courantes : listes de communes à restriction partielle, catégories de rendement fusionnées. Chaque champ garde son texte `brut` : en cas de doute, il prime sur `valeurs`. Voir `export/SCHEMA.md`.
+
+## Régénérer
+
+```bash
+pip install .            # Python 3.10+, poppler-utils (pdftotext)
+export CAHIERS_ROOT=donnees
+cahiers-aop regenerer    # reconstruit l'export, signale les cahiers nouveaux, disparus ou modifiés
+cahiers-aop rafraichir   # interroge le BO Agri (3 s entre requêtes), puis régénère
+```
+
+`CAHIERS_SOCKS=hôte:port` fait passer les requêtes par un proxy SOCKS si le BO bloque votre réseau.
+
+## Licence et source
+
+Données : [Licence Ouverte 2.0 (Etalab)](LICENSE). Source : Bulletin officiel du ministère de l'Agriculture et de la Souveraineté alimentaire (info.agriculture.gouv.fr/boagri), arrêtés d'homologation sur Légifrance. Ce projet n'est ni officiel ni validé par l'administration. À citer : « cahiers-aop, d'après les cahiers des charges du BO Agri, date de l'export dans `date_export` ».
+
+Projet de [Romain Nicault](https://github.com/RomainNicault), issu de la base de vignerons Laureati.

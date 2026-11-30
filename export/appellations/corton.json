@@ -1,0 +1,156 @@
+{
+ "schema_version": 1,
+ "slug": "corton",
+ "nom": "Corton",
+ "appellation_id": "appellation:8632f03e11400067d9807ec96e3c128b1d35d0b8b7de39d89296828a95b2008b",
+ "douanes": [
+  "352"
+ ],
+ "siqo": {
+  "id_appellation": "165",
+  "appellation": "Corton"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Corton",
+  "via": "mere",
+  "bo_uuid": "7b3c14e3-4105-489a-91a6-3e8b7ee78017",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-10-26",
+  "objet": "Cahiers des charges du 26/10/2011",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 12,
+   "noms": "corton",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "a73bd7db04f1e484f8e050be2cdf6b7ffec9c2ea0ca3d492054cd5c8e9d8b223",
+   "taille_octets": 1406536,
+   "pages": 172
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT NOM DE CLIMAT AOC « Corton » Vins tranquilles blancs ou rouges AOC « Corton » suivie du nom d’un des climats Vins tranquilles rouges visés au point II"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Aloxe-Corton",
+     "Ladoix-Serrigny",
+     "Pernand-Vergelesses"
+    ],
+    "n_communes": 3
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Côte-d’Or : Aloxe-Corton, Ladoix-Serrigny et Pernand- Vergelesses."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépage accessoire : pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépage accessoire : pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 48.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 42.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 54.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 49.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir 5 Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins blancs 48 54 Vins rouges 42 49 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Corton », non restreints à la dénomination « Corton »."
+ }
+}

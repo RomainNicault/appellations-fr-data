@@ -1,0 +1,285 @@
+{
+ "schema_version": 1,
+ "slug": "cotes-du-roussillon",
+ "nom": "Côtes du Roussillon",
+ "appellation_id": "appellation:23b519d00f0ef04ab68189985cfe71172dc4f8ec9caa7c850e87a99d1fdeac70",
+ "douanes": [
+  "480"
+ ],
+ "siqo": {
+  "id_appellation": "258",
+  "appellation": "Côtes du Roussillon"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Côtes du Roussillon",
+  "via": "nom",
+  "bo_uuid": "071709f8-4d5f-4e7f-8e32-c7cab39f4cac",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-071709f8-4d5f-4e7f-8e32-c7cab39f4cac",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-071709f8-4d5f-4e7f-8e32-c7cab39f4cac/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2022-03-22",
+  "objet": "Cahier des charges de l'AOP Côtes du Roussillon homologué par arrêté du 22 mars 2022 publié au JORF du 29 mars 2022",
+  "groupe": false,
+  "acte": {
+   "date": "2022-03-22",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 22 mars 2022 homologuant le cahier des charges de l'appellation d'origine contrôlée « Côtes du Roussillon »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045422949"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "70f9f3a7e48a67b9318659f5be676c138870bee15da5bc765a2bbdd248c8a90e",
+   "taille_octets": 774343,
+   "pages": 15
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Côtes du Roussillon » est réservée aux vins tranquilles blancs, rosés et rouges. 2° - La mention « primeur » ou « nouveau » est réservée aux vins tranquilles blancs, rosés et rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Pyrénées-Orientales"
+    ],
+    "communes": [
+     "Ansignan",
+     "Arboussols en partie",
+     "Argelès-sur-Mer",
+     "Bages",
+     "Baho",
+     "Baixas",
+     "Banyuls-dels-Aspres",
+     "Bélesta",
+     "Le Boulou",
+     "Brouilla",
+     "Cabestany",
+     "Calce",
+     "Camélas",
+     "Canet-en-Roussillon",
+     "Canohès",
+     "Caramany",
+     "Cases-de-Pène",
+     "Cassagnes",
+     "Castelnou",
+     "Caudiès-de-Fenouillèdes",
+     "Céret",
+     "Claira",
+     "Corbère",
+     "Corbère-les-Cabanes",
+     "Corneilla-la-Rivière",
+     "Corneilla-del-Vercol",
+     "Elne",
+     "Espira-de-l’Agly",
+     "Espira-de-Conflent",
+     "Estagel",
+     "Estoher en partie",
+     "Felluns",
+     "Finestret en partie",
+     "Fourques",
+     "Ille-sur-Têt en partie",
+     "Lansac",
+     "Laroque-des-Albères",
+     "Latour-de-France",
+     "Lesquerde",
+     "Llauro",
+     "Llupia",
+     "Maureillas-las-Illas",
+     "Maury",
+     "Millas",
+     "Montalba-le-Château",
+     "Montauriol",
+     "Montescot",
+     "Montesquieu-des-Albères",
+     "Montner",
+     "Néfiach",
+     "Oms",
+     "Opoul-Périllos",
+     "Ortaffa",
+     "Palau-del-Vidre",
+     "Passa",
+     "Perpignan",
+     "Peyrestortes",
+     "Pézilla-la-Rivière",
+     "Pia",
+     "Planèzes",
+     "Pollestres",
+     "Ponteilla",
+     "Prugnanes",
+     "Rasiguères",
+     "Rigarda",
+     "Rivesaltes",
+     "Rodès",
+     "Saint-André",
+     "Saint-Arnac",
+     "Saint-Estève",
+     "Saint-Féliu-d’Amont",
+     "Saint-Féliu-d’Avall",
+     "Saint-Génis-des-Fontaines",
+     "Saint-Hippolyte",
+     "Saint-Jean-Lasseille",
+     "Saint-Jean-Pla-de-Corts",
+     "Saint-Martin",
+     "Saint-Nazaire",
+     "Saint-Paul-de-Fenouillet",
+     "Sainte-Colombe-de-la-Commanderie",
+     "Saleilles",
+     "Salses-le-Château",
+     "Le Soler",
+     "Sorède",
+     "Tarerach",
+     "Tautavel",
+     "Terrats",
+     "Thuir",
+     "Tordères",
+     "Toulouges",
+     "Tresserre",
+     "Trévillach",
+     "Trilla",
+     "Trouillas",
+     "Villelongue-dels-Monts",
+     "Villemolaque",
+     "Villeneuve-de-la-Raho",
+     "Villeneuve-la-Rivière",
+     "Vinça",
+     "Vingrau",
+     "Vivès",
+     "Le Vivier en partie"
+    ],
+    "n_communes": 102
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, des vins sont assurés sur le territoire des communes suivantes du département des Pyrénées-Orientales : Ansignan, Arboussols en partie (sections C2 et C3), Argelès-sur-Mer, Bages, Baho, Baixas, Banyuls-dels- Aspres, Bélesta, Le Boulou, Brouilla, Cabestany, Calce, Camélas, Canet-en-Roussillon, Canohès, Caramany, Cases-de-Pène, Cassagnes, Castelnou, Caudiès-de-Fenouillèdes, Céret, Claira, Corbère, Corbère-les-Cabanes, Corneilla-la-Rivière, Corneilla-del-Vercol, Elne, Espira-de-l’Agly, Espira-de-Conflent, Estagel, Estoher en partie (sections A2, A3 et A5),Felluns, Finestret en partie (sections A2 et B1), Fourques, Ille-sur-Têt en partie (section A3), Lansac, Laroque-des-Albères, Latour-de-France, Lesquerde, Llauro, Llupia, Maureillas-las-Illas, Maury, Millas, Montalba-le-Château, Montauriol, Montescot, Montesquieu-des-Albères, Montner, Néfiach, Oms, Opoul-Périllos, Ortaffa, Palau-del-Vidre, Passa, Perpignan, Peyrestortes, Pézilla-la-Rivière, Pia, Planèzes, Pollestres, Ponteilla, Prugnanes, Rasiguères, Rigarda, Rivesaltes, Rodès, Saint-André, Saint-Arnac, Saint-Estève, Saint-Féliu-d’Amont, Saint-Féliu-d’Avall, Saint-Génis-des-Fontaines, Saint-Hippolyte, Saint- Jean-Lasseille, Saint-Jean-Pla-de-Corts, Saint-Martin, Saint-Nazaire, Saint-Paul-de-Fenouillet, Sainte- Colombe-de-la-Commanderie, Saleilles, Salses-le-Château, Le Soler, Sorède, Tarerach, Tautavel, Terrats, Thuir, Tordères, Toulouges, Tresserre, Trévillach, Trilla, Trouillas, Villelongue-dels-Monts, Villemolaque, Villeneuve-de-la-Raho, Villeneuve-la-Rivière, Vinça, Vingrau, Vivès, Le Vivier en partie (section A2). Publié au BO du MAA le 31 mars 2022"
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, ENCÉPAGEMENT COULEUR DES VINS - cépages principaux : carignan N, grenache N, mourvèdre N, syrah N ; Vins ro",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "tourbat",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, ENCÉPAGEMENT COULEUR DES VINS - cépages principaux : carignan N, grenache N, mourvèdre N, syrah N ; Vins rouges - cépages accessoires : cinsaut N, lledoner pelut N, - cépages principaux : grenache N, syrah N, grenache gris Vins rosés - cépages accessoires : carignan N, mourvèdre N, cinsaut N, lledoner pelut N, macabeu B - cépages principaux : grenache blanc B, macabeu B, tourbat B (dénommé localement malvoisie du Roussillon), Vins blancs - cépages complémentaires : grenache gris G, marsanne B, roussanne B, vermentino B -cépages accessoires : viognier B, carignan B"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 58.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 48 hectolitres par hectare. 2°- Rendement butoir Publié au BO du MAA le 31 mars 2022 Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 58 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

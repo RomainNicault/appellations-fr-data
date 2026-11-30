@@ -1,0 +1,145 @@
+{
+ "schema_version": 1,
+ "slug": "brulhois",
+ "nom": "Brulhois",
+ "appellation_id": "appellation:421944936b6f558a407c03b4544aff9436300e57f65e71f1b1bce10a7cbd9297",
+ "douanes": [
+  "722"
+ ],
+ "siqo": {
+  "id_appellation": "1019",
+  "appellation": "Brulhois"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Brulhois",
+  "via": "nom",
+  "bo_uuid": "90838719-1abe-4d55-b73a-b0fa355551d0",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-90838719-1abe-4d55-b73a-b0fa355551d0",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-90838719-1abe-4d55-b73a-b0fa355551d0/telechargement",
+  "type_bo": "Décision",
+  "date_bo": "2024-10-24",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Brulhois », homologué par arrêté du 24 octobre 2024 (AGRT2420249A)",
+  "groupe": false,
+  "acte": {
+   "date": "2024-10-24",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 24 octobre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Brulhois »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050416495?init=true&page=1&query=agrt2420249a&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "1b28bcb1050e3b75bd3c535873b5230934450a9d857fd7077b7fce0ecc6443dc",
+   "taille_octets": 307280,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L'appellation d'origine contrôlée « Brulhois » est réservée aux vins tranquilles rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gers",
+     "Lot-et-Garonne",
+     "Tarn-et-Garonne"
+    ],
+    "communes": [
+     "Auvillar",
+     "Bardigues",
+     "Donzac",
+     "Dunes",
+     "Saint-Cirice",
+     "Saint-Loup",
+     "Sistels"
+    ],
+    "n_communes": 7
+   },
+   "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l'élaboration et l'élevage des vins sont assurés sur le territoire des communes suivantes sur la base du code officiel géographique de l’année 2018 : Département du Gers : Gimbrède, Flamarens, Saint-Antoine, Département du Lot-et-Garonne : Astaffort, Aubiac, Caudecoste, Clermont-Soubiran, Cuq, Fals, Fieux, Laplume, Layrac, Moirax, Nomdieu, Saumont, Département du Tarn-et-Garonne : Auvillar, Bardigues, Donzac, Dunes, Saint-Cirice, Saint-Loup, Sistels."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1° - Encépagement : Les vins rouges et rosés sont issus des cépages suivants : - Cépages principaux : cabernet franc N, merlot N, tannat N, - Cépages complémentaires : cabernet-sauvignon N, cot N, fer",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "tannat",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "fer-servadou",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "abouriou",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement : Les vins rouges et rosés sont issus des cépages suivants : - Cépages principaux : cabernet franc N, merlot N, tannat N, - Cépages complémentaires : cabernet-sauvignon N, cot N, fer-servadou N, abouriou N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 63.0
+     }
+    ]
+   },
+   "brut": "1° - Rendement et rendement butoir Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare pour les vins rouges et à 60 hectolitres par hectare pour les vins rosés. 3/11 Publié au BO agri du MASAF le 07 novembre 2024 Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 63 hectolitres par hectare pour les vins rouges et à 66 hectolitres par hectare pour les vins rosés. 2° - Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu'à partir de la deuxième année suivant celle au cours de laquelle laplantation a été réalisée en place avant le 31 juillet, - Des parcelles de jeunes vignes qu'à partir de la première année suivant celle au cours de laquelle legreffage sur place a été réalisé en place avant le 31 juillet, - Des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 p.100 de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "schema_version": 1,
+ "slug": "bugey-mousseux",
+ "nom": "Bugey Mousseux",
+ "appellation_id": "appellation:1b131affa7617cd56ff8e286c3e2ecb4945bf39aba372c248c52aeae2af346dd",
+ "douanes": [
+  "1B460M*",
+  "1S460M*"
+ ],
+ "siqo": {
+  "id_appellation": "674",
+  "appellation": "Bugey"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Bugey",
+  "via": "mere",
+  "bo_uuid": "93ead857-66d1-4ff8-8cf0-ea5e3f1833e5",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-93ead857-66d1-4ff8-8cf0-ea5e3f1833e5",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-93ead857-66d1-4ff8-8cf0-ea5e3f1833e5/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-09-01",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Bugey »- AGRT2516901A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-09-01",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Bugey »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052194292"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "715f1cd1e88480ddc1835b99fff3179552cbee86e46406d5de8abe17c223c543",
+   "taille_octets": 412996,
+   "pages": 22
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux",
+     "petillant"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Bugey » est réservée aux vins tranquilles blancs, rouges ou rosés et aux vins mousseux de qualité ou pétillants blancs et rosés. 2°- La dénomination géographique complémentaire « Manicle » est réservée aux vins tranquilles blancs et rouges. 3°- La dénomination géographique complémentaire « Montagnieu » est réservée aux vins tranquilles rouges et aux vins mousseux de qualité ou pétillants blancs. 4°- La dénomination géographique complémentaire « Cerdon » est réservée aux vins mousseux de qualité rosés de type aromatique."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Ain"
+    ],
+    "communes": [
+     "L’Abergement-de-Varey",
+     "Ambérieu-en-Bugey",
+     "Ambléon",
+     "Andert-et-Condon",
+     "Anglefort",
+     "Arboys-en-Bugey",
+     "Argis",
+     "Artemare",
+     "Arvière-en-Valromey",
+     "Belley",
+     "Bénonces",
+     "Bohas-Meyriat-Rignat",
+     "Bolozon",
+     "Boyeux-Saint-Jérôme",
+     "Brens",
+     "Briord",
+     "Cerdon",
+     "Ceyzériat",
+     "Ceyzérieu",
+     "Chanay",
+     "Chazey-Bons",
+     "Cheignieu-la-Balme",
+     "Contrevoz",
+     "Conzieu",
+     "Cressin-Rochefort",
+     "Culoz-Béon",
+     "Cuzieu",
+     "Flaxieu",
+     "Groslée-Saint-Benoit",
+     "Izieu",
+     "Journans",
+     "Jujurieux",
+     "Lagnieu",
+     "Lavours",
+     "Lhuis",
+     "Magnieu",
+     "Marignieu",
+     "Massignieu-de-Rives",
+     "Mérignat",
+     "Montagnieu",
+     "Parves",
+     "Nattages",
+     "Peyrieu",
+     "Pollieu",
+     "Poncin",
+     "Rossillon",
+     "Saint-Alban",
+     "Saint-Germain-les-Paroisses",
+     "Saint-Jean-le-Vieux",
+     "Saint-Martin-de-Bavel",
+     "Saint-Martin-du-Mont",
+     "Saint-Sorlin-en-Bugey",
+     "Seillonnaz",
+     "Talissieu",
+     "Torcieu",
+     "Tossiat",
+     "Valromey-sur-Séran",
+     "Vaux-en-Bugey",
+     "Villebois",
+     "Virieu-le-Grand",
+     "Virignin",
+     "Vongnes"
+    ],
+    "n_communes": 62
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins tranquilles, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux de qualité et pétillants, sont assurés sur le territoire des communes suivantes du département de l’Ain, sur la base du code officiel géographique de l’année 2024 : L’Abergement-de-Varey, Ambérieu-en-Bugey, Ambléon, Andert-et- Condon, Anglefort, Arboys-en-Bugey (uniquement pour la partie correspondant au territoire de l’ancienne commune d’Arbignieu), Argis, Artemare, Arvière-en-Valromey (uniquement pour la partie correspondant au territoire de l’ancienne commune de Chavornay), Belley, Bénonces, Bohas-Meyriat-Rignat, Bolozon, Boyeux-Saint-Jérôme, Brens, Briord, Cerdon, Ceyzériat, Ceyzérieu, Chanay, Chazey-Bons, Cheignieu-la- Balme, Contrevoz, Conzieu, Cressin-Rochefort, Culoz-Béon, Cuzieu, Flaxieu, Groslée-Saint-Benoit, Izieu, Journans, Jujurieux, Lagnieu, Lavours, Lhuis, Magnieu, Marignieu, Massignieu-de-Rives, Mérignat, Montagnieu, Parves et Nattages, Peyrieu, Pollieu, Poncin, Rossillon, Saint-Alban, Saint-Germain-les- Paroisses, Saint-Jean-le-Vieux, Saint-Martin-de-Bavel, Saint-Martin-du-Mont, Saint-Sorlin-en-Bugey, Seillonnaz, Talissieu, Torcieu, Tossiat, Valromey-sur-Séran (uniquement pour la partie correspondant aux territoires des anciennes communes de Belmont-Luthézieu et Vieu), Vaux-en-Bugey, Villebois, Virieu-le- Grand, Virignin et Vongnes. b) - Pour la dénomination géographique complémentaire « Manicle », la récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de l’Ain, sur la base du code officiel géographique de l’année 2024 : Chazey-Bons (uniquement pour la partie correspondant au territoire de l’ancienne commune de Pugieu) et Cheignieu-la-Balme. c) - Pour la dénomination géographique complémentaire « Montagnieu », la récolte des raisins, la vinification et l’élaboration des vins tranquilles, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux de qualité et pétillants, sont assurés sur le territoire des communes suivantes du département de l’Ain, sur la base du code officiel géographique de l’année 2024 : Briord, Montagnieu et Seillonnaz. d) - Pour la dénomination géographique complémentaire « Cerdon », la récolte des raisins, la vinification l’élaboration, l’élevage et le conditionnement des vins mousseux de qualité sont assurés sur le territoire des communes suivantes du département de l’Ain, sur la base du code officiel géographique de l’année 2024 : L’Abergement-de-Varey, Bohas-Meyriat-Rignat, Boyeux-Saint-Jérôme, Cerdon, Jujurieux, Mérignat, Poncin, Saint-Alban, Saint-Jean-le-Vieux, Saint-Martin-du-Mont. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES ENCÉPAGEMENT COMPLEMENTAIRES, COULEUR ET TYPE DES VINS AOC « Bugey » - cépage p",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "jacquère",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "molette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "altesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mondeuse",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "altesse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "jacquère",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mondeuse blanche",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "mondeuse",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "molette",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES ENCÉPAGEMENT COMPLEMENTAIRES, COULEUR ET TYPE DES VINS AOC « Bugey » - cépage principal : chardonnay B ; Vins blancs - cépages accessoires : aligoté B, altesse B, jacquère B, mondeuse blanche B, pinot gris G. Vins rouges gamay N, mondeuse N, pinot noir N. - cépages principaux : gamay N, pinot noir N ; Vins rosés - cépages accessoires : mondeuse N, pinot gris G, poulsard N. - cépages principaux : chardonnay B, jacquère B, molette B, altesse B, mondeuse N ; Vins mousseux de qualité ou pétillants blancs - cépages accessoires : aligoté B, gamay N, mondeuse blanche B, pinot gris G, pinot noir N, poulsard N. - cépages principaux : gamay N, pinot noir N, Vins mousseux de qualité ou pétillants rosés mondeuse N ; - cépages accessoires : pinot gris G, poulsard N. Dénomination géographique complémentaire « Manicle » Vins blancs chardonnay B Vins rouges pinot noir N Dénomination géographique complémentaire « Montagnieu » Vins rouges mondeuse N - cépages principaux : altesse B, chardonnay B, mondeuse N ; Vins mousseux de qualité ou pétillants blancs - cépages accessoires : gamay N, jacquère B, molette B, pinot noir N. Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type gamay N, poulsard N. aromatique"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Bugey » / Vins blancs",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rouges issus du cépage gamay N",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rouges issus des cépages mondeuse N ou pinot noir N",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rosés",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins mousseux de qualité ou pétillants blancs et rosés",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Manicle » / Vins blancs",
+      "hl_ha": 63.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Manicle » / Vins rouges",
+      "hl_ha": 53.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins rouges",
+      "hl_ha": 53.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins mousseux de qualité ou pétillants blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Cerdon » / Vins mousseux de qualité rosés de type aromatique",
+      "hl_ha": 75.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 67 Vins rouges issus du cépage gamay N 60 Vins rouges issus des cépages mondeuse N ou 58 pinot noir N Vins rosés 65 Vins mousseux de qualité ou pétillants blancs et 75 rosés 8 Publié au BO du MASA le 11 septembre 2025 Dénomination géographique complémentaire « Manicle » Vins blancs 63 Vins rouges 53 Dénomination géographique complémentaire « Montagnieu » Vins rouges 53 Vins mousseux de qualité ou pétillants blancs 75 Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type 75 aromatique 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT BUTOIR COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 74 Vins rouges issus du cépage gamay N 68 Vins rouges issus des cépages mondeuse N ou 66 pinot noir N Vins rosés 72 Vins mousseux de qualité ou pétillants blancs et 78 rosés Dénomination géographique complémentaire « Manicle » Vins blancs 69 Vins rouges 61 Dénomination géographique complémentaire « Montagnieu » Vins rouges 61 Vins mousseux de qualité ou pétillants blancs 78 Dénomination géographique complémentaire « Cerdon » 9 Publié au BO du MASA le 11 septembre 2025 Vins mousseux de qualité rosés de type 78 aromatique 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Bugey », non restreints à la dénomination « Bugey Mousseux »."
+ }
+}

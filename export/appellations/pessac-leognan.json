@@ -1,0 +1,177 @@
+{
+ "schema_version": 1,
+ "slug": "pessac-leognan",
+ "nom": "Pessac-Léognan",
+ "appellation_id": "appellation:2b628bd1ed15ea7407186493054d9b81af237df2952bd6e9259ee1ba79669207",
+ "douanes": [
+  "150"
+ ],
+ "siqo": {
+  "id_appellation": "61",
+  "appellation": "Pessac-Léognan"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Pessac-Léognan",
+  "via": "nom",
+  "bo_uuid": "e28efa61-5405-45cc-a24d-28f73e6589f6",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e28efa61-5405-45cc-a24d-28f73e6589f6",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e28efa61-5405-45cc-a24d-28f73e6589f6/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-11-03",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Pessac-Léognan »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-11-03",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 3 novembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Pessac-Léognan »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055070403"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "30789f1db2b6fcd85ec121351465242945f9d34f4e77ac441d82a50d67f256bd",
+   "taille_octets": 364540,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Pessac-Léognan » est réservée aux vins tranquilles blancs et rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Cadaujac",
+     "Canéjan",
+     "Gradignan",
+     "Léognan",
+     "Martillac",
+     "Mérignac",
+     "Pessac",
+     "Saint-Médard-d’Eyrans",
+     "Talence",
+     "Villenave-d’Ornon"
+    ],
+    "n_communes": 10
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er janvier 2025 : Cadaujac, Canéjan, Gradignan, Léognan, Martillac, Mérignac, Pessac, Saint-Médard-d’Eyrans, Talence et Villenave-d’Ornon."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. - Et des variétés floréal B, sauvignac B et souvignier gris sous réserve de la signature",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "des variétés floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants: cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. - Et des variétés arinarnoa N, castets N, sous",
+     "couleurs": [
+      "rouge"
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "des variétés arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. - Et des variétés floréal B, sauvignac B et souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 29 et 30 juin 2023. b) - Les vins rouges sont issus des cépages suivants: cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. - Et des variétés arinarnoa N, castets N, sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 29 et 30 juin 2023. Publié au BO Agri du MAASA le 12 novembre 2026"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 54 hectolitres à l’hectare. Publié au BO Agri du MAASA le 12 novembre 2026 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

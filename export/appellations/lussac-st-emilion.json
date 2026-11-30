@@ -1,0 +1,130 @@
+{
+ "schema_version": 1,
+ "slug": "lussac-st-emilion",
+ "nom": "Lussac-St-Émilion",
+ "appellation_id": "appellation:9c84126704ff09e0c0d494d32c2ce44e5aafb932ec2accccaa0a69b0bd0bcc0d",
+ "douanes": [
+  "139"
+ ],
+ "siqo": {
+  "id_appellation": "47",
+  "appellation": "Lussac Saint-Emilion"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Lussac-Saint-Émilion",
+  "via": "nom",
+  "bo_uuid": "efb8336e-c99f-442a-8a2e-deea089ec698",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-efb8336e-c99f-442a-8a2e-deea089ec698",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-efb8336e-c99f-442a-8a2e-deea089ec698/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-01-11",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « LUSSAC SAINT-EMILION », homologué par arrêté du 11 janvier 2024 (AGRT2329960A)",
+  "groupe": false,
+  "acte": {
+   "date": "2024-01-11",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 11 janvier 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Lussac Saint-Emilion » (AGRT2329960A)",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2024/1/11/AGRT2329960A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "2645063b5836b5c6fec45bfa6d186fc7179ba70ff982b49f3bb363e67f953f0a",
+   "taille_octets": 456794,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Lussac Saint-Emilion » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [],
+    "n_communes": 0
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune du département de la Gironde de Lussac sur la base du code officiel géographique en date du 1er janvier 2022."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec), merlot N ; - cépages accessoires : carmenère N, petit verd",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec), merlot N ; - cépages accessoires : carmenère N, petit verdot N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 53.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 65.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

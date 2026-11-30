@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "slug": "savennieres",
+ "nom": "Savennières",
+ "appellation_id": "appellation:faf41e8dfecce82cb6383c9a8d1521f57ae16659c4115cce0ccea15b619eeb81",
+ "douanes": [
+  "216"
+ ],
+ "siqo": {
+  "id_appellation": "112",
+  "appellation": "Savennières"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Savennières",
+  "via": "nom",
+  "bo_uuid": "b6b7eb17-5cdf-4903-b920-dfe17c062148",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b6b7eb17-5cdf-4903-b920-dfe17c062148",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b6b7eb17-5cdf-4903-b920-dfe17c062148/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-01-12",
+  "objet": "Cahier des charges des appellations d'origine contrôlées « Savennières » homologué par l'arrêté du 12 janvier 2024 publié au JORF du 22 janvier 2024",
+  "groupe": false,
+  "acte": {
+   "date": "2024-01-12",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 12 janvier 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Savennières »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048982740"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "df47f0e023728481f4de634985e9c9e9e601d22958f772e9f181a5b728a39ca9",
+   "taille_octets": 447414,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Savennières » est réservée aux vins blancs tranquilles."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Maine-et-Loire"
+    ],
+    "communes": [
+     "Bouchemaine",
+     "La Possonnière",
+     "Savennières"
+    ],
+    "n_communes": 3
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes du département de Maine-et-Loire, sur la base du code officiel géographique de 2023 : Bouchemaine, La Possonnière, Savennières. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du cépage chenin B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du cépage chenin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "TYPE DE VIN / Vins secs et demi-secs Autres vins",
+      "hl_ha": 50.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "TYPE DE VIN / Vins secs et demi-secs Autres vins",
+      "hl_ha": 35.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT TYPE DE VIN (hectolitres par hectare) Vins secs et demi-secs 50 Autres vins 35 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR TYPE DE VIN (hectolitres par hectare) Vins secs et demi-secs 50 Autres vins 35 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet."
+  },
+  "portee": "appellation"
+ }
+}

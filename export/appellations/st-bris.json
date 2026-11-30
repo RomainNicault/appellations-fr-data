@@ -1,0 +1,118 @@
+{
+ "schema_version": 1,
+ "slug": "st-bris",
+ "nom": "St-Bris",
+ "appellation_id": "appellation:c66dceb762a181ab453f1e880aff16ecf350fbcbe1ff5479d3733fd7554c1c20",
+ "douanes": [
+  "429"
+ ],
+ "siqo": {
+  "id_appellation": "478",
+  "appellation": "Saint-Bris"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Saint-Bris",
+  "via": "nom",
+  "bo_uuid": "9753b9fd-cc2c-48f4-bfb5-b6178e3c9113",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9753b9fd-cc2c-48f4-bfb5-b6178e3c9113",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9753b9fd-cc2c-48f4-bfb5-b6178e3c9113/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-06-08",
+  "objet": "Cahier des charges de l’appellation d'origine contrôlée « Saint-Bris »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-06-08",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Saint-Bris »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054228994"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "4a8f71291089acac021deae38c7d86e1b2f112e2d4afdef3b7fedd3d9373fcbb",
+   "taille_octets": 246143,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Saint-Bris » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Yonne"
+    ],
+    "communes": [
+     "Chitry",
+     "Irancy",
+     "Quenne",
+     "Saint-Bris-le-Vineux",
+     "Vincelottes"
+    ],
+    "n_communes": 5
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Yonne sur la base du code officiel géographique de l’année 2024 : Chitry, Irancy, Quenne, Saint-Bris-le-Vineux et Vincelottes. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages sauvignon blanc B et sauvignon gris G.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "sauvignon blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages sauvignon blanc B et sauvignon gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 68.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 70.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 68 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

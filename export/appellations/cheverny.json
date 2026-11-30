@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "slug": "cheverny",
+ "nom": "Cheverny",
+ "appellation_id": "appellation:0f292578cc9c8539f513c7015af3a238235f36210620abc38b90706d0488a3ea",
+ "douanes": [
+  "231"
+ ],
+ "siqo": {
+  "id_appellation": "84",
+  "appellation": "Cheverny"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Cheverny",
+  "via": "nom",
+  "bo_uuid": "0d162d95-34fe-4dd1-a93f-db56209d9f85",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0d162d95-34fe-4dd1-a93f-db56209d9f85",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0d162d95-34fe-4dd1-a93f-db56209d9f85/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-11-03",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Cheverny »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-11-03",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 3 novembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Cheverny »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055070377?fonds=ALL&init=true&page=1&query=AGRT2623702A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "037a6555ec8791fac5512812b6d51ed81d85fd71d0afb8cff2e59e7e3b4c697d",
+   "taille_octets": 375574,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Cheverny » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Loir-et-Cher"
+    ],
+    "communes": [
+     "Candé-sur-Beuvron",
+     "Cellettes",
+     "Chambord",
+     "Cheverny",
+     "Chitenay",
+     "Le Controis-en-Sologne",
+     "Cormeray",
+     "Cour-Cheverny",
+     "Fresnes",
+     "Huisseau-sur-Cosson",
+     "Maslives",
+     "Monthou-sur-Bièvre",
+     "Les Montils",
+     "Montlivault",
+     "Mont-près-Chambord",
+     "Muides-sur-Loire",
+     "Saint-Claude-de-Diray",
+     "Saint-Dyé-sur-Loire",
+     "Saint-Laurent-Nouan",
+     "Sambin",
+     "Seur",
+     "Tour-en-Sologne",
+     "Vineuil"
+    ],
+    "n_communes": 23
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de Loir-et-Cher (liste établie sur la base du code officiel géographique de l’année 2024, et du cadastre édité en 2023) : Candé-sur-Beuvron, Cellettes, Chambord, Cheverny, Chitenay, Le Controis-en-Sologne (pour le territoire des communes déléguées de Feings, Fougères-sur-Bièvre et Ouchamps), Cormeray, Cour-Cheverny, Fresnes, Huisseau-sur-Cosson, Maslives, Monthou-sur-Bièvre (pour les sections cadastrales E et ZB du territoire communal), Les Montils, Montlivault, Mont-près-Chambord, Muides-sur-Loire, Saint- Claude-de-Diray, Saint-Dyé-sur-Loire, Saint-Laurent-Nouan, Sambin, Seur, Tour-en-Sologne, Vineuil."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : sauvignon B, sauvignon gris G ; - cépages complémentaires : chardonnay B, chenin B, orbois B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépage complémentaire : gamay N ; - cépages accessoires : cot N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : sauvignon B, sauvignon gris G ; - cépages complémentaires : chardonnay B, chenin B, orbois B. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépage complémentaire : gamay N ; - cépages accessoires : cot N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Vins rouges et rosés",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "Vins rouges et rosés",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 60 Vins rouges et rosés 55 2°- Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à : Publié au BO Agri du MAASA le 12 novembre 2026 RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 72 Vins rouges et rosés 66 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

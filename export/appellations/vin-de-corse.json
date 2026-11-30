@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "slug": "vin-de-corse",
+ "nom": "Vin de Corse",
+ "appellation_id": "appellation:8081868bff634b03657d245f3a3c070c4ca709d9cf8d850672fbfdfb0f7092d5",
+ "douanes": [
+  "585"
+ ],
+ "siqo": {
+  "id_appellation": "300",
+  "appellation": "Vin de Corse ou Corse"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vin de Corse",
+  "via": "nom",
+  "bo_uuid": "e04c94be-3623-4c86-890a-ab1dbfd4ab59",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e04c94be-3623-4c86-890a-ab1dbfd4ab59",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e04c94be-3623-4c86-890a-ab1dbfd4ab59/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2019-12-06",
+  "objet": "Cahier des charges modifié de l'AOC \"Corse\" ou \"Vin de Corse\"",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 6 décembre 2019",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=953083E0EE0A97F71F88FFCA8FA4300B.tplgfr37s_3?cidTexte=JORFTEXT000039457702&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000039457012"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "a8438cd6176fc8eabe2d805379d6fc5d52e72d90db6b1659d1a39a544d077ccc",
+   "taille_octets": 445016,
+   "pages": 19
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Vin de Corse » ou « Corse », suivie ou non d’une dénomination géographique, est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Corse-du-Sud",
+     "Haute-Corse"
+    ],
+    "communes": [
+     "APPELLATION D’ORIGINE CONTRÔLÉE",
+     "COMMUNES DENOMINATIONS GEOGRAPHIQUES",
+     "Afa",
+     "Ajaccio",
+     "Alata",
+     "Albitreccia",
+     "Ambiegna",
+     "Appietto",
+     "Arbellara",
+     "Arbori",
+     "AOC « Vin de Corse » ou « Corse » Arro",
+     "Bastelicaccia",
+     "Belvédère-Campomoro",
+     "Bilia",
+     "Bonifacio",
+     "Calcatoggio",
+     "Cannelle",
+     "Carbuccia",
+     "Cargèse",
+     "Publié au BO-AGRI le 12 décembre 2019 Casaglione",
+     "Casalabriva",
+     "Cauro",
+     "Coggia",
+     "Cognocoli-Monticchi",
+     "Conca",
+     "Coti-Chiavari",
+     "Cuttoli-Corticchiato",
+     "Eccica-Suarella",
+     "Figari",
+     "Fozzano",
+     "Giuncheto",
+     "Granace",
+     "Grossa",
+     "Grosseto-Prugna",
+     "Lecci",
+     "Loreto-di-Tallano",
+     "Mela",
+     "Monacia-d’Aullène",
+     "Ocana",
+     "Olmeto",
+     "Olmiccia",
+     "Peri",
+     "Piana",
+     "Pianottoli-Caldarello",
+     "Pietrosella",
+     "Pila-Canale",
+     "Porto-Vecchio",
+     "Propriano",
+     "Saint-André-d’Orcino",
+     "San-Gavino-di-Carbini",
+     "Santa-Lucia-di-Tallano",
+     "Sari-d’Orcino",
+     "Sari-Solenzara",
+     "Sarrola-Carcopino",
+     "Sartène",
+     "Serra-di-Ferro",
+     "Sollacaro",
+     "Sotta",
+     "Tavaco",
+     "Valle-di-Mezzana",
+     "Vero",
+     "Vico",
+     "Viggianello",
+     "Villanova",
+     "Zonza",
+     "Aghione",
+     "Aiti",
+     "Aléria",
+     "Algajola",
+     "Altiani",
+     "Antisanti",
+     "Aregno",
+     "Avapessa",
+     "Barrettali",
+     "Belgodère",
+     "Biguglia",
+     "Borgo",
+     "Brando",
+     "Cagnano",
+     "Calenzana",
+     "Calvi",
+     "Campi",
+     "Canale-di-Verde",
+     "Canari",
+     "Canavaggia",
+     "Casevecchie",
+     "Castellare-di-Casinca",
+     "Castello-di-Rostino",
+     "Castifao",
+     "Castirla",
+     "Cateri",
+     "Centuri",
+     "Cervione",
+     "Chiatra",
+     "Corbara",
+     "Costa",
+     "Erbajolo",
+     "Ersa",
+     "Feliceto",
+     "Focicchia",
+     "Furiani",
+     "Galéria",
+     "Gavignano",
+     "Ghisonaccia",
+     "Ghisoni",
+     "Giuncaggio",
+     "L’Ile-Rousse",
+     "Lama",
+     "Lavatoggio",
+     "Linguizzetta",
+     "Lucciana",
+     "Lugo-di-Nazza",
+     "Lumio",
+     "Luri",
+     "Manso",
+     "Meria",
+     "Moltifao",
+     "Moncale",
+     "Monte",
+     "Montegrosso",
+     "Monticello",
+     "Morosaglia",
+     "Morsiglia",
+     "Muro",
+     "Nessa",
+     "Nonza",
+     "Novella",
+     "Occhiatana",
+     "Ogliastro",
+     "Olcani",
+     "Olmeta-di-Capocorso",
+     "Olmo",
+     "Omessa",
+     "Palasca",
+     "Pancheraccia",
+     "Penta-di-Casinca",
+     "Piedicorte-di-Gaggio",
+     "Piedigriggio",
+     "Pietracorbara",
+     "Pietra-di-Verde",
+     "Pietralba",
+     "Pietraserena",
+     "Pietroso",
+     "Pigna",
+     "Pino",
+     "Poggio-di-Nazza",
+     "Poggio-Mezzana",
+     "Prato-di-Giovellina",
+     "Prunelli-di-Casacconi",
+     "Prunelli-di-Fiumorbo",
+     "Rogliano",
+     "Saliceto",
+     "San-Giuliano",
+     "San-Martino-di-Lota",
+     "San-Nicolao",
+     "Sant’Andréa-di-Cotone",
+     "Sant’Antonino",
+     "Santa-Lucia-di-Moriani",
+     "Santa-Maria-di-Lota",
+     "Santa-Maria-Poggio",
+     "Santa-Reparata-di-Balagna",
+     "Serra-di-Fiumorbo",
+     "Sisco",
+     "Solaro",
+     "Sorbo-Ocagnano",
+     "Soveria",
+     "Speloncato",
+     "Taglio-Isolaccio",
+     "Talasani",
+     "Tallone",
+     "Tomino",
+     "Tox",
+     "Tralonca",
+     "Urtaca",
+     "Valle-di-Campoloro",
+     "Ventiseri",
+     "Venzolasca",
+     "Vescovato",
+     "Vezzani",
+     "Vignale",
+     "Ville-di-Paraso",
+     "Ville-di-Pietrabugno",
+     "Zalana",
+     "Zilia"
+    ],
+    "n_communes": 184
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes : APPELLATION D’ORIGINE CONTRÔLÉE, COMMUNES DENOMINATIONS GEOGRAPHIQUES - Département de Corse-du-Sud : Afa, Ajaccio, Alata, Albitreccia, Ambiegna, Appietto, Arbellara, Arbori, AOC « Vin de Corse » ou « Corse » Arro, Bastelicaccia, Belvédère-Campomoro, Bilia, Bonifacio, Calcatoggio, Cannelle, Carbuccia, Cargèse, Publié au BO-AGRI le 12 décembre 2019 Casaglione, Casalabriva, Cauro, Coggia, Cognocoli- Monticchi, Conca, Coti-Chiavari, Cuttoli-Corticchiato, Eccica-Suarella, Figari, Fozzano, Giuncheto, Granace, Grossa, Grosseto-Prugna, Lecci, Loreto-di-Tallano, Mela, Monacia-d’Aullène, Ocana, Olmeto, Olmiccia, Peri, Piana, Pianottoli-Caldarello, Pietrosella, Pila- Canale, Porto-Vecchio, Propriano, Saint-André- d’Orcino, San-Gavino-di-Carbini, Santa-Lucia-di- Tallano, Sari-d’Orcino, Sari-Solenzara, Sarrola- Carcopino, Sartène, Serra-di-Ferro, Sollacaro, Sotta, Tavaco, Valle-di-Mezzana, Vero, Vico, Viggianello, Villanova et Zonza ; - Département de Haute-Corse : Aghione, Aiti, Aléria, Algajola, Altiani, Antisanti, Aregno, Avapessa, Barrettali, Belgodère, Biguglia, Borgo, Brando, Cagnano, Calenzana, Calvi, Campi, Canale-di-Verde, Canari, Canavaggia, Casevecchie, Castellare-di- Casinca, Castello-di-Rostino, Castifao, Castirla, Cateri, Centuri, Cervione, Chiatra, Corbara, Costa, Erbajolo, Ersa, Feliceto, Focicchia, Furiani, Galéria, Gavignano, Ghisonaccia, Ghisoni, Giuncaggio, L’Ile-Rousse, Lama, Lavatoggio, Linguizzetta, Lucciana, Lugo-di- Nazza, Lumio, Luri, Manso, Meria, Moltifao, Moncale, Monte, Montegrosso, Monticello, Morosaglia, Morsiglia, Muro, Nessa, Nonza, Novella, Occhiatana, Ogliastro, Olcani, Olmeta-di-Capocorso, Olmo, Omessa, Palasca, Pancheraccia, Penta-di-Casinca, Piedicorte-di-Gaggio, Piedigriggio, Pietracorbara, Pietra-di-Verde, Pietralba, Pietraserena, Pietroso, Pigna, Pino, Poggio-di-Nazza, Poggio-Mezzana, Prato- di-Giovellina, Prunelli-di-Casacconi, Prunelli-di- Fiumorbo, Rogliano, Saliceto, San-Giuliano, San- Martino-di-Lota, San-Nicolao, Sant’Andréa-di-Cotone, Sant’Antonino, Santa-Lucia-di-Moriani, Santa-Maria- di-Lota, Santa-Maria-Poggio, Santa-Reparata-di- Balagna, Serra-di-Fiumorbo, Sisco, Solaro, Sorbo- Ocagnano, Soveria, Speloncato, Taglio-Isolaccio, Talasani, Tallone, Tomino, Tox, Tralonca, Urtaca, Valle-di-Campoloro, Ventiseri, Venzolasca, Vescovato, Vezzani, Vignale, Ville-di-Paraso, Ville-di- Pietrabugno, Zalana et Zilia. Algajola, Aregno, Avapessa, Belgodère, Calenzana, Calvi, Cateri, Corbara, Costa, Feliceto, Galéria, L’Ile- Rousse, Lama, Lavatoggio, Lumio, Manso, Moncale, Dénomination géographique « Calvi » Montegrosso, Monticello, Muro, Nessa, Novella, Occhiatana, Palasca, Pietralba, Pigna, Sant’Antonino, Santa-Reparata-di-Balagna, Speloncato, Urtaca, Ville- di-Paraso et Zilia (Département de Haute-Corse). Publié au BO-AGRI le 12 décembre 2019 Barrettali, Brando, Cagnano, Canari, Centuri, Ersa, Luri, Meria, Morsiglia, Nonza, Ogliastro, Olcani, Dénomination géographique « Coteaux du Cap Olmeta-di-Capocorso, Pietracorbara, Pino, Rogliano, Corse » San-Martino-di-Lota, Santa-Maria-di-Lota, Sisco, Tomino et Ville-di-Pietrabugno (Département de Haute-Corse). Figari, Monacia-d’Aullène et Pianottoli-Caldarello Dénomination géographique « Figari » (Département de Corse-du-Sud). Bonifacio, Conca, Lecci, Porto-Vecchio, San-Gavino- Dénomination géographique « Porto-Vecchio » di-Carbini, Sari-Solenzara, Sotta et Zonza (Département de Corse-du-Sud). Arbellara, Belvédère-Campomoro, Bilia, Fozzano, Granace, Grossa, Giuncheto, Loreto-di-Tallano, Mela, Dénomination géographique « Sartène » Olmeto, Olmiccia, Propriano, Santa-Lucia-di-Tallano, Sartène, Sollacaro et Viggianello (Département de Corse-du-Sud)."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES, ENCÉPAGEMENT COULEUR DES VINS AOC « Vin de Corse » ou « Corse » suivie ou non des dénominations géographiques « Calvi », ",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "nielluccio",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "sciaccarello",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "biancu gentile",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "codivarta",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "genovèse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "aléatico",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "barbaroux",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "carcajolo",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "morrastel",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES, ENCÉPAGEMENT COULEUR DES VINS AOC « Vin de Corse » ou « Corse » suivie ou non des dénominations géographiques « Calvi », « Figari », « Porto-Vecchio », « Sartène » Publié au BO-AGRI le 12 décembre 2019 - cépage principal : vermentino B (malvoisie de Corse) ; Vins blancs - cépages accessoires : biancu gentile B, codivarta B, genovèse B, ugni blanc B (rossola). - cépages principaux : grenache N, nielluccio N, sciaccarello N ; - cépages accessoires : aléatico N, barbaroux Rs Vins rouges et rosés (barbarossa), carcajolo N, carignan N, cinsaut N, morrastel N (minustello), mourvèdre N, syrah N, vermentino B (malvoisie de Corse). Dénomination géographique « Coteaux du Cap Corse » - cépage principal : vermentino B (malvoisie de Corse) ; Vins blancs - cépages accessoires : biancu gentile B, codivarta B, genovèse B, ugni blanc B (rossola). - cépages principaux : grenache N, nielluccio N, sciaccarello N ; - cépages accessoires : aléatico N, barbaroux Rs Vins rouges et rosés (barbarossa), carcajolo N, carignan N, cinsaut N, mourvèdre N, syrah N, vermentino B (malvoisie de Corse)."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Vin de Corse » ou « Corse » / Vins blancs et rosés",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "AOC « Vin de Corse » ou « Corse » / Vins rouges",
+      "hl_ha": 45.0
+     },
+     {
+      "libelle": "Dénominations géographiques « Figari », « Porto-Vecchio », « Sartène » / Vins blancs et rosés",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Dénominations géographiques « Figari », « Porto-Vecchio », « Sartène » / Vins rouges",
+      "hl_ha": 45.0
+     },
+     {
+      "libelle": "Dénominations géographiques « Calvi » et « Coteaux du Cap Corse » / Vins blancs, rosés et rouges",
+      "hl_ha": 45.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Vin de Corse » ou « Corse »",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Dénominations géographiques « Calvi », « Coteaux du Cap Corse », « Figari », « Porto- Vecchio », « Sartène ».",
+      "hl_ha": 50.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, RENDEMENT DÉNOMINATIONS GÉOGRAPHIQUES, (hectolitres par hectare) COULEUR DES VINS AOC « Vin de Corse » ou « Corse » Vins blancs et rosés 55 Vins rouges 45 Dénominations géographiques « Figari », « Porto-Vecchio », « Sartène » Publié au BO-AGRI le 12 décembre 2019 Vins blancs et rosés 50 Vins rouges 45 Dénominations géographiques « Calvi » et « Coteaux du Cap Corse » Vins blancs, rosés et rouges 45 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, RENDEMENT BUTOIR DÉNOMINATIONS GÉOGRAPHIQUES (hectolitres par hectare) AOC « Vin de Corse » ou « Corse » 55 Dénominations géographiques « Calvi », « Coteaux du Cap Corse », « Figari », « Porto- 50 Vecchio », « Sartène ». 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès lors que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

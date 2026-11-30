@@ -1,0 +1,174 @@
+{
+ "schema_version": 1,
+ "slug": "pernand-vergelesses",
+ "nom": "Pernand-Vergelesses",
+ "appellation_id": "appellation:9602bb7ad12e4a920b6dcdb621a816ec6e17768197e26efe44a7c66311c6da62",
+ "douanes": [
+  "408"
+ ],
+ "siqo": {
+  "id_appellation": "213",
+  "appellation": "Pernand-Vergelesses"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Pernand-Vergelesses",
+  "via": "mere",
+  "bo_uuid": "ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-12-05",
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2011-12-05",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 193,
+   "noms": "pernand vergelesses",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "0893259bfc8e0561fe3a0cefbb4a8c0be61c7e3784e599c816d755e5b21458b0",
+   "taille_octets": 3001701,
+   "pages": 261
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM COULEUR ET TYPE DE DE CLIMAT, DÉNOMINATION GÉOGRAPHIQUE PRODUIT COMPLÉMENTAIRE AOC « Pernand-Vergelesses » Vins tranquilles blancs ou rouges AOC « Pernand-Vergelesses » complétée par la mention Vins tranquilles blancs ou rouges «premier cru » AOC « Pernand-Vergelesses » : « Clos Berthet » Vins tranquilles blancs - complétée par la mention «premier cru » et suivie du nom « Creux de la Net » Vins tranquilles blancs ou rouges d’un des climats ci-contre ; - ou suivie du nom d’un des « En Caradeux » Vins tranquilles blancs ou rouges 1 « Ile des Vergelesses » Vins tranquilles blancs ou rouges « Les Fichots » Vins tranquilles blancs ou rouges « Sous Frétille » Vins tranquilles blancs climats ci-contre. « Vergelesses » Vins tranquilles blancs ou rouges « Village de Pernand » Vins tranquilles blancs Dénomination géographique complémentaire « Côte de Beaune » Vins tranquilles rouges"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Pernand-Vergelesses"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune de Pernand-Vergelesses dans le département de la Côte-d’Or."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : chardonnay B et pinot blanc B ; - cépages accessoires : pinot gris G.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : chardonnay B et pinot blanc B ; - cépages accessoires : pinot gris G. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Pernand-Vergelesses » / Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "AOC « Pernand-Vergelesses » / Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Pernand-Vergelesses » / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Pernand-Vergelesses » / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Pernand-Vergelesses » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes 6 Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1 ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Pernand-Vergelesses », non restreints à la dénomination « Pernand-Vergelesses »."
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "schema_version": 1,
+ "slug": "blanquette-de-limoux",
+ "nom": "Blanquette de Limoux",
+ "appellation_id": "appellation:ea5ffb102f29858d9c50b98cb17a9512709c5cfe8748faff562c082e868c3968",
+ "douanes": [
+  "1B483M",
+  "1B483M 1"
+ ],
+ "siqo": {
+  "id_appellation": "251",
+  "appellation": "Limoux"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Limoux",
+  "via": "mere",
+  "bo_uuid": "ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": null,
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2011-12-05",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": null,
+   "noms": "limoux",
+   "ancre": "rattachement"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "0893259bfc8e0561fe3a0cefbb4a8c0be61c7e3784e599c816d755e5b21458b0",
+   "taille_octets": 3001701,
+   "pages": 261
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Limoux » est réservée aux vins tranquilles blancs et rouges et aux vins blancs mousseux."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude"
+    ],
+    "communes": [
+     "Ajac",
+     "Alet-les-Bains",
+     "Antugnac",
+     "Bouriège",
+     "Campagne-sur-Aude",
+     "Cassaignes",
+     "Castelreng",
+     "Cépie",
+     "Conilhac-de-la-Montagne",
+     "Couiza",
+     "Cournanel",
+     "Coustaussa",
+     "La Digne-d’Amont",
+     "La Digne-d’Aval",
+     "Espéraza",
+     "Fa",
+     "Festes-et-Saint-André",
+     "Gaja-et-Villedieu",
+     "Gardie",
+     "Ladern-sur-Lauquet",
+     "Limoux",
+     "Loupia",
+     "Luc-sur-Aude",
+     "Magrie",
+     "Malras",
+     "Montazels",
+     "Pauligne",
+     "Peyrolles",
+     "Pieusse",
+     "Pomas",
+     "Roquetaillade",
+     "Rouffiac-d’Aude",
+     "Saint-Couat-du-Razès",
+     "Saint-Hilaire",
+     "Saint-Polycarpe",
+     "La Serpent",
+     "Serres",
+     "Tourreilles",
+     "Villar-Saint-Anselme",
+     "Villebazy",
+     "Villelongue-d’Aude"
+    ],
+    "n_communes": 41
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins, la récolte des raisins, la vinification, l’élaboration, l’élevage des vins et le conditionnement des vins mousseux, sont assurés sur le territoire des communes suivantes du département de l’Aude : Ajac, Alet-les-Bains, Antugnac, Bouriège, Campagne-sur-Aude, Cassaignes, Castelreng, Cépie, Conilhac-de-la-Montagne, Couiza, Cournanel, Coustaussa, La Digne-d’Amont, La Digne-d’Aval, Espéraza, Fa, Festes-et-Saint-André, Gaja-et-Villedieu, Gardie, Ladern-sur-Lauquet, Limoux, Loupia, Luc-sur-Aude, Magrie, Malras, Montazels, Pauligne, Peyrolles, Pieusse, Pomas, Roquetaillade, Rouffiac-d’Aude, Saint-Couat-du- Razès, Saint-Hilaire, Saint-Polycarpe, La Serpent, Serres, Tourreilles, Villar-Saint-Anselme, Villebazy et Villelongue-d’Aude."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS, TYPE DE PRODUIT, CEPAGES MENTIONS COMPLEMENTAIRES - cépage principal : merlot N ; - cépages complémentaires : cot N, grena",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mauzac",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet- sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mauzac",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS, TYPE DE PRODUIT, CEPAGES MENTIONS COMPLEMENTAIRES - cépage principal : merlot N ; - cépages complémentaires : cot N, grenache N, Vins rouges syrah N ; - cépages accessoires : cabernet franc N, cabernet- sauvignon N Vins blancs tranquilles chardonnay B, chenin B, mauzac B Vins mousseux susceptibles de bénéficier de la - cépage principal : mauzac B ; mention « blanquette de Limoux » - cépages accessoires : chardonnay B, chenin B Vins mousseux susceptibles de bénéficier de la mauzac B mention « méthode ancestrale »"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins blancs tranquilles",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "mention « blanquette de Limoux » et vins mousseux susceptibles de bénéficier de la",
+      "hl_ha": 60.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Vins blancs tranquilles",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "mention « blanquette de Limoux » et vins susceptibles de bénéficier de la mention « méthode ancestrale »",
+      "hl_ha": 70.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 50 Vins blancs tranquilles 50 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 60 mousseux susceptibles de bénéficier de la mention « méthode ancestrale » 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : 5 COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT BUTOIR MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 60 Vins blancs tranquilles 60 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 70 susceptibles de bénéficier de la mention « méthode ancestrale » 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale » sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l'élaboration des vins mousseux susceptibles de bénéficier des mentions « blanquette de Limoux » et « méthode ancestrale » sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Limoux », non restreints à la dénomination « Blanquette de Limoux »."
+ }
+}

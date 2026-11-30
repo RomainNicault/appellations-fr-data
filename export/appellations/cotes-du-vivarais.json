@@ -1,0 +1,154 @@
+{
+ "schema_version": 1,
+ "slug": "cotes-du-vivarais",
+ "nom": "Côtes du Vivarais",
+ "appellation_id": "appellation:cd58ffc4f84c623f96ed553c99525bf44b8dd86df78f49da9c8134a576bb69c6",
+ "douanes": [
+  "521"
+ ],
+ "siqo": {
+  "id_appellation": "289",
+  "appellation": "Côtes du Vivarais"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Côtes du Vivarais",
+  "via": "mere",
+  "bo_uuid": "2d9a3ab2-ed48-4059-ae9b-c2727a5234bb",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2d9a3ab2-ed48-4059-ae9b-c2727a5234bb",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2d9a3ab2-ed48-4059-ae9b-c2727a5234bb/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-09-22",
+  "objet": "Cahiers des charges du 22/09/2011",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 81,
+   "noms": "cotes du vivarais",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "f89db4aa097a1f4c56d3b1564f6c0a64076e228b1c93e6a28c69e25bb7fa9b9c",
+   "taille_octets": 1137943,
+   "pages": 182
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Côtes du Vivarais » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Ardèche",
+     "Gard"
+    ],
+    "communes": [
+     "Bidon",
+     "Gras",
+     "Labastide-de-Virac",
+     "Lagorce",
+     "Larnas",
+     "Orgnac-l’Aven",
+     "Saint-Montan",
+     "Saint-Remèze",
+     "Vinezac",
+     "Barjac",
+     "Le Garn",
+     "Issirac",
+     "Montclus",
+     "Saint-Privas-de-Champclos"
+    ],
+    "n_communes": 14
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes : - Département de l’Ardèche : Bidon, Gras, Labastide-de-Virac, Lagorce, Larnas, Orgnac-l’Aven, Saint- Montan, Saint-Remèze, Vinezac ; - Département du Gard : Barjac, Le Garn, Issirac, Montclus, Saint-Privas-de-Champclos."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : grenache N, syrah N ; Vins rouges et rosés - cépages accessoires : cinsaut N, marselan N. - ",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : grenache N, syrah N ; Vins rouges et rosés - cépages accessoires : cinsaut N, marselan N. - cépage principal : grenache blanc B ; - cépages complémentaires : clairette B, Vins blancs marsanne B ; - cépages accessoires : viognier B, roussanne B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement 3 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Côtes du Vivarais », non restreints à la dénomination « Côtes du Vivarais »."
+ }
+}

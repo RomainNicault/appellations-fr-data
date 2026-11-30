@@ -1,0 +1,134 @@
+{
+ "schema_version": 1,
+ "slug": "gevrey-chambertin",
+ "nom": "Gevrey-Chambertin",
+ "appellation_id": "appellation:d6e7b8ba11ab6141702db991bc1da25d4eea195d4931c19e88761213b40b0381",
+ "douanes": [
+  "248"
+ ],
+ "siqo": {
+  "id_appellation": "182",
+  "appellation": "Gevrey-Chambertin"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Gevrey-Chambertin",
+  "via": "mere",
+  "bo_uuid": "b0de3df4-2bfa-4b92-8e50-9fe5d7d24d73",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b0de3df4-2bfa-4b92-8e50-9fe5d7d24d73",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b0de3df4-2bfa-4b92-8e50-9fe5d7d24d73/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-10-24",
+  "objet": "Cahiers des charges du 24/10/2011",
+  "groupe": null,
+  "acte": {
+   "date": "2011-10-25",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 83,
+   "noms": "gevrey chambertin",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "3b1e8065ab6e49128013e23f54f3e9bf5eab94c1eb9b70ab53a0627c09fe50b3",
+   "taille_octets": 2017945,
+   "pages": 304
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Gevrey-Chambertin » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Brochon",
+     "Gevrey-Chambertin"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Côte-d’Or : Brochon et Gevrey-Chambertin."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Gevrey-Chambertin »",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Gevrey-Chambertin »",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Gevrey-Chambertin » 50 58 Vins susceptibles de bénéficier de la mention « premier cru » 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que 5 des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Gevrey-Chambertin », non restreints à la dénomination « Gevrey-Chambertin »."
+ }
+}

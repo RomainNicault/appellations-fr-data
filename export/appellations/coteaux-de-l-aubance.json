@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "slug": "coteaux-de-l-aubance",
+ "nom": "Coteaux de l'Aubance",
+ "appellation_id": "appellation:ce74d4b38c41e9e7c528262d4c5c1cb921a2fce73ad890adb969d7f2ca1e3a61",
+ "douanes": [
+  "211"
+ ],
+ "siqo": {
+  "id_appellation": "86",
+  "appellation": "Coteaux de l'Aubance"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Coteaux de l'Aubance",
+  "via": "nom",
+  "bo_uuid": "852ea5c9-1fb2-4f58-9c32-e5171af70cdb",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-852ea5c9-1fb2-4f58-9c32-e5171af70cdb",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-852ea5c9-1fb2-4f58-9c32-e5171af70cdb/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-12-05",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Coteaux de l’Aubance »- AGRT2527076",
+  "groupe": false,
+  "acte": {
+   "date": "2025-12-05",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 5 décembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Coteaux de l'Aubance »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000053043365"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "ba3eb02404e77acd48699f13f1ca56beffc2c4757cfbd49fdfb65fef0700ed53",
+   "taille_octets": 274535,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Coteaux de l’Aubance » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Maine-et-Loire"
+    ],
+    "communes": [
+     "Brissac Loire Aubance",
+     "Denée",
+     "Les Garennes sur Loire",
+     "Mozé-sur-Louet",
+     "Mûrs-Erigné",
+     "Saint-Melaine-sur-Aubance",
+     "Soulaines-sur-Aubance"
+    ],
+    "n_communes": 7
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes du département de Maine-et-Loire, sur la base du code officiel géographique de 2023 : Brissac Loire Aubance (pour le seul territoire des communes déléguées de Brissac-Quincé, Saint-Saturnin- sur-Loire et Vauchrétien), Denée, Les Garennes sur Loire, Mozé-sur-Louet, Mûrs-Erigné, Saint-Melaine-sur- Aubance, Soulaines-sur-Aubance. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du cépage chenin B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du cépage chenin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 35.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 40.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 35 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulières Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Coteaux de l’Aubance » et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre 60 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux de l’Aubance » affectée d’un coefficient k égal à 1,72."
+  },
+  "portee": "appellation"
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "schema_version": 1,
+ "slug": "pouilly-fuisse",
+ "nom": "Pouilly-Fuissé",
+ "appellation_id": "appellation:fef4164729796b9f892ec8136707f735497f1eef309578ed4cf53c4c3803b86b",
+ "douanes": [
+  "399"
+ ],
+ "siqo": {
+  "id_appellation": "216",
+  "appellation": "Pouilly-Fuissé"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Pouilly-Fuissé",
+  "via": "nom",
+  "bo_uuid": "4cfb89bd-e375-438d-90ff-d88fb1a54e0a",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-4cfb89bd-e375-438d-90ff-d88fb1a54e0a",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-4cfb89bd-e375-438d-90ff-d88fb1a54e0a/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2020-11-05",
+  "objet": "Cahier des charges de l’Appellation d’Origine Contrôlée « POUILLY-FUISSÉ »",
+  "groupe": false,
+  "acte": {
+   "date": "2020-11-05",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 5 novembre 2020 homologuant le cahier des charges de l'appellation d'origine contrôlée « Pouilly-Fuissé »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2020/11/5/AGRT2026784A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "152ec7d81ea0ae6126ef0f39c25e00a0635571a219063e3fad5acc9e0855839b",
+   "taille_octets": 689323,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Pouilly-Fuissé » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Chaintré",
+     "Fuissé",
+     "Solutré-Pouilly",
+     "Vergisson"
+    ],
+    "n_communes": 4
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Saône-et-Loire sur la base du code officiel géographique de l’année 2019 : Chaintré, Fuissé, Solutré-Pouilly et Vergisson. 1 Publié au BO agri le 26/11/2020 Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du seul cépage chardonnay B. 3 Publié au BO agri le 26/11/2020",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du seul cépage chardonnay B. 3 Publié au BO agri le 26/11/2020"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "« Pouilly-Fuissé »",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
+      "hl_ha": 56.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "« Pouilly-Fuissé »",
+      "hl_ha": 70.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
+      "hl_ha": 62.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR CONTRÔLEE - MENTION (hectolitres par hectare) (hectolitres par hectare) « Pouilly-Fuissé » 60 70 Vins susceptibles de bénéficier 56 62 de la mention « premier cru » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

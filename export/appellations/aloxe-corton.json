@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "slug": "aloxe-corton",
+ "nom": "Aloxe-Corton",
+ "appellation_id": "appellation:1d1cad9b69ea17139b4ee6839fca1b0bfbc2b254eb3901fffa201fda8d3f76e5",
+ "douanes": [
+  "241"
+ ],
+ "siqo": {
+  "id_appellation": "126",
+  "appellation": "Aloxe-Corton"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Aloxe-Corton",
+  "via": "mere",
+  "bo_uuid": "302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-10-24",
+  "objet": "Cahiers des charges du 24/10/2011",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 269,
+   "noms": "aloxe corton",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "f66be3e863b5c018bf7e6433b043af8e206985d3f100b79763c721484d3cb602",
+   "taille_octets": 2246192,
+   "pages": 284
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Aloxe-Corton » Vins tranquilles blancs ou rouges AOC « Aloxe-Corton » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Aloxe-Corton",
+     "Ladoix-Serrigny",
+     "Pernand-Vergelesses"
+    ],
+    "n_communes": 3
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des 1 communes suivantes du département de la Côte-d’Or : Aloxe-Corton, Ladoix-Serrigny et Pernand- Vergelesses."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépage accessoire : pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépage accessoire : pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Aloxe-Corton » / Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "AOC « Aloxe-Corton » / Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Aloxe-Corton » / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Aloxe-Corton » / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Aloxe-Corton » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Aloxe-Corton », non restreints à la dénomination « Aloxe-Corton »."
+ }
+}

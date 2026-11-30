@@ -1,0 +1,141 @@
+{
+ "schema_version": 1,
+ "slug": "haut-montravel",
+ "nom": "Haut-Montravel",
+ "appellation_id": "appellation:fe0b7abea92b44aaa7d043f6503bb2374c6b6b959747975a000842957fb76ca2",
+ "douanes": [
+  "133"
+ ],
+ "siqo": {
+  "id_appellation": "40",
+  "appellation": "Haut-Montravel"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Haut-Montravel",
+  "via": "mere",
+  "bo_uuid": "c142e23c-3854-4c0e-bdb3-97c3b983b620",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c142e23c-3854-4c0e-bdb3-97c3b983b620",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c142e23c-3854-4c0e-bdb3-97c3b983b620/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2014-06-26",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée \"Haut-Montravel , Référence NOR : AGRT1408554D",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "haut montravel",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "c182c18d9ac77be56d6972cc8a521b519fc0a44b226ada3d45dabaee53fa69e4",
+   "taille_octets": 148209,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Haut-Montravel » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Dordogne"
+    ],
+    "communes": [
+     "Bonneville-et-Saint-Avit-de-Fumadières",
+     "Fougueyrolles",
+     "Lamothe-Montravel",
+     "Montcaret",
+     "Montazeau",
+     "Montpeyroux",
+     "Nastringues",
+     "Port-Sainte-Foy-et-Ponchapt",
+     "Saint-Antoine-de-Breuilh",
+     "Saint-Méard-de-Gurçon",
+     "Saint-Michel-de-Montaigne",
+     "Saint-Vivien",
+     "Vélines"
+    ],
+    "n_communes": 13
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de la Dordogne : Bonneville-et-Saint-Avit-de-Fumadières, Fougueyrolles, Lamothe-Montravel, Montcaret, Montazeau, Montpeyroux, Nastringues, Port-Sainte-Foy-et-Ponchapt, Saint-Antoine-de-Breuilh, Saint-Méard-de-Gurçon, Saint-Michel-de-Montaigne, Saint-Vivien et Vélines."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. 1 Publié au BO-AGRI le 26 j",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "ondenc",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. 1 Publié au BO-AGRI le 26 juin 2014"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 25.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 30.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières Sur une même superficie déterminée de vignes en production, il peut être revendiqué à la fois l'appella- tion d'origine contrôlée « Haut-Montravel » et l'appellation d'origine contrôlée « Côtes de Montravel ». Dans ce cas, la quantité déclarée en appellation d’origine contrôlée « Côtes de Montravel » ne doit pas être supérieure à la différence entre le rendement annuel autorisé en appellation d’origine contrôlée « Côtes de Montravel » et la quantité déclarée en appellation d’origine contrôlée « Haut-Montravel », affectée d’un coefficient k. Ce coefficient k est égal au quotient du rendement annuel autorisé de l’appellation d’origine contrôlée « Côtes de Montravel » sur le rendement annuel autorisé de l’appellation d’origine contrôlée « Haut- Montravel »."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Haut-Montravel », non restreints à la dénomination « Haut-Montravel »."
+ }
+}

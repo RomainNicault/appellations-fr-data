@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "slug": "st-aubin",
+ "nom": "St-Aubin",
+ "appellation_id": "appellation:87b2605755be9db92fc0221a0b73666b97aa1485eeba225459b20a41f7533800",
+ "douanes": [
+  "426"
+ ],
+ "siqo": {
+  "id_appellation": "227",
+  "appellation": "Saint-Aubin"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Saint-Aubin",
+  "via": "mere",
+  "bo_uuid": "ebbf3fef-7ba9-449c-bbeb-75e54f694efb",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ebbf3fef-7ba9-449c-bbeb-75e54f694efb",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ebbf3fef-7ba9-449c-bbeb-75e54f694efb/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2013-12-02",
+  "objet": "Cahier des charges d'une AOC",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "saint aubin",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "05d7d1acfe119ecb06310fee04c8d677d8e5013fbe2064a76ba94c259a782ea1",
+   "taille_octets": 170939,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, DÉNOMINATION COULEUR ET TYPE DE PRODUIT GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Saint-Aubin » Vins tranquilles blancs ou rouges 1 Publié au BO du MAAF n° 49 du 6 décembre 2013 AOC « Saint-Aubin » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune »"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Saint-Aubin"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune de Saint-Aubin dans le département de la Côte-d’Or."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Saint-Aubin » / Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "AOC « Saint-Aubin » / Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Saint-Aubin » / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Saint-Aubin » / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Saint-Aubin » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; 6 Publié au BO du MAAF n° 49 du 6 décembre 2013 - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Saint-Aubin », non restreints à la dénomination « St-Aubin »."
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "schema_version": 1,
+ "slug": "cremant-de-limoux",
+ "nom": "Crémant de Limoux",
+ "appellation_id": "appellation:ebc8ceadc352eb19949a2cb75d4847ad8f2276f9c7316036548bed3e399ea784",
+ "douanes": [
+  "484"
+ ],
+ "siqo": {
+  "id_appellation": "250",
+  "appellation": "Crémant de Limoux"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Crémant de Limoux",
+  "via": "nom",
+  "bo_uuid": "5fe43c36-3965-4cc4-ba5c-1d08597684ef",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5fe43c36-3965-4cc4-ba5c-1d08597684ef",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5fe43c36-3965-4cc4-ba5c-1d08597684ef/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2017-10-10",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Crémant de Limoux »",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 10 octobre 2017",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000035817136&fastPos=1&fastReqId=1926871781&categorieLien=id&oldAction=rechTexte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "1b4307c3ee560f189dfcaf195c940706654ea6b5018533cad2a8d1cd69e75831",
+   "taille_octets": 176740,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rose"
+    ],
+    "types": [
+     "mousseux"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Crémant de Limoux » est réservée aux vins mousseux blancs ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude"
+    ],
+    "communes": [
+     "Ajac",
+     "Alet-les-Bains",
+     "Antugnac",
+     "Bouriège",
+     "Campagne-sur-Aude",
+     "Cassaignes",
+     "Castelreng",
+     "Cépie",
+     "Conilhac-de-la-Montagne",
+     "Couiza",
+     "Cournanel",
+     "Coustaussa",
+     "La Digne-d’Amont",
+     "La Digne-d’Aval",
+     "Espéraza",
+     "Fa",
+     "Festes-et-Saint-André",
+     "Gaja-et-Villedieu",
+     "Gardie",
+     "Ladern-sur-Lauquet",
+     "Limoux",
+     "Loupia",
+     "Luc-sur-Aude",
+     "Magrie",
+     "Malras",
+     "Montazels",
+     "Pauligne",
+     "Peyrolles",
+     "Pieusse",
+     "Pomas",
+     "Roquetaillade",
+     "Rouffiac-d’Aude",
+     "Saint-Couat-du-Razès",
+     "Saint-Hilaire",
+     "Saint-Polycarpe",
+     "La Serpent",
+     "Serres",
+     "Tourreilles",
+     "Villar-Saint-Anselme",
+     "Villebazy",
+     "Villelongue-d’Aude"
+    ],
+    "n_communes": 41
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes du département de l’Aude : Ajac, Alet-les-Bains, Antugnac, Bouriège, Campagne-sur-Aude, Cassaignes, Castelreng, Cépie, Conilhac-de-la-Montagne, Couiza, Cournanel, Coustaussa, La Digne-d’Amont, La Digne-d’Aval, Espéraza, Fa, Festes-et-Saint- André, Gaja-et-Villedieu, Gardie, Ladern-sur-Lauquet, Limoux, Loupia, Luc-sur-Aude, Magrie, Malras, Montazels, Pauligne, Peyrolles, Pieusse, Pomas, Roquetaillade, Rouffiac-d’Aude, Saint- Couat-du-Razès, Saint-Hilaire, Saint-Polycarpe, La Serpent, Serres, Tourreilles, Villar-Saint-Anselme, Villebazy et Villelongue-d’Aude."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement 1 Publié au BO-AGRI le 19 octobre 2017 Les vins sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages complémentaires : chenin B, mauzac B et pinot noir N.",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mauzac",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement 1 Publié au BO-AGRI le 19 octobre 2017 Les vins sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages complémentaires : chenin B, mauzac B et pinot noir N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 70.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 2°- Rendement butoir 3 Publié au BO-AGRI le 19 octobre 2017 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 78 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre. - Le taux de « rebêches » visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "portee": "appellation"
+ }
+}

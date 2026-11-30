@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "slug": "fixin",
+ "nom": "Fixin",
+ "appellation_id": "appellation:39d825c3d73b5edc13f249f5b910940b13378ca6e308b119600caeccd868390d",
+ "douanes": [
+  "246"
+ ],
+ "siqo": {
+  "id_appellation": "180",
+  "appellation": "Fixin"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Fixin",
+  "via": "nom",
+  "bo_uuid": "5ae322f4-9fc0-4255-8b45-7f40385e17f6",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5ae322f4-9fc0-4255-8b45-7f40385e17f6",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5ae322f4-9fc0-4255-8b45-7f40385e17f6/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-11-19",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Fixin » homologué par l'arrêté du 19 novembre 2024 publié au JORF du 21 novembre 2024",
+  "groupe": false,
+  "acte": {
+   "date": "2024-11-19",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 19 novembre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Fixin »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050627173?init=true&page=1&query=+AGRT2429483A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "5924406c485e04f94780e4b9c007d64b55223e16889ce5378377adc32a3d601a",
+   "taille_octets": 333669,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Fixin » Vins tranquilles blancs ou rouges AOC « Fixin » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et suivie Vins tranquilles blancs ou rouges du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Brochon",
+     "Fixin"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1°- Aire géographique 1/16 La récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu sur le territoire des communes suivantes du département de la Côte-d’Or selon le code officiel géographique de l’année 2024 : Brochon et Fixin. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement 3/16 a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Fixin » / Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "AOC « Fixin » / Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Fixin » / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Fixin » / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Fixin » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

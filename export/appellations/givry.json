@@ -1,0 +1,172 @@
+{
+ "schema_version": 1,
+ "slug": "givry",
+ "nom": "Givry",
+ "appellation_id": "appellation:f105bb1337a715c79051fb7c342f93ef8b599e45148a2dcd6580fd9fddf00024",
+ "douanes": [
+  "368"
+ ],
+ "siqo": {
+  "id_appellation": "183",
+  "appellation": "Givry"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Givry",
+  "via": "mere",
+  "bo_uuid": "1fbaf2c5-d402-4eae-87ac-c9f35fdd144a",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbaf2c5-d402-4eae-87ac-c9f35fdd144a",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbaf2c5-d402-4eae-87ac-c9f35fdd144a/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": null,
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2011-11-09",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 73,
+   "noms": "givry",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "f2784d603efbb5c39a873b87c756e7aec64f7b8a9247abbc4b8e6526ad2dd95d",
+   "taille_octets": 791388,
+   "pages": 99
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Givry » Vins tranquilles blancs ou rouges 1 AOC « Givry » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Dracy-le-Fort",
+     "Givry",
+     "Jambles"
+    ],
+    "n_communes": 3
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Saône-et-Loire : Dracy-le-Fort, Givry et Jambles."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages accessoires : pinot blanc B et pinot gris G.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B et pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement 3 a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages accessoires : pinot blanc B et pinot gris G. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B et pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Givry» / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Givry» / Vins rouges",
+      "hl_ha": 54.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 52.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Givry» / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Givry» / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Givry» Vins blancs 60 64 Vins rouges 54 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 58 62 Vins rouges 52 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Givry », non restreints à la dénomination « Givry »."
+ }
+}

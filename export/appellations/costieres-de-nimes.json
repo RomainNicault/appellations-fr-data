@@ -1,0 +1,250 @@
+{
+ "schema_version": 1,
+ "slug": "costieres-de-nimes",
+ "nom": "Costières de Nîmes",
+ "appellation_id": "appellation:1ad23516013dc80d0b08b8e66dfd64751dae115a51b96270d576a29c1d37f003",
+ "douanes": [
+  "554"
+ ],
+ "siqo": {
+  "id_appellation": "256",
+  "appellation": "Costières de Nîmes"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Costières de Nîmes",
+  "via": "nom",
+  "bo_uuid": "424e56b0-43a9-469b-8e3b-c6d53a046b2c",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-424e56b0-43a9-469b-8e3b-c6d53a046b2c",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-424e56b0-43a9-469b-8e3b-c6d53a046b2c/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-11-03",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Costières de Nîmes »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-11-03",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 3 novembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Costières de Nîmes »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055078398?fonds=ALL&init=true&page=1&query=AGRT2624712A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "393a8e1830d81038bf280be09684a97fc91fd721614b50a5e720dd943f0b1965",
+   "taille_octets": 410403,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Costières de Nîmes » suivie ou non de la mention « Villages » est réservée aux vins tranquilles rouges, rosés et blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gard"
+    ],
+    "communes": [
+     "Aubord",
+     "Beaucaire",
+     "Beauvoisin",
+     "Bellegarde",
+     "Bernis",
+     "Bezouce",
+     "Bouillargues",
+     "Le Cailar",
+     "Caissargues",
+     "Garons",
+     "Générac",
+     "Jonquières-Saint-Vincent",
+     "Lédenon",
+     "Manduel",
+     "Meynes",
+     "Milhaud",
+     "Nîmes",
+     "Redessan",
+     "Rodilhan",
+     "Saint-Gilles",
+     "Sernhac",
+     "Uchaud",
+     "Vauvert",
+     "Vestric-et-Candiac"
+    ],
+    "n_communes": 24
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département du Gard, sur la base du code officiel géographique de l’année 2023 : Aubord, Beaucaire, Beauvoisin, Bellegarde, Bernis, Bezouce, Bouillargues, Le Cailar, Caissargues, Garons, Générac, Jonquières-Saint-Vincent, Lédenon, Manduel, Meynes, Milhaud, Nîmes, Redessan, Rodilhan, Saint-Gilles, Sernhac, Uchaud, Vauvert, Vestric-et-Candiac. Les documents cartographiques représentant l’aire géographique définitive sont consultables sur le site internet de l’INAO."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : grenache N, mourvèdre N, syrah N ; - cépages accessoires : carignan N, cinsaut N, marselan N. ; - variétés « d’in",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "sous_convention": [
+      {
+       "nom": "montepulciano",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "morrastel",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins blancs sont issus des cépages suivants : - cépages principaux : grenache blanc B, marsanne B, roussanne B ; - cépages accessoires : bourboulenc B, clairette B, macabeu B, vermentino B, v",
+     "couleurs": [
+      "blanc"
+     ],
+     "sous_convention": [
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "souvignier gris",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "tourbat",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : grenache N, mourvèdre N, syrah N ; - cépages accessoires : carignan N, cinsaut N, marselan N. ; - variétés « d’intérêt à fin d’adaptation » : Montepulciano N, Morrastel N sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent. b) - Les vins blancs sont issus des cépages suivants : - cépages principaux : grenache blanc B, marsanne B, roussanne B ; - cépages accessoires : bourboulenc B, clairette B, macabeu B, vermentino B, viognier B. ; - variétés « d’intérêt à fin d’adaptation » : Piquepoul blanc B, Souvignier gris Rs, Tourbat B sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Costières de Nîmes » / Vins rouges et rosés",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » suivie de la mention « Villages » / Vins rouges et rosés",
+      "hl_ha": 53.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » suivie de la mention « Villages » / Vins blancs",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Costières de Nîmes » / Vins rouges et rosés",
+      "hl_ha": 66.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » / Vins blancs",
+      "hl_ha": 70.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » suivie de la mention « Villages » / Vins rouges et rosés",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "AOC « Costières de Nîmes » suivie de la mention « Villages » / Vins blancs",
+      "hl_ha": 65.0
+     }
+    ]
+   },
+   "brut": "1°- Rendements Les rendements et rendements butoirs visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés comme suit : 5 Publié au BO Agri du MAASA le 19 novembre 2026 APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR CONTRÔLÉE, MENTION, (hectolitre par hectare) (hectolitre par hectare) COULEUR DES VINS AOC « Costières de Nîmes » Vins rouges et rosés 60 66 Vins blancs 60 70 AOC « Costières de Nîmes » suivie de la mention « Villages » Vins rouges et rosés 53 58 Vins blancs 55 65 2°- Entrée en production des jeunes vignes ENTRÉE EN PRODUCTION ENTRÉE EN PRODUCTION DES JEUNES VIGNES DES JEUNES VIGNES APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, (PLANTATION EN PLACE (GREFFAGE EN PLACE COULEUR DES VINS RÉALISÉE AVANT LE 31 RÉALISÉ AVANT LE 31 JUILLET) JUILLET) AOC « Costières de Nîmes » A partir de la 3ème année A partir de la 2ème année Vins rouges suivant celle de la plantation suivant celle du greffage A partir de la 2ème année A partir de la 1ère année suivant Vins rosés et blancs suivant celle de la plantation celle du greffage AOC « Costières de Nîmes » suivie de la mention « Villages » A partir de la 5ème année Vins rouges - suivant celle de la plantation A partir de la 4ème année Vins rosés et blancs - suivant celle de la plantation Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé qu’aux vins provenant des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

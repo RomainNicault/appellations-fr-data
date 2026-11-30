@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "slug": "picpoul-de-pinet",
+ "nom": "Picpoul de Pinet",
+ "appellation_id": "appellation:d61a298b671cafde79143fa5cb61229d93180bbb71514f6de2ce13842efe60c5",
+ "douanes": [
+  "512"
+ ],
+ "siqo": {
+  "id_appellation": "733",
+  "appellation": "Picpoul de Pinet"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Picpoul de Pinet",
+  "via": "nom",
+  "bo_uuid": "dc09ed16-3b99-45bc-b1f4-9a5fceebd3ec",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc09ed16-3b99-45bc-b1f4-9a5fceebd3ec",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc09ed16-3b99-45bc-b1f4-9a5fceebd3ec/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-12-09",
+  "objet": "Cahier des charges de l’appellation d’origine protégée « Picpoul de Pinet », homologué par arrêté du 09 décembre 2024 (AGRT2428438A)",
+  "groupe": false,
+  "acte": {
+   "date": "2024-12-09",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l'appellation d'origine protégée « Picpoul de Pinet »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050764017?init=true&page=1&query=+AGRT2428438A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "ec8b648c15c248882855ff29b7cca4c48ed0cde898c53e41e057f520014d0841",
+   "taille_octets": 324939,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine protégée « Picpoul de Pinet » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Hérault"
+    ],
+    "communes": [
+     "Castelnau-de-Guers",
+     "Florensac",
+     "Mèze",
+     "Montagnac",
+     "Pinet",
+     "Pomérols"
+    ],
+    "n_communes": 6
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de l’Hérault : Castelnau-de-Guers, Florensac, Mèze, Montagnac, Pinet, Pomérols."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus exclusivement du cépage piquepoul B. Publié au BO agri du MASAF le 19 décembre 2024",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus exclusivement du cépage piquepoul B. Publié au BO agri du MASAF le 19 décembre 2024"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 66.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 72.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare ; b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 72 hectolitres par hectare. 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - des parcelles de jeune vigne qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeune vigne qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

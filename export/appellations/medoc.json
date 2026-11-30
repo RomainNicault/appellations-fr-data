@@ -1,0 +1,238 @@
+{
+ "schema_version": 1,
+ "slug": "medoc",
+ "nom": "Médoc",
+ "appellation_id": "appellation:defd12105e57aa907fa88867178f8f75a0025d6e2164dbb723da988a751c35c4",
+ "douanes": [
+  "143"
+ ],
+ "siqo": {
+  "id_appellation": "53",
+  "appellation": "Médoc"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Médoc",
+  "via": "nom",
+  "bo_uuid": "215c7e43-3794-4aea-b062-4ed370573b8c",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-215c7e43-3794-4aea-b062-4ed370573b8c",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-215c7e43-3794-4aea-b062-4ed370573b8c/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-07-31",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « MÉDOC », homologué par arrêté du 31 juillet 2025 (AGRT2518121A)",
+  "groupe": false,
+  "acte": {
+   "date": "2025-07-31",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 31 juillet 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Médoc »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/7/31/AGRT2518121A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "c44405033996057f21ff9de67a3fc227f0844178e6fdd4d649dcd2587f90cf61",
+   "taille_octets": 497319,
+   "pages": 17
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Médoc » est réservée aux vins tranquilles blancs ou rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Arcins",
+     "Arsac",
+     "Avensan",
+     "Bégadan",
+     "Blaignan-Prignac",
+     "Blanquefort",
+     "Castelnau-de-Médoc",
+     "Cissac-Médoc",
+     "Civrac-en-Médoc",
+     "Couquèques",
+     "Cussac-Fort-Médoc",
+     "Gaillan-en-Médoc",
+     "Grayan-et-l’Hôpital",
+     "Jau-Dignac-et-Loirac",
+     "Labarde",
+     "Lamarque",
+     "Lesparre-Médoc",
+     "Listrac-Médoc",
+     "Ludon-Médoc",
+     "Macau",
+     "Margaux-Cantenac",
+     "Moulis-en-Médoc",
+     "Naujac-sur-Mer",
+     "Ordonnac",
+     "Parempuyre",
+     "Pauillac",
+     "Le Pian-Médoc",
+     "Queyrac",
+     "Saint-Aubin-de-Médoc",
+     "Saint-Christoly-Médoc",
+     "Saint-Estèphe",
+     "Saint-Germain-d’Esteuil",
+     "Saint-Julien-Beychevelle",
+     "Saint-Laurent-Médoc",
+     "Saint-Médard-en-Jalles",
+     "Saint-Sauveur",
+     "Saint-Seurin-de-Cadourne",
+     "Saint-Vivien-de-Médoc",
+     "Saint-Yzans-de-Médoc",
+     "Sainte-Hélène",
+     "Salaunes",
+     "Soulac-sur-Mer",
+     "Soussans",
+     "Le Taillan-Médoc",
+     "Talais",
+     "Valeyrac",
+     "Vendays-Montalivet",
+     "Vensac",
+     "Le Verdon-sur-Mer",
+     "Vertheuil"
+    ],
+    "n_communes": 50
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er mars 2024 : Arcins, Arsac, Avensan, Bégadan, Blaignan-Prignac, Blanquefort, Castelnau-de-Médoc, Cissac-Médoc, Civrac-en-Médoc, Couquèques, Cussac-Fort-Médoc, Gaillan-en-Médoc, Grayan-et- l’Hôpital, Jau-Dignac-et-Loirac, Labarde, Lamarque, Lesparre-Médoc, Listrac-Médoc, Ludon-Médoc, Macau, Margaux-Cantenac, Moulis-en-Médoc, Naujac-sur-Mer, Ordonnac, Parempuyre, Pauillac, Le Pian-Médoc, Queyrac, Saint-Aubin-de-Médoc, Saint-Christoly-Médoc, Saint-Estèphe, Saint-Germain- d’Esteuil, Saint-Julien-Beychevelle, Saint-Laurent-Médoc, Saint-Médard-en-Jalles, Saint-Sauveur, Saint-Seurin-de-Cadourne, Saint-Vivien-de-Médoc, Saint-Yzans-de-Médoc, Sainte-Hélène, Salaunes, Soulac-sur-Mer, Soussans, Le Taillan-Médoc, Talais, Valeyrac, Vendays-Montalivet, Vensac, Le Verdon-sur-Mer et Vertheuil."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) Les vins blancs sont issus des cépages suivants : - muscadelle B, sauvignon B, sauvignon gris G, sémillon B. - et des variétés alvarinho B, floréal B, liliorila B, sauvignac B et souvignier gris, s",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "des variétés alvarinho",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) Les vins rouges sont issus des cépages suivants : - cabernet franc N, cabernet-sauvignon N, carmenère N, merlot N, cot N (ou malbec) et petit verdot N. - et des variétés arinarnoa N, castets N mars",
+     "couleurs": [
+      "rouge"
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "des variétés arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement a) Les vins blancs sont issus des cépages suivants : - muscadelle B, sauvignon B, sauvignon gris G, sémillon B. - et des variétés alvarinho B, floréal B, liliorila B, sauvignac B et souvignier gris, sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 29 et 30 Juin 2023. b) Les vins rouges sont issus des cépages suivants : - cabernet franc N, cabernet-sauvignon N, carmenère N, merlot N, cot N (ou malbec) et petit verdot N. - et des variétés arinarnoa N, castets N marselan N, et touriga nacional N, sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 2 et 3 Juin 2021, sans préjudice des conventions jusqu’alors conclues sous l’empire des formats antérieurs."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 65.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

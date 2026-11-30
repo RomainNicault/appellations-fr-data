@@ -1,0 +1,284 @@
+{
+ "schema_version": 1,
+ "slug": "st-chinian",
+ "nom": "St-Chinian",
+ "appellation_id": "appellation:77581ee891890b0d1190f12ab80911370d59ff9870dcd2f464f3f6eafb9c981d",
+ "douanes": [
+  "518"
+ ],
+ "siqo": {
+  "id_appellation": "263",
+  "appellation": "Saint-Chinian"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Saint-Chinian",
+  "via": "nom",
+  "bo_uuid": "7814466a-acd3-408c-b277-b5f50c54e624",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7814466a-acd3-408c-b277-b5f50c54e624",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7814466a-acd3-408c-b277-b5f50c54e624/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-12-09",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « SAINT-CHINIAN », homologué par arrêté du 9 décembre 2024 (AGRT2428436A)",
+  "groupe": false,
+  "acte": {
+   "date": "2024-12-09",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Saint-Chinian »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050764002?init=true&page=1&query=agrt2428436a&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "7e7d2a3b72feb33daa9826624e4d1a4b9ab6da015ea3d91e6c40d3bb81400582",
+   "taille_octets": 493827,
+   "pages": 18
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Saint-Chinian » est réservée aux vins tranquilles rouges, rosés et blancs. Les dénominations géographiques complémentaires « Berlou » et « Roquebrun » sont réservées aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude Argeliers",
+     "Hérault",
+     "Hérault Autignac"
+    ],
+    "communes": [
+     "Assignan",
+     "Babeau-Bouldoux",
+     "Berlou",
+     "Causses-et-Veyran",
+     "Cazedarnes",
+     "Cébazan",
+     "Cessenon-sur-Orb",
+     "Creissan",
+     "Cruzy",
+     "Ferrières-Poussarou",
+     "Murviel-lès-Béziers",
+     "Pierrerue",
+     "Prades-sur-Vernazobre",
+     "Puisserguier",
+     "Quarante",
+     "Roquebrun",
+     "Saint-Chinian",
+     "Saint-Nazaire-de-Ladarez",
+     "Vieussan",
+     "Villespassans",
+     "Département de l’Aude Argeliers",
+     "Bize-Minervois",
+     "Ouveillan",
+     "Département de l’Hérault Autignac",
+     "Cabrerolles",
+     "Capestang",
+     "Cazouls-lès-Béziers",
+     "Les Aires",
+     "Maureilhan",
+     "Mons",
+     "Montouliers",
+     "Olargues",
+     "Pailhès",
+     "Pardailhan",
+     "Riols",
+     "Saint-Etienne-d’Albagnan",
+     "Saint-Geniès-de-Fontedit",
+     "Saint-Jean-de-Minervois",
+     "Thézan-lès-Béziers"
+    ],
+    "n_communes": 39
+   },
+   "brut": "1o Aire géographique : a) La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault, sur la base du code officiel géographique de l’année 2023 : Assignan, Babeau-Bouldoux, Berlou, Causses-et-Veyran, Cazedarnes, Cébazan, Cessenon-sur-Orb, Creissan, Cruzy, Ferrières-Poussarou, Murviel-lès-Béziers, Pierrerue, Prades-sur-Vernazobre, Puisserguier, Quarante, Roquebrun, Saint-Chinian, Saint-Nazaire-de-Ladarez, Vieussan, Villespassans. b) Pour la dénomination géographique complémentaire « Berlou », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault : Berlou, Cessenon-sur-Orb, Prades-sur-Vernazobre, Roquebrun, Vieussan. c) Pour la dénomination géographique complémentaire « Roquebrun », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault : Cessenon-sur-Orb, Roquebrun, Saint-Nazaire-de-Ladarez, Vieussan. 2o Aire parcellaire délimitée : a) Les vins sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent du 18 février 1982 et du 30 novembre 2023. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o a les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. b) Les vins susceptibles de bénéficier de la dénomination géographique complémentaire « Berlou » sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 11 et 12 février 2004. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o b les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. Publié au BO agri du MASAF le 19 décembre 2024 c) Les vins susceptibles de bénéficier de la dénomination géographique complémentaire « Roquebrun » sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 11 et 12 février 2004. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o c les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. 3o Aire de proximité immédiate : a) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins est constituée par le territoire des communes suivantes sur la base du code officiel géographique de l’année 2023 : Département de l’Aude Argeliers, Bize-Minervois, Ouveillan ; Département de l’Hérault Autignac, Cabrerolles, Capestang, Cazouls-lès-Béziers, Les Aires, Maureilhan, Mons, Montouliers, Olargues, Pailhès, Pardailhan, Riols, Saint-Etienne-d’Albagnan, Saint-Geniès-de-Fontedit, Saint-Jean-de- Minervois, Thézan-lès-Béziers. b) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins susceptibles de bénéficier de la dénomination géographique complémentaire « Berlou » est constituée par le territoire des communes suivantes du département de l’Hérault : Assignan, Babeau- Bouldoux, Capestang, Causses-et-Veyran, Cazedarnes, Cazouls-lès-Béziers, Cébazan, Creissan, Cruzy, Ferrières-Poussarou, Murviel-lès-Béziers, Pierrerue, Puisserguier, Quarante, Saint-Chinian, Saint-Nazaire- de-Ladarez, Villespassans. c) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins susceptibles de bénéficier de la dénomination géographique complémentaire « Roquebrun » est constituée par le territoire des communes suivantes du département de l’Hérault : Causses-et-Veyran, Murviel-lès-Béziers."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "L’encépagement est compris comme celui de la totalité des parcelles de l’exploitation produisant le vin de l’appellation d’origine contrôlée complétée ou non par une dénomination géographique compléme",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "morrastel",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "œillade",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "terret",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "cinsault",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "proportion de mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "rivairenc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "L’encépagement est compris comme celui de la totalité des parcelles de l’exploitation produisant le vin de l’appellation d’origine contrôlée complétée ou non par une dénomination géographique complémentaire, pour la couleur considérée. 1o -Encépagement : Les vins sont issus des cépages suivants : DÉNOMINATIONS GÉOGRAPHIQUES ENCÉPAGEMENT COMPLÉMENTAIRES, couleur des vins Cépages principaux : carignan N, cinsaut N, grenache N, lledoner pelut N, mourvèdre N, syrah N Cépages accessoires : piquepoul N, rivairenc N. Vins rouges Et les variétés suivantes : counoise N, marselan N, morrastel N, œillade N, terret N, sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent. Publié au BO agri du MASAF le 19 décembre 2024 Cépages principaux : carignan N, cinsaut N, grenache N, lledoner pelut N, mourvèdre N, syrah N Cépages accessoires : piquepoul N, rivairenc N, grenache B, grenache G, marsanne B, roussanne B, vermentino B, bourboulenc B, carignan B, clairette B, viognier B. Vins rosés Et les variétés suivantes : counoise N, marselan N, morrastel N, œillade N, terret N, piquepoul B, terret B sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent. Cépages principaux : grenache blanc B, marsanne B, roussanne B, vermentino B Cépages accessoires : bourboulenc B, carignan blanc B, clairette B, grenache G, viognier B Vins blancs Et les variétés suivantes : piquepoul B, terret B sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent. Dénomination géographique Cépages principaux : grenache N, mourvèdre N, syrah N complémentaire « Berlou » Cépage complémentaire : carignan N Dénomination géographique Cépages principaux : grenache N, syrah N complémentaire « Roquebrun » Cépages accessoires : carignan N, mourvèdre N 2o- Règles de proportion à l’exploitation : DÉNOMINATIONS GÉOGRAPHIQUES RÈGLES DE PROPORTION COMPLÉMENTAIRES, à l’exploitation couleur des vins Vins rouges La proportion de l’ensemble des cépages principaux est supérieure ou égale à 60% de l’encépagement ; la proportion des cépages carignan N et cinsault N, ensemble ou séparément, est inférieure ou égale à 50%. Deux cépages sont obligatoirement présents dans l’encépagement. La proportion des variétés d’intérêt à fin d’adaptation counoise N, marselan N, morrastel N, œillade N, terret N est inférieure ou égale à 5% de l’encépagement. Vins rosés La proportion de l’ensemble des cépages principaux est supérieure ou égale à 60% de l’encépagement ; la proportion des cépages carignan N et cinsault N, ensemble ou séparement, est inférieure ou égale à 50%. Deux cépages sont obligatoirement présents dans l’encépagement. La proportion des variétés d’intérêt à fin d’adaptation counoise N, marselan N, morrastel N, œillade N, terret N, piquepoul B, terret B est inférieure ou égale à 5% de l’encépagement. Publié au BO agri du MASAF le 19 décembre 2024 Vins blancs La proportion de l’ensemble des cépages principaux est supérieure ou égale à 70% de l’encépagement ; Deux cépages sont obligatoirement présents dans l’encépagement. La proportion du cépage grenache blanc B est supérieure ou égale à 20% de l’encépagement ; La proportion du cépage viognier B est inférieure ou égale à 10% de l’encépagement ; La proportion des variétés d’intérêt à fin d’adaptation piquepoul B, terret B est inférieure ou égale à 5% de l’encépagement. Dénomination géographique La proportion de l’ensemble des cépages principaux est complémentaire « Berlou » supérieure ou égale à 60 % de l’encépagement ; La proportion du cépage carignan N est supérieure ou égale à 30 % de l’encépagement ; La proportion de chacun des deux cépages grenache N et syrah N est supérieure ou égale à 20 % de l’encépagement. Dénomination géographique La proportion de l’ensemble des cépages grenache N, complémentaire « Roquebrun » mourvèdre N et syrah N est supérieure ou égale à 70 % de l’encépagement ; La proportion du cépage syrah N est supérieure ou égale à 25 % de l’encépagement ; La proportion du cépage grenache N est supérieure ou égale à 20 % de l’encépagement ; La proportion de mourvèdre N est inférieure ou égale à 30 % de l’encépagement. Ces règles de proportion ne s'appliquent pas aux opérateurs producteurs de raisins ne vinifiant pas leur production, et dont l’exploitation dispose d’une superficie classée au sein de l’aire parcellaire délimitée inférieure ou égale à 1,50 hectare."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": []
+   },
+   "brut": "o 1 Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : DÉNOMINATIONS RENDEMENT GÉOGRAPHIQUES couleur (en hectolitres par hectare) des vins Vins blancs 50 Vins rosés 54 Vins rouges 45 Dénomination géographique complémentaire « Berlou » 40 Dénomination géographique complémentaire « Roquebrun » 40 2o Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : DÉNOMINATIONS RENDEMENT BUTOIR GÉOGRAPHIQUES couleur (en hectolitres par hectare) des vins Vins blancs 65 Vins rosés 60 Vins rouges 54 Dénomination géographique complémentaire « Berlou » 50 Publié au BO agri du MASAF le 19 décembre 2024 Dénomination géographique complémentaire « Roquebrun » 50 3o Entrée en production des jeunes vignes : APPELLATION D’ORIGINE CONTRÔLÉE dénominations ENTRÉE EN PRODUCTION géographiques complémentaires AOC « Saint-Chinian » Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Dénomination géographique Le bénéfice de l’appellation d’origine contrôlée ne peut être complémentaire « Berlou » accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la neuvième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la huitième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessus relatives aux plantations en place et au greffage en place. Dénomination géographique Le bénéfice de l’appellation d’origine contrôlée ne peut être complémentaire « Roquebrun » accordé aux vins provenant : - De parcelles de jeunes vignes qu’à partir de la quatrième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet pour les cépages grenache N, mourvèdre N et syrah N, et à partir de la neuvième année qui suit celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet pour le cépage carignan N ; - Des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, pour les cépages grenache N, mourvèdre N et syrah N, et à partir de la huitième année qui suit celle au cours de laquelle le Publié au BO agri du MASAF le 19 décembre 2024 greffage sur place a été réalisé avant le 31 juillet pour le cépage carignan N ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessus relatives aux plantations en place et au greffage en place. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

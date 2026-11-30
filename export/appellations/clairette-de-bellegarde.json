@@ -1,0 +1,111 @@
+{
+ "schema_version": 1,
+ "slug": "clairette-de-bellegarde",
+ "nom": "Clairette de Bellegarde",
+ "appellation_id": "appellation:a7f214f409539f48e8979bd0dbe09de3c027bc6bc358f9617728712313357b37",
+ "douanes": [
+  "490"
+ ],
+ "siqo": {
+  "id_appellation": "252",
+  "appellation": "Clairette de Bellegarde"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Clairette de Bellegarde",
+  "via": "mere",
+  "bo_uuid": "302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-10-24",
+  "objet": "Cahiers des charges du 24/10/2011",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 213,
+   "noms": "clairette de bellegarde",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "f66be3e863b5c018bf7e6433b043af8e206985d3f100b79763c721484d3cb602",
+   "taille_octets": 2246192,
+   "pages": 284
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Clairette de Bellegarde » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gard"
+    ],
+    "communes": [
+     "Bellegarde"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire de la commune de Bellegarde, dans le département du Gard."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus exclusivement du cépage clairette B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus exclusivement du cépage clairette B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 68.0
+     }
+    ]
+   },
+   "brut": "2 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 68 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Clairette de Bellegarde », non restreints à la dénomination « Clairette de Bellegarde »."
+ }
+}

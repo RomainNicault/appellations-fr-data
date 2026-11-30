@@ -1,0 +1,279 @@
+{
+ "schema_version": 1,
+ "slug": "pierrevert",
+ "nom": "Pierrevert",
+ "appellation_id": "appellation:b3f62d3fd8cfb853335024b7b8e2ab257b23163dfd6df23ae043fde80291ba6c",
+ "douanes": [
+  "529"
+ ],
+ "siqo": {
+  "id_appellation": "290",
+  "appellation": "Pierrevert"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "source_hors_bo",
+  "recherche": "Pierrevert",
+  "via": "nom",
+  "bo_uuid": null,
+  "page_url": "https://igp.vins.24eme.fr/documents/alpesdusud/2026-08-01_TEXTEOFFICIEL_Cahier%20des%20charges%20AOP%20Pierrevert.pdf",
+  "pdf_url": "https://igp.vins.24eme.fr/documents/alpesdusud/2026-08-01_TEXTEOFFICIEL_Cahier%20des%20charges%20AOP%20Pierrevert.pdf",
+  "type_bo": null,
+  "date_bo": null,
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Pierrevert » homologué par le décret n° 2011-1093 du 9 septembre 2011, JORF du 11 septembre 2011",
+  "groupe": null,
+  "source": "copie tierce 24eme.fr du texte officiel ; PDF image, texte par OCR (ocrmypdf fra) ; cahier introuvable au BO (PDF des fiches 6e35031f et ab074c84 erronés)",
+  "fichier": "sources-tierces/pierrevert-2011-1093-24eme.pdf",
+  "acte": {
+   "date": "2011-09-09",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "d5cd82c4dd7653cbbff2e9f76d1951cdf8a21598027e39b5526ac56b690777b6",
+   "taille_octets": 3822745,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "encepagement",
+   "rendements"
+  ],
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Alpes-de-Haute-Provence"
+    ],
+    "communes": [
+     "Corbières",
+     "Gréoux-les-Bains",
+     "Manosque",
+     "Montfuron",
+     "Pierrevert",
+     "Quinson",
+     "Saint-Laurent-du-Verdon",
+     "Saint-Martin-de-Brômes",
+     "Sainte-Tulle",
+     "Villeneuve",
+     "Volx"
+    ],
+    "n_communes": 11
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département des Alpes-de-Haute-Provence: Corbières, Gréoux-les-Bains, Manosque, Montfuron, Pierrevert, Quinson, Saint-Laurent-du-Verdon, Saint-Martin-de-Brômes, Sainte-Tulle, Villeneuve, Volx."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : clairette B, grenache blanc B, marsanne B, piquepoul B, roussanne B, ugni blanc B, vermentino B, viognier B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépages principaux : grenache N, syrah N ; - cépages accessoires : carignan N, cinsaut N, clairette B, grenache blanc B, marsanne B, mourvèdre ",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "téoulier",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "localement dénommé manosquin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, syrah N ; - cépages accessoires : carignan N, clairette B, grenache blanc B, marsanne B, mourvèdre N",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "téoulier",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "localement dénommé manosquin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : clairette B, grenache blanc B, marsanne B, piquepoul B, roussanne B, ugni blanc B, vermentino B, viognier B. b) - Les vins rouges sont issus des cépages suivants : - cépages principaux : grenache N, syrah N ; - cépages accessoires : carignan N, cinsaut N, clairette B, grenache blanc B, marsanne B, mourvèdre N, piquepoul B, roussanne B, téoulier N (localement dénommé manosquin N), ugni blanc B, vermentino B, viognier B. c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, syrah N ; - cépages accessoires : carignan N, clairette B, grenache blanc B, marsanne B, mourvèdre N, piquepoul B, roussanne B, téoulier N (localement dénommé manosquin N), ugni blanc B, vermentino B, viognier B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "pour les vins rouges et rosés",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 60 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges et rosés, à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2°\" année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1°° année suivant celle au cours de laquelle le greffage sur place a été réalisé avant Le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1°° année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

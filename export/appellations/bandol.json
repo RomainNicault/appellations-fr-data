@@ -1,0 +1,297 @@
+{
+ "schema_version": 1,
+ "slug": "bandol",
+ "nom": "Bandol",
+ "appellation_id": "appellation:180e95ce26399e77be35c7fb7a8770186ee17f55b6e40758347f482c7287b110",
+ "douanes": [
+  "576"
+ ],
+ "siqo": {
+  "id_appellation": "292",
+  "appellation": "Bandol"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Bandol",
+  "via": "nom",
+  "bo_uuid": "5dba9fe2-3426-4f86-90e1-84267bdbae56",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5dba9fe2-3426-4f86-90e1-84267bdbae56",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5dba9fe2-3426-4f86-90e1-84267bdbae56/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-08-11",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Bandol »homologué par l'arrêté du 11 août 2026 (AGRT2619695A)",
+  "groupe": false,
+  "acte": {
+   "date": "2026-08-11",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 11 août 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Bandol »",
+     "url": "ttps://www.legifrance.gouv.fr/eli/arrete/2026/8/11/AGRT2619695A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "b6290129c1c578cdfa156a7b009aa51afeed074b2c8434312600b785aff62631",
+   "taille_octets": 430592,
+   "pages": 14
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Bandol » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Var"
+    ],
+    "communes": [
+     "Bandol",
+     "Le Beausset",
+     "La Cadière-d’Azur",
+     "Le Castellet",
+     "Evenos",
+     "Ollioules",
+     "Sanary-sur-Mer",
+     "Saint-Cyr-sur-Mer"
+    ],
+    "n_communes": 8
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production (la récolte des raisins, la vinification, l’élaboration et l’élevage des vins) ont lieu dans l’aire géographique, sur le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2020 : Bandol, Le Beausset, La Cadière- d’Azur, Le Castellet, Evenos, Ollioules, Sanary-sur-Mer, Saint-Cyr-sur-Mer."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) Les vins rouges sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N ; - cépages accessoires : carignan N, syrah N ; - Variétés d’intérêt à fin d’adaptation :",
+     "couleurs": [
+      "rouge"
+     ],
+     "sous_convention": [
+      {
+       "nom": "mourvaison",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "xinomavro",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "calabrese",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "agiorgitiko",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre gris",
+       "couleur_baie": "G"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N ; - cépages accessoires : bourboulenc B, carignan N, clairette B, syrah N, ugni blanc B ; ",
+     "couleurs": [
+      "rose"
+     ],
+     "sous_convention": [
+      {
+       "nom": "mourvaison",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "xinomavro",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "calabrese",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "agiorgitiko",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre gris",
+       "couleur_baie": "G"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "c) Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, ugni blanc B ; - cépages accessoires : marsanne B, sauvignon B, semillon B, vermentino B ; - Var",
+     "couleurs": [
+      "blanc"
+     ],
+     "sous_convention": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "assyrtiko",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mourvèdre gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "mourvèdre blanc",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "semillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) Les vins rouges sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N ; - cépages accessoires : carignan N, syrah N ; - Variétés d’intérêt à fin d’adaptation : Mourvaison N, Counoise N, Xinomavro N, Calabrese N, Agiorgitiko N, Mourvèdre gris G, sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés. b) Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N ; - cépages accessoires : bourboulenc B, carignan N, clairette B, syrah N, ugni blanc B ; - Variétés d’intérêt à fin d’adaptation : Mourvaison N, Counoise N, Xinomavro N, Calabrese N, Agiorgitiko N, Mourvèdre gris G, sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés. 1 Publié au BO Agri du MAASA le 20 août 2026. c) Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, ugni blanc B ; - cépages accessoires : marsanne B, sauvignon B, semillon B, vermentino B ; - Variétés d’intérêt à fin d’adaptation : Grenache B, Carignan B, Terret B, Assyrtiko B, Mourvèdre gris G, Mourvèdre blanc B, sous réserve, de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 40.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 40.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. A compter de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, et jusqu’à leur entrée en production de vin d’appellation d’origine contrôlée, le rendement des jeunes vignes est limité à 40 hectolitres à l’hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins blancs et rosés provenant des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. De plus, le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins blancs et rosés provenant : - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet. Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins rouges provenant des parcelles de jeunes vignes qu’à partir de la 7ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. De plus, le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins rouges provenant : - des parcelles de vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet."
+  },
+  "portee": "appellation"
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "schema_version": 1,
+ "slug": "maranges",
+ "nom": "Maranges",
+ "appellation_id": "appellation:fd942c63d15284abf94343c78c77b33f5460a19937ceb292a0113a7663a74b39",
+ "douanes": [
+  "261"
+ ],
+ "siqo": {
+  "id_appellation": "198",
+  "appellation": "Maranges"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Maranges",
+  "via": "mere",
+  "bo_uuid": "0703ae3c-1410-4bc8-9ac0-97f4132558c4",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0703ae3c-1410-4bc8-9ac0-97f4132558c4",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0703ae3c-1410-4bc8-9ac0-97f4132558c4/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-11-30",
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 12,
+   "noms": "maranges",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "65d7792b34b83a99598915007bfcb23ee67ff7608b118d9818f5a0550d17f3e5",
+   "taille_octets": 1728111,
+   "pages": 174
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, COULEUR ET TYPE DE PRODUIT DÉNOMINATION GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Maranges » Vins tranquilles blancs ou rouges AOC « Maranges » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune » 1"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Cheilly-lès-Maranges",
+     "Dezize-lès-Maranges",
+     "Sampigny-lès-Maranges"
+    ],
+    "n_communes": 3
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Saône-et-Loire : Cheilly-lès-Maranges, Dezize-lès-Maranges et Sampigny-lès-Maranges."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus du cépage chardonnay B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus du cépage chardonnay B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Maranges » / Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "AOC « Maranges » / Vins rouges",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Maranges » / Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "AOC « Maranges » / Vins rouges",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins blancs",
+      "hl_ha": 62.0
+     },
+     {
+      "libelle": "Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges",
+      "hl_ha": 56.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Maranges » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Maranges », non restreints à la dénomination « Maranges »."
+ }
+}

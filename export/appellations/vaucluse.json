@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "slug": "vaucluse",
+ "nom": "Vaucluse",
+ "appellation_id": "appellation:7d08f954c2c39dc119bb27f19baa07ce3a5b1884b559ab22fb848fa3c8a10b79",
+ "douanes": [],
+ "siqo": null,
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vaucluse",
+  "via": "nom",
+  "bo_uuid": "0d5e958c-4f3f-4467-a24c-e13d39073797",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0d5e958c-4f3f-4467-a24c-e13d39073797",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0d5e958c-4f3f-4467-a24c-e13d39073797/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2020-04-20",
+  "objet": "Cahier des charges modifié de l'IGP Vaucluse",
+  "groupe": false,
+  "acte": {
+   "date": "2020-04-20",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 20 avril 2020 homologuant le cahier des charges de l'indication géographique protégée « Vaucluse »",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000041814776&fastPos=1&fastReqId=1714062974&categorieLien=id&oldAction=rechTexte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "79580cfcb6003876d3cd1cff75e2faef40ccd1a8c91773a4354b3ff2b7c8e3fc",
+   "taille_octets": 707501,
+   "pages": 8
+  }
+ },
+ "champs": {
+  "segment": "sans_chapitre",
+  "sections_trouvees": [],
+  "portee": "appellation"
+ }
+}

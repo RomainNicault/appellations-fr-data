@@ -1,0 +1,187 @@
+{
+ "schema_version": 1,
+ "slug": "chateauneuf-du-pape",
+ "nom": "Châteauneuf-du-Pape",
+ "appellation_id": "appellation:ca1450d21a4b10bb981acff08687b8f1190ef7a9e9feaba1fc8c1b81201422e8",
+ "douanes": [
+  "532"
+ ],
+ "siqo": {
+  "id_appellation": "267",
+  "appellation": "Châteauneuf-du-Pape"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Châteauneuf-du-Pape",
+  "via": "mere",
+  "bo_uuid": "dc972687-14a5-4be7-96fd-a01742f70956",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc972687-14a5-4be7-96fd-a01742f70956",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc972687-14a5-4be7-96fd-a01742f70956/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-11-16",
+  "objet": "Cahiers des charges d'AOC",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "chateauneuf du pape",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "6cf20e83fd3426901a6a1a961cb7432629a0061df17fdf4b979ca8fdc5dba443",
+   "taille_octets": 342080,
+   "pages": 58
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Châteauneuf-du-Pape » est réservée aux vins tranquilles blancs et rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Vaucluse"
+    ],
+    "communes": [
+     "Bédarrides",
+     "Châteauneuf-du-Pape",
+     "Courthézon",
+     "Orange",
+     "Sorgues"
+    ],
+    "n_communes": 5
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département du Vaucluse : Bédarrides, Châteauneuf-du-Pape, Courthézon, Orange, Sorgues."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins rouges et blancs sont issus des cépages suivants : bourboulenc B, brun argenté N (localement dénommé « vaccarèse »), cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, g",
+     "couleurs": [
+      "blanc",
+      "rouge"
+     ],
+     "cepages": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "brun argenté",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "muscardin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "picardan",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins rouges et blancs sont issus des cépages suivants : bourboulenc B, brun argenté N (localement dénommé « vaccarèse »), cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, grenache N, mourvèdre N, muscardin N, picardan B, piquepoul blanc B, piquepoul gris G, piquepoul noir N, roussanne B, syrah N, terret noir N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 35.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 35.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 35 hectolitres par hectare. La 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, la 1ère année suivant celle d’un greffage sur place ou la 1ère année d’un surgreffage, le rendement des jeunes vignes est limité à 35 hectolitres à l’hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 35 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 36 hectolitres par hectare ou de 42 hectolitres par hectare en cas d’élaboration de « râpé ». Ce rendement correspond à la production totale des 4/11 parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 5°- Dispositions particulières Les grappes de raisins ou les baies issues du tri qualitatif sont : - soit éliminées ; - soit utilisées pour l’élaboration du « râpé », vin qui ne peut bénéficier d’aucune indication géographique. Le pourcentage minimum de « râpé » est supérieur ou égal à 2% des volumes revendiqués."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Châteauneuf-du-Pape », non restreints à la dénomination « Châteauneuf-du-Pape »."
+ }
+}

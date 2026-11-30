@@ -1,0 +1,315 @@
+{
+ "schema_version": 1,
+ "slug": "vacqueyras",
+ "nom": "Vacqueyras",
+ "appellation_id": "appellation:d4fd3e1605f08af2cf1b9af5cda30f6ec24c361408f1f0b5d9bc18be76d58569",
+ "douanes": [
+  "538"
+ ],
+ "siqo": {
+  "id_appellation": "288",
+  "appellation": "Vacqueyras"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Vacqueyras",
+  "via": "nom",
+  "bo_uuid": "de83bacc-cb7a-47e0-8a4a-42dca6c1a17a",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-de83bacc-cb7a-47e0-8a4a-42dca6c1a17a",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-de83bacc-cb7a-47e0-8a4a-42dca6c1a17a/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2020-12-07",
+  "objet": "Cahier des charges de l'Appellation d'Origine Contrôlée 'Vacqueyras\" homologué par l'arrêté du 7 décembre 2020 publié au JORF du 10 décembre 2020",
+  "groupe": false,
+  "acte": {
+   "date": "2020-12-07",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 7 décembre 2020 homologuant le cahier des charges de l'appellation d'origine contrôlée « Vacqueyras »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2020/12/7/AGRT2032352A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "1e8736caf1f2905122d974a44ee3845fd15af60aa8eb7e684812a1f5bd37b4c6",
+   "taille_octets": 484194,
+   "pages": 14
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Vacqueyras » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Vaucluse"
+    ],
+    "communes": [
+     "Sarrians",
+     "Vacqueyras"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Vaucluse : Sarrians, Vacqueyras."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ;",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N ; - cépages complémentaires : mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (local",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "brun argenté",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscardin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé cam",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "brun argenté",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscardin",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "d) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 70, 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : le",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ; b) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N ; - cépages complémentaires : mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul noir N, roussanne B, terret noir N, viognier B. c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cinsaut N, grenache N, mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul noir N, roussanne B, terret noir N, viognier B. d) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 70, 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 36.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 40.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 36 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. Publié au BO du MAA le 10 décembre 2020 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 42 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

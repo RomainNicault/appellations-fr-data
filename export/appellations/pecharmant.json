@@ -1,0 +1,125 @@
+{
+ "schema_version": 1,
+ "slug": "pecharmant",
+ "nom": "Pécharmant",
+ "appellation_id": "appellation:967a67596494d37cb9f23c618fae6dec9d64274186d33920c129f484ed0d95a0",
+ "douanes": [
+  "149"
+ ],
+ "siqo": {
+  "id_appellation": "60",
+  "appellation": "Pécharmant"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Pécharmant",
+  "via": "nom",
+  "bo_uuid": "9cdce70f-bbd3-41fb-9381-f9256945b383",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9cdce70f-bbd3-41fb-9381-f9256945b383",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9cdce70f-bbd3-41fb-9381-f9256945b383/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2018-04-04",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Pécharmant »",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 4 avril 2018",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=AFE0A5BB3B37F16F5F3113D941D1EFF8.tplgfr37s_3?cidTexte=JORFTEXT000036790190&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000036789908"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "8da61121a1c281350b120fa67124c9ab4e2d8d13c0a5a3def3772efbd56444f1",
+   "taille_octets": 138622,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Pécharmant » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Dordogne"
+    ],
+    "communes": [
+     "Bergerac",
+     "Creysse",
+     "Lembras",
+     "Saint-Sauveur"
+    ],
+    "n_communes": 4
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Dordogne sur la base du code officiel géographique de 2017 : Bergerac, Creysse, Lembras et Saint-Sauveur."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec), merlot N.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, cot N (ou malbec), merlot N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 50.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 54.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 50 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 54 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1 ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

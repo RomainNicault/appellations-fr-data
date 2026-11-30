@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cahiers-aop"
+version = "0.1.0"
+description = "Cahiers des charges AOP viticoles de France : export structuré par appellation et outil de collecte au BO Agri"
+readme = "README.md"
+license = { text = "Etalab-2.0" }
+requires-python = ">=3.10"
+dependencies = ["lxml"]
+
+[project.scripts]
+cahiers-aop = "cahiers_aop.cli:main"
+
+[tool.setuptools]
+packages = ["cahiers_aop"]
+package-data = { cahiers_aop = ["SCHEMA.md"] }

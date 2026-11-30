@@ -1,0 +1,146 @@
+{
+ "schema_version": 1,
+ "slug": "chinon",
+ "nom": "Chinon",
+ "appellation_id": "appellation:c0e62cbb21c32cc2ba3fe441d8349b900a872dfb101c885b84e18549c5c48202",
+ "douanes": [
+  "222"
+ ],
+ "siqo": {
+  "id_appellation": "85",
+  "appellation": "Chinon"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Chinon",
+  "via": "nom",
+  "bo_uuid": "f563b042-a8b8-4fc3-8ea2-2af7b2bcf4e1",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f563b042-a8b8-4fc3-8ea2-2af7b2bcf4e1",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f563b042-a8b8-4fc3-8ea2-2af7b2bcf4e1/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-06-08",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Chinon »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-06-08",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Chinon »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054229058?fonds=ALL&init=true&page=1&query=AGRT2611284A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "d5233b2daa77f4d6f29f9cdb3ecaee736da9b5147b13d47bf3c93fc687b8bcea",
+   "taille_octets": 278616,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "encepagement",
+   "rendements"
+  ],
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [],
+    "communes": [
+     "Anché",
+     "Avoine",
+     "Avon-les-Roches",
+     "Beaumont-en-Véron",
+     "Brizay",
+     "Candes-Saint-Martin",
+     "Chinon",
+     "Cinais",
+     "Couziers",
+     "Cravant-les-Côteaux",
+     "Crouzilles",
+     "Huismes",
+     "L’Ile-Bouchard",
+     "Lerné",
+     "Ligré",
+     "Panzoult",
+     "Rivière",
+     "La Roche-Clermault",
+     "Saint-Benoît-la-Forêt",
+     "Saint-Germain-sur-Vienne",
+     "Savigny-en-Véron",
+     "Sazilly",
+     "Seuilly",
+     "Tavant",
+     "Theneuil",
+     "Thizay"
+    ],
+    "n_communes": 26
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département d’Indre-et-Loire : Anché, Avoine, Avon-les-Roches, Beaumont-en-Véron, Brizay, Candes-Saint-Martin, Chinon, Cinais, Couziers, Cravant-les-Côteaux, Crouzilles, Huismes, L’Ile-Bouchard, Lerné, Ligré, Panzoult, Rivière, La Roche-Clermault, Saint- Benoît-la-Forêt, Saint-Germain-sur-Vienne, Savigny-en-Véron, Sazilly, Seuilly, Tavant, Theneuil, Thizay."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : cabernet franc N ; - cépage accessoire : cabernet-sauvignon N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins blancs sont issus du cépage chenin B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : cabernet franc N ; - cépage accessoire : cabernet-sauvignon N. b) - Les vins blancs sont issus du cépage chenin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "pour les vins rouges et rosés",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "pour les vins blancs",
+      "hl_ha": 69.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges et rosés, à 67 hectolitres par hectare. b) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 69 hectolitres par hectare. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MAASA le 18 juin 2026"
+  },
+  "portee": "appellation"
+ }
+}

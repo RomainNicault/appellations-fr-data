@@ -1,0 +1,204 @@
+{
+ "schema_version": 1,
+ "slug": "valencay",
+ "nom": "Valençay",
+ "appellation_id": "appellation:b3de42173aaf101329d10f3b16983c5567f77e20c4454b589f28f885024685cb",
+ "douanes": [
+  "233"
+ ],
+ "siqo": {
+  "id_appellation": "564",
+  "appellation": "Valençay"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Valençay",
+  "via": "nom",
+  "bo_uuid": "2a47cdbf-dca1-4b68-96f5-cddb196cd7be",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a47cdbf-dca1-4b68-96f5-cddb196cd7be",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2a47cdbf-dca1-4b68-96f5-cddb196cd7be/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-10-27",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Valençay »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-10-27",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Valençay »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055023629?fonds=ALL&init=true&page=1&query=+-+AGRT2624359A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "f55b40974848421c43d394a4c0d4703d67eda5d9c0e4218bf3df7a63bc72d486",
+   "taille_octets": 362405,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Valençay » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Indre",
+     "Loir-et-Cher"
+    ],
+    "communes": [
+     "Chabris",
+     "Fontguenand",
+     "Luçay-le-Mâle",
+     "Lye",
+     "Menetou-sur-Nahon",
+     "Poulaines",
+     "Valençay",
+     "Val-Fouzon",
+     "La Vernelle",
+     "Veuil",
+     "Villentrois-Faverolles-en-Berry",
+     "Selles-sur-Cher"
+    ],
+    "n_communes": 12
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu dans l’aire géographique approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 16 décembre 2010. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2023: - Département de l’Indre : Chabris, Fontguenand, Luçay-le-Mâle, Lye, Menetou-sur-Nahon, Poulaines, Valençay, Val-Fouzon (pour le seul territoire des communes déléguées de Parpeçay et Varennes-sur- Fouzon), La Vernelle, Veuil, Villentrois-Faverolles-en-Berry. - Département de Loir-et-Cher : Selles-sur-Cher."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépage principal : sauvignon B ; - cépages accessoires : chardonnay B, orbois B, sauvignon gris G.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépages principaux : cot N, gamay N, pinot noir N ; - cépage accessoire : cabernet franc N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cot N, gamay N, pinot noir N ; - cépages accessoires : cabernet franc N, pineau d’Aunis N.",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépage principal : sauvignon B ; - cépages accessoires : chardonnay B, orbois B, sauvignon gris G. b) - Les vins rouges sont issus des cépages suivants : - cépages principaux : cot N, gamay N, pinot noir N ; - cépage accessoire : cabernet franc N. c) - Les vins rosés sont issus des cépages suivants : - cépages principaux : cot N, gamay N, pinot noir N ; - cépages accessoires : cabernet franc N, pineau d’Aunis N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Vins rouges et rosés",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "Vins rouges et rosés",
+      "hl_ha": 65.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 60 Publié au BO Agri du MAASA le 5 novembre 2026 Vins rouges et rosés 55 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 68 Vins rouges et rosés 65 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

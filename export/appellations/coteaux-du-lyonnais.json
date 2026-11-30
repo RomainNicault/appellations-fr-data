@@ -1,0 +1,195 @@
+{
+ "schema_version": 1,
+ "slug": "coteaux-du-lyonnais",
+ "nom": "Coteaux du Lyonnais",
+ "appellation_id": "appellation:26f03304a2ffb413d8810f77070a2a71f6599aafb01d584d210d1f65e726972c",
+ "douanes": [
+  "349"
+ ],
+ "siqo": {
+  "id_appellation": "172",
+  "appellation": "Coteaux du Lyonnais"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Coteaux du Lyonnais",
+  "via": "mere",
+  "bo_uuid": "502c86f8-8cdb-4663-91e7-0f54372010e5",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-09-10",
+  "objet": "Cahiers des charges pour des AOC",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 33,
+   "noms": "coteaux du lyonnais",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "d4e7cb5170ee09f9822346746ffab150479516aa1073cf684b541ae25f2ca163",
+   "taille_octets": 535121,
+   "pages": 76
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Coteaux du Lyonnais » complétée ou non par la mention «primeur» ou «nouveau» est réservée aux vins tranquilles blancs, rouges ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Rhône"
+    ],
+    "communes": [
+     "Bessenay",
+     "Bibost",
+     "Brindas",
+     "Chaponost",
+     "Charly",
+     "Chassagny",
+     "Chasselay",
+     "Chaussan",
+     "Chevinay",
+     "Civrieux d’Azergues",
+     "Courzieu",
+     "Dardilly",
+     "Dommartin",
+     "Eveux",
+     "Fleurieux-sur-l’Arbresle",
+     "Givors",
+     "Grezieu-la-Varenne",
+     "Grigny",
+     "Irigny",
+     "Lentilly",
+     "Limonest",
+     "Lissieu",
+     "Marcilly-d’Azergues",
+     "Marcy-l’Etoile",
+     "Messimy",
+     "Millery",
+     "Montagny",
+     "Mornant",
+     "Orliénas",
+     "Poleymieux-au-Mont-d’Or",
+     "Pollionnay",
+     "Sain-Bel",
+     "Saint-Andéol-le-Château",
+     "Sainte-Consorce",
+     "Saint-Didier-au-Mont-d’Or",
+     "Saint-Forgeux",
+     "Saint-Germain-au-Mont-d’Or",
+     "Saint-Julien-sur-Bibost",
+     "Saint-Laurent-d’Agny",
+     "Saint-Pierre-la-Palud",
+     "Saint-Romain-en-Gier",
+     "Savigny",
+     "Sourcieux-les-Mines",
+     "Taluyers",
+     "Thurins",
+     "La Tour-de-Salvagny",
+     "Vaugneray",
+     "Vernaison",
+     "Vourles"
+    ],
+    "n_communes": 49
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département du Rhône : Bessenay, Bibost, Brindas, Chaponost, Charly, Chassagny, Chasselay, Chaussan, Chevinay, Civrieux d’Azergues, Courzieu, Dardilly, Dommartin, Eveux, Fleurieux-sur-l’Arbresle, Givors, Grezieu-la-Varenne, Grigny, Irigny, Lentilly, Limonest, Lissieu, Marcilly-d’Azergues, Marcy-l’Etoile, Messimy, Millery, Montagny, Mornant, Orliénas, Poleymieux-au-Mont-d’Or, Pollionnay, Sain-Bel, Saint-Andéol-le-Château, Sainte-Consorce, Saint-Didier-au-Mont-d’Or, Saint-Forgeux, Saint-Germain-au-Mont-d’Or, Saint-Julien-sur-Bibost, Saint-Laurent-d’Agny, Saint-Pierre-la-Palud, Saint-Romain-en-Gier, Savigny, Sourcieux-les-Mines, Taluyers, Thurins, La Tour-de-Salvagny, Vaugneray, Vernaison, Vourles."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : aligoté B, chardonnay B ; - cépage accessoire : pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : gamay N ; - cépages accessoires : gamay de Bouze N, gamay de Chaudenay N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "gamay de bouze",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay de chaudenay",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : aligoté B, chardonnay B ; - cépage accessoire : pinot blanc B. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : gamay N ; - cépages accessoires : gamay de Bouze N, gamay de Chaudenay N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "Vins rouges et vins rosés",
+      "hl_ha": 69.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 5 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 72 Vins rouges et vins rosés 69 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Coteaux du Lyonnais », non restreints à la dénomination « Coteaux du Lyonnais »."
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "schema_version": 1,
+ "slug": "fronton",
+ "nom": "Fronton",
+ "appellation_id": "appellation:a03d437f9ac6588f327eba6189dfead3afb2d5df9bb78061026ad121fdf2e411",
+ "douanes": [
+  "121"
+ ],
+ "siqo": {
+  "id_appellation": "29",
+  "appellation": "Fronton"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Fronton",
+  "via": "nom",
+  "bo_uuid": "c6bb8395-ee7c-45c5-b59b-dee556bb82f6",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c6bb8395-ee7c-45c5-b59b-dee556bb82f6",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c6bb8395-ee7c-45c5-b59b-dee556bb82f6/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-04-14",
+  "objet": "Cahier des charges de l'AOC \"FRONTON\"",
+  "groupe": false,
+  "acte": {
+   "date": "2025-04-14",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 14 avril 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Fronton »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051469660"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "b6e41725c732d3716cbe672e46efa9d05ecc1daaae43fceb828bc2e5ba095e11",
+   "taille_octets": 307567,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine protégée « Fronton » est réservée aux vins tranquilles rouges ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Haute-Garonne",
+     "Tarn-et-Garonne"
+    ],
+    "communes": [
+     "Bouloc",
+     "Castelnau-d’Estrétefonds",
+     "Fronton",
+     "Saint-Rustice",
+     "Vacquiers",
+     "Villaudric",
+     "Villematier",
+     "Villemur-sur-Tarn",
+     "Villeneuve-lès-Bouloc",
+     "Bessens",
+     "Campsas",
+     "Canals",
+     "Dieupentale",
+     "Fabas",
+     "Grisolles",
+     "Labastide-Saint-Pierre",
+     "Montbartier",
+     "Nohic",
+     "Orgueil",
+     "Pompignan"
+    ],
+    "n_communes": 20
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage sont assurés sur le territoire des communes suivantes : - Département de la Haute-Garonne : Bouloc, Castelnau-d’Estrétefonds, Fronton, Saint-Rustice, Vacquiers, Villaudric, Villematier, Villemur-sur-Tarn, Villeneuve-lès-Bouloc - Département de Tarn-et-Garonne : Bessens, Campsas, Canals, Dieupentale, Fabas, Grisolles, Labastide-Saint-Pierre, Montbartier, Nohic, Orgueil, Pompignan."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : négrette N ; - cépages accessoires : cabernet franc N, cabernet-sauvignon N, cinsaut N, cot N, fer N, gamay N, mérille ",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "négrette",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "fer",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mérille",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "négret pounjut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "bouysselet",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : négrette N ; - cépages accessoires : cabernet franc N, cabernet-sauvignon N, cinsaut N, cot N, fer N, gamay N, mérille N, syrah N, négret pounjut N, bouysselet B ; - la variété à fin d’adaptation suivante : marselan N sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent le 28 novembre 2024."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "pour les vins rosés",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "pour les vins rouges",
+      "hl_ha": 50.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés, à 60 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à 50 hectolitres par hectare. 2°- Rendement butoir a) Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés à 68 hectolitres par hectare. b) Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; 3 Publié au BO agri du MASA le 24 avril 2025 - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 2ème année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

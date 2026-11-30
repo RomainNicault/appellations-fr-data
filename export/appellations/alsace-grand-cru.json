@@ -1,0 +1,318 @@
+{
+ "schema_version": 1,
+ "slug": "alsace-grand-cru",
+ "nom": "Alsace Grand Cru",
+ "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
+ "douanes": [],
+ "siqo": null,
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Alsace Grand Cru",
+  "via": "nom",
+  "bo_uuid": "47631e47-a913-4910-9868-ad1c4b70bb3d",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-47631e47-a913-4910-9868-ad1c4b70bb3d",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-47631e47-a913-4910-9868-ad1c4b70bb3d/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-12-29",
+  "objet": "Cahier des charges modifié de l'appellation d'origine contrôlée « Alsace grand cru » homologué par l'arrêté du 29 décembre 2025 (AGRT2534064A)",
+  "groupe": false,
+  "acte": {
+   "date": "2025-12-29",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 29 décembre 2025 modifiant le cahier des charges des cinquante et une appellations d'origine contrôlée « Alsace grand cru »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/12/29/AGRT2534064A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "572d8e404c8837c1304c5de30a24384e61c3e6904d50f19d29bd1bd8c8b86933",
+   "taille_octets": 1443088,
+   "pages": 103
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "encepagement",
+   "rendements"
+  ],
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Bas-Rhin",
+     "Haut-Rhin"
+    ],
+    "communes": [
+     "Ammerschwihr",
+     "Beblenheim",
+     "Bennwihr",
+     "Bergheim",
+     "Bergholtz",
+     "Eguisheim",
+     "Gueberschwihr",
+     "Guebwiller",
+     "Hattstatt",
+     "Hunawihr",
+     "Ingersheim",
+     "Katzenthal",
+     "Mittelwihr",
+     "Niedermorschwihr",
+     "Orschwihr",
+     "Pfaffenheim",
+     "Ribeauvillé",
+     "Riquewihr",
+     "Rodern",
+     "Rouffach",
+     "Saint-Hippolyte",
+     "Soultzmatt",
+     "Thann",
+     "Turckheim",
+     "Vieux-Thann",
+     "Voegtlinshoffen",
+     "Westhalten",
+     "Wettolsheim",
+     "Wintzenheim",
+     "Wuenheim",
+     "Zellenberg",
+     "Andlau",
+     "Barr",
+     "Bergbieten",
+     "Blienschwiller",
+     "Dahlenheim",
+     "Dambach-la-Ville",
+     "Eichhoffen",
+     "Kintzheim",
+     "Marlenheim",
+     "Mittelbergheim",
+     "Molsheim",
+     "Nothalten",
+     "Scharrachbergheim-Irmstett",
+     "Wolxheim"
+    ],
+    "n_communes": 45
+   },
+   "brut": "1°- Aire géographique L’aire géographique est telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 1er et 2 juin 1983, 6 et 7 novembre 1991, 8 et 9 mars 2006. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2025. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO. La récolte des raisins, la vinification, l'élaboration et l'élevage des vins sont assurés sur le territoire des communes suivantes : - Département du Haut-Rhin : Communes retenues en entier : Ammerschwihr, Beblenheim, Bennwihr, Bergheim, Bergholtz, Eguisheim, Gueberschwihr, Guebwiller, Hattstatt, Hunawihr, Ingersheim, Katzenthal, Mittelwihr, Niedermorschwihr, Orschwihr, Pfaffenheim, Ribeauvillé, Riquewihr, Rodern, Rouffach, Saint-Hippolyte, Soultzmatt, Thann, Turckheim, Vieux-Thann, Voegtlinshoffen, Westhalten, Wettolsheim, Wintzenheim, Wuenheim, Zellenberg. Commune retenue en partie : Kaysersberg Vignoble pour le seul territoire des communes déléguées de Kientzheim et de Sigolsheim. - Département du Bas-Rhin : Andlau, Barr, Bergbieten, Blienschwiller, Dahlenheim, Dambach-la-Ville, Eichhoffen, Kintzheim, Marlenheim, Mittelbergheim, Molsheim, Nothalten, Scharrachbergheim-Irmstett, Wolxheim. Un document cartographique définissant les limites de l’aire géographique est déposé en mairie pour la commune retenue en partie."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins sont issus : - pour les vins blancs : − soit d'un seul des cépages suivants : gewurztraminer Rs, muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B, pinot",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "gewurztraminer",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat à petits grains blancs",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains roses",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat ottonel",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "riesling",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins à appellation d'origine contrôlée « Alsace grand cru Altenberg de Bergheim » sont issus : - soit d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, - soit d’un",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "riesling",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "gewurztraminer",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chasselas",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains blancs",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains roses",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat ottonel",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "c) - Les vins à appellation d'origine contrôlée « Alsace grand cru Zotzenberg » sont issus d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, sylvaner B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "gewurztraminer",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "riesling",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sylvaner",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "d) – Les vins à appellation d'origine contrôlée « Alsace grand cru Kaefferkopf » sont issus : - soit d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, - soit d’un assemblag",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "gewurztraminer",
+       "couleur_baie": "Rs"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "riesling",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "muscat à petits grains blancs",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains roses",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat ottonel",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "e) - Les vins susceptibles de bénéficier des mentions « vendanges tardives » ou « sélection de grains nobles » sont issus des cépages suivants : gewurztraminer Rs, muscat à petits grains blancs B, mus",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "gewurztraminer",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat à petits grains blancs",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains roses",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "muscat ottonel",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "riesling",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins sont issus : - pour les vins blancs : − soit d'un seul des cépages suivants : gewurztraminer Rs, muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B, pinot gris G, riesling B, − soit de l'assemblage des cépages suivants : muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B - pour les vins rouges : du cépage pinot noir N b) - Les vins à appellation d'origine contrôlée « Alsace grand cru Altenberg de Bergheim » sont issus : - soit d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, - soit d’un assemblage des cépages suivants : − cépage principal : riesling B, − cépages complémentaires : gewurztraminer Rs, pinot gris G, − cépages accessoires : pour les vignes plantées avant le 26 mars 2005, chasselas B, muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B, pinot blanc B, pinot noir N. c) - Les vins à appellation d'origine contrôlée « Alsace grand cru Zotzenberg » sont issus d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, sylvaner B. d) – Les vins à appellation d'origine contrôlée « Alsace grand cru Kaefferkopf » sont issus : - soit d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, - soit d’un assemblage des cépages suivants : − cépage principal : gewurztraminer Rs, − cépage complémentaire : riesling B, − cépages accessoires : muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B, pinot gris G. e) - Les vins susceptibles de bénéficier des mentions « vendanges tardives » ou « sélection de grains nobles » sont issus des cépages suivants : gewurztraminer Rs, muscat à petits grains blancs B, muscat à petits grains roses Rs, muscat ottonel B, pinot gris G, riesling B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Appellations visées à l’article I / Vins blancs",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I / Vins rouges",
+      "hl_ha": 40.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I complétées par la mention « vendanges tardives » / Vins blancs",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I complétées par la mention « sélection de grains nobles » / Vins blancs",
+      "hl_ha": 40.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Appellations visées à l’article I / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I / Vins rouges",
+      "hl_ha": 48.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I complétées par la mention « vendanges tardives » / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Appellations visées à l’article I complétées par la mention « sélection de grains nobles » / Vins blancs",
+      "hl_ha": 48.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 50 Vins rouges 40 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 50 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 40 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 60 Vins rouges 48 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 60 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 48 3°- Rendement maximum de production Un rendement maximum de production est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, à 77 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées, y compris celle livrée aux usages industriels prévue à l'article D. 645-14 du code rural et de la pêche maritime. Publié au BO Agri du MAASA le 15 janvier 2026 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80% de l'encépagement de chaque parcelle en cause. Appellations visées à l’article I complétées par les mentions « vendanges tardives » ou « sélection de grains nobles » - des parcelles de jeunes vignes qu'à partir de la 9ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 8ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause. 5°- Dispositions particulières Pas de disposition particulière complémentaire."
+  },
+  "portee": "appellation"
+ }
+}

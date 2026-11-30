@@ -1,0 +1,133 @@
+{
+ "schema_version": 1,
+ "slug": "canon-fronsac",
+ "nom": "Canon Fronsac",
+ "appellation_id": "appellation:4a1f831505e3981097f3c1807840994d7b68fd26e566fab3034787f169b028f7",
+ "douanes": [
+  "112"
+ ],
+ "siqo": {
+  "id_appellation": "22",
+  "appellation": "Canon Fronsac"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Canon Fronsac",
+  "via": "nom",
+  "bo_uuid": "b0eb7c82-3441-4923-952b-3e6b78a45ded",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b0eb7c82-3441-4923-952b-3e6b78a45ded",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-b0eb7c82-3441-4923-952b-3e6b78a45ded/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2024-12-10",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Canon - Fronsac », homologué par arrêté du 10 décembre 2024 (AGRT2425033A)",
+  "groupe": false,
+  "acte": {
+   "date": "2024-12-10",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 10 décembre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Canon - Fronsac »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050767898?init=true&page=1&query=AGRT2425033A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "e273360ccf3b6d2b807dd7f7f37ab330f6c44552bc0f7ec017932db6075817b0",
+   "taille_octets": 278976,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Canon Fronsac » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Fronsac",
+     "Saint-Michel-de-Fronsac"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 20 février 2024 : Fronsac et Saint-Michel-de-Fronsac."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1° - Encépagement : Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, merlot N, cot N (ou malbec) ; - cépages accessoires : carmenère N, petit v",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement : Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, merlot N, cot N (ou malbec) ; - cépages accessoires : carmenère N, petit verdot N. 1/11 Publié au BO agri du MASAF le 19 décembre 2024"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 53.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 65.0
+     }
+    ]
+   },
+   "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : – des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; – des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; – des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne 3/11 Publié au BO agri du MASAF le 19 décembre 2024 comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

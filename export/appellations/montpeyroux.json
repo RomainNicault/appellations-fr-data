@@ -1,0 +1,139 @@
+{
+ "schema_version": 1,
+ "slug": "montpeyroux",
+ "nom": "Montpeyroux",
+ "appellation_id": "appellation:c07cc2f95e1fd0cdb4d608b10c9179ca052af0a1e4c11d6de0245f597d11f6d9",
+ "douanes": [
+  "499"
+ ],
+ "siqo": {
+  "id_appellation": "257",
+  "appellation": "Languedoc"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Montpeyroux",
+  "via": "nom",
+  "bo_uuid": "2128d40f-f2c2-436a-8d1c-cd993626aa30",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2128d40f-f2c2-436a-8d1c-cd993626aa30",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2128d40f-f2c2-436a-8d1c-cd993626aa30/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-08-11",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Montpeyroux » homologué par l'arrêté du 11 août 2026(AGRT2607509A)",
+  "groupe": false,
+  "acte": {
+   "date": "2026-08-11",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 11 août 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Montpeyroux »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/8/11/AGRT2607509A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "a6c640d1126de74bf926e0a594fcce79dd38f1cc21ed7886d5a0764101322fff",
+   "taille_octets": 324734,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « MONTPEYROUX » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Hérault"
+    ],
+    "communes": [
+     "Arboras",
+     "Montpeyroux",
+     "Lagamas",
+     "Saint-Jean-de-Fos"
+    ],
+    "n_communes": 4
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurées sur le territoire des communes suivantes du département de l’Hérault, sur la base du code officiel géographique de l’année 2024 : Arboras, Montpeyroux, Lagamas, Saint-Jean-de-Fos."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : grenache N, mourvèdre N, syrah N ; carignan N - cépages accessoires : cinsaut N, Counoise N, Morrastel N.",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "counoise",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "morrastel",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : grenache N, mourvèdre N, syrah N ; carignan N - cépages accessoires : cinsaut N, Counoise N, Morrastel N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                   Maximum en hectolitres par hectare Vignes en 5ème feuille Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300 pieds/ha et strictement inférieure à 4000 pieds par hectare",
+      "hl_ha": 35.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                   Maximum en hectolitres par hectare Vignes en 5ème feuille Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300 pieds/ha et strictement inférieure à 4000 pieds par hectare",
+      "hl_ha": 45.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Rendement Rendement butoir ÂGE DE LA VIGNE Maximum en hectolitres par (hectolitres par hectare) hectare Vignes en 5ème feuille 35 45 Vignes à partir de la 6ème feuille 42 Vignes dont la densité est supérieure ou égale à 4000 38 41 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300 32 34 pieds/ha et strictement inférieure à 4000 pieds par hectare 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeune vigne qu’à partir de la 4ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeune vigne qu’à partir de la 3ème année suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que les cépages admis pour l’appellation ; par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

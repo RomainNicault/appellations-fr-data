@@ -1,0 +1,75 @@
+"""Commande unique des cahiers AOP : régénère l'export et signale les cahiers modifiés.
+
+Usage : python -m cahiers_aop.cli regenerer [--dest DIR]
+        python -m cahiers_aop.cli rafraichir [--dest DIR]   (réseau BO : rejoue les passes 1 et 2)
+Le rapport des changements (nouveaux, modifiés, disparus) s'imprime et s'écrit dans
+CAHIERS_ROOT/changements/<horodatage>.json ; l'export n'est basculé qu'une fois construit.
+"""
+import argparse
+import csv
+import datetime
+import json
+import sys
+from pathlib import Path
+
+from cahiers_aop import BO_DIR, EXPORT, ROOT
+from cahiers_aop import bo, exporter, passe1, passe2
+
+CLES = ('statut', 'pdf_sha256', 'date_acte', 'bo_uuid')
+
+
+def lire_index(dossier):
+    f = Path(dossier) / 'index.csv'
+    if not f.exists():
+        return {}
+    with f.open(newline='') as h:
+        return {r['slug']: r for r in csv.DictReader(h)}
+
+
+def comparer(avant, apres):
+    """Écarts entre deux index : appellations nouvelles, disparues, et cahiers modifiés (clés CLES)."""
+    modifies = {}
+    for slug in sorted(avant.keys() & apres.keys()):
+        diff = {k: [avant[slug][k], apres[slug][k]] for k in CLES if avant[slug][k] != apres[slug][k]}
+        if diff:
+            modifies[slug] = diff
+    return dict(nouvelles=sorted(apres.keys() - avant.keys()), disparues=sorted(avant.keys() - apres.keys()), modifies=modifies)
+
+
+def regenerer(dest):
+    dest = Path(dest)
+    avant = lire_index(dest)
+    sys.argv = ['exporter', '--dest', str(dest)]
+    exporter.main()
+    rapport = comparer(avant, lire_index(dest))
+    rapport['date'] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
+    rep = ROOT / 'changements'
+    rep.mkdir(exist_ok=True)
+    (rep / (rapport['date'].replace(':', '') + '.json')).write_text(json.dumps(rapport, ensure_ascii=False, indent=1))
+    n = len(rapport['modifies'])
+    print(f"{len(rapport['nouvelles'])} nouvelles, {len(rapport['disparues'])} disparues, {n} modifiées")
+    for slug, d in rapport['modifies'].items():
+        print(' ', slug, {k: v[1] for k, v in d.items()})
+    return rapport
+
+
+def rafraichir():
+    bo.FRAIS[0] = True
+    p1, p2 = BO_DIR / 'passe1.jsonl', BO_DIR / 'passe2.jsonl'
+    passe1.main(['passe1', str(BO_DIR / 'tous.json'), str(p1)])
+    sys.argv = ['passe2', str(p1), str(p2)]
+    passe2.main_cli()
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(prog='cahiers')
+    ap.add_argument('commande', choices=['regenerer', 'rafraichir'])
+    ap.add_argument('--dest', default=str(EXPORT))
+    a = ap.parse_args(argv)
+    if a.commande == 'rafraichir':
+        rafraichir()
+    regenerer(a.dest)
+
+
+if __name__ == '__main__':
+    main()

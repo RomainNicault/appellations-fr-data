@@ -1,0 +1,263 @@
+{
+ "schema_version": 1,
+ "slug": "macon-villages",
+ "nom": "Mâcon-Villages",
+ "appellation_id": "appellation:fbc2f0af3d8511f3f643d48864aaf45d2ba53899fc0cf4d2784c6d684268c533",
+ "douanes": [
+  "370"
+ ],
+ "siqo": {
+  "id_appellation": "583",
+  "appellation": "Mâcon"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Mâcon",
+  "via": "mere",
+  "bo_uuid": "6dd3dd0c-592f-43d0-a6a2-baf46dd570b8",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6dd3dd0c-592f-43d0-a6a2-baf46dd570b8",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6dd3dd0c-592f-43d0-a6a2-baf46dd570b8/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-08-07",
+  "objet": "Cahier des charges de l’appellation d'origine protégée « Mâcon » homologué par arrêté du 07 août 2026 (AGRT2619419A)",
+  "groupe": false,
+  "acte": {
+   "date": "2026-08-07",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 7 août 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Mâcon »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/8/7/AGRT2619419A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "c7a29b152b28a190f35a8a8da43b916be7ac74cb419cf4046622c87b4a4f699e",
+   "taille_octets": 450242,
+   "pages": 20
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES COULEUR ET TYPE DE PRODUIT COMPLEMENTAIRES, MENTION AOC « Mâcon » Vins tranquilles blancs, rouges et rosés Dénominations géographiques complémentaires « Azé », « Bray », « Burgy », « Bussières », « Chaintré », « Chardonnay », « Charnay-lès- Mâcon », « Cruzille », « Davayé », « Igé », Vins tranquilles blancs, rouges et rosés « Lugny », « Mancey », « Milly-Lamartine », « Péronne », « Pierreclos », « Prissé », « La Roche- Vineuse », « Saint-Gengoux-le-National », « Verzé ». Dénomination géographique complémentaire « Vins tranquilles rouges et rosés Serrières » Dénominations géographiques complémentaires « Fuissé », « Loché », « Montbellet » , «Solutré- Vins tranquilles blancs Pouilly », « Uchizy », « Vergisson », « Vinzelles ». Mention « Villages » Vins tranquilles blancs Mention « primeur » ou « nouveau » Vins tranquilles blancs et rosés"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Ameugny",
+     "Azé",
+     "Berzé-la-Ville",
+     "Berzé-le-Châtel",
+     "Bissy-la-Mâconnaise",
+     "Bissy-sous-Uxelles",
+     "Blanot",
+     "Bonnay-Saint-Ythaire",
+     "Boyer",
+     "Bray",
+     "Bresse-sur-Grosne",
+     "Burgy",
+     "Burnand",
+     "Bussières",
+     "Chaintré",
+     "Champagny-sous-Uxelles",
+     "Chânes",
+     "Chapaize",
+     "La Chapelle-sous-Brancion",
+     "Charbonnières",
+     "Chardonnay",
+     "Charnay-lès-Mâcon",
+     "Chasselas",
+     "Château",
+     "Chevagny-lès-Chevrières",
+     "Chissey-lès-Mâcon",
+     "Clessé",
+     "Cortambert",
+     "Cortevaix",
+     "Crèches-sur-Saône",
+     "Cruzille",
+     "Curtil-sous-Burnand",
+     "Davayé",
+     "Étrigny",
+     "Farges-lès-Mâcon",
+     "Fleurville",
+     "Fuissé",
+     "Grevilly",
+     "Hurigny",
+     "Igé",
+     "Jalogny",
+     "Jugy",
+     "Lacrost",
+     "Laives",
+     "Laizé",
+     "Leynes",
+     "Lournand",
+     "Lugny",
+     "Mâcon",
+     "Malay",
+     "Mancey",
+     "Martailly-lès-Brancion",
+     "Milly-Lamartine",
+     "Montbellet",
+     "Montceaux-Ragny",
+     "Nanton",
+     "Ozenay",
+     "Péronne",
+     "Pierreclos",
+     "Plottes",
+     "Préty",
+     "Prissé",
+     "La Roche-Vineuse",
+     "Royer",
+     "Saint-Albain",
+     "Saint-Gengoux-de-Scissé",
+     "Saint-Gengoux-le-National",
+     "Saint-Martin-Belle-Roche",
+     "Saint-Maurice-de-Satonnay",
+     "Saint-Vérand",
+     "La Salle",
+     "Salornay-sur-Guye",
+     "Savigny-sur-Grosne",
+     "Sennecey-le-Grand",
+     "Senozan",
+     "Serrières",
+     "Sigy-le-Châtel",
+     "Sologny",
+     "Solutré-Pouilly",
+     "Tournus",
+     "Uchizy",
+     "Vergisson",
+     "Vers",
+     "Verzé",
+     "Le Villars",
+     "La Vineuse-sur-Frégande",
+     "Vinzelles",
+     "Viré",
+     "Publié au BO Agri du MAASA le 20 août 2026 Burgy",
+     "Chevagny-les-Chevrières"
+    ],
+    "n_communes": 90
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes de Saône et Loire, sur la base du code officiel géographique de 2023 : Ameugny, Azé, Berzé-la-Ville, Berzé-le-Châtel, Bissy-la-Mâconnaise, Bissy-sous- Uxelles, Blanot, Bonnay-Saint-Ythaire, Boyer, Bray, Bresse-sur-Grosne, Burgy, Burnand, Bussières, Chaintré, Champagny-sous-Uxelles, Chânes, Chapaize, La Chapelle-sous-Brancion, Charbonnières, Chardonnay, Charnay-lès-Mâcon, Chasselas, Château, Chevagny-lès-Chevrières, Chissey-lès-Mâcon, Clessé, Cortambert, Cortevaix, Crèches-sur-Saône, Cruzille, Curtil-sous-Burnand, Davayé, Étrigny, Farges-lès-Mâcon, Fleurville, Fuissé, Grevilly, Hurigny, Igé, Jalogny, Jugy, Lacrost, Laives, Laizé, Leynes, Lournand, Lugny, Mâcon, Malay, Mancey, Martailly-lès-Brancion, Milly-Lamartine, Montbellet, Montceaux-Ragny, Nanton, Ozenay, Péronne, Pierreclos, Plottes, Préty, Prissé, La Roche-Vineuse, Royer, Saint-Albain, Saint-Gengoux-de-Scissé, Saint-Gengoux-le-National, Saint-Martin-Belle-Roche, Saint- Maurice-de-Satonnay, Saint-Vérand, La Salle, Salornay-sur-Guye, Savigny-sur-Grosne, Sennecey-le- Grand, Senozan, Serrières, Sigy-le-Châtel, Sologny, Solutré-Pouilly, Tournus, Uchizy, Vergisson, Vers, Verzé, Le Villars, La Vineuse-sur-Frégande (uniquement pour la partie correspondante aux territoires des anciennes communes de Donzy-le-National, Massy et La Vineuse), Vinzelles, Viré. b) - Pour la mention « Villages », la récolte des raisins, la vinification et l’élaboration des vins ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes de Saône et Loire, sur la base du code officiel géographique de 2023 : Ameugny, Azé, Berzé-la-Ville, Berzé-le-Châtel, Bissy- la-Mâconnaise, Bissy-sous-Uxelles, Blanot, Bonnay-Saint-Ythaire, Boyer, Bray, Bresse-sur-Grosne, Publié au BO Agri du MAASA le 20 août 2026 Burgy, Burnand, Bussières, Chaintré, Champagny-sous-Uxelles, Chânes, Chapaize, La Chapelle-sous- Brancion, Charbonnières, Chardonnay, Charnay-lès-Mâcon, Chasselas, Chevagny-les-Chevrières, Chissey-lès-Mâcon, Clessé, Cortambert, Cortevaix, Crèches-sur-Saône, Cruzille, Curtil-sous-Burnand, Davayé, Étrigny, Farges-lès-Mâcon, Fuissé, Grevilly, Hurigny, Igé, Jugy, Laives, Laizé, Leynes, Lournand, Lugny, Mâcon, Malay, Mancey, Martailly-lès-Brancion, Milly-Lamartine, Montbellet, Montceaux-Ragny, Ozenay, Péronne, Pierreclos, Plottes, Prissé, La Roche-Vineuse, Royer, Saint-Albain, Saint-Gengoux-de- Scissé, Saint-Gengoux-le-National, Saint-Martin-Belle-Roche, Saint-Maurice-de-Satonnay, Saint-Vérand, La Salle, Salornay-sur-Guye, Savigny-sur-Grosne, Sennecey-le-Grand, Senozan, Serrières, Sologny, Solutré-Pouilly, Tournus, Uchizy, Vergisson, Vers, Verzé, La Vineuse-sur-Frégande (uniquement pour la partie correspondante aux territoires des anciennes communes de Massy et La Vineuse), Vinzelles, Viré. c) - Pour les vins susceptibles de bénéficier d’une dénomination géographique complémentaire, l’aire géographique de production telle qu’approuvée par l'Institut national de l'origine et de la qualité lors de la séance du comité national compétent des 9 et 10 mars 2005, pour la récolte des raisins, la vinification et l’élaboration des vins, est constitué par le territoire des communes suivantes du département de Saône-et- Loire sur la base du code officiel géographique de 2023 : DENOMINATIONS GEOGRAPHIQUES COMMUNES COMPLEMENTAIRES « Azé » Azé « Bray » Blanot, Bray, Chissey-lès-Mâcon, Cortambert « Burgy » Burgy « Bussières » Bussières « Chaintré » Chaintré, Chânes, Crêches-sur-Saône Chardonnay, Ozenay, Plottes, et Tournus pour « Chardonnay » partie « Charnay-lès-Mâcon » Charnay-lès-Mâcon Grevilly, Martailly-lès-Brancion, et Cruzille pour « Cruzille » partie « Davayé » Davayé « Fuissé » Fuissé « Igé » Igé Bissy-la-Mâconnaise, Lugny, Saint-Gengoux-de- « Lugny » Scissé, et Cruzille pour partie « Loché » Mâcon Boyer, La-Chapelle-sous-Brancion, Étrigny, Jugy, Laives, Mancey, Montceaux-Ragny, Nanton, « Mancey » Royer, Sennecey-le-Grand, Vers, et Tournus pour partie Berzé-la-Ville, Berzé-Le-Chatel, Milly-Lamartine, « Milly-Lamartine » Sologny « Montbellet » Montbellet Péronne, Saint-Maurice-de-Satonnay, et Clessé « Péronne » pour partie « Pierreclos » Pierreclos « Prissé » Prissé Chevagny-lès-Chevrières, Hurigny, La Roche- « La Roche-Vineuse » Vineuse « Serrières » Serrières « Solutré-Pouilly » Solutré-Pouilly Publié au BO Agri du MAASA le 20 août 2026 Ameugny, Bissy-sous-Uxelles, Bonnay-Saint- Ythaire, Bresse-sur-Grosne, Burnand, Champagny-sous-Uxelles, Chapaize, Cortevaix, Curtil-sous-Burnand, Lournand, Malay, Saint- « Saint-Gengoux-le-National » Gengoux-le-National, Salornay-sur-Guye, Savigny-sur-Grosne, Sigy-le-Châtel, La Vineuse sur Fregande (uniquement pour la partie correspondante aux territoires des anciennes communes de Massy et La Vineuse) « Uchizy » Uchizy « Vergisson » Vergisson « Verzé » Verzé « Vinzelles » Vinzelles Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins rouges et rosés sont issus des cépages suivants : gamay N, pinot noir N. Lorsque le nom de l’appellation est suivi par une dénomination géographique complémentaire, les vins rouges et rosés s",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "les variétés melon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sacy",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "melon",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins rouges et rosés sont issus des cépages suivants : gamay N, pinot noir N. Lorsque le nom de l’appellation est suivi par une dénomination géographique complémentaire, les vins rouges et rosés sont issus du cépage suivant : gamay N. Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B - cépages accessoires : aligoté B, pinot blanc B, pinot gris G, et les variétés melon B, sacy B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur habilité concerné et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent. Règles de proportion à l’exploitation La conformité de l’encépagement est appréciée, pour la couleur considérée, sur la totalité des parcelles de l’exploitation produisant le vin de l’appellation d’origine contrôlée. Pour les vins blancs, la proportion du cépage principal chardonnay B est supérieure ou égale à 90 % de l’encépagement, la proportion des cépages accessoires, ensemble ou séparément, est inférieure ou égale à 10 % de l’encépagement. La proportion des cépages melon B et sacy B ensemble ou séparément, est inférieure ou égale à 5% de l’encépagement."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Mâcon» / Vins blancs",
+      "hl_ha": 70.0
+     },
+     {
+      "libelle": "AOC « Mâcon» / Vins rouges et rosés",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires / Vins blancs",
+      "hl_ha": 66.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires / Vins rouges et rosés",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "Mention « Villages » / Vins blancs",
+      "hl_ha": 68.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Mâcon» / Vins blancs",
+      "hl_ha": 77.0
+     },
+     {
+      "libelle": "AOC « Mâcon» / Vins rouges et rosés",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires / Vins blancs",
+      "hl_ha": 77.0
+     },
+     {
+      "libelle": "Dénominations géographiques complémentaires / Vins rouges et rosés",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "Mention « Villages » / Vins blancs",
+      "hl_ha": 77.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Publié au BO Agri du MAASA le 20 août 2026 Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Mâcon» Vins blancs 70 77 Vins rouges et rosés 64 69 Dénominations géographiques complémentaires Vins blancs 66 77 Vins rouges et rosés 58 65 Mention « Villages » Vins blancs 68 77 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Mâcon », non restreints à la dénomination « Mâcon-Villages »."
+ }
+}

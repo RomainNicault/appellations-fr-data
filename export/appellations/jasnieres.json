@@ -1,0 +1,111 @@
+{
+ "schema_version": 1,
+ "slug": "jasnieres",
+ "nom": "Jasnières",
+ "appellation_id": "appellation:5ba7f7ca3281896e45f7c70cf23c1db512df5838ca4f8bbe220673590810d266",
+ "douanes": [
+  "224"
+ ],
+ "siqo": {
+  "id_appellation": "92",
+  "appellation": "Jasnières"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Jasnières",
+  "via": "nom",
+  "bo_uuid": "fb1bdb06-5ae1-40c3-be24-09dac82b72f9",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fb1bdb06-5ae1-40c3-be24-09dac82b72f9",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-fb1bdb06-5ae1-40c3-be24-09dac82b72f9/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-10-27",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Jasnières »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-10-27",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Jasnières »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055023550?fonds=ALL&init=true&page=1&query=AGRT2623764A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "e3b077f08d78bb5c3606aed490079ed4afbd04ed887deceb2f46eace9e91fce4",
+   "taille_octets": 292629,
+   "pages": 10
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Jasnières » est réservée aux vins blancs tranquilles."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Sarthe"
+    ],
+    "communes": [
+     "Lhomme",
+     "Loir en Vallée"
+    ],
+    "n_communes": 2
+   },
+   "brut": "1° Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Sarthe (liste établie sur la base du code officiel géographique de l’année 2021) : Lhomme, Loir en Vallée (pour le territoire de la commune déléguée de Ruillé-sur- Loir)."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1° Encépagement Les vins sont issus du cépage chenin B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1° Encépagement Les vins sont issus du cépage chenin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 52.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 63.0
+     }
+    ]
+   },
+   "brut": "1° Rendement: Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2° Rendement butoir: Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 63 hectolitres par hectare. 3° Entrée en production des jeunes vignes: Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

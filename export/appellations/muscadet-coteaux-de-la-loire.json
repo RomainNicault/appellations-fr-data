@@ -1,0 +1,125 @@
+{
+ "schema_version": 1,
+ "slug": "muscadet-coteaux-de-la-loire",
+ "nom": "Muscadet-Coteaux de la Loire",
+ "appellation_id": "appellation:eb417cd3b8e5c5df964db3fce7993621ccca3a0de792de958c71d192a14d791f",
+ "douanes": [
+  "229"
+ ],
+ "siqo": {
+  "id_appellation": "98",
+  "appellation": "Muscadet Coteaux de la Loire"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Muscadet-Coteaux de la Loire",
+  "via": "nom",
+  "bo_uuid": "1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1c85e139-c8cd-4ce4-aa5e-22fc6f165a6d/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-11-26",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Muscadet Coteaux de la Loire »- AGRT2524363A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-11-26",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 26 novembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Muscadet Coteaux de la Loire »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052950761?init=true&page=1&query=AGRT2524363A&searchField=ALL&tab_selection=all"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "32834a7f7527fa3f1b5d469bebb5118b6bf46aea1949417d7e091b11f6bb6fae",
+   "taille_octets": 273684,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Muscadet Coteaux de la Loire », complétée ou non par la mention « sur lie », est réservée aux vins blancs tranquilles."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Loire-Atlantique",
+     "Maine-et-Loire"
+    ],
+    "communes": [
+     "Ancenis-Saint-Géréon",
+     "La Boissière-du-Doré",
+     "Carquefou",
+     "Le Cellier",
+     "Couffé",
+     "Divatte-sur-Loire",
+     "Ligné",
+     "Le Loroux-Bottereau",
+     "Mauves-sur-Loire",
+     "Oudon",
+     "La Remaudière",
+     "Thouaré-sur-Loire",
+     "Vair-sur-Loire",
+     "Mauges-sur-Loire",
+     "Orée d’Anjou"
+    ],
+    "n_communes": 15
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production ont lieu dans l’aire géographique approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 15 juin 2017. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes ou parties de communes suivantes sur la base du code officiel géographique de l’année 2025 : - Département de la Loire-Atlantique : Ancenis-Saint-Géréon, La Boissière-du-Doré, Carquefou, Le Cellier, Couffé, Divatte-sur-Loire (pour le seul territoire de la commune déléguée de Barbechat), Ligné (partie), Le Loroux-Bottereau (partie), Mauves-sur-Loire, Oudon, La Remaudière, Thouaré-sur- Loire, Vair-sur-Loire. - Département de Maine-et-Loire : Mauges-sur-Loire (pour le seul territoire des communes déléguées de La Chapelle-Saint-Florent et Saint-Florent-le-Vieil), Orée d’Anjou (pour le seul territoire des communes déléguées de Bouzillé, Champtoceaux, Drain, Landemont, Liré et La Varenne). L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire géographique ainsi approuvée. Ces documents cartographiques sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du seul cépage melon B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "melon",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du seul cépage melon B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que ces parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

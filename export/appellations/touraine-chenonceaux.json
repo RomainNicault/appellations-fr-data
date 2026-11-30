@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "slug": "touraine-chenonceaux",
+ "nom": "Touraine Chenonceaux",
+ "appellation_id": "appellation:2338da5679fb037d6f974cdb74a24b12b40cb3c1a77b46f16b65b2ab4575474f",
+ "douanes": [
+  "705"
+ ],
+ "siqo": {
+  "id_appellation": "113",
+  "appellation": "Touraine"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Touraine",
+  "via": "mere",
+  "bo_uuid": "ce906fdf-2e1a-44e0-9165-4eeec5a3162b",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ce906fdf-2e1a-44e0-9165-4eeec5a3162b/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-10-27",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Touraine »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-10-27",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 octobre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Touraine »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055023602?fonds=ALL&init=true&page=1&query=-+AGRT2624355A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "37cbe83c87a64898c551be21c74a1c5e57c0cc08d021dcc651c985fd5a899c5b",
+   "taille_octets": 791421,
+   "pages": 42
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux"
+    ]
+   },
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, INDICATION, DÉNOMINATIONS COULEUR ET TYPES DE PRODUIT GÉOGRAPHIQUES COMPLEMENTAIRES Vins tranquilles blancs, rouges et rosés et vins AOC « Touraine » mousseux blancs et rosés. AOC « Touraine » complétée par la mention Vins tranquilles rouges « primeur » ou « nouveau » Indication « gamay » Vins tranquilles rouges Dénominations géographiques complémentaires «Amboise» et «Mesland» Vins tranquilles blancs, rouges et rosés Dénomination géographique complémentaire Vins tranquilles blancs et rosés «Azay-le-Rideau» 1 Publié au BO Agri du MAASA le 5 novembre 2026 Dénomination géographique complémentaire Vins tranquilles blancs et rouges «Chenonceaux» Dénomination géographique complémentaire «Oisly» Vins tranquilles blancs"
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Loir-et-Cher"
+    ],
+    "communes": [
+     "Amboise",
+     "Anché",
+     "Artannes-sur-Indre",
+     "Athée-sur-Cher",
+     "Avoine",
+     "Avon-les-Roches",
+     "Azay-le-Rideau",
+     "Azay-sur-Cher",
+     "Beaumont-en-Véron",
+     "Benais",
+     "Bléré",
+     "Bossay-sur-Claise",
+     "Bourgueil",
+     "Brizay",
+     "Candes-Saint-Martin",
+     "Cangey",
+     "Chambray-lès-Tours",
+     "Chançay",
+     "Chanceaux-sur-Choisille",
+     "La Chapelle-sur-Loire",
+     "Chargé",
+     "Cheillé",
+     "Chemillé-sur-Indrois",
+     "Chenonceaux",
+     "Chinon",
+     "Chisseaux",
+     "Chouzé-sur-Loire",
+     "Cinais",
+     "Cinq-Mars-la-Pile",
+     "Civray-de-Touraine",
+     "Coteaux-sur-Loire",
+     "Couziers",
+     "Cravant-les-Côteaux",
+     "La Croix-en-Touraine",
+     "Crouzilles",
+     "Dierre",
+     "Draché",
+     "Epeigné-les-Bois",
+     "Esvres",
+     "Fondettes",
+     "Francueil",
+     "Genillé",
+     "Huismes",
+     "L'Ile-Bouchard",
+     "Joué-lès-Tours",
+     "Langeais",
+     "Larçay",
+     "Lémeré",
+     "Lerné",
+     "Lignières-de-Touraine",
+     "Ligré",
+     "Limeray",
+     "Lussault-sur-Loire",
+     "Luynes",
+     "Luzillé",
+     "Marçay",
+     "Montlouis-sur-Loire",
+     "Montreuil-en-Touraine",
+     "Mosnes",
+     "Nazelles-Négron",
+     "Neuillé-le-Lierre",
+     "Noizay",
+     "Panzoult",
+     "Parçay-Meslay",
+     "Pocé-sur-Cisse",
+     "Pont-de-Ruan",
+     "Razines",
+     "Restigné",
+     "Reugny",
+     "RignyUssé",
+     "Rivarennes",
+     "Rivière",
+     "La Roche-Clermault",
+     "Rochecorbon",
+     "Saché",
+     "Saint-Avertin",
+     "Saint-Benoît-la-Forêt",
+     "Saint-Etienne-de-Chigny",
+     "Saint-Germain-sur-Vienne",
+     "Saint-Martin-le-Beau",
+     "Saint-Nicolas-de-Bourgueil",
+     "Saint-Ouen-les-Vignes",
+     "Saint-Règle",
+     "Sainte-Maure-de-Touraine",
+     "Savigny-en-Véron",
+     "Savonnières",
+     "Sazilly",
+     "Seuilly",
+     "Souvigny-de-Touraine",
+     "Tavant",
+     "Theneuil",
+     "Thilouze",
+     "Thizay",
+     "Tours",
+     "Vallères",
+     "Véretz",
+     "Vernou-sur-Brenne",
+     "Villaines-les-Rochers",
+     "Vouvray",
+     "Angé",
+     "Blois",
+     "Chailles",
+     "Châteauvieux",
+     "Châtillon-sur-Cher",
+     "Chaumont-sur-Loire",
+     "Chémery",
+     "Chissay-en-Touraine",
+     "Choussy",
+     "Le Controis-en-Sologne",
+     "Couddes",
+     "Couffy",
+     "Faverolles-sur-Cher",
+     "Mareuil-sur-Cher",
+     "Méhers",
+     "Mesland",
+     "Meusnes",
+     "Monteaux",
+     "Monthou-sur-Bièvre",
+     "Monthou-sur-Cher",
+     "Montrichard Val de Cher",
+     "Noyers-sur-Cher",
+     "Oisly",
+     "Pontlevoy",
+     "Pouillé",
+     "Rilly-sur-Loire",
+     "Saint-Aignan",
+     "Saint-Georges-sur-Cher",
+     "Saint-Julien-de-Chédon",
+     "Saint-Romain-sur-Cher",
+     "Sassay",
+     "Seigy",
+     "Soings-en-Sologne",
+     "Thésée",
+     "Valaire",
+     "Valencisse",
+     "Vallières-les-Grandes",
+     "Valloire-sur-Cisse",
+     "Veuzain-sur-Loire",
+     "Saint-Aignan-sur-Cher"
+    ],
+    "n_communes": 139
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification, l’élaboration des vins, ainsi que la récolte des raisins, la vinification, l’élaboration, l'élevage et le conditionnement des vins mousseux sont assurés sur le territoire des communes suivantes (liste établie sur la base du code officiel géographique de l’année 2024) : - Département d’Indre-et-Loire : Amboise, Anché, Artannes-sur-Indre, Athée-sur-Cher, Avoine, Avon-les- Roches, Azay-le-Rideau, Azay-sur-Cher, Beaumont-en-Véron, Benais, Bléré, Bossay-sur-Claise, Bourgueil, Brizay, Candes-Saint-Martin, Cangey, Chambray-lès-Tours, Chançay, Chanceaux-sur-Choisille, La Chapelle- sur-Loire, Chargé, Cheillé, Chemillé-sur-Indrois, Chenonceaux, Chinon, Chisseaux, Chouzé-sur-Loire, Cinais, Cinq-Mars-la-Pile, Civray-de-Touraine, Coteaux-sur-Loire, Couziers, Cravant-les-Côteaux, La Croix-en- Touraine, Crouzilles, Dierre, Draché, Epeigné-les-Bois, Esvres, Fondettes, Francueil, Genillé, Huismes, L'Ile- Bouchard, Joué-lès-Tours, Langeais (uniquement sur l’ancien territoire communal de Langeais, devenue commune chef-lieu), Larçay, Lémeré, Lerné, Lignières-de-Touraine, Ligré, Limeray, Lussault-sur-Loire, Luynes, Luzillé, Marçay, Montlouis-sur-Loire, Montreuil-en-Touraine, Mosnes, Nazelles-Négron, Neuillé-le- Lierre, Noizay, Panzoult, Parçay-Meslay, Pocé-sur-Cisse, Pont-de-Ruan, Razines, Restigné, Reugny, RignyUssé, Rivarennes, Rivière, La Roche-Clermault, Rochecorbon, Saché, Saint-Avertin, Saint-Benoît-la- Forêt, Saint-Etienne-de-Chigny, Saint-Germain-sur-Vienne, Saint-Martin-le-Beau, Saint-Nicolas-de- Bourgueil, Saint-Ouen-les-Vignes, Saint-Règle, Sainte-Maure-de-Touraine, Savigny-en-Véron, Savonnières, Sazilly, Seuilly, Souvigny-de-Touraine, Tavant, Theneuil, Thilouze, Thizay, Tours, Vallères, Véretz, Vernou- sur-Brenne, Villaines-les-Rochers, Vouvray ; - Département de Loir-et-Cher : Angé, Blois, Chailles, Châteauvieux, Châtillon-sur-Cher, Chaumont-sur- Loire, Chémery, Chissay-en-Touraine, Choussy, Le Controis-en-Sologne (pour le territoire des communes déléguées de Contres et de Thenay), Couddes, Couffy, Faverolles-sur-Cher, Mareuil-sur-Cher, Méhers, Mesland, Meusnes, Monteaux, Monthou-sur-Bièvre, Monthou-sur-Cher, Montrichard Val de Cher, Noyers- sur-Cher, Oisly, Pontlevoy, Pouillé, Rilly-sur-Loire, Saint-Aignan, Saint-Georges-sur-Cher, Saint-Julien-de- Chédon, Saint-Romain-sur-Cher, Sassay, Seigy, Soings-en-Sologne, Thésée, Valaire, Valencisse (pour le territoire des communes déléguées de Chambon-sur-Cisse et Molineuf), Vallières-les-Grandes, Valloire-sur- Cisse (pour le territoire de la commune déléguée de Chouzy-sur-Cisse), Veuzain-sur-Loire (pour le territoire de la commune déléguée d’Onzain). b) - Pour la dénomination géographique complémentaire « Amboise », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes (liste établie sur la base du code officiel géographique de l’année 2024) : - Département d’Indre-et-Loire : Amboise, Cangey, Chargé, Limeray, Mosnes, Nazelles-Négron, Pocé-sur- Cisse, Saint-Ouen-les-Vignes, Saint-Règle ; - Département du Loir-et-Cher : Chaumont-sur-Loire (pour la portion du territoire communal située au sud de la D751 et à l’ouest du thalweg qui part vers le val de Loire, depuis la limite communale de Rillysur-Loire entre les hameaux de la Métairie et la petite Goutechalière), Rilly-sur-Loire. c) - Pour la dénomination géographique complémentaire « Azay-le-Rideau », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département d’Indre-et-Loire (liste établie sur la base du code officiel géographique de l’année 2024) : Artannes-sur-Indre, Azay-le-Rideau, Cheillé, Lignières-de-Touraine, Rivarennes, Saché, Thilouze, Vallères. d) - Pour la dénomination géographique complémentaire « Chenonceaux », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes (liste établie sur la base 2 Publié au BO Agri du MAASA le 5 novembre 2026 du code officiel géographique de l’année 2024) : - Département d’Indre-et-Loire : Athée-sur-Cher, Bléré, Chenonceaux, Chisseaux, Civray-de-Touraine, La Croix-en-Touraine, Dierre, Francueil. - Département du Loir-et-Cher : Angé, Châteauvieux, Châtillon-sur-Cher, Chissay-en-Touraine, Couffy, Faverolles-sur-Cher, Mareuil-sur-Cher, Meusnes, Monthou-sur-Cher, Montrichard Val de Cher, Noyers-sur- Cher, Pouillé, Saint-Aignan-sur-Cher, Saint-Georges-sur-Cher, Saint-Julien-de-Chédon, Saint-Romain-sur- Cher (pour la partie du territoire communal approuvée par le comité national compétent le 19 mai 2011), Seigy, Thésée. e) - Pour la dénomination géographique complémentaire « Mesland », la récolte des raisins, la vinification et l’élaboration des vins sont assurés sur le territoire des communes suivantes du département du Loir-et-Cher (liste établie sur la base du code officiel géographique de l’année 2024) : Mesland, Monteaux, Valencisse (pour le territoire des communes déléguées de Chambon-sur-Cisse et Molineuf), Valloire-sur-Cisse (pour le territoire de la commune déléguée de Chouzy-sur-Cisse), Veuzain-sur-Loire (pour le territoire de la commune déléguée d’Onzain). f) - Pour la dénomination géographique complémentaire « Oisly », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département du Loir-et-Cher (liste établie sur la base du code officiel géographique de l’année 2024) : Chémery, Choussy, Le Controis-en-Sologne (pour les territoires des communes déléguées de Contres et de Thenay), Couddes, Méhers, Oisly, Sassay, Soings-en-Sologne, Saint-Romain-sur-Cher (pour la partie du territoire communal approuvée par le comité national compétent le 19 mai 2011)."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement 5 Publié au BO Agri du MAASA le 5 novembre 2026 Les vins sont issus des cépages suivants : 6 Publié au BO Agri du MAASA le 5 novembre 2026 APPELLATION D’ORIGINE CONTROLÉE, DENOMINATIO",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "meslier saint-françois",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "a) – Disposition générale : - Cépage principal : cot N ; - Cépages accessoires : cabernet-franc N, cabernet-sauvignon N, gamay N, pinot noir N, variétés « d’intérêt à fin d’adaptation » : Vins rouges ",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet-franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) – Disposition particulière : Pour les exploitations dont toutes les vignes sont situées à l'ouest du méridien de Tours : - cépages principaux : cabernet franc N et cot N ; le cépage cabernet franc ",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "côt",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "meunier",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement 5 Publié au BO Agri du MAASA le 5 novembre 2026 Les vins sont issus des cépages suivants : 6 Publié au BO Agri du MAASA le 5 novembre 2026 APPELLATION D’ORIGINE CONTROLÉE, DENOMINATIONS GEOGRAPHIQUES ENCEPAGEMENT COMPLEMENTAIRES, MENTION, INDICATION ET COULEUR DES VINS AOC « Touraine » - Cépage principal : sauvignon B ; Vins blancs - Cépage accessoire : sauvignon gris G, variétés « d’intérêt à fin d’adaptation » : floréal B, meslier Saint-François B, orbois B, chenin B et sous réserve de la signature entre l’INAO, l’ODG, les opérateurs habilités concernés d’une convention conforme à la convention cadre approuvée par le comité national compétent le 6 février 2024 a) – Disposition générale : - Cépage principal : cot N ; - Cépages accessoires : cabernet-franc N, cabernet-sauvignon N, gamay N, pinot noir N, variétés « d’intérêt à fin d’adaptation » : Vins rouges pineau d’Aunis N et grolleau N et sous réserve de la signature entre l’INAO, l’ODG, les opérateurs habilités concernés d’une convention conforme à la convention cadre approuvée par le comité national compétent le 6 février 2024. b) – Disposition particulière : Pour les exploitations dont toutes les vignes sont situées à l'ouest du méridien de Tours : - cépages principaux : cabernet franc N et cot N ; le cépage cabernet franc N peut être le seul cépage principal. - cépages accessoires : cabernet-sauvignon N, gamay N, pinot noir N, variétés « d’intérêt à fin d’adaptation » : pineau d’Aunis N et grolleau N et sous réserve de la signature entre l’INAO, l’ODG, les opérateurs habilités concernés d’une convention conforme à la convention cadre approuvée par le comité national compétent le 6 février 2024 . - Cépage principal : gamay N ; Vins susceptibles de bénéficier de l’indication - cépages accessoires: cabernet franc N, « gamay » cabernet-sauvignon N, cot N et pinot noir N. Vins rouges susceptibles de bénéficier de la gamay N mention «primeur» ou « nouveau » cabernet franc N, cabernet-sauvignon N, cot N, Vins rosés tranquilles et mousseux gamay N, grolleau N, grolleau gris G, meunier N, pineau d’Aunis N, pinot gris G, pinot noir N. chardonnay B, chenin B, cabernet franc N, Vins blancs mousseux grolleau N, grolleau gris G, orbois B, pineau d’Aunis N, pinot noir N. 7 Publié au BO Agri du MAASA le 5 novembre 2026 Dénomination géographique complémentaire «Amboise» 8 Publié au BO Agri du MAASA le 5 novembre 2026 Vins blancs chenin B Vins rouges côt N Cépage principal : côt N Vins rosés cépage accessoire : gamay N Dénomination géographique complémentaire «Azay-le-Rideau» Vins blancs chenin B - Cépage principal : grolleau N ; Vins rosés - Cépages accessoires : cabernet franc N, cabernet-sauvignon N, cot N et gamay N. Dénomination géographique complémentaire «Chenonceaux» Vins blancs sauvignon B Cépage principal : cot N Vins rouges Cépage complémentaire : cabernet franc N Dénomination géographique complémentaire «Mesland» - cépage principal : chenin B ; Vins blancs - cépages accessoires : chardonnay B et sauvignon B. - cépage principal : gamay N ; Vins rouges - cépages complémentaires : cabernet franc N et cot N. - cépage principal : gamay N ; Vins rosés - cépages accessoires : cabernet franc N et cot N. Dénomination géographique complémentaire «Oisly» Vins blancs sauvignon B"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Touraine » / Vins blancs",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "AOC « Touraine » / Vins rouges, vins susceptibles de bénéficier de l’indication « gamay » et vins rosés",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Touraine » / Vins mousseux blancs et rosés",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Amboise»",
+      "hl_ha": 16.0
+     },
+     {
+      "libelle": "AOC « Touraine » / Vins blancs",
+      "hl_ha": 52.0
+     },
+     {
+      "libelle": "AOC « Touraine » / Vins rouges et rosés",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Azay-le-Rideau» / Vins blancs et rosés",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Chenonceaux» / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Chenonceaux» / Vins rouges",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Mesland» / Vins blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Mesland» / Vins rouges et rosés",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire «Oisly» / Vins blancs",
+      "hl_ha": 60.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Touraine » / Vins mousseux blancs et rosés",
+      "hl_ha": 15.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime, est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, INDICATION, TYPE (hectolitres par hectare) ET COULEUR DES VINS AOC « Touraine » Vins blancs 65 Vins rouges, vins susceptibles de bénéficier de 60 l’indication « gamay » et vins rosés Vins mousseux blancs et rosés 72 15 Publié au BO Agri du MAASA le 5 novembre 2026 Dénomination géographique complémentaire «Amboise» 16 Publié au BO Agri du MAASA le 5 novembre 2026 Vins blancs 52 Vins rouges et rosés 55 Dénomination géographique complémentaire «Azay-le-Rideau» Vins blancs et rosés 55 Dénomination géographique complémentaire «Chenonceaux» Vins blancs 60 Vins rouges 55 Dénomination géographique complémentaire «Mesland» Vins blancs 60 Vins rouges et rosés 55 Dénomination géographique complémentaire «Oisly» Vins blancs 60 2°- Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime, est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR DENOMINATIONS GEOGRAPHIQUES (hectolitres par hectare) COMPLEMENTAIRES, INDICATION, TYPE ET COULEUR DES VINS AOC « Touraine » Vins blancs 72 Vins rouges, vins susceptibles de bénéficier de 66 l’indication « gamay » et vins rosés Vins mousseux blancs et rosés 78 Dénomination géographique complémentaire «Amboise» Vins blancs, rouges et rosés 60 Dénomination géographique complémentaire «Azay-le-Rideau» Vins blancs et rosés 66 Dénomination géographique complémentaire « Chenonceaux » Vins blancs 66 17 Publié au BO Agri du MAASA le 5 novembre 2026 Vins rouges 60 18 Publié au BO Agri du MAASA le 5 novembre 2026 Dénomination géographique complémentaire «Mesland» Vins blancs 70 Vins rouges et rosés 67 Dénomination géographique complémentaire « Oisly » Vins blancs 66 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut pas être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - Des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que la parcelle ne comporte plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Touraine », non restreints à la dénomination « Touraine Chenonceaux »."
+ }
+}

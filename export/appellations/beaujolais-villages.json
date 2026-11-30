@@ -1,0 +1,277 @@
+{
+ "schema_version": 1,
+ "slug": "beaujolais-villages",
+ "nom": "Beaujolais-Villages",
+ "appellation_id": "appellation:c86251f1246cfe20c9d2cc2eb04629f98e14aa86061dbbf3d86e148273499450",
+ "douanes": [
+  "301"
+ ],
+ "siqo": {
+  "id_appellation": "1032",
+  "appellation": "Beaujolais"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Beaujolais",
+  "via": "mere",
+  "bo_uuid": "587d5ea5-ef21-44d1-ad87-80a5851ec807",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-587d5ea5-ef21-44d1-ad87-80a5851ec807",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-587d5ea5-ef21-44d1-ad87-80a5851ec807/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-08-05",
+  "objet": "Cahier des charges de l’appellation d’origine protégée \"Beaujolais\" homologué par l'arrêté du 5 août 2026 (AGRT2620041A)",
+  "groupe": false,
+  "acte": {
+   "date": "2026-08-05",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 5 août 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Beaujolais »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/8/5/AGRT2620041A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "2475708ca2109ab187cf8850c1d2282118dfdfaa50d7da3c693dc1913449723f",
+   "taille_octets": 403862,
+   "pages": 21
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Beaujolais » suivie ou non de la mention « Villages » ou du nom de la commune de provenance des raisins, est réservée aux vins tranquilles blancs, rosés et rouges. 2°- La mention « supérieur » est réservée aux vins rouges. 3°- La mention « primeur » ou « nouveau » est réservée aux vins rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Rhône",
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Alix",
+     "Anse",
+     "L'Arbresle",
+     "Les Ardillats",
+     "Arnas",
+     "Bagnols",
+     "Beaujeu",
+     "Belleville-en-Beaujolais",
+     "Belmont-d’Azergues",
+     "Blacé",
+     "Le Breuil",
+     "Bully",
+     "Cercié",
+     "Chambost-Allières",
+     "Chamelet",
+     "Charentay",
+     "Charnay",
+     "Châtillon",
+     "Chazay-d’Azergues",
+     "Chénas",
+     "Chessy",
+     "Chiroubles",
+     "Cogny",
+     "Corcelles-en-Beaujolais",
+     "Denicé",
+     "Emeringes",
+     "Fleurie",
+     "Frontenas",
+     "Gleizé",
+     "Juliénas",
+     "Jullié",
+     "Lacenas",
+     "Lachassagne",
+     "Lancié",
+     "Lantignié",
+     "Légny",
+     "Létra",
+     "Limas",
+     "Lozanne",
+     "Lucenay",
+     "Marchampt",
+     "Marcy",
+     "Moiré",
+     "Montmelas-Saint-Sorlin",
+     "Morancé",
+     "Odenas",
+     "Le Perréon",
+     "Pommiers",
+     "Porte des Pierres Dorées",
+     "Quincié-en-Beaujolais",
+     "Régnié-Durette",
+     "Rivolet",
+     "Saint-Clément-sur-Valsonne",
+     "Saint-Cyr-le-Chatoux",
+     "Saint-Didier-sur-Beaujeu",
+     "Saint-Etienne-des-Oullières",
+     "Saint-Etienne-la-Varenne",
+     "Saint-Georges-de-Reneins",
+     "Saint-Germain-Nuelles",
+     "1 Publié au BO Agri du MAASA le 20 août 2026 Saint-Jean-des-Vignes",
+     "Saint-Julien",
+     "Saint-Just-d’Avray",
+     "Saint-Lager",
+     "Saint-Romain-de-Popey",
+     "Saint-Vérand",
+     "Sainte-Paule",
+     "Salles-Arbuissonnas-en-Beaujolais",
+     "Sarcey",
+     "Ternand",
+     "Theizé",
+     "Val d’Oingt",
+     "Vaux-en-Beaujolais",
+     "Vauxrenard",
+     "Vernay",
+     "Ville-sur-Jarnioux",
+     "Villié-Morgon",
+     "Vindry-sur-Turdine",
+     "Chaintré",
+     "Chânes",
+     "La Chapelle-de-Guinchay",
+     "Chasselas",
+     "Crêches-sur-Saône",
+     "Leynes",
+     "Pruzilly",
+     "Romanèche-Thorins",
+     "Saint-Amour-Bellevue",
+     "Saint-Symphorien-d’Ancelles"
+    ],
+    "n_communes": 87
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2021 : - Département du Rhône : Alix, Anse, L'Arbresle, Les Ardillats, Arnas, Bagnols, Beaujeu, Belleville-en- Beaujolais, Belmont-d’Azergues, Blacé, Le Breuil, Bully, Cercié, Chambost-Allières, Chamelet, Charentay, Charnay, Châtillon, Chazay-d’Azergues, Chénas, Chessy, Chiroubles, Cogny, Corcelles-en- Beaujolais, Denicé, Emeringes, Fleurie, Frontenas, Gleizé, Juliénas, Jullié, Lacenas, Lachassagne, Lancié, Lantignié, Légny, Létra, Limas, Lozanne, Lucenay, Marchampt, Marcy, Moiré, Montmelas-Saint-Sorlin, Morancé, Odenas, Le Perréon, Pommiers, Porte des Pierres Dorées, Quincié-en-Beaujolais, Régnié- Durette, Rivolet, Saint-Clément-sur-Valsonne, Saint-Cyr-le-Chatoux, Saint-Didier-sur-Beaujeu, Saint- Etienne-des-Oullières, Saint-Etienne-la-Varenne, Saint-Georges-de-Reneins, Saint-Germain-Nuelles, 1 Publié au BO Agri du MAASA le 20 août 2026 Saint-Jean-des-Vignes, Saint-Julien, Saint-Just-d’Avray, Saint-Lager, Saint-Romain-de-Popey, Saint- Vérand, Sainte-Paule, Salles-Arbuissonnas-en-Beaujolais, Sarcey, Ternand, Theizé, Val d’Oingt, Vaux-en- Beaujolais, Vauxrenard, Vernay, Ville-sur-Jarnioux, Villié-Morgon, Vindry-sur-Turdine (uniquement pour la partie correspondante aux territoires des anciennes communes de Dareizé, Les Olmes et Saint-Loup) ; - Département de Saône-et-Loire : Chaintré, Chânes, La Chapelle-de-Guinchay, Chasselas, Crêches-sur- Saône, Leynes, Pruzilly, Romanèche-Thorins, Saint-Amour-Bellevue, Saint-Symphorien-d’Ancelles, Saint-Vérand. b) – Pour la mention « Villages », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2021 : - Dans le département du Rhône : Les Ardillats, Beaujeu, Blacé, Cercié, Charentay, Chénas, Chiroubles, Denicé, Emeringes, Fleurie, Juliénas, Jullié, Lancié, Lantignié, Marchampt, Montmelas-Saint-Sorlin, Odenas, Le Perréon, Quincié-en-Beaujolais, Régnié-Durette, Rivolet, Saint-Didier-sur-Beaujeu, Saint- Etienne-des-Oullières, Saint-Etienne-la-Varenne, Saint-Julien, Saint-Lager, Salles-Arbuissonnas-en- Beaujolais, Vaux-en-Beaujolais, Vauxrenard, Villié-Morgon ; - Dans le département de Saône-et-Loire : Chânes, La Chapelle-de-Guinchay, Leynes, Pruzilly, Romanèche-Thorins, Saint-Amour-Bellevue, Saint-Symphorien-d’Ancelles, Saint-Vérand. c) - La récolte des raisins, la vinification, l’élaboration et l’élevage des vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Beaujolais » suivie du nom de la commune de provenance des raisins ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2021 : - Dans le département du Rhône : Les Ardillats, Beaujeu, Blacé, Cercié, Charentay, Denicé, Emeringes, Jullié, Lancié, Lantignié, Marchampt, Montmelas-Saint-Sorlin, Odenas, Le Perréon, Quincié-en- Beaujolais, Rivolet, Saint-Didier-sur-Beaujeu, Saint-Etienne-des-Oullières, Saint-Etienne-la-Varenne, Saint-Julien, Saint-Lager, Salles-Arbuissonnas-en-Beaujolais, Vaux-en-Beaujolais, Vauxrenard ; - Dans le département de Saône-et-Loire : Chânes, La Chapelle-de-Guinchay, Leynes, Pruzilly, Romanèche-Thorins, Saint-Symphorien-d’Ancelles. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - les vins blancs sont issus du seul cépage chardonnay B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : gamay N ; - cépages accessoires : aligoté B, chardonnay B, gamay de Bouze N, gamay de Chaudenay N, melon B, pinot g",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "aligoté",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "gamay de bouze",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay de chaudenay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "melon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - les vins blancs sont issus du seul cépage chardonnay B. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principal : gamay N ; - cépages accessoires : aligoté B, chardonnay B, gamay de Bouze N, gamay de Chaudenay N, melon B, pinot gris G et pinot noir N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOC « Beaujolais » / Vins blancs",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » / Vins rosés et rouges",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » / Vins susceptibles de bénéficier de la mention « supérieur »",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins blancs",
+      "hl_ha": 66.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins rosés et rouges b) Les vins susceptibles de bénéficier de la mention « primeur » ou « nouveau » sont issus d’une sélection qualitative qui, afin de conserver les caractères de primeur, ne peut conduire à un volume déclaré, en récolte ou production, en appellation d’origine contrôlée « Beaujolais » complétée par la mention « primeur » ou « nouveau », supérieur à 0,6 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais », et supérieur à 0,5 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais » suivie de la mention « Villages ». Le volume pouvant être déclaré s’entend du volume pouvant être récolté ou produit sur l’ensemble des surfaces de gamay N en production d’une exploitation comprises dans l’aire parcellaire délimitée de l’AOC « Beaujolais » et hors surfaces délimitées en crus du Beaujolais. Pour une récolte déterminée, et notamment en fonction des caractéristiques du millésime, ces proportions respectives peuvent être diminuées par décision du comité national compétent, prise après avis de l’organisme de défense et de gestion de l’appellation d’origine contrôlée. Cette décision est approuvée par arrêté conjoint des ministres concernés.",
+      "hl_ha": 58.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Beaujolais » / Vins blancs",
+      "hl_ha": 75.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » / Vins rosés et rouges",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » / Vins susceptibles de bénéficier de la mention « supérieur »",
+      "hl_ha": 63.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins blancs",
+      "hl_ha": 73.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins rosés et rouges b) Les vins susceptibles de bénéficier de la mention « primeur » ou « nouveau » sont issus d’une sélection qualitative qui, afin de conserver les caractères de primeur, ne peut conduire à un volume déclaré, en récolte ou production, en appellation d’origine contrôlée « Beaujolais » complétée par la mention « primeur » ou « nouveau », supérieur à 0,6 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais », et supérieur à 0,5 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais » suivie de la mention « Villages ». Le volume pouvant être déclaré s’entend du volume pouvant être récolté ou produit sur l’ensemble des surfaces de gamay N en production d’une exploitation comprises dans l’aire parcellaire délimitée de l’AOC « Beaujolais » et hors surfaces délimitées en crus du Beaujolais. Pour une récolte déterminée, et notamment en fonction des caractéristiques du millésime, ces proportions respectives peuvent être diminuées par décision du comité national compétent, prise après avis de l’organisme de défense et de gestion de l’appellation d’origine contrôlée. Cette décision est approuvée par arrêté conjoint des ministres concernés.",
+      "hl_ha": 63.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir a) - Le rendement et le rendement butoir, visés à l'article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR CONTRÔLEE, MENTION, (hectolitres par hectare) (hectolitres par hectare) COULEUR DES VINS AOC « Beaujolais » Vins blancs 68 75 Vins rosés et rouges 60 65 Vins susceptibles de bénéficier 58 63 de la mention « supérieur » AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins Vins blancs 66 73 Vins rosés et rouges 58 63 8 Publié au BO Agri du MAASA le 20 août 2026 b) Les vins susceptibles de bénéficier de la mention « primeur » ou « nouveau » sont issus d’une sélection qualitative qui, afin de conserver les caractères de primeur, ne peut conduire à un volume déclaré, en récolte ou production, en appellation d’origine contrôlée « Beaujolais » complétée par la mention « primeur » ou « nouveau », supérieur à 0,6 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais », et supérieur à 0,5 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais » suivie de la mention « Villages ». Le volume pouvant être déclaré s’entend du volume pouvant être récolté ou produit sur l’ensemble des surfaces de gamay N en production d’une exploitation comprises dans l’aire parcellaire délimitée de l’AOC « Beaujolais » et hors surfaces délimitées en crus du Beaujolais. Pour une récolte déterminée, et notamment en fonction des caractéristiques du millésime, ces proportions respectives peuvent être diminuées par décision du comité national compétent, prise après avis de l’organisme de défense et de gestion de l’appellation d’origine contrôlée. Cette décision est approuvée par arrêté conjoint des ministres concernés. 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Beaujolais », non restreints à la dénomination « Beaujolais-Villages »."
+ }
+}

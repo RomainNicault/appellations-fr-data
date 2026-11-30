@@ -1,0 +1,215 @@
+{
+ "schema_version": 1,
+ "slug": "graves",
+ "nom": "Graves",
+ "appellation_id": "appellation:4ea5eb8db9dfb7f03b3f4a28cc37a5689f38475885ea7a6a408aeb8ff704ca70",
+ "douanes": [
+  "130"
+ ],
+ "siqo": {
+  "id_appellation": "37",
+  "appellation": "Graves"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Graves",
+  "via": "nom",
+  "bo_uuid": "58781a8e-a41e-41df-a9eb-4b9ca4353e75",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-58781a8e-a41e-41df-a9eb-4b9ca4353e75/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-09-19",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Graves »- AGRT2520841A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-09-19",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 19 septembre 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Graves »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052263598"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "f2ef853b34cebae749d452d50787c59835a34fb7989adcb94b4e3a01fd71d944",
+   "taille_octets": 384489,
+   "pages": 13
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Graves » est réservée aux vins tranquilles rouges et blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Gironde"
+    ],
+    "communes": [
+     "Coimères",
+     "Arbanats",
+     "Ayguemortes-les-Graves",
+     "Beautiran",
+     "Bègles",
+     "La Brède",
+     "Budos",
+     "Cabanac-Villagrains",
+     "Cadaujac",
+     "Canéjan",
+     "Castres-Gironde",
+     "Cérons",
+     "Cestas",
+     "Eysines",
+     "Gradignan",
+     "Guillos",
+     "Le Haillan",
+     "Illats",
+     "Isle-Saint-Georges",
+     "Landiras",
+     "Langon",
+     "Léogeats",
+     "Léognan",
+     "Martillac",
+     "Mazères",
+     "Mérignac",
+     "Pessac",
+     "Podensac",
+     "Portets",
+     "Pujols-sur-Ciron",
+     "Roaillan",
+     "Saint-Médard-d’Eyrans",
+     "Saint-Michel-de-Rieufret",
+     "Saint-Morillon",
+     "Saint-Pardon-de-Conques",
+     "Saint-Pierre-de-Mons",
+     "Saint-Selve",
+     "Saucats",
+     "Talence",
+     "Toulenne",
+     "Villenave-d’Ornon",
+     "Virelade",
+     "sur une partie du territoire de la commune de Coimères correspondant à la section A dite des Herrères 1ère feuille du cadastre certifié conforme au plan minute de conservation à la date du 5 novembre 2010"
+    ],
+    "n_communes": 43
+   },
+   "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 26 février 2020 : Arbanats, Ayguemortes-les-Graves, Beautiran, Bègles, La Brède, Budos, Cabanac-Villagrains, Cadaujac, Canéjan, Castres-Gironde, Cérons, Cestas, Eysines, Gradignan, Guillos, Le Haillan, Illats, Isle-Saint-Georges, Landiras, Langon, Léogeats, Léognan, Martillac, Mazères, Mérignac, Pessac, Podensac, Portets, Pujols-sur-Ciron, Roaillan, Saint-Médard-d’Eyrans, Saint-Michel-de-Rieufret, Saint-Morillon, Saint-Pardon-de-Conques, Saint-Pierre-de-Mons, Saint- Selve, Saucats, Talence, Toulenne, Villenave-d’Ornon, Virelade, et sur une partie du territoire de la commune de Coimères correspondant à la section A dite des Herrères 1ère feuille du cadastre (plan révisé pour 1934) certifié conforme au plan minute de conservation à la date du 5 novembre 2010."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Vins rouges. Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carmenère",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Vins blancs. Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1° - Encépagement : a) - Vins rouges. Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. b) - Vins blancs. Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "les vins rouges ",
+      "hl_ha": 55.0
+     },
+     {
+      "libelle": "les vins blancs secs ",
+      "hl_ha": 58.0
+     },
+     {
+      "libelle": "les vins blancs avec sucres résiduels",
+      "hl_ha": 40.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "les vins rouges",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "les vins blancs secs",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "les vins blancs avec sucres résiduels",
+      "hl_ha": 48.0
+     }
+    ]
+   },
+   "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 55 hectolitres par hectare pour les vins rouges ; - 58 hectolitres par hectare pour les vins blancs secs ; - 40 hectolitres par hectare pour les vins blancs avec sucres résiduels. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 65 hectolitres par hectare pour les vins rouges; - 68 hectolitres par hectare pour les vins blancs secs; - 48 hectolitres par hectare pour les vins blancs avec sucres résiduels. 3° - Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

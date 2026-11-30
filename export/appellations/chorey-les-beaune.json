@@ -1,0 +1,152 @@
+{
+ "schema_version": 1,
+ "slug": "chorey-les-beaune",
+ "nom": "Chorey-lès-Beaune",
+ "appellation_id": "appellation:895cb25cf0b5fe5d7053f6d118423ab16a32544dea457218ca774540c5c63e01",
+ "douanes": [
+  "346"
+ ],
+ "siqo": {
+  "id_appellation": "159",
+  "appellation": "Chorey-lès-Beaune"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Chorey-lès-Beaune",
+  "via": "mere",
+  "bo_uuid": "5e47eafe-fe6c-4ea2-a395-34477a2325b8",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-12-07",
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2011-12-07",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 99,
+   "noms": "chorey les beaune",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "5d4a68406f507c330700cd0849a5687e0151659b4616806e00257b3747b9b3d9",
+   "taille_octets": 1486322,
+   "pages": 228
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Chorey-lès-Beaune » est réservée aux vins tranquilles blancs ou rouges. 2°- La dénomination géographique complémentaire « Côte de Beaune » est réservée aux vins tranquilles rouges."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Côte-d’Or"
+    ],
+    "communes": [
+     "Chorey-lès-Beaune"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune de Chorey-lès-Beaune dans le département de la Côte-d’Or."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 57.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 50.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 64.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 58.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins blancs 57 64 Vins rouges 50 58 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Chorey-lès-Beaune », non restreints à la dénomination « Chorey-lès-Beaune »."
+ }
+}

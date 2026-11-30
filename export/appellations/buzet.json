@@ -1,0 +1,235 @@
+{
+ "schema_version": 1,
+ "slug": "buzet",
+ "nom": "Buzet",
+ "appellation_id": "appellation:5f134005e65269ba6fe6a24c8581f58d671f3f3e4c235a7494619c7e56f5de3b",
+ "douanes": [
+  "109"
+ ],
+ "siqo": {
+  "id_appellation": "19",
+  "appellation": "Buzet"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Buzet",
+  "via": "nom",
+  "bo_uuid": "556dff9f-9af7-429e-bf37-5badc2bef0c6",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-556dff9f-9af7-429e-bf37-5badc2bef0c6",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-556dff9f-9af7-429e-bf37-5badc2bef0c6/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-04-14",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée \"Buzet\"",
+  "groupe": false,
+  "acte": {
+   "date": "2025-04-14",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 14 avril 2025 homologuant le cahier des charges de l'appellation d'origine contrôlée « Buzet »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000051469634"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "c1146f4dd16c4c382ece7b38ca9c691b4a5d8d134a965081777eb82852a7aa41",
+   "taille_octets": 308664,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Buzet » est réservée aux vins tranquilles blancs, rouges ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Lot-et-Garonne"
+    ],
+    "communes": [
+     "Ambrus",
+     "Anzex",
+     "Barbaste",
+     "Bruch",
+     "Buzet-sur-Baïse",
+     "Calignac",
+     "Caubeyres",
+     "Damazan",
+     "Espiens",
+     "Feugarolles",
+     "Lavardac",
+     "Leyritz-Moncassin",
+     "Moncaut",
+     "Montagnac-sur-Auvignon",
+     "Montesquieu",
+     "Montgaillard-en-Albret",
+     "Nérac",
+     "Pompiey",
+     "Puch-d’Agenais",
+     "Razimet",
+     "Saint-Léon",
+     "Saint-Pierre-de-Buzet",
+     "Sainte-Colombe-en-Bruilhois",
+     "Sérignac-sur-Garonne",
+     "Vianne",
+     "Villefranche-du-Queyran",
+     "Xaintrailles"
+    ],
+    "n_communes": 27
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurés sur le territoire des communes suivantes du département du Lot-et-Garonne sur la base du code officiel géographique de l’année 2024 : Ambrus, Anzex, Barbaste, Bruch, Buzet-sur-Baïse, Calignac, Caubeyres, Damazan, Espiens, Feugarolles, Lavardac, Leyritz-Moncassin, Moncaut, Montagnac-sur-Auvignon, Montesquieu, Montgaillard-en-Albret, Nérac, Pompiey, Puch-d’Agenais, Razimet, Saint-Léon, Saint-Pierre-de-Buzet, Sainte-Colombe-en- Bruilhois, Sérignac-sur-Garonne, Vianne, Villefranche-du-Queyran et Xaintrailles."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B, colombard B, gros manseng B et petit manseng B; - et des variétés suivantes : floréal B,",
+     "couleurs": [
+      "blanc"
+     ],
+     "sous_convention": [
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "voltis",
+       "couleur_baie": "B"
+      }
+     ],
+     "cepages": [
+      {
+       "nom": "muscadelle",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "colombard",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "gros manseng",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "petit manseng",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet sauvignon N, cot N et merlot N ; - cépages accessoires : abouriou N et petit verdot N ",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "sous_convention": [
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "nielluccio",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "tempranillo",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "artaban",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "abouriou",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "petit verdot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B, colombard B, gros manseng B et petit manseng B; - et des variétés suivantes : floréal B, voltis B, et Souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 29 et 30 juin 2023. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet sauvignon N, cot N et merlot N ; - cépages accessoires : abouriou N et petit verdot N ; - et des variétés suivantes : marselan N, nielluccio N, syrah N, tempranillo N, vidoc N et artaban N sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compétent les 29 et 30 juin 2023. 1 Publié au BO agri du MASA le 24 avril 2025"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 3 Publié au BO agri du MASA le 24 avril 2025"
+  },
+  "portee": "appellation"
+ }
+}

@@ -1,0 +1,25 @@
+"""Contrôle de cohérence de l'export : python tests/check_export.py"""
+import csv
+import json
+import sys
+from pathlib import Path
+
+RACINE = Path(__file__).resolve().parent.parent / 'export'
+index = list(csv.DictReader((RACINE / 'index.csv').open(newline='')))
+erreurs = []
+for r in index:
+    f = RACINE / 'appellations' / f"{r['slug']}.json"
+    if not f.exists():
+        erreurs.append(f"fiche absente : {r['slug']}")
+        continue
+    d = json.loads(f.read_text())
+    if 'texte_integral' in d:
+        erreurs.append(f"texte intégral publié : {r['slug']}")
+    if d['schema_version'] != 1 or d['statut'] != r['statut']:
+        erreurs.append(f"incohérence index/fiche : {r['slug']}")
+    if d['statut'] == 'trouve' and not (d['cahier'] or {}).get('pdf_url', '').startswith('http'):
+        erreurs.append(f"lien PDF absent : {r['slug']}")
+if len(list((RACINE / 'appellations').glob('*.json'))) != len(index):
+    erreurs.append('nombre de fiches différent de l\'index')
+print(len(index), 'appellations,', len(erreurs), 'erreur(s)')
+sys.exit(1 if erreurs else 0)

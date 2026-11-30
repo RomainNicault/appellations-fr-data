@@ -1,0 +1,207 @@
+{
+ "schema_version": 1,
+ "slug": "coteaux-varois-en-provence",
+ "nom": "Coteaux Varois-en-Provence",
+ "appellation_id": "appellation:1a7a0305fe6215b69c3e9af7219787b642946f349949a07e519b82da1a14b2e0",
+ "douanes": [
+  "581"
+ ],
+ "siqo": {
+  "id_appellation": "582",
+  "appellation": "Coteaux varois en Provence"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Coteaux Varois-en-Provence",
+  "via": "nom",
+  "bo_uuid": "eb8d3159-bbd8-4de4-a733-75654a9e7a2e",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-eb8d3159-bbd8-4de4-a733-75654a9e7a2e",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-eb8d3159-bbd8-4de4-a733-75654a9e7a2e/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-06-08",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Coteaux Varois en Provence»",
+  "groupe": false,
+  "acte": {
+   "date": "2026-06-08",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Coteaux Varois en Provence »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054229072"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "dffc90c5e5ba83434183d5c479d21410164b70d6236fe1d50bee83d1ecf44f1e",
+   "taille_octets": 359791,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Coteaux Varois en Provence » est réservée aux vins tranquilles blancs, rouges ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Var"
+    ],
+    "communes": [
+     "Barjols",
+     "Bras",
+     "Brignoles",
+     "Brue-Auriac",
+     "Camps-la-Source",
+     "La Celle",
+     "Châteauvert",
+     "Forcalqueiret",
+     "Garéoult",
+     "Méounes-lès-Montrieux",
+     "Nans-les-Pins",
+     "Néoules",
+     "Ollières",
+     "Pontevès",
+     "Rocbaron",
+     "La Roquebrussanne",
+     "Rougiers",
+     "Saint-Maximin-la-Sainte-Baume",
+     "Saint-Zacharie",
+     "Sainte-Anastasie-sur-Issole",
+     "Salernes",
+     "Seillons-Source-d’Argens",
+     "Signes",
+     "Tavernes",
+     "Tourves",
+     "Le Val",
+     "Varages",
+     "Villecroze"
+    ],
+    "n_communes": 28
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2020 : Barjols, Bras, Brignoles, Brue-Auriac, Camps-la-Source, La Celle, Châteauvert, Forcalqueiret, Garéoult, Méounes-lès- Montrieux, Nans-les-Pins, Néoules, Ollières, Pontevès, Rocbaron, La Roquebrussanne, Rougiers, Saint- Maximin-la-Sainte-Baume, Saint-Zacharie, Sainte-Anastasie-sur-Issole, Salernes, Seillons-Source- d’Argens, Signes, Tavernes, Tourves, Le Val, Varages, Villecroze."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : cinsaut N, grenache N, mourvèdre N, syrah N ; Vins rouges et rosés - cépages accessoires : c",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "sciaccarello",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "floreal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "souvignier gris",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "tibouren",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "caladoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "semillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : cinsaut N, grenache N, mourvèdre N, syrah N ; Vins rouges et rosés - cépages accessoires : cabernet-sauvignon N, carignan N, tibouren N, caladoc N - variétés d’intérêt à fin d’adaptation : sciaccarello N, vidoc N sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés. clairette B, grenache blanc B, semillon B, ugni Vins blancs blanc B, vermentino B. - variétés d’intérêt à fin d’adaptation : floreal B, marsanne B ; souvignier gris B sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : ème - des parcelles de jeunes vignes qu’à partir de la 3 année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; ème - des parcelles de jeunes vignes qu’à partir de la 2 année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; ère - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 année suivant celle au cours 4 Publié au BO Agri du MAASA le 18 juin 2026 de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

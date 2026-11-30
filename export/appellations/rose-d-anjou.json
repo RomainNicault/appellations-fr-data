@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "slug": "rose-d-anjou",
+ "nom": "Rosé d'Anjou",
+ "appellation_id": "appellation:9c7ce57b194374bdcec664ab1d07ca22762aac404f2db18ec0a13ea19cbe0808",
+ "douanes": [
+  "1S200D"
+ ],
+ "siqo": {
+  "id_appellation": "106",
+  "appellation": "Rosé d'Anjou"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Rosé d'Anjou",
+  "via": "nom",
+  "bo_uuid": "cbea3bbc-3662-449a-9ace-a05174e06031",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-cbea3bbc-3662-449a-9ace-a05174e06031",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-cbea3bbc-3662-449a-9ace-a05174e06031/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-04-27",
+  "objet": "Cahier des charges des appellations d'origine contrôlée « Anjou », « Cabernet d’Anjou » et « Rosé d’Anjou » homologué par arrêté du 27 avril 2026 (AGRT2605303A)",
+  "groupe": true,
+  "acte": {
+   "date": "2026-04-27",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 avril 2026 homologuant le cahier des charges des appellations d'origine contrôlée « Anjou », « Cabernet d'Anjou » et « Rosé d'Anjou »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/4/27/AGRT2605303A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "a39fd864e29e83df88fb2e29de4ad9f7c95ad4517cfb09f4b620a8d9480ced12",
+   "taille_octets": 451721,
+   "pages": 23
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille",
+     "mousseux"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Anjou » est réservée aux vins tranquilles blancs et rouges et aux vins mousseux blancs et rosés. 2°- L’appellation d’origine contrôlée « Anjou » suivie de l’indication « gamay », complétée ou non par la mention « primeur » ou « nouveau », est réservée aux vins tranquilles rouges. 3°- Les appellations d’origine contrôlées « Cabernet d’Anjou » et « Rosé d’Anjou », complétées ou non par la mention « primeur » ou « nouveau », sont réservées aux vins tranquilles rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Deux-Sèvres",
+     "Maine-et-Loire",
+     "Vienne"
+    ],
+    "communes": [
+     "Berrie",
+     "Curçay-sur-Dive",
+     "Glénouze",
+     "Pouançay",
+     "Ranton",
+     "Saint-Léger-de-Montbrillais",
+     "Saix",
+     "Ternay",
+     "Les Trois-Moutiers",
+     "Allonnes",
+     "Angers",
+     "Aubigné-sur-Layon",
+     "Beaulieu-sur-Layon",
+     "Bellevigne-en-Layon",
+     "Blaison-Saint-Sulpice",
+     "Bouchemaine",
+     "Brain-sur-Allonnes",
+     "Brissac Loire Aubance",
+     "Cernusson",
+     "Chalonnes-sur-Loire",
+     "Champtocé-sur-Loire",
+     "Chaudefonds-sur-Layon",
+     "Chemillé-en-Anjou",
+     "Cléré-sur-Layon",
+     "Denée",
+     "Dénezé-sous-Doué",
+     "Doué-en-Anjou",
+     "Les Garennes sur Loire",
+     "Gennes-Val-de-Loire",
+     "Huillé-Lézigné",
+     "Ingrandes-Le Fresne sur Loire",
+     "Jarzé Villages",
+     "Louresse-Rochemenier",
+     "Lys-Haut-Layon",
+     "Mauges-sur-Loire",
+     "Mazé-Milon",
+     "Montilliers",
+     "Mozé-sur-Louet",
+     "Mûrs-Erigné",
+     "Orée d'Anjou",
+     "Passavant-sur-Layon",
+     "La Possonnière",
+     "Rives-de-Loir-en-Anjou",
+     "Rochefort-sur-Loire",
+     "Sainte-Gemmes-sur-Loire",
+     "Saint-Georges-sur-Loire",
+     "Saint-Publié au BO Agri du MAASA le 7 mai 2026 Germain-des-Prés",
+     "Saint-Macaire-du-Bois",
+     "Saint-Melaine-sur-Aubance",
+     "Savennières",
+     "Soulaines-sur-Aubance",
+     "Terranjou",
+     "Tuffalun",
+     "Val-du-Layon",
+     "Varennes-sur-Loire"
+    ],
+    "n_communes": 55
+   },
+   "brut": "1°- Aire géographique a) - Toutes les étapes de la production des vins susceptibles de bénéficier des appellations d’origine contrôlées « Anjou », « Cabernet d’Anjou » et « Rosé d’Anjou » ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes, sur la base du code officiel géographique de 2023 : - département des Deux-Sèvres : Brion-près-Thouet, Loretz-d’Argenton, Louzy, Plaine-et-Vallées (pour le seul territoire de la commune déléguée d’Oiron), Saint-Cyr-la-Lande, Sainte-Verge, Saint-Martin-de-Mâcon, Saint-Martin-de-Sanzay, Thouars (pour le seul territoire des communes déléguées de Mauzé-Thouarsais, Sainte-Radegonde et de l’ancienne commune de Thouars), Tourtenay, Val en Vignes (pour le seul territoire des communes déléguées de Bouillé-Saint-Paul, Cersay et Saint-Pierre-à-Champ) ; Publié au BO Agri du MAASA le 7 mai 2026 - département de Maine-et-Loire : Allonnes, Angers, Antoigné, Artannes-sur-Thouet, Aubigné-sur-Layon, Beaulieu-sur-Layon, Bellevigne-en-Layon, Bellevigne-les-Châteaux, Blaison-Saint-Sulpice, Bouchemaine, Brain-sur-Allonnes, Brissac Loire Aubance (pour le seul territoire des communes déléguées des Alleuds, Brissac-Quincé, Charcé-Saint-Ellier-sur-Aubance, Chemellier, Coutures, Luigné, Saint-Rémy-la-Varenne, Saint-Saturnin-sur-Loire et Vauchrétien), Brossay, Cernusson, Chalonnes-sur-Loire, Champtocé-sur-Loire, Chaudefonds-sur-Layon, Chemillé-en-Anjou (pour le seul territoire des communes déléguées de Chanzeaux, La Jumellière et Valanjou), Cizay-la-Madeleine, Cléré-sur-Layon, Le Coudray-Macouard, Courchamps, Denée, Dénezé-sous-Doué, Distré, Doué-en-Anjou, Épieds, Fontevraud-l'Abbaye, Les Garennes sur Loire, Gennes-Val-de-Loire (pour le seul territoire des communes déléguées de Chênehutte-Trèves-Cunault, Gennes, Grézillé, Saint-Georges-des-Sept-Voies et Le Thoureil), Huillé-Lézigné (pour le seul territoire de la commune déléguée de Huillé), Ingrandes-Le Fresne sur Loire (pour le seul territoire de l’ancienne commune d'Ingrandes), Jarzé Villages (pour le seul territoire de la commune déléguée de Lué-en-Baugeois), Louresse- Rochemenier, Lys-Haut-Layon, Mauges-sur-Loire (pour le seul territoire des communes déléguées de La Chapelle-Saint-Florent, Le Mesnil-en-Vallée, Montjean-sur-Loire, La Pommeraye, Saint-Florent-le-Vieil, Saint-Laurent-de-la-Plaine et Saint-Laurent-du-Mottay), Mazé-Milon (pour le seul territoire de la commune déléguée de Fontaine-Milon), Montilliers, Montreuil-Bellay, Montsoreau, Mozé-sur-Louet, Mûrs-Erigné, Orée d'Anjou (pour le seul territoire des communes déléguées de Bouzillé, Champtoceaux, Drain, Landemont, Liré et La Varenne), Parnay, Passavant-sur-Layon, La Possonnière, Le Puy-Notre-Dame, Rives-de-Loir-en- Anjou (pour le seul territoire de la commune déléguée de Villevêque), Rochefort-sur-Loire, Rou-Marson, Sainte-Gemmes-sur-Loire, Saint-Georges-sur-Loire, Saint-Germain-des-Prés, Saint-Just-sur-Dive, Saint- Macaire-du-Bois, Saint-Melaine-sur-Aubance, Saumur, Savennières, Soulaines-sur-Aubance, Souzay- Champigny, Terranjou, Tuffalun, Turquant, Les Ulmes, Val-du-Layon, Varennes-sur-Loire, Varrains, Vaudelnay ; - département de la Vienne : Berrie, Curçay-sur-Dive, Glénouze, Pouançay, Ranton, Saint-Léger-de- Montbrillais, Saix, Ternay, Les Trois-Moutiers. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. b) - Toutes les étapes de la production des vins susceptibles de bénéficier de l’indication « gamay » ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes, sur la base du code officiel géographique de 2023 : - département des Deux-Sèvres : Brion-près-Thouet, Loretz-d’Argenton, Louzy, Saint-Cyr-la-Lande, Sainte- Verge, Saint-Martin-de-Sanzay, Thouars (pour le seul territoire des communes déléguées de Mauzé- Thouarsais, Sainte-Radegonde et de l’ancienne commune de Thouars), Val en Vignes (pour le seul territoire des communes déléguées de Bouillé-Saint-Paul, Cersay et Saint-Pierre-à-Champ) ; - département de Maine-et-Loire : Allonnes, Angers, Aubigné-sur-Layon, Beaulieu-sur-Layon, Bellevigne-en- Layon, Blaison-Saint-Sulpice, Bouchemaine, Brain-sur-Allonnes, Brissac Loire Aubance (pour le seul territoire des communes déléguées des Alleuds, Brissac-Quincé, Charcé-Saint-Ellier-sur-Aubance, Chemellier, Coutures, Luigné, Saint-Rémy-la-Varenne, Saint-Saturnin-sur-Loire et Vauchrétien), Cernusson, Chalonnes-sur-Loire, Champtocé-sur-Loire, Chaudefonds-sur-Layon, Chemillé-en-Anjou (pour le seul territoire des communes déléguées de Chanzeaux, La Jumellière et Valanjou), Cléré-sur-Layon, Denée, Dénezé-sous-Doué, Doué-en-Anjou (pour le seul territoire des communes déléguées de Brigné, Concourson- sur-Layon, Doué-la-Fontaine, Forges, Montfort, Saint-Georges-sur-Layon et Les Verchers-sur-Layon), Les Garennes sur Loire, Gennes-Val-de-Loire (pour le seul territoire des communes déléguées de Chênehutte- Trèves-Cunault, Gennes, Grézillé, Saint-Georges-des-Sept-Voies et Le Thoureil), Huillé-Lézigné (pour le seul territoire de la commune déléguée de Huillé), Ingrandes-Le Fresne sur Loire (pour le seul territoire de l’ancienne commune d'Ingrandes), Jarzé Villages (pour le seul territoire de la commune déléguée de Lué-en- Baugeois), Louresse-Rochemenier, Lys-Haut-Layon, Mauges-sur-Loire (pour le seul territoire des communes déléguées de La Chapelle-Saint-Florent, Le Mesnil-en-Vallée, Montjean-sur-Loire, La Pommeraye, Saint- Florent-le-Vieil, Saint-Laurent-de-la-Plaine et Saint-Laurent-du-Mottay), Mazé-Milon (pour le seul territoire de la commune déléguée de Fontaine-Milon), Montilliers, Mozé-sur-Louet, Mûrs-Erigné, Orée d'Anjou (pour le seul territoire des communes déléguées de Bouzillé, Champtoceaux, Drain, Landemont, Liré et La Varenne), Passavant-sur-Layon, La Possonnière, Rives-de-Loir-en-Anjou (pour le seul territoire de la commune déléguée de Villevêque), Rochefort-sur-Loire, Sainte-Gemmes-sur-Loire, Saint-Georges-sur-Loire, Saint- Publié au BO Agri du MAASA le 7 mai 2026 Germain-des-Prés, Saint-Macaire-du-Bois, Saint-Melaine-sur-Aubance, Savennières, Soulaines-sur-Aubance, Terranjou, Tuffalun, Val-du-Layon, Varennes-sur-Loire. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages et variétés suivants : Publié au BO Agri du MAASA le 7 mai 2026 APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, CEPAGES ET VARIETES TYPE ET COULEUR DES VI",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "artaban",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gascon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gouget",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "jacquère",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "orbois",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sacy",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "voltis",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "chenin",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau gris",
+       "couleur_baie": "G"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages et variétés suivants : Publié au BO Agri du MAASA le 7 mai 2026 APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, CEPAGES ET VARIETES TYPE ET COULEUR DES VINS « Anjou » Cépage principal : chenin B (ou pineau de la Loire) Vins tranquilles blancs Cépages accessoires : chardonnay B, sauvignon B Cépages principaux : cabernet franc N, cabernet-sauvignon N Cépages accessoires : grolleau N, pineau d’Aunis N Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, Vins tranquilles rouges piquepoul noir N, vidoc N, sous réserve de la signature, entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité Cépage principal : chenin B (ou pineau de la Loire) Cépages accessoires : cabernet franc N, cabernet-sauvignon N, chardonnay B, gamay N, grolleau N, grolleau gris G, pineau d’Aunis N Vins mousseux blancs Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, jacquère B, orbois B, sacy B, vidoc N, voltis B, sous réserve de la signature, entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité Cabernet franc N, cabernet-sauvignon N, gamay N, grolleau N, grolleau gris G, pineau d’Aunis N Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, Vins mousseux rosés vidoc N, sous réserve de la signature, entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité Indication « gamay » Gamay N « Cabernet d’Anjou » Cabernet franc N, cabernet-sauvignon N Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, Vins tranquilles rosés piquepoul noir N, vidoc N, sous réserve de la signature, entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité « Rosé d’Anjou » Cépages principaux : grolleau N, grolleau gris G Cépages accessoires : cabernet franc N, cabernet-sauvignon N, cot N, Vins tranquilles rosés gamay N, pineau d’Aunis N Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, piquepoul noir N, vidoc N, sous réserve de la signature, entre l’INAO, Publié au BO Agri du MAASA le 7 mai 2026 l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles blancs",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rouges",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés Indication « gamay » « Cabernet d’Anjou »",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rosés « Rosé d’Anjou »",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rosés",
+      "hl_ha": 65.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés Indication « gamay » « Cabernet d’Anjou »",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE RENDEMENT CONTRÔLEE, INDICATION, (hectolitres par hectare) TYPE ET COULEUR DES VINS « Anjou » Vins tranquilles blancs 60 Vins tranquilles rouges 60 Vins mousseux blancs et rosés 67 Indication « gamay » 60 « Cabernet d’Anjou » Vins tranquilles rosés 60 « Rosé d’Anjou » Vins tranquilles rosés 65 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE RENDEMENT BUTOIR CONTRÔLEE, INDICATION, (hectolitres par hectare) TYPE ET COULEUR DES VINS Publié au BO Agri du MAASA le 7 mai 2026 « Anjou » Vins tranquilles blancs 65 Vins tranquilles rouges 65 Vins mousseux blancs et rosés 76 Indication « gamay » 72 « Cabernet d’Anjou » Vins tranquilles rosés 69 « Rosé d’Anjou » Vins tranquilles rosés 75 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet."
+  },
+  "portee": "appellation"
+ }
+}

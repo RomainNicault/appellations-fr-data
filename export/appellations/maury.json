@@ -1,0 +1,188 @@
+{
+ "schema_version": 1,
+ "slug": "maury",
+ "nom": "Maury",
+ "appellation_id": "appellation:8edd1057f620574bb85ecdce281e243b143322671fdbef94e1650192b83b8fac",
+ "douanes": [
+  "180"
+ ],
+ "siqo": {
+  "id_appellation": "306",
+  "appellation": "Maury"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Maury",
+  "via": "mere",
+  "bo_uuid": "1fbe4f59-25aa-4dd4-8c97-8a7b29320540",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbe4f59-25aa-4dd4-8c97-8a7b29320540",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbe4f59-25aa-4dd4-8c97-8a7b29320540/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": null,
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2011-11-23",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 117,
+   "noms": "maury",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "640ac56b072e8a765a1d7c3da73fca87fa049a6d60bf3af02712edd576ece447",
+   "taille_octets": 1616670,
+   "pages": 188
+  }
+ },
+ "champs": {
+  "segment": "groupe_isole",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille",
+     "doux",
+     "vin_doux_naturel"
+    ]
+   },
+   "brut": "L'appellation d'origine contrôlée « Maury » est réservée aux vins tranquilles rouges et aux vins doux naturels uniquement élaborés selon les conditions de production fixées pour le bénéfice des mentions «ambré », « blanc », « grenat » ou « tuilé »."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [],
+    "communes": [],
+    "n_communes": 0
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l'élaboration et l'élevage des vins tranquilles ainsi que la récolte des raisins, la vinification, l'élaboration, l'élevage et le conditionnement des vins doux naturels sont effectués sur le territoire des communes de Maury, Rasiguères, Saint-Paul-de-Fenouillet et Tautavel (Département des Pyrénées-Orientales)."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) – Les vins sont issus des cépages suivants : VINS DOUX NATURELS - cépage principal : grenache N ; - cépages complémentaires : grenache blanc B, Vins doux naturels susceptibles de bénéficier de gren",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "tourbat",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "muscat à petits grains",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat d'alexandrie",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les parcelles destinées à être plantées en muscat à petits grains B et muscat d'Alexandrie B doivent répondre aux critères techniques définis respectivement pour chacun de ces cépages et approuvé",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "muscat d'alexandrie",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement a) – Les vins sont issus des cépages suivants : VINS DOUX NATURELS - cépage principal : grenache N ; - cépages complémentaires : grenache blanc B, Vins doux naturels susceptibles de bénéficier de grenache gris G ; la mention « grenat » ou « tuilé » - cépages accessoires : carignan N, macabeu B et syrah N. - cépages principaux : grenache blanc B, grenache gris G, macabeu B et tourbat B (dénommé localement malvoisie du Vins doux naturels susceptibles de bénéficier de Roussillon); la mention « ambré » ou « blanc » - cépages accessoires : muscat à petits grains B et muscat d'Alexandrie B (dénommé localement muscat romain). VINS TRANQUILLES - cépage principal : grenache N ; - cépages complémentaires : carignan N, mourvèdre N, syrah N ; - cépage accessoire : lledoner pelut N. 2/18 b) - Les parcelles destinées à être plantées en muscat à petits grains B et muscat d'Alexandrie B doivent répondre aux critères techniques définis respectivement pour chacun de ces cépages et approuvés par le comité national compétent de l'Institut national de l'origine et de la qualité."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "les vins doux naturels ",
+      "hl_ha": 30.0
+     },
+     {
+      "libelle": "les vins tranquilles",
+      "hl_ha": 40.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "les vins doux naturels ",
+      "hl_ha": 40.0
+     },
+     {
+      "libelle": "les vins tranquilles",
+      "hl_ha": 40.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 30 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 2° - Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie 5/18 déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2 ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Maury », non restreints à la dénomination « Maury »."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "schema_version": 1,
+ "slug": "menetou-salon",
+ "nom": "Menetou-Salon",
+ "appellation_id": "appellation:e5cf7b80ac9554299f22c50daee4fa4c8f82be48aff7378806943d21a0fc8f3d",
+ "douanes": [
+  "190"
+ ],
+ "siqo": {
+  "id_appellation": "93",
+  "appellation": "Menetou-Salon"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Menetou-Salon",
+  "via": "mere",
+  "bo_uuid": "42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2013-11-28",
+  "objet": "Cahier des charges d'une AOC",
+  "groupe": null,
+  "acte": {
+   "date": "2013-11-28",
+   "date_source": "titre_pdf",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 1,
+   "noms": "menetou salon",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "de3966b596d02fa57ed61242436a370c579331da969b6dd3e9254b2b1184c1d3",
+   "taille_octets": 154768,
+   "pages": 11
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Menetou-Salon » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Cher"
+    ],
+    "communes": [
+     "Aubinges",
+     "Humbligny",
+     "Menetou-Salon",
+     "Morogues",
+     "Parassy",
+     "Pigny",
+     "Quantilly",
+     "Saint-Céols",
+     "Soulangis",
+     "Vignoux-sous-les-Aix"
+    ],
+    "n_communes": 10
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département du Cher : Aubinges, Humbligny, Menetou-Salon, Morogues, Parassy, Pigny, Quantilly, Saint-Céols, Soulangis, Vignoux-sous-les-Aix."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "a) - Les vins blancs sont issus du seul cépage sauvignon B. 1 Publié au BO du MAAF n° 49 du 6 décembre 2013",
+     "couleurs": [
+      "blanc"
+     ],
+     "cepages": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges et rosés sont issus du seul cépage pinot noir N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "cepages": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "a) - Les vins blancs sont issus du seul cépage sauvignon B. 1 Publié au BO du MAAF n° 49 du 6 décembre 2013 b) - Les vins rouges et rosés sont issus du seul cépage pinot noir N."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "Vins blancs",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "Vins rosés",
+      "hl_ha": 63.0
+     },
+     {
+      "libelle": "Vins rouges",
+      "hl_ha": 59.0
+     }
+    ],
+    "rendement_butoir": []
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 3 Publié au BO du MAAF n° 49 du 6 décembre 2013 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 75 Vins rosés 69 Vins rouges 69 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Menetou-Salon », non restreints à la dénomination « Menetou-Salon »."
+ }
+}

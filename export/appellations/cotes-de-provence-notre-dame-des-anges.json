@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "slug": "cotes-de-provence-notre-dame-des-anges",
+ "nom": "Côtes de Provence Notre-Dame des Anges",
+ "appellation_id": "appellation:9d563121a06c0917b660d69ad11ea7d5b0e4b138f8cc7a3e0ce95a57ca1bb8c9",
+ "douanes": [
+  "596"
+ ],
+ "siqo": {
+  "id_appellation": "297",
+  "appellation": "Côtes de Provence"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Côtes de Provence",
+  "via": "mere",
+  "bo_uuid": "87705d16-5cc6-4a06-b9a6-0d72813a3371",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-87705d16-5cc6-4a06-b9a6-0d72813a3371",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-87705d16-5cc6-4a06-b9a6-0d72813a3371/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-04-27",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Côtes de Provence » homologué par arrêté du 27 avril 2026 (AGRT2606049A)",
+  "groupe": false,
+  "acte": {
+   "date": "2026-04-27",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 avril 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Côtes de Provence »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/4/27/AGRT2606049A/jo/texte"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "617666603cc195ad37d6cfb08f4eaeddc62c94e6ffb5ebac0112017065a07c7a",
+   "taille_octets": 674131,
+   "pages": 27
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "1°- L’appellation d’origine contrôlée « Côtes de Provence » est réservée aux vins tranquilles blancs, rouges et rosés. 2°- Les dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « Pierrefeu » et « Notre-Dame des Anges » sont réservées aux vins tranquilles rouges et rosés. 3°- La dénomination géographique complémentaire « La Londe » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Alpes-Maritimes",
+     "Bouches-du-Rhône",
+     "Var"
+    ],
+    "communes": [
+     "Les Arcs",
+     "Bagnols-en-Forêt",
+     "Le Beausset",
+     "Besse-sur-Issole",
+     "Bormes-les-Mimosas",
+     "Cabasse",
+     "La Cadière-d’Azur",
+     "Callas",
+     "Le Cannet-des-Maures",
+     "Carcès",
+     "Carnoules",
+     "Carqueiranne",
+     "Le Castellet",
+     "Cavalaire-sur-Mer",
+     "Cogolin",
+     "Collobrières",
+     "Correns",
+     "Cotignac",
+     "La Crau",
+     "La Croix-Valmer",
+     "Cuers",
+     "Draguignan",
+     "Entrecasteaux",
+     "Evenos",
+     "La Farlède",
+     "Fayence",
+     "Figanières",
+     "Flassans-sur-Issole",
+     "Flayosc",
+     "Fréjus",
+     "La Garde",
+     "La Garde-Freinet",
+     "Gassin",
+     "Gonfaron",
+     "Grimaud",
+     "Hyères",
+     "La Londe-les-Maures",
+     "Lorgues",
+     "Le Lavandou",
+     "Le Luc",
+     "Les Mayons",
+     "Montfort-sur-Argens",
+     "La Môle",
+     "La Motte",
+     "Le Muy",
+     "Pierrefeu-du-Var",
+     "Pignans",
+     "Plan-de-la-Tour",
+     "Pourcieux",
+     "Pourrières",
+     "Le Pradet",
+     "Puget-sur-Argens",
+     "Puget-Ville",
+     "Ramatuelle",
+     "Le-Revest-les-Eaux",
+     "Roquebrune-sur-Argens",
+     "Saint-Antonin-du-Var",
+     "Saint-Cyr-sur-Mer",
+     "Sainte-Maxime",
+     "Saint-Paul-en-Forêt",
+     "Saint-Raphaël",
+     "Saint-Tropez",
+     "Sanary-sur-Mer",
+     "Seillans",
+     "Six-Fours-les-Plages",
+     "Solliès-Pont",
+     "Solliès-Ville",
+     "Taradeau",
+     "Le Thoronet",
+     "Toulon",
+     "Trans-en-Provence",
+     "La Valette-du-Var",
+     "Vidauban",
+     "Châteauneuf-le-Rouge",
+     "Meyreuil",
+     "Peynier",
+     "Puyloubier",
+     "Rousset",
+     "Le Tholonet",
+     "Trets",
+     "Puget Ville",
+     "la Valette-du-Var",
+     "le Pradet",
+     "Les Arcs sur Argens",
+     "Vidauban g) - L’Institut national de l’origine",
+     "de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire de production ainsi approuvées"
+    ],
+    "n_communes": 86
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2018 : - Dans le département des Alpes-Maritimes : Villars-sur-Var ; - Dans le département des Bouches-du-Rhône : Aubagne, Allauch, Auriol, Beaurecueil, La Bouilladisse, Bouc-Bel-Air, Ceyreste, Châteauneuf-le- Rouge, La Ciotat, Cuges-les-Pins, La Destrousse, Fuveau, Gardanne, Gémenos, Meyreuil, Mimet, Peynier, Peypin, Puyloubier, Roquefort- la-Bédoule, Roquevaire, Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet, Trets ; - Communes retenues en partie : Marseille (9ème arrondissement). Publié au BO Agri du MAASA le 7 mai 2026 - Dans le département du Var : Les Arcs, Bagnols-en-Forêt, Le Beausset, Besse-sur-Issole, Bormes- les- Mimosas, Cabasse, La Cadière-d’Azur, Callas, Le Cannet-des-Maures, Carcès, Carnoules, Carqueiranne, Le Castellet, Cavalaire-sur-Mer, Cogolin, Collobrières, Correns, Cotignac, La Crau, La Croix-Valmer, Cuers, Draguignan, Entrecasteaux, Evenos, La Farlède, Fayence, Figanières, Flassans-sur-Issole, Flayosc, Fréjus, La Garde, La Garde-Freinet, Gassin, Gonfaron, Grimaud, Hyères, La Londe-les- Maures, Lorgues, Le Lavandou, Le Luc, Les Mayons, Montfort-sur-Argens, La Môle, La Motte, Le Muy, Pierrefeu- du-Var, Pignans, Plan- de-la-Tour, Pourcieux, Pourrières, Le Pradet, Puget-sur-Argens, Puget- Ville, Ramatuelle, Le-Revest-les-Eaux, Roquebrune- sur-Argens, Saint-Antonin-du-Var, Saint-Cyr-sur- Mer, Sainte-Maxime, Saint- Paul-en-Forêt, Saint- Raphaël, Saint-Tropez, Sanary-sur-Mer, Seillans, Six- Fours-les-Plages, Solliès- Pont, Solliès-Ville, Taradeau, Le Thoronet, Toulon, Trans-en-Provence, La Valette-du-Var, Vidauban. b) - Pour la dénomination géographique complémentaire « Cru Sainte-Victoire », la récolte des raisins, la vinification et l’élaboration des vins rosés, la récolte des raisins, la vinification, l’élaboration et l’élevage des vins rouges sont assurées dans l’aire géographique de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent des 27 et 28 mai 2004 et constituée par le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2018 : - Dans le département des Bouches-du-Rhône : Châteauneuf-le-Rouge, Meyreuil, Peynier, Puyloubier, Rousset, Le Tholonet, Trets. - Dans le département du Var : Pourcieux et Pourrières. c) - Pour la dénomination géographique complémentaire « Fréjus », la récolte des raisins, la vinification et l’élaboration des vins rosés, la récolte des raisins, la vinification, l’élaboration et l’élevage des vins rouges sont assurés dans l’aire géographique de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent des 8 et 9 juin 2005 et constituée par le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2018 : - Communes retenues en totalité : Fréjus, La Motte, Le Muy, Puget-sur-Argens, Roquebrune-sur- Argens, Saint-Raphaël ; - Communes retenues en partie : Callas, Trans-en-Provence. d) - Pour la dénomination géographique complémentaire « La Londe », la récolte des raisins, la vinification et l’élaboration des vins blancs et rosés, la récolte des raisins, la vinification, l’élaboration et l’élevage des vins rouges, sont assurés dans l’aire géographique de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 8 novembre 2007 et constitué par le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2018 : - Communes retenues en totalité : Hyères, La Londe-les-Maures ; - Communes retenues en partie : Bormes-les-Mimosas, La Crau. e) - Pour la dénomination géographique complémentaire « Pierrefeu », la récolte des raisins, la vinification et l’élaboration des vins rosés, la récolte des raisins, la vinification, l’élaboration et l’élevage des vins rouge, sont assurés dans l’aire géographique de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 29 juin 2012 et constituée par le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2018 : - Communes retenues en totalité : Cuers, Pierrefeu-du-Var, Puget Ville, Solliès-Pont, La Garde, La Farlède, la Valette-du-Var, Carqueiranne et le Pradet. - Communes retenues en partie : La Crau, Carnoules et Collobrières. f) - Pour la dénomination géographique complémentaire « Notre-Dame des Anges », la récolte des raisins, la vinification et l’élaboration des vins rosés, la récolte des raisins, la vinification, l’élaboration et l’élevage des vins rouges, sont assurés dans l’aire géographique de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 14 février 2019 et constituée par le territoire des communes suivantes du département du Var, sur la base du code officiel géographique de l’année 2018 : Publié au BO Agri du MAASA le 7 mai 2026 - Commune retenue en totalité : Les Mayons - Communes retenues en partie : Les Arcs sur Argens, Le Cannet-des-Maures, Carnoules, La Garde- Freinet, Gonfaron, Le Luc, Pignans, Taradeau, Vidauban g) - L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire de production ainsi approuvées."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION, DENOMINATIONS ENCEPAGEMENT GEOGRAPHIQUES, COULEUR DES VINS AOC « Côtes de Provence » - cépages principaux : cinsaut N, grenache",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "agiorgitiko",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "calabrese",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "moschofilero",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "verdejo",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "xinomavro",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "floreal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "souvignier gris",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "tibouren",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "semillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "caladoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "rousseli",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "barbaroux",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "calitor",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "semillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "tibouren",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet sauvignon",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION, DENOMINATIONS ENCEPAGEMENT GEOGRAPHIQUES, COULEUR DES VINS AOC « Côtes de Provence » - cépages principaux : cinsaut N, grenache N, mourvèdre N, syrah N, tibouren N ; - cépages accessoires : cabernet-sauvignon N, caladoc N, carignan N, clairette B, rousseli Rs, Vins rouges et rosés sémillon B, ugni blanc B, vermentino B - variétés d’intérêt à fin d’adaptation (VIFA) : agiorgitiko N, calabrese N, moschofilero Rs, verdejo B, xinomavro N, floreal B, souvignier gris B et sauvignac B sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés. Toutefois, les cépages barbaroux Rs et calitor N sont autorisés en tant que cépages accessoires pour les parcelles plantées avant le 31 juillet 1994. Publié au BO Agri du MAASA le 7 mai 2026 - cépages principaux : clairette B, semillon B, Vins blancs ugni blanc B, vermentino B. variété d’intérêt à fin d’adaptation : verdejo B, floreal B, souvignier gris B et sauvignac B sous réserve de la signature d’une convention entre l’INAO, l’ODG et les opérateurs habilités concernés. AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « Cru Sainte- Victoire » - cépages principaux : cinsaut N, grenache N, syrah N ; Vins rouges et rosés - cépages accessoires : cabernet-sauvignon N, carignan N, clairette B, mourvèdre N, semillon B, ugni blanc B, vermentino B. AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « Fréjus » Vins rouges grenache N, mourvèdre N, syrah N. - cépages principaux : grenache N, mourvèdre Vins rosés N, syrah N, tibouren N ; - cépage accessoire : cinsaut N. AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « La Londe » -cépage principal : vermentino B Vins blancs -cépages accessoires : clairette B, sémillon B, ugni blanc B. - cépages principaux : grenache N, mourvèdre Vins rouges N, syrah N ; - cépages accessoires : cabernet-sauvignon N, carignan N. - cépages principaux : cinsaut N, grenache N ; - cépages accessoires : carignan N, clairette B, Vins rosés mourvèdre N, sémillon B, syrah N, tibouren N, ugni blanc B, vermentino B. AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « Pierrefeu » - cépages principaux : grenache N, mourvèdre N, Vins rouges syrah N ; - cépages accessoires : cabernet sauvignon N, carignan N. Publié au BO Agri du MAASA le 7 mai 2026 - cépages principaux : cinsaut N, grenache N ; syrah N Vins rosés - cépages accessoires : mourvèdre N, tibouren N, clairette B, sémillon B, ugni blanc B, Vermentino B. AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « Notre-Dame des Anges » - cépages principaux : cinsaut N, grenache N, syrah N ; Vins rouges et rosés - cépages accessoires : cabernet-sauvignon N, carignan N, clairette B, mourvèdre N, sémillon B, tibouren N, ugni blanc B, vermentino B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 55.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe » et « Notre-Dame des Anges », à 50 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier d’une dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour les vins de l’appellation d’origine contrôlée. c) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges susceptibles de bénéficier de la dénomination géographique complémentaire « Pierrefeu » à 45 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier de la dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour les vins de l’appellation d’origine contrôlée. d) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés susceptibles de bénéficier de la dénomination géographique complémentaire « Pierrefeu » à 50 hectolitres par hectare. Pour une récolte déterminée, le rendement fixé pour les vins susceptibles de bénéficier de la dénomination géographique complémentaire est inférieur d’au moins 5 hectolitres par hectare au rendement fixé pour Publié au BO Agri du MAASA le 7 mai 2026 les vins de l’appellation d’origine contrôlée. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe », « Pierrefeu » et « Notre-Dame des Anges » à 55 hectolitres par hectare. 3°- Entrée en production des jeunes vignes a) - Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; -des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. b) - Le bénéfice des dénominations géographiques complémentaires « Cru Sainte-Victoire », « Fréjus », « La Londe » et « Notre-Dame des Anges » ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent "
+  },
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Côtes de Provence », non restreints à la dénomination « Côtes de Provence Notre-Dame des Anges »."
+ }
+}

@@ -1,0 +1,312 @@
+{
+ "schema_version": 1,
+ "slug": "corbieres",
+ "nom": "Corbières",
+ "appellation_id": "appellation:da9e9a011110f31f37d90698fefd74e51c7ae85d93295a7268497cf849bf4cca",
+ "douanes": [
+  "493"
+ ],
+ "siqo": {
+  "id_appellation": "255",
+  "appellation": "Corbières"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Corbières",
+  "via": "nom",
+  "bo_uuid": "72919cce-47ac-43c8-bbfd-7524f14d9e66",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-72919cce-47ac-43c8-bbfd-7524f14d9e66",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-72919cce-47ac-43c8-bbfd-7524f14d9e66/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2019-12-06",
+  "objet": "Cahier des charges modifié de l'AOC \"Corbières\"",
+  "groupe": false,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 6 décembre 2019",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000039457726"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "b81a2ed958667acc3652c53fdbc76226c9b4abc5b83c89455533ee350bef9145",
+   "taille_octets": 531343,
+   "pages": 16
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Corbières » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Aude"
+    ],
+    "communes": [
+     "Albas",
+     "Arquettes-en-Val",
+     "Bages",
+     "Barbaira",
+     "Bizanet",
+     "Boutenac",
+     "Camplong-d’Aude",
+     "Canet",
+     "Capendu",
+     "Cascastel-des-Corbières",
+     "Caunettes-en-Val",
+     "Caves",
+     "Comigne",
+     "Conilhac-Corbières",
+     "Coustouge",
+     "Cruscades",
+     "Cucugnan",
+     "Davejean",
+     "Dernacueillette",
+     "Douzens",
+     "Duilhac-sous-Peyreperthuse",
+     "Durban-Corbières",
+     "Embres-et-Castelmaure",
+     "Escales",
+     "Fabrezan",
+     "Felines-Termenès",
+     "Ferrals-les-Corbières",
+     "Feuilla",
+     "Fitou",
+     "Floure",
+     "Fontcouverte",
+     "Fontiès-d’Aude",
+     "Fontjoncouse",
+     "Fraisse-des-Corbières",
+     "Gruissan",
+     "Jonquières",
+     "Labastide-en-Val",
+     "Lagrasse",
+     "Laroque-de-Fa",
+     "Leucate",
+     "Lézignan-Corbières",
+     "Luc-sur-Orbieu",
+     "Mayronnes",
+     "Maisons",
+     "Montbrun-des-Corbières",
+     "Montgaillard",
+     "Montirat",
+     "Montlaur",
+     "Montredon-des-Corbières",
+     "Montséret",
+     "Monze",
+     "Moux",
+     "Narbonne",
+     "Névian",
+     "Ornaisons",
+     "Padern",
+     "Palairac",
+     "La Palme",
+     "Paziols",
+     "Peyriac-de-Mer",
+     "Port-la-Nouvelle",
+     "Portel-des-Corbières",
+     "Pradelles-en-Val",
+     "Quintillan",
+     "Ribaute",
+     "Rieux-en-Val",
+     "Roquefort-des-Corbières",
+     "Rouffiac-des-Corbières",
+     "Saint-André-de-Roquelongue",
+     "Saint-Jean-de-Barrou",
+     "Saint-Laurent-de-la-Cabrerisse",
+     "Saint-Pierre-des-Champs",
+     "Serviès-en-Val",
+     "Sigean",
+     "Talairan",
+     "Taurize",
+     "Termes",
+     "Thézan-des-Corbières",
+     "Tournissan",
+     "Treilles",
+     "Tuchan",
+     "Vignevieille",
+     "Villar-en-Val",
+     "Villeneuve-les-Corbières",
+     "Villerouge-Termenès",
+     "Villesèque-des-Corbières",
+     "Villetritouls"
+    ],
+    "n_communes": 87
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de l’Aude sur la base du code officiel géographique de l’année 2019 : Albas, Arquettes-en-Val, Bages, Barbaira, Bizanet, Boutenac, Camplong-d’Aude, Canet, Capendu, Cascastel-des-Corbières, Caunettes-en-Val, Caves, Comigne, Conilhac-Corbières, Coustouge, Cruscades, Cucugnan, Davejean, Dernacueillette, Douzens, Duilhac-sous-Peyreperthuse, Durban-Corbières, Embres-et-Castelmaure, Escales, Fabrezan, Felines-Termenès, Ferrals-les- Corbières, Feuilla, Fitou, Floure, Fontcouverte, Fontiès-d’Aude, Fontjoncouse, Fraisse-des- Corbières, Gruissan, Jonquières, Labastide-en-Val, Lagrasse, Laroque-de-Fa, Leucate, Lézignan- Corbières, Luc-sur-Orbieu, Mayronnes, Maisons, Montbrun-des-Corbières, Montgaillard, Montirat, Montlaur, Montredon-des-Corbières, Montséret, Monze, Moux, Narbonne, Névian, Ornaisons, Padern, Palairac, La Palme, Paziols, Peyriac-de-Mer, Port-la-Nouvelle, Portel-des-Corbières, Pradelles-en- Val, Quintillan, Ribaute, Rieux-en-Val, Roquefort-des-Corbières, Rouffiac-des-Corbières, Saint- André-de-Roquelongue, Saint-Jean-de-Barrou, Saint-Laurent-de-la-Cabrerisse, Saint-Pierre-des- Champs, Serviès-en-Val, Sigean, Talairan, Taurize, Termes, Thézan-des-Corbières, Tournissan, Treilles, Tuchan, Vignevieille, Villar-en-Val, Villeneuve-les-Corbières, Villerouge-Termenès, Villesèque-des-Corbières, Villetritouls."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : carignan N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : cins",
+     "couleurs": [],
+     "principaux": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : carignan N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : cinsaut N, grenache gris G, piquepoul noir N et vins rouges terret noir N. et marselan N (sous réserve de la signature entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent) - cépages principaux : carignan N, cinsaut N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : bourboulenc B, carignan blanc B, clairette B, vins rosés grenache blanc B, grenache gris G, macabeu B, marsanne B, piquepoul blanc B, piquepoul noir N, roussanne B, terret blanc B, terret noir N, vermentino B, viognier B. - cépages principaux : bourboulenc B, grenache blanc B, macabeu B, marsanne B, roussanne B, vermentino B ; vins blancs - cépages accessoires : carignan blanc B, clairette B, muscat à petits grains B, piquepoul blanc B, terret blanc B, viognier B. 2 Publié au BO du MAA le 12 décembre 2019"
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "vins blancs et rosés.",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "vins rouges.",
+      "hl_ha": 48.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT (hectolitre par hectare) vins blancs et rosés. 50 vins rouges. 48 2°- Rendement butoir : Le rendement butoir visé à l’article D. 645-7du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare pour les vins blancs et rosés et à 58 hectolitres par hectare pour les vins rouges. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : 6 Publié au BO du MAA le 12 décembre 2019 - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "portee": "appellation"
+ }
+}

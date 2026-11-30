@@ -1,0 +1,50 @@
+{
+ "schema_version": 1,
+ "slug": "collioure",
+ "nom": "Collioure",
+ "appellation_id": "appellation:555a1e120a6f3738e2d72805c0aa0f4bf996cfa8e8afd0c7ac3a565cb73ad023",
+ "douanes": [
+  "489"
+ ],
+ "siqo": {
+  "id_appellation": "254",
+  "appellation": "Collioure"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe2_titre_pdf",
+  "recherche": "Collioure",
+  "via": "mere",
+  "bo_uuid": "5e47eafe-fe6c-4ea2-a395-34477a2325b8",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2011-12-07",
+  "objet": "Cahiers des charges d’AOC",
+  "groupe": null,
+  "acte": {
+   "date": null,
+   "date_source": "date_bo",
+   "legifrance": []
+  },
+  "titre_pdf": {
+   "page": 171,
+   "noms": "collioure",
+   "ancre": "titre"
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": null,
+  "pdf": {
+   "sha256": "5d4a68406f507c330700cd0849a5687e0151659b4616806e00257b3747b9b3d9",
+   "taille_octets": 1486322,
+   "pages": 228
+  }
+ },
+ "champs": {
+  "segment": "groupe_non_isole",
+  "portee": "appellation_mere",
+  "avertissement": "Champs du cahier de l'appellation mère « Collioure », non restreints à la dénomination « Collioure »."
+ }
+}

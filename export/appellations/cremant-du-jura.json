@@ -1,0 +1,242 @@
+{
+ "schema_version": 1,
+ "slug": "cremant-du-jura",
+ "nom": "Crémant du Jura",
+ "appellation_id": "appellation:506b926036a93e5c20300813a7d837d095331cb7af0c33b4c0cdd9faa400e409",
+ "douanes": [
+  "267"
+ ],
+ "siqo": {
+  "id_appellation": "176",
+  "appellation": "Crémant du Jura"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Crémant du Jura",
+  "via": "nom",
+  "bo_uuid": "3639eb82-2655-461f-a811-87ed70ec6303",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-3639eb82-2655-461f-a811-87ed70ec6303",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-3639eb82-2655-461f-a811-87ed70ec6303/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2019-10-21",
+  "objet": "Cahier des charges de l’Appellation d’Origine Contrôlée « Crémant du Jura »",
+  "groupe": false,
+  "acte": {
+   "date": "2019-10-21",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 21 octobre 2019 homologuant le cahier des charges de l'appellation d'origine contrôlée « Crémant du Jura »",
+     "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000039297054&categorieLien=id"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "7c7f0d14c944357961846f2fcf1261ba7fb49c0b1dcea3a605354c1e0af8c74d",
+   "taille_octets": 83866,
+   "pages": 14
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rose"
+    ],
+    "types": [
+     "mousseux"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Crémant du Jura » est réservée aux vins mousseux blancs ou rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Jura"
+    ],
+    "communes": [
+     "Abergement-le-Grand",
+     "Abergement-le-Petit",
+     "Aiglepierre",
+     "Arbois",
+     "Arlay",
+     "Les Arsures",
+     "Augea",
+     "Aumont",
+     "Balanod",
+     "Baume-les-Messieurs",
+     "Beaufort",
+     "Bersaillin",
+     "Blois-sur-Seille",
+     "Brainans",
+     "Bréry",
+     "Buvilly",
+     "Césancey",
+     "La Chailleuse",
+     "Champagne-sur-Loue",
+     "La Chapelle-sur-Furieuse",
+     "Château-Chalon",
+     "Chevreaux",
+     "Chille",
+     "Chilly-le-Vignoble",
+     "Conliège",
+     "Courbouzon",
+     "Cousance",
+     "Cramans",
+     "Cuisia",
+     "Darbonnay",
+     "Digna",
+     "Domblans",
+     "L’Etoile",
+     "Frébuans",
+     "Frontenay",
+     "Gevingey",
+     "Gizia",
+     "Grange-de-Vaivre",
+     "Grozon",
+     "Ladoye-sur-Seille",
+     "Lavigny",
+     "Lons-le-Saunier",
+     "Le Louverot",
+     "Macornay",
+     "Mantry",
+     "Marnoz",
+     "Mathenay",
+     "Maynal",
+     "Menétru-le-Vignoble",
+     "Mesnay",
+     "Messia-sur-Sorne",
+     "Miéry",
+     "Moiron",
+     "Molamboz",
+     "Monay",
+     "Montagna-le-Reconduit",
+     "Montaigu",
+     "Montain",
+     "Montholier",
+     "Montigny-lès-Arsures",
+     "Montmorot",
+     "Mouchard",
+     "Nevy-sur-Seille",
+     "Orbagna",
+     "Pagnoz",
+     "Pannessières",
+     "Passenans",
+     "Perrigny",
+     "Le Pin",
+     "Plainoiseau",
+     "Les Planches-près-Arbois",
+     "Poligny",
+     "Port-Lesney",
+     "Pretin",
+     "Pupillin",
+     "Quintigny",
+     "Revigny",
+     "Rotalier",
+     "Ruffey-sur-Seille",
+     "Saint-Amour",
+     "Saint-Cyr-Montmalin",
+     "Saint-Didier",
+     "Saint-Jean-d’Etreux",
+     "Saint-Lamain",
+     "Saint-Lothain",
+     "Sainte-Agnès",
+     "Salins-les-Bains",
+     "Sellières",
+     "Les Trois Châteaux",
+     "Toulouse-le-Château",
+     "Tourmont",
+     "Trenal",
+     "Vadans",
+     "Val-Sonnette",
+     "Vaux-sur-Poligny",
+     "Vernantois",
+     "Le Vernois",
+     "Villeneuve-sous-Pymont",
+     "Villette-lès-Arbois",
+     "Voiteur",
+     "Le Chateley",
+     "La Ferté",
+     "Hauteroche",
+     "Pont-du-Navoy"
+    ],
+    "n_communes": 104
+   },
+   "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes du département du Jura sur la base du code officiel géographique de l’année 2018 et tel qu’approuvée par le comité national compétent du 16 novembre 2010 : Abergement-le-Grand, Abergement-le-Petit, Aiglepierre, Arbois, Arlay, Les Arsures, Augea, Aumont, Balanod, Baume-les-Messieurs, Beaufort, Bersaillin, Blois-sur-Seille, Brainans, Bréry, Buvilly, Césancey, La Chailleuse (pour le seul territoire de l’ancienne commune de Saint-Laurent-La- Roche), Champagne-sur-Loue, La Chapelle-sur-Furieuse, Château-Chalon, Chevreaux, Chille, Chilly- le-Vignoble, Conliège, Courbouzon, Cousance, Cramans, Cuisia, Darbonnay, Digna, Domblans, L’Etoile, Frébuans, Frontenay, Gevingey, Gizia, Grange-de-Vaivre, Grozon, Ladoye-sur-Seille, Lavigny, Lons-le-Saunier, Le Louverot, Macornay, Mantry, Marnoz, Mathenay, Maynal, Menétru-le- Vignoble, Mesnay, Messia-sur-Sorne, Miéry, Moiron, Molamboz, Monay, Montagna-le-Reconduit, Montaigu, Montain, Montholier, Montigny-lès-Arsures, Montmorot, Mouchard, Nevy-sur-Seille, Orbagna, Pagnoz, Pannessières, Passenans, Perrigny, Le Pin, Plainoiseau, Les Planches-près-Arbois, Poligny, Port-Lesney, Pretin, Pupillin, Quintigny, Revigny, Rotalier, Ruffey-sur-Seille, Saint-Amour, Saint-Cyr-Montmalin, Saint-Didier, Saint-Jean-d’Etreux, Saint-Lamain, Saint-Lothain, Sainte-Agnès, Salins-les-Bains, Sellières, Les Trois Châteaux, Toulouse-le-Château, Tourmont, Trenal, Vadans, Val- Sonnette (uniquement pour les anciens territoires des communes de Grusses, Vercia et Vincelles), Vaux-sur-Poligny, Vernantois, Le Vernois, Villeneuve-sous-Pymont, Villette-lès-Arbois, Voiteur. b) - La vinification, l’élaboration, l’élevage et le conditionnement des vins peuvent être également assurés sur le territoire des communes suivantes du département du Jura sur la base du code officiel géographique de l’année 2018 et tel qu’approuvée par le comité national compétent du 16 novembre 2010 : Le Chateley, La Ferté, Hauteroche (pour le seul territoire de l’ancienne commune de Crançot), Pont-du-Navoy. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus des cépages suivants : - cépages noirs ou gris: pinot gris G, pinot noir N, poulsard N (appelé localement ploussard), trousseau N; - cépages blancs : chardonnay B, savagnin B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "trousseau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus des cépages suivants : - cépages noirs ou gris: pinot gris G, pinot noir N, poulsard N (appelé localement ploussard), trousseau N; - cépages blancs : chardonnay B, savagnin B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 74.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 90.0
+     },
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 80.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement a) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 78 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 74 hectolitres par hectare pour les parcelles de vigne avec un écartement moyen entre les rangs supérieurs à 1,6 mètre et inférieur ou égal à 2 mètres. c) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée « Crémant du Jura » sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Côtes du Jura » (vins blancs) pour la récolte considérée, si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée « Crémant du Jura ». d) - Pour les vignes plantées en terrasses, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface (égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 2,75 mètres carrés par pied) et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N × 2,75) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 2,75 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 90 hectolitres par hectare pour les parcelles de vignes avec un écartement moyen entre les rangs inférieur ou égal à 1,6 mètre. b) - Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 80 hectolitres par hectare pour les parcelles de vignes avec un écartement moyen entre les rangs supérieurs à 1,6 mètre et inférieur ou égal à 2 mètres. 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 4/14 Publié au BO du MAA le 5 décembre 2019 Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé entre 0% et 10% de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "portee": "appellation"
+ }
+}

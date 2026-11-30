@@ -1,0 +1,168 @@
+{
+ "schema_version": 1,
+ "slug": "rose-de-loire",
+ "nom": "Rosé de Loire",
+ "appellation_id": "appellation:68c2363bf9682e8c6fffa1a700c7f67a19c24df09c6e2321645850b3c29b0528",
+ "douanes": [
+  "209"
+ ],
+ "siqo": {
+  "id_appellation": "107",
+  "appellation": "Rosé de Loire"
+ },
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Rosé de Loire",
+  "via": "nom",
+  "bo_uuid": "74b11813-6abe-40fc-b241-20ce1eb3d5d5",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74b11813-6abe-40fc-b241-20ce1eb3d5d5",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-74b11813-6abe-40fc-b241-20ce1eb3d5d5/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2026-06-08",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Rosé de Loire »",
+  "groupe": false,
+  "acte": {
+   "date": "2026-06-08",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 8 juin 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Rosé de Loire »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000054229014?fonds=ALL&init=true&page=1&query=AGRT2610898A&searchField=ALL"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "efec62e25e101fdbeec4a337b092f153ad910f8aab0ee90226ba406723004468",
+   "taille_octets": 299597,
+   "pages": 12
+  }
+ },
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ]
+   },
+   "brut": "L’appellation d’origine contrôlée « Rosé de Loire » est réservée aux vins tranquilles rosés."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Deux-Sèvres",
+     "Indre-et-Loire",
+     "Loir-et-Cher",
+     "Maine-et-Loire",
+     "Vienne"
+    ],
+    "communes": [
+     "Berrie",
+     "Curçay-sur-Dive",
+     "Glénouze",
+     "Pouançay",
+     "Ranton",
+     "Saint-Léger-de-Montbrillais",
+     "Saix",
+     "Ternay",
+     "Les Trois-Moutiers"
+    ],
+    "n_communes": 9
+   },
+   "brut": "1°- Aire géographique Toutes les étapes de la production ont lieu dans l’aire géographique dont le périmètre englobe le territoire des communes suivantes, sur la base du code officiel géographique de 2023 : - département des Deux-Sèvres : Brion-près-Thouet, Loretz-d’Argenton, Louzy, Plaine-et-Vallées (pour le seul territoire de la commune déléguée d’Oiron), Saint-Cyr-la-Lande, Sainte-Verge, Saint-Martin-de-Mâcon, Saint-Martin-de-Sanzay, Thouars (pour le seul territoire des communes déléguées de Mauzé-Thouarsais, Sainte-Radegonde et de l’ancienne commune de Thouars), Tourtenay, Val en Vignes (pour le seul territoire des communes déléguées de Bouillé-Saint-Paul, Cersay et Saint-Pierre-à-Champ) ; - département de l’Indre-et-Loire : Amboise, Anché, Artannes-sur-Indre, Athée-sur-Cher, Avoine, Avon-les- Roches, Azay-le-Rideau, Azay-sur-Cher, Beaumont-en-Véron, Benais, Bléré, Bossay-sur-Claise, Bourgueil, Brizay, Candes-Saint-Martin, Cangey, Chambray-lès-Tours, Chançay, Chanceaux-sur-Choisille, La Chapelle- sur-Loire, Chargé, Cheillé, Chemillé-sur-Indrois, Chenonceaux, Chinon, Chisseaux, Chouzé-sur-Loire, Cinais, Cinq-Mars-la-Pile, Civray-de-Touraine, Coteaux-sur-Loire, Couziers, Cravant-les-Côteaux, La Croix-en- Touraine, Crouzilles, Dierre, Draché, Épeigné-les-Bois, Esvres, Fondettes, Francueil, Genillé, Huismes, L’Ȋle- Bouchard, Joué-lès-Tours, Langeais (pour le seul territoire de la commune déléguée de Langeais), Larçay, Lémeré, Lerné, Lignières-de-Touraine, Ligré, Limeray, Lussault-sur-Loire, Luynes, Luzillé, Marçay, Montlouis-sur-Loire, Montreuil-en-Touraine, Mosnes, Nazelles-Négron, Neuillé-le-Lierre, Noizay, Panzoult, Parçay-Meslay, Pocé-sur-Cisse, Pont-de-Ruan, Razines, Restigné, Reugny, Rigny-Ussé, Rivarennes, Rivière, La Roche-Clermault, Rochecorbon, Saché, Saint-Avertin, Saint-Benoît-la-Forêt, Sainte-Maure-de-Touraine, Saint-Étienne-de-Chigny, Saint-Germain-sur-Vienne, Saint-Martin-le-Beau, Saint-Nicolas-de-Bourgueil, Saint-Ouen-les-Vignes, Saint-Règle, Savigny-en-Véron, Savonnières, Sazilly, Seuilly, Souvigny-de-Touraine, Tavant, Theneuil, Thilouze, Thizay, Tours, Vallères, Véretz, Vernou-sur-Brenne, Villaines-les-Rochers, Vouvray ; - département du Loir-et-Cher : Angé, Blois, Chailles, Châteauvieux, Châtillon-sur-Cher, Chaumont-sur- Loire, Chémery, Chissay-en-Touraine, Choussy, Le Controis-en-Sologne (pour le seul territoire des communes déléguées de Contres et Thenay), Couddes, Couffy, Faverolles-sur-Cher, Mareuil-sur-Cher, Méhers, Mesland, Meusnes, Monteaux, Monthou-sur-Bièvre, Monthou-sur-Cher, Montrichard Val de Cher, Noyers-sur-Cher, Oisly, Pontlevoy, Pouillé, Rilly-sur-Loire, Saint-Aignan, Saint-Georges-sur-Cher, Saint- Julien-de-Chédon, Saint-Romain-sur-Cher, Sassay, Seigy, Seur, Soings-en-Sologne, Thésée, Valaire, Publié au BO Agri du MAASA le 18 juin 2026 Valencisse (pour le seul territoire des communes déléguées de Chambon-sur-Cisse et Molineuf),Vallières-les- Grandes, Valloire-sur-Cisse (pour le seul territoire de la commune déléguée de Chouzy-sur-Cisse), Veuzain- sur-Loire (pour le seul territoire de la commune déléguée d'Onzain) ; - département de Maine-et-Loire : Allonnes, Angers, Antoigné, Artannes-sur-Thouet, Aubigné-sur-Layon, Beaulieu-sur-Layon, Bellevigne-en-Layon, Bellevigne-les-Châteaux, Blaison-Saint-Sulpice, Bouchemaine, Brain-sur-Allonnes, Brissac Loire Aubance (pour le seul territoire des communes déléguées des Alleuds, Brissac-Quincé, Charcé-Saint-Ellier-sur-Aubance, Chemellier, Coutures, Luigné, Saint-Rémy-la-Varenne, Saint-Saturnin-sur-Loire et Vauchrétien), Brossay, Cernusson, Chalonnes-sur-Loire, Champtocé-sur-Loire, Chaudefonds-sur-Layon, Chemillé-en-Anjou (pour le seul territoire des communes déléguées de Chanzeaux, La Jumellière et Valanjou), Cizay-la-Madeleine, Cléré-sur-Layon, Le Coudray-Macouard, Courchamps, Denée, Dénezé-sous-Doué, Distré, Doué-en-Anjou, Épieds, Fontevraud-l'Abbaye, Les Garennes sur Loire, Gennes-Val-de-Loire (pour le seul territoire des communes déléguées de Chênehutte-Trèves-Cunault, Gennes, Grézillé, Saint-Georges-des-Sept-Voies et Le Thoureil), Huillé-Lézigné (pour le seul territoire de la commune déléguée de Huillé), Ingrandes-Le Fresne sur Loire (pour le seul territoire de l’ancienne commune d'Ingrandes), Jarzé Villages (pour le seul territoire de la commune déléguée de Lué-en-Baugeois), Louresse- Rochemenier, Lys-Haut-Layon, Mauges-sur-Loire (pour le seul territoire des communes déléguées de La Chapelle-Saint-Florent, Le Mesnil-en-Vallée, Montjean-sur-Loire, La Pommeraye, Saint-Florent-le-Vieil, Saint-Laurent-de-la-Plaine et Saint-Laurent-du-Mottay), Mazé-Milon (pour le seul territoire de la commune déléguée de Fontaine-Milon), Montilliers, Montreuil-Bellay, Montsoreau, Mozé-sur-Louet, Mûrs-Erigné, Orée d'Anjou (pour le seul territoire des communes déléguées de Bouzillé, Champtoceaux, Drain, Landemont, Liré et La Varenne), Parnay, Passavant-sur-Layon, La Possonnière, Le Puy-Notre-Dame, Rives-de-Loir-en- Anjou (pour le seul territoire de la commune déléguée de Villevêque), Rochefort-sur-Loire, Rou-Marson, Sainte-Gemmes-sur-Loire, Saint-Georges-sur-Loire, Saint-Germain-des-Prés, Saint-Just-sur-Dive, Saint- Macaire-du-Bois, Saint-Melaine-sur-Aubance, Saumur, Savennières, Soulaines-sur-Aubance, Souzay- Champigny, Terranjou, Tuffalun, Turquant, Les Ulmes, Val-du-Layon, Varennes-sur-Loire, Varrains, Vaudelnay ; - département de la Vienne : Berrie, Curçay-sur-Dive, Glénouze, Pouançay, Ranton, Saint-Léger-de- Montbrillais, Saix, Ternay, Les Trois-Moutiers. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "1°- Encépagement Les vins sont issus des cépages cabernet franc N, cabernet-sauvignon N, gamay N, grolleau N, grolleau gris G, pineau d’Aunis N, pinot noir N. Variétés d’intérêt à fin d’adaptation : a",
+     "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "artaban",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gascon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gouget",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      }
+     ],
+     "cepages": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grolleau gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      }
+     ]
+    }
+   ],
+   "brut": "1°- Encépagement Les vins sont issus des cépages cabernet franc N, cabernet-sauvignon N, gamay N, grolleau N, grolleau gris G, pineau d’Aunis N, pinot noir N. Variétés d’intérêt à fin d’adaptation : artaban N, gascon N, gouget N, piquepoul noir N, vidoc N, sous réserve de la signature, entre l’INAO, l’ODG et l’opérateur habilité concerné, d’une convention conforme à la convention cadre approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 60.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 72.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 72 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet."
+  },
+  "portee": "appellation"
+ }
+}

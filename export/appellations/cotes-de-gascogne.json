@@ -1,0 +1,45 @@
+{
+ "schema_version": 1,
+ "slug": "cotes-de-gascogne",
+ "nom": "Côtes de Gascogne",
+ "appellation_id": "appellation:18ef21a89bac3dac2a5f77691018e01a409f80eb5a17844bd496351998c5e4c3",
+ "douanes": [],
+ "siqo": null,
+ "date_export": "2026-11-30T14:44:29+00:00",
+ "statut": "trouve",
+ "motif": null,
+ "cahier": {
+  "methode": "passe1_objet_bo",
+  "recherche": "Côtes de Gascogne",
+  "via": "nom",
+  "bo_uuid": "72ef82d0-3baf-4cc9-b5d7-f8559309f96e",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-72ef82d0-3baf-4cc9-b5d7-f8559309f96e",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-72ef82d0-3baf-4cc9-b5d7-f8559309f96e/telechargement",
+  "type_bo": "Cahier des charges",
+  "date_bo": "2025-09-01",
+  "objet": "Cahier des charges de l’indication géographique protégée « Côtes de Gascogne»- AGRT2518735A",
+  "groupe": false,
+  "acte": {
+   "date": "2025-09-01",
+   "date_source": "legifrance_ou_objet",
+   "legifrance": [
+    {
+     "titre": "Arrêté du 1er septembre 2025 homologuant le cahier des charges de l'indication géographique protégée « Côtes de Gascogne »",
+     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052194305"
+    }
+   ]
+  },
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "pdf": {
+   "sha256": "98d88bacd535a26468c3aa18f803af70105e785c27c525bfdd2fd1d840e6077a",
+   "taille_octets": 203802,
+   "pages": 7
+  }
+ },
+ "champs": {
+  "segment": "sans_chapitre",
+  "sections_trouvees": [],
+  "portee": "appellation"
+ }
+}
