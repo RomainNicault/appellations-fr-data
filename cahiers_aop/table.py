@@ -55,7 +55,7 @@ def cepages_couleur(champs, couleur):
     blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
     noms, retenus = [], [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])] or [b for b in blocs if not b['couleurs']]
     for b in retenus:
-        for cle in ('principaux', 'accessoires', 'complementaires'):
+        for cle in ('principaux', 'accessoires', 'complementaires', 'cepages'):
             noms += [c['nom'] for c in b.get(cle, [])]
     return sorted(set(noms))
 
