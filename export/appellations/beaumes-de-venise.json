@@ -10,9 +10,9 @@
   "id_appellation": "1097",
   "appellation": "Beaumes de Venise"
  },
- "date_export": "2026-11-30T16:32:45+00:00",
- "statut": "trouve",
- "motif": null,
+ "date_export": "2026-11-30T18:29:49+00:00",
+ "statut": "a_verifier",
+ "motif": "Le PDF retenu porte en tête une procédure nationale d'opposition : projet, pas cahier homologué.",
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Beaumes de Venise",
@@ -35,7 +35,7 @@
    ]
   },
   "nom_en_tete_pdf": true,
-  "pno_en_tete_pdf": false,
+  "pno_en_tete_pdf": true,
   "pdf": {
    "sha256": "785ae33d7b37addedc509f00fa3ccafd18148f3d8db0e2ee8ebbacb4da57c4e0",
    "taille_octets": 629530,
@@ -234,5 +234,6 @@
    }
   },
   "portee": "appellation"
- }
+ },
+ "motif_code": "pno_en_tete"
 }

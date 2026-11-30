@@ -10,7 +10,7 @@
   "id_appellation": "306",
   "appellation": "Maury"
  },
- "date_export": "2026-11-30T16:32:45+00:00",
+ "date_export": "2026-11-30T18:29:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -21,12 +21,12 @@
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbe4f59-25aa-4dd4-8c97-8a7b29320540",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbe4f59-25aa-4dd4-8c97-8a7b29320540/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": null,
-  "objet": "Cahiers des charges d’AOC",
+  "date_bo": "2011-11-23",
+  "objet": "Cahiers des charges d'AOC",
   "groupe": null,
   "acte": {
-   "date": "2011-11-23",
-   "date_source": "titre_pdf",
+   "date": null,
+   "date_source": "date_bo",
    "legifrance": []
   },
   "titre_pdf": {
