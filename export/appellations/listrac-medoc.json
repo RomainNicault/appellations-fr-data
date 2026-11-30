@@ -10,7 +10,7 @@
   "id_appellation": "45",
   "appellation": "Listrac-Médoc"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,7 +160,11 @@
      "cordon"
     ],
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.5
+    "degre_total_max_pct": 13.5,
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 13.2
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "du SIQO, au titre du CRPM. 1°- Modes de conduite a) - Densité de plantation. La densité minimale de plantation est de 7000 pieds à l’hectare. L’écartement entre les rangs est inférieur ou égal à 1,50 mètre. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,70 mètre. b) - Règles de taille. 3 Publié au BO agri du MASA le 14 août 2025 La taille est obligatoire. Elle",
@@ -168,7 +172,8 @@
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. − Rendements. – Entrée en production 1°- Rendement Le rendement visé à l’article D. 644-25 du code rural et de la pêche maritime est fixé à 54 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 64 hectolitres par hectare. b) - Pour les vignes dont l’écartement est compris entre 1,40 mètre et 1,50 mètre inclus et dont",
     "modes_taille": "Règles de taille. 3 Publié au BO agri du MASA le 14 août 2025 La taille est obligatoire. Elle est effectuée au plus tard au stade feuilles étalées (stade 9 de Lorenz). Les vignes plantées à plus de 0,80 mètre entre pieds sur le rang sont taillées selon les techniques suivantes : - taille à 2 astes, Guyot double ou taille médocaine, avec 5 yeux francs au plus par aste ; - taille en Guyot simple ou Guyot mixte, avec 7 yeux francs au plus par pied ; - taille à cots, en éventail à 4 bras ou à 2 cordons, avec 12 yeu",
     "enrichissement": "ratiques œnologiques et traitements physiques. - Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulobenne (benne autovidante munie d’une",
-    "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation d’un pressoir de type continu est interdite. f) - Capacité de cuverie. - La capacité de la cuverie de vinific"
+    "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation d’un pressoir de type continu est interdite. f) - Capacité de cuverie. - La capacité de la cuverie de vinific",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre ; - Tout lot de vin commercialisé (en vrac) ou conditionné avant le 31 juillet de l’année qui suit celle de la récolte présente une teneur en acidité volatile inférieure ou égale à 13.26 milliéquivalents par litre, soit 0,79 gramme par"
    }
   },
   "portee": "appellation"

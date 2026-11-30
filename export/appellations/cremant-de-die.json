@@ -10,7 +10,7 @@
   "id_appellation": "279",
   "appellation": "Crémant de Die"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -173,6 +173,10 @@
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
+    "sucres_max_g_l": {
+     "min": 15.0,
+     "max": 15.0
+    },
     "elevage_min_mois": 12
    },
    "brut": {
@@ -183,6 +187,7 @@
     "yeux_max_par_pied": "t en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage éta",
     "irrigation": "le moyenne à la parcelle est fixée à 13000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 9000 kilogrammes par hectare. - Pour les parcelles dont l’écartement entre le",
     "enrichissement": "iques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique acquis de 13,5 %. e) - Capacité de la cuverie de vinification. Tout opérateur dispose d’une capacité de cuverie de vinification équivalente à 1,2 fois le volume vinifié au cours de la récolte précédente, à surface éga",
+    "sucres_max_g_l": "sucres fermentescibles, inférieure ou égale à 15 grammes par litre. d) - Pratiques œnologiques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique acquis de 13,5 %. e) - Capacité de la cuverie de vinification. Tout opérateur dispose d’une capa",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est déte"
    }
   },

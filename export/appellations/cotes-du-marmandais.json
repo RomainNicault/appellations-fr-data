@@ -10,7 +10,7 @@
   "id_appellation": "30",
   "appellation": "Côtes du Marmandais"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -218,14 +218,19 @@
     ],
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 4.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds. b) - R",
     "modes_taille": "Règles de taille Les vignes sont taillées selon les techniques suivantes : taille Guyot, taille courte (conduite en cordon de Royat) ou taille à cots. Chaque pied porte au maximum 15 yeux francs, après ébourgeonnage. c) - Règles de palissage DISPOSITIONS GENERALES - Le palissage des vignes est obligatoire. - La hauteur de feuillage palissé doit être au minimum égale à 0,55 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée à partir de 0,10 mètre sous le fil porteur et jusqu’à la li",
     "irrigation": "le moyenne à la parcelle est fixée à 10000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare pour les vins blancs et à 8500 kilogrammes par hectare pour les vins ro",
     "enrichissement": "ateur concerné, pour la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. e) - Matériel interdit Les pressoirs continus munis d’une vis sans fin de diamètre inférieur à 400 mm et les égouttoirs dynamiques sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité",
-    "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. e) - Matériel interdit Les pressoirs continus munis d’une vis sans fin de diamètre inférieur à 400 mm et les égouttoirs dynamiques sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie de vinification et de stockag"
+    "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. e) - Matériel interdit Les pressoirs continus munis d’une vis sans fin de diamètre inférieur à 400 mm et les égouttoirs dynamiques sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie de vinification et de stockag",
+    "sucres_max_g_l": "SUCRES FERMENTESCIBLES COULEUR DES VINS (glucose et fructose) (grammes par litre) Vins blancs et rosés Inférieure ou égale à 4 Vins rouges Inférieure ou égale à 3 d) - Pratiques œnologiques et traitements physiques L’utilisation des charbons à usage œnologique est autorisée pour les mouts, dans la limite de 20% du volume"
    }
   },
   "portee": "appellation"

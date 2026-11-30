@@ -27,6 +27,13 @@ class RegleTest(unittest.TestCase):
         self.assertEqual(v['degre_total_max_pct'], 13.5)
         self.assertIn('guyot simple', v['modes_taille'])
 
+    def test_sucres_et_degre_acquis(self):
+        texte = ("CHAPITRE Ier VII. - Normes Les vins présentent une teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; "
+                 "b) - Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de : blancs 11 % rouges 10,5 % CHAPITRE II")
+        v = champs.regles(texte)['valeurs']
+        self.assertEqual(v['sucres_max_g_l'], {'min': 3.0, 'max': 3.0})
+        self.assertEqual(v['degre_acquis_min_pct'], {'min': 10.5, 'max': 11.0})
+
 
 if __name__ == '__main__':
     unittest.main()

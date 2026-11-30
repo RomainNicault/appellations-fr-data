@@ -10,7 +10,7 @@
   "id_appellation": "80",
   "appellation": "Bonnezeaux"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -121,7 +121,15 @@
     "yeux_max_par_pied": 12,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 15.0
+    "degre_total_max_pct": 15.0,
+    "sucres_max_g_l": {
+     "min": 25.0,
+     "max": 25.0
+    },
+    "degre_acquis_min_pct": {
+     "min": 11.0,
+     "max": 18.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres et un écartement entre les pieds sur un même rang inférieur à 0,90 mètre. DISPOSITIONS PARTICULIERES Les parcelles de vigne présentant un écartement entre les p",
@@ -132,7 +140,9 @@
     "yeux_max_par_pied": "ées, soit en taille courte, soit en taille longue, soit en taille mixte avec un maximum de 12 yeux francs par pied. Au stade phénologique correspondant à 11 ou 12 feuilles (boutons floraux séparés), le nombre de rameaux fructifères de l’année par pied est inférieur ou égal à 10. c) - Règles de palissage et de hauteur de feuillage DISPOSITIONS GENERALES La",
     "irrigation": "contrôle sur une parcelle, l'utilisation d'autres herbicides est interdite. 3°- Irrigation L’irrigation est interdite. VII ― Récolte, transport et maturité du raisin 1°- Récolte a) - Dispositions générales Les vins proviennent de raisins récoltés à surmaturité (concentration naturelle sur pied avec présence ou non de pourriture noble). b) - Disposi",
     "enrichissement": "lliéquivalents par litre. b) - Pratiques œnologiques et traitements physiques L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autori",
-    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10 % des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 18 %"
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10 % des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 18 %",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) supérieure ou égale à 51 grammes par litre. Les vins présentent une teneur en acidité volatile inférieure ou égale à 25 milliéquivalents par litre. b) - Pratiques œnologiques et traitements physiques L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoi",
+    "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins dont le titre alcoométrique volumique naturel est inférieur à 18 % présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11 %. VIII – Rendements, entrée en production 1°- Rendement Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement but"
    }
   },
   "portee": "appellation"

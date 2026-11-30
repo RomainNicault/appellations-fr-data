@@ -10,7 +10,7 @@
   "id_appellation": "269",
   "appellation": "Clairette de Die"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -196,7 +196,11 @@
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 12.5
+    "degre_total_max_pct": 12.5,
+    "sucres_max_g_l": {
+     "min": 15.0,
+     "max": 15.0
+    }
    },
    "brut": {
     "ecartement_rangs_max_m": "’interrang et d’espacement entre les pieds. Les vignes présentent un écartement entre les rangs inférieur ou égal à 2,5 mètres. L’écartement entre les pieds sur un même rang ne peut être inférieur à 0,80 mètre et supérieur à 1,50 mètre. 2- Les parcelles de vigne en place à la date du 31 juillet 2009 et présentant un écartement entre les rangs supérieur à 2,50 mètres ou bien une",
@@ -205,7 +209,8 @@
     "yeux_max_par_pied": "t en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage éta",
     "irrigation": "le moyenne à la parcelle est fixée à 13000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 9000 kilogrammes par hectare. - Pour les parcelles dont l’écartement entre le",
     "enrichissement": "iques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) -",
-    "degre_total_max_pct": "Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) - Capacité de la cuverie de vinification. Tout opérateur dispos"
+    "degre_total_max_pct": "Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) - Capacité de la cuverie de vinification. Tout opérateur dispos",
+    "sucres_max_g_l": "sucres fermentescibles, inférieure ou égale à 15 grammes par litre, après adjonction de la liqueur d'expédition. c) - Pratiques œnologiques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bé"
    }
   },
   "portee": "appellation"

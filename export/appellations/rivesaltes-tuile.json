@@ -5,7 +5,7 @@
  "appellation_id": "appellation:2980c5dc6593e5a1c0ddd64609e7a1f6b523f85883ca704dd4a947ae9135986f",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -224,7 +224,15 @@
     "yeux_max_par_pied": 2,
     "irrigation": "interdite",
     "enrichissement": "interdit",
-    "degre_total_max_pct": 21.5
+    "degre_total_max_pct": 21.5,
+    "sucres_max_g_l": {
+     "min": 2.5,
+     "max": 2.5
+    },
+    "degre_acquis_min_pct": {
+     "min": 15.0,
+     "max": 15.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "te a) - Densité de plantation. DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entr",
@@ -233,7 +241,9 @@
     "yeux_max_par_pied": "s sont taillées avec un maximum de 7 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. - La conduite en cordon de Royat est interdite pour le cépage muscat d’Alexandrie B. DISPOSITIONS PARTICULIERES Le rajeunissement d’une parcelle de vigne conduite en cordon de Royat ne peut dépasser 10 % des pieds existants par an. Les cépages grenach",
     "irrigation": "global de la vigne, notamment son état sanitaire et l'entretien de son sol. 2°- Irrigation L'irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. 2°- Maturité du raisin Les vins sont obtenus à partir de moûts présentant une richesse naturelle minimale en suc",
     "enrichissement": "rosé » c) - Pratiques œnologiques et traitements physiques - Toute opération d’enrichissement est interdite ; - L’addition de tout produit susceptible de modifier la couleur des vins est interdite ; - Le mutage et les compléments de mutage, sont autorisés dans les conditions visées au 2° ci-après. d) - Matériel interdit L'emploi de pressoirs continus à vis hélicoï",
-    "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) 5/15 Publié au BO du MASA le 6 juillet 2023 Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier"
+    "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) 5/15 Publié au BO du MASA le 6 juillet 2023 Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) 5/15 Publié au BO du MASA le 6 juillet 2023 Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier Supérieure ou égale à 2,80 Intensité colorante (DO 420 + de la mention «",
+    "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage à l’alcool neutre d’origine vinique à 96% vol. Tous les vins font l’objet, dans le cahier des charges, et selon la technique d’élaboration et d’élevage, d’une définition précise de l’intensité colorante (DO 420 + DO 520) ainsi que de la teinte (DO 420/DO 520) pour les vins bénéficiant de la mention « rosé ». Ces derniers sont élaborés à partir des cépages traditionnels des vi"
    }
   },
   "portee": "appellation_mere",

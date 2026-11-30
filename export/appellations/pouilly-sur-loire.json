@@ -10,7 +10,7 @@
   "id_appellation": "102",
   "appellation": "Pouilly-sur-Loire"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -129,7 +129,11 @@
     ],
     "yeux_max_par_pied": 10,
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 4.0,
+     "max": 14.5
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6000 pieds à l’hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 1,30 mètre et un écartement entre les pieds sur un même rang compris entre 0,80 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées, avant le stade phénologiq",
@@ -137,7 +141,8 @@
     "modes_taille": "Règles de taille Les vignes sont taillées, avant le stade phénologique correspondant 2 à 3 feuilles étalées ou stade 9 de l’échelle d’Eichhorn et Lorenz, selon les techniques suivantes : CEPAGES REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille courte (conduite en cordon de Royat) avec un maximum de 14 yeux francs par pied, une charpente simple ou double, portant de",
     "yeux_max_par_pied": "ques suivantes : CEPAGES REGLES DE TAILLE - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille courte (conduite en cordon de Royat) avec un maximum de 14 yeux francs par pied, une charpente simple ou double, portant des sauvignon",
     "enrichissement": "contrôlée « Pouilly-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit E",
-    "degre_total_max_pct": "-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Est interdite l’utilisation : - des pressoirs con"
+    "degre_total_max_pct": "-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Est interdite l’utilisation : - des pressoirs con",
+    "sucres_max_g_l": "sucres fermentescibles (glucose+fructose) inférieure ou égale à 4 grammes par litre. Les lots prêts à être commercialisés en vrac ou au stade du conditionnement présentent une teneur en acidité volatile inférieure ou égale à 14,5 milliéquivalents par litre. Les lots prêts à être commercialisés en vrac ou au stade du cond"
    }
   },
   "portee": "appellation"

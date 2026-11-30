@@ -10,7 +10,7 @@
   "id_appellation": "205",
   "appellation": "Montagny"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -129,7 +129,11 @@
     ],
     "yeux_max_par_pied": 10,
     "irrigation": "interdite",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",
@@ -137,7 +141,8 @@
     "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GÉNÉRALES Les vignes sont taillées avec un maximum de 10 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat) ; - soit en taille longue Guyot simple ou double. DISPOSITIONS PARTICULIÈRES Lors du rajeunissement des cordons, les vignes sont taillées avec un maximum de 10 yeux francs par pied. La taille longue peut être adaptée avec un 2ème courson permettant d’alterner d’une an",
     "yeux_max_par_pied": "ispositions suivantes : DISPOSITIONS GÉNÉRALES Les vignes sont taillées avec un maximum de 10 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat) ; - soit en taille longue Guyot simple ou double. DISPOSITIONS PARTICULIÈRES Lors du rajeunissement des cordons, les vignes sont taillées avec un maximum de 10 yeux francs par pie",
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
-    "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas les titres alcoométriques volumiques totaux suivants : APPELLATION D’ORIGINE CONTRÔLEE, TITRE ALCOOMÉTRIQUE VOLUMIQUE MENTION TOTAL MAXIMAL AOC « Montagny » 13,5 % Vins susceptibles de bénéficier de la mention 14 % « premier cru » c"
+    "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas les titres alcoométriques volumiques totaux suivants : APPELLATION D’ORIGINE CONTRÔLEE, TITRE ALCOOMÉTRIQUE VOLUMIQUE MENTION TOTAL MAXIMAL AOC « Montagny » 13,5 % Vins susceptibles de bénéficier de la mention 14 % « premier cru » c",
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques oenologiques et traitements physiques - L’utilisation de morceaux de boi"
    }
   },
   "portee": "appellation_mere",

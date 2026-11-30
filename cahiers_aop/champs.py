@@ -69,7 +69,7 @@ def sous(txt, k):
 def couleurs(txt):
     k = n(txt)
     c = [x for x, p in (('blanc', r'\bblancs?\b'), ('rouge', r'\brouges?\b'), ('rose', r'\broses?\b'), ('gris', r'\bgris\b')) if re.search(p, k)]
-    t = [x for x, p in (('tranquille', r'\btranquilles?\b'), ('mousseux', r'\bmousseux\b'), ('petillant', r'\bpetillants?\b'),
+    t = [x for x, p in (('sec', r'\bsecs?\b'), ('demi_sec', r'\bdemi[- ]secs?\b'), ('tranquille', r'\btranquilles?\b'), ('mousseux', r'\bmousseux\b'), ('petillant', r'\bpetillants?\b'),
                        ('doux', r'\bdoux\b'), ('liquoreux', r'\bliquoreux\b'), ('moelleux', r'\bmoelleux\b'),
                        ('vin_jaune', r'\bvins? jaunes?\b'), ('vin_de_paille', r'\bvins? de paille\b'), ('vin_doux_naturel', r'\bvins? doux naturels?\b'))
          if re.search(p, k)]
@@ -312,6 +312,24 @@ def regles(seg):
     m = re.search(r'titre\s+alcoom[ée]trique\s+volumique\s+total[^.;]{0,80}?(\d{1,2}(?:\s*[,.]\s*\d)?)\s*%', k, re.I)
     if m:
         garde('degre_total_max_pct', m, _nb(m[1]))
+    sucres = []
+    for m in re.finditer(r'sucres?\s+(?:fermentescibles|r[ée]siduels?)', k, re.I):
+        zone = k[m.end():m.end() + 260]
+        for v in re.finditer(r'(?:inf[ée]rieure?\s+ou\s+[ée]gale?|maximale?\s+de|maximum\s+de)\s*[àa]?\s*(\d{1,3}(?:[,.]\d)?)', zone, re.I):
+            if 0.5 <= _nb(v[1]) <= 60:
+                sucres.append(_nb(v[1]))
+            brut.setdefault('sucres_max_g_l', _contexte(k, m, 0, 300))
+    for m in re.finditer(r'teneur\s+maximale\s+en\s+sucres?\s+(?:fermentescibles|r[ée]siduels?)[^:]{0,60}:\s*(?:-\s*)?(\d{1,2}(?:[,.]\d)?)\s*grammes?\s+par\s+litre', k, re.I):
+        sucres.append(_nb(m[1]))
+        brut.setdefault('sucres_max_g_l', _contexte(k, m, 0, 300))
+    if sucres:
+        valeurs['sucres_max_g_l'] = dict(min=min(sucres), max=max(sucres))
+    ancre = re.search(r'titre\s+alcoom[ée]trique\s+volumique\s+acquis\s+minimum', k, re.I)
+    if ancre:
+        vals = [_nb(x) for x in re.findall(NOMBRE, k[ancre.end():ancre.end() + 500]) if 7 <= _nb(x) <= 18]
+        if vals:
+            valeurs['degre_acquis_min_pct'] = dict(min=min(vals), max=max(vals))
+            brut['degre_acquis_min_pct'] = _contexte(k, ancre, 0, 400)
     mois = []
     for m in re.finditer(r'[ée]levage[^.;]{0,160}?(\d{1,2})\s*mois', k, re.I):
         mois.append(int(m[1]))

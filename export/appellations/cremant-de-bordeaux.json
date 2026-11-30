@@ -10,7 +10,7 @@
   "id_appellation": "31",
   "appellation": "Crémant de Bordeaux"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -709,6 +709,10 @@
     "vendange_manuelle": true,
     "enrichissement": "encadre",
     "degre_total_max_pct": 11.0,
+    "sucres_max_g_l": {
+     "min": 5.0,
+     "max": 15.0
+    },
     "elevage_min_mois": 12
    },
    "brut": {
@@ -717,6 +721,7 @@
     "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange Les raisins sont transportés dans des récipients non étanches. Les récipients ne peuvent avoir une dimension supérieure à 1,20 x 1,00 mètre de côté et 0,80 mètre de hauteur avec une hauteur de charg",
     "enrichissement": "se) pour les vins de base n’ayant fait l’objet Inférieure ou égale à 15 d’aucun enrichissement. (grammes par litre) Teneur en sucres fermentescibles (glucose + fructose) pour les vins de base ayant fait l’objet Inférieure ou égale à 5 d’un enrichissement. (grammes par litre) Teneur en acidité volatile Inférieure ou égale à 13,26 ou 0,79 (milliéquivalen",
     "degre_total_max_pct": "s : 6 Publié au BO Agri du MAASA le 18 juin 2026 PARAMÈTRES ANALYTIQUES VALEURS Titre alcoométrique volumique total Supérieur ou égal à 11 % Teneur en acidité volatile Inférieure ou égale à 18 (milliéquivalents par litre ou gramme par litre ou 1,08 exprimé en acide acétique) (0,88 gramme par litre exprimé en H2SO4) Anhydride sulfureux total (milligrammes par 150 litre) - Les vins présentent après",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) pour les vins de base n’ayant fait l’objet Inférieure ou égale à 15 d’aucun enrichissement. (grammes par litre) Teneur en sucres fermentescibles (glucose + fructose) pour les vins de base ayant fait l’objet Inférieure ou égale à 5 d’un enrichissement. (grammes par litre) Teneur",
     "elevage_min_mois": "consommateur à l’issue d’une période d’élevage d’au moins 12 mois à compter de la date de tirage, dont un mois au moins après le dégorgement. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la"
    }
   },

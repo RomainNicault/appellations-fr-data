@@ -10,7 +10,7 @@
   "id_appellation": "84",
   "appellation": "Cheverny"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -196,7 +196,11 @@
     ],
     "yeux_max_par_pied": 13,
     "enrichissement": "encadre",
-    "degre_total_max_pct": 12.5
+    "degre_total_max_pct": 12.5,
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 6.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4500 pieds à l’hectare, avec un écartement maximal entre les rangs de 2,10 mètres. L’écartement entre les pieds sur un même rang est compris entre 0,90 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées avec un maximum de 13 yeux francs par pied, selon",
@@ -204,7 +208,8 @@
     "modes_taille": "Règles de taille Les vignes sont taillées avec un maximum de 13 yeux francs par pied, selon les techniques suivantes : - taille Guyot avec un seul long bois et au plus deux coursons ; - taille à 2 demi-baguettes ; - taille à coursons (conduite en éventail ou en cordon de Royat) c) - Règles de palissage et de hauteur de feuillage Les vignes sont obligatoirement conduites en palissage « plan relevé ». La hauteur de feuillage palissé doit être au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de",
     "yeux_max_par_pied": ",90 mètre et 1,20 mètre. b) - Règles de taille Les vignes sont taillées avec un maximum de 13 yeux francs par pied, selon les techniques suivantes : - taille Guyot avec un seul long bois et au plus deux coursons ; - taille à 2 demi-baguettes ; - taille à coursons (conduite en éventail ou en cordon de Royat) c) - Règles de palissage et de hauteur de feuilla",
     "enrichissement": "cibles (glucose + fructose) supérieure à 4 grammes par litre sont élaborés sans enrichissement ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. - Pour l’élaboration des vins rouges, tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interdit. e) - Capac",
-    "degre_total_max_pct": "rés sans enrichissement ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. - Pour l’élaboration des vins rouges, tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interdit. e) - Capacité de cuverie Tout opérateur justifie d’une capacité globale de cuverie équivalente au moins au rende"
+    "degre_total_max_pct": "rés sans enrichissement ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. - Pour l’élaboration des vins rouges, tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interdit. e) - Capacité de cuverie Tout opérateur justifie d’une capacité globale de cuverie équivalente au moins au rende",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin présente, après conditionnement, les normes analytiques suivantes : Publié au BO Agri du MAASA le 12 novembre 2026 TENEUR EN SUCRES FERMENTESCIBLES TYPE DE VIN (glucose+fructose) (grammes par litre) Vins blancs ; inféri"
    }
   },
   "portee": "appellation"

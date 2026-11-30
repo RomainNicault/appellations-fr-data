@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -323,6 +323,10 @@
     "yeux_max_par_pied": 18,
     "irrigation": "interdite",
     "enrichissement": "interdit",
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 2.0
+    },
     "elevage_min_mois": 11
    },
    "brut": {
@@ -332,6 +336,7 @@
     "yeux_max_par_pied": "vignes plantées avant le 1 er septembre 2000. Ces vignes sont conduites avec un maximum de 18 yeux francs par pied. Pour les règles de taille, les vignes continuent à bénéficier, pour leur récolte, du droit à l'appellation d'origine contrôlée jusqu'à leur arrachage et au plus tard jusqu'à la récolte 2033 incluse. Pour les règles de densité de plantation et",
     "irrigation": "ini par l’arrêté en vigueur relatif à la lutte contre la flavescence dorée. 3°- Irrigation L'irrigation est interdite. VII - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l'article D. 645-6 du code rural et de la",
     "enrichissement": "ot noir rentre dans la seule production de vins rouges. Pour les vins rouges, l’enrichissement est interdit. Ces vins sont commercialisés après un élevage minimum de 11 mois. Depuis la loi du 5 juillet 1972, les vins sont obligatoirement mis en bouteille au sein des départements du Bas-Rhin et du Haut-Rhin et traditionnellement dans la flûte du type « Vin du Rhin »",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre e) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois est interdite. - Les vins susceptibles de bénéficier des mentions « vendanges tardives » ou « sélection de grains nobles » ne font l'objet d'aucun",
     "elevage_min_mois": "sont des vins qui doivent respecter un élevage minimum de 18 mois. 2°- Informations sur la qualité et les caractéristiques des produits Vins blancs de garde par excellence, les vins issus de l’appellation « Alsace grand cru Altenberg de Bergheim » se caractérisent"
    }
   },

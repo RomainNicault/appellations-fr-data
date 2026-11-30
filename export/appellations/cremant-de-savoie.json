@@ -13,7 +13,7 @@
   "1B436MCV"
  ],
  "siqo": null,
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -451,7 +451,11 @@
      "cordon"
     ],
     "yeux_max_par_pied": 2,
-    "enrichissement": "interdit"
+    "enrichissement": "interdit",
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 5.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "te a) - Densité de plantation. DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 5000 pieds à l’hectare avec un écartement entre les rangs inférieur ou égal à 2,50 mètres et un écartement entre les pieds sur un même rang égal ou supérieur à 0,80 mètres. Pour les vignes dont la densité à la plantation est égale ou supérieure à 6 000 pieds à l’hectare",
@@ -460,7 +464,8 @@
     "vendange_manuelle": "tibles de bénéficier de l’indication « Crémant » sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. DISPOSITIONS GENERALES - Le matériel de transport et de réception de la vendange présente un bon état général d’entretien ; - L’utilisation des pompes centrifuges à ailettes sur l’équipement des be",
     "modes_taille": "Règles de taille. Les vins proviennent des vignes taillées annuellement : - soit en taille courte (conduite en gobelet, éventail, cordon de Royat) avec un maximum de 4 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; lors du rajeunissement d’une parcelle de vigne conduite en cordon de Royat, le nombre d’yeux francs par pied est inférieur ou égal à 8 ; - soit en taille longue (guyot simple ou guyot double), avec un maximum de 12 yeux francs par pied, à l’exception du cépage gamay N pour leq",
     "yeux_max_par_pied": "rdon de Royat) avec un maximum de 4 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; lors du rajeunissement d’une parcelle de vigne conduite en cordon de Royat, le nombre d’yeux francs par pied est inférieur ou égal à 8 ; - soit en taille longue (guyot simple ou guyot double), avec un maximum de 12 yeux francs par pied, à l’exception",
-    "enrichissement": "ualité blancs Dénomination géographique complémentaire 13 %. « Ayze » (en cas d’enrichissement du moût) (après prise de mousse et avant dégorgement) f) - Matériel interdit L’utilisation de pressoirs continus est interdite. g) – Capacité de la cuverie - Le chai dispose d’un volume, en cuverie de vinification, équivalent au moins au produit de la surface en production par le rendement visé au 1° du point VIII ; - Pour l’élaborati"
+    "enrichissement": "ualité blancs Dénomination géographique complémentaire 13 %. « Ayze » (en cas d’enrichissement du moût) (après prise de mousse et avant dégorgement) f) - Matériel interdit L’utilisation de pressoirs continus est interdite. g) – Capacité de la cuverie - Le chai dispose d’un volume, en cuverie de vinification, équivalent au moins au produit de la surface en production par le rendement visé au 1° du point VIII ; - Pour l’élaborati",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES SUCRES FERMENTESCIBLES COMPLEMENTAIRES, COULEUR ET TYPE (glucose et fructose) DES VINS Vins rouges Inférieure ou égale à 3 grammes par litre Vins rosés Inférieure ou égale à 5 gramme"
    }
   },
   "portee": "appellation_mere",

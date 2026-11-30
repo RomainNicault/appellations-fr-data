@@ -10,7 +10,7 @@
   "id_appellation": "146",
   "appellation": "Chablis"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -143,7 +143,11 @@
     "yeux_max_par_pied": 14,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 5500 pieds à l’hectare, avec un écartement moyen entre les rangs, inférieur ou égal à 1,20 mètre, à l’exception des vignes plantées sur des pentes supérieures ou égales à 40 % pour lesquelles cet écartement est inférieur ou égal à 1,60 mètre ; lorsque l’écartement est i",
@@ -152,7 +156,8 @@
     "yeux_max_par_pied": "jeudi 18 septembre 2025 DISPOSITIONS GÉNÉRALES Les vignes sont taillées avec un maximum de 14 yeux francs par pied et un maximum de 10 yeux francs par mètre carré : - soit en taille courte (vignes conduites en cordon de Royat) ; - soit en taille longue (taille Guyot simple et double et taille Chablis). DISPOSITION PARTICULIÈRE Quel que soit le mode de tail",
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. Publié au BO du MASA du jeudi 18 septembre 2025 VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange",
     "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 13,5 %. c) - Matériel interdit Le",
-    "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérate"
+    "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérate",
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois"
    }
   },
   "portee": "appellation_mere",

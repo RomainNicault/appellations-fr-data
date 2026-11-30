@@ -10,7 +10,7 @@
   "id_appellation": "29",
   "appellation": "Fronton"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -191,7 +191,11 @@
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 18.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare, avec un écartement entre les rangs de 2,50 mètres maximum, et un écartement entre les pieds sur un même rang de 0, 80 mètre minimum. b) - Règles de taille. Les vignes sont taillées, soit en taille courte à coursons (gobelet, cordon de Royat unila",
@@ -200,7 +204,8 @@
     "yeux_max_par_pied": "t en Guyot simple ou Guyot double (dénommée localement « tirette »), et avec un maximum de 12 yeux francs par pied. Quelle que soit la technique de taille utilisée, et à compter du 1er juin, le nombre de rameaux fructifères par pied, ne peut être supérieur à 10. c) - Règles de palissage et de hauteur de feuillage. Pour les vignes conduites selon le mode de",
     "irrigation": "imale moyenne à la parcelle est fixée à 9500 kilogrammes par hectare. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7800 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
     "enrichissement": "et traitements physiques - Pour les vins rouges, les techniques soustractives d’enrichissement sont autorisées et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 %. - Pour l’élaboration des vins rosés, l’utilisation des charbons à usage œnologique est autorisée chez le vinificateur, exclusivement sur les mo",
-    "degre_total_max_pct": "et la couleur considérée. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériel interdit. L’emploi des pressoirs continus est interdit. f) - Capacité globale de la cuverie. Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le produit de la surface en production"
+    "degre_total_max_pct": "et la couleur considérée. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériel interdit. L’emploi des pressoirs continus est interdit. f) - Capacité globale de la cuverie. Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le produit de la surface en production",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose), inférieure ou égale à 3 grammes par litre, pour les vins rouges et inférieure ou égale à 4 grammes par litre, pour les vins rosés ; - Une teneur en acidité volatile inférieure ou égale à 18 milliéquivalents par litre pour les vins rouges. d) - Pratiques œnologiques et traiteme"
    }
   },
   "portee": "appellation"

@@ -10,7 +10,7 @@
   "id_appellation": "262",
   "appellation": "Minervois"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -277,13 +277,18 @@
      "taille courte"
     ],
     "yeux_max_par_pied": 12,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "sucres_max_g_l": {
+     "min": 14.0,
+     "max": 14.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2,50 mètres et l’écartement entre les pieds sur un même rang ne peut être inférieur à 0,80 mètre. b) - Règles de taille La taille est effectuée avant le stade E, 3 feuilles étalées sur les 2 p",
     "modes_taille": "Règles de taille La taille est effectuée avant le stade E, 3 feuilles étalées sur les 2 premiers yeux francs. - Les vignes sont taillées en taille courte avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. - Les cépages marsanne B, roussanne B et syrah N peuvent être taillés en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 6 yeux francs maximum sur le long bois et un maximum de 2 coursons de rappel portant un maximum de 2 yeux francs chacun. Publié",
     "yeux_max_par_pied": "les 2 premiers yeux francs. - Les vignes sont taillées en taille courte avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. - Les cépages marsanne B, roussanne B et syrah N peuvent être taillés en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 6 yeux francs maximum sur le long bois et un maximu",
-    "irrigation": "ale moyenne à la parcelle est fixée à 8500 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants - Le pourcentage de pi"
+    "irrigation": "ale moyenne à la parcelle est fixée à 8500 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants - Le pourcentage de pi",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES COULEUR DES VINS FERMENTESCIBLES (glucose + fructose) (en grammes par litre) Vins rouges (avec titre alcoométrique volumique 3 naturel inférieur ou égal à 14 %) Vins rouges (avec titre alcoométrique volumique 4 nature"
    }
   },
   "portee": "appellation"

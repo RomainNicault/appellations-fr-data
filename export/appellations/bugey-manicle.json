@@ -10,7 +10,7 @@
   "id_appellation": "674",
   "appellation": "Bugey"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -285,6 +285,10 @@
      "cordon"
     ],
     "enrichissement": "encadre",
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 2.0
+    },
     "elevage_min_mois": 9
    },
    "brut": {
@@ -294,6 +298,7 @@
     "vendange_manuelle": "ation géographique complémentaire « Montagnieu » sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. - Le transport de la vendange est effectué dans des remorques ou récipients manuels ne présentant pas d’altération de leur surface de contact avec les raisins. - L’ensemble du matériel utilisé lors",
     "modes_taille": "Règles de taille. Les vignes sont taillées selon les techniques suivantes : - taille courte à coursons pour les vignes conduites en gobelet, cordon de Royat double, cordon de Royat unilatéral ; le nombre de rameaux fructifères de l’année par pied, après floraison (stade phénologique 23 de Lorenz), est inférieur ou égal à 10 ; - tailles mixtes ou longues en Guyot simple ou Guyot double ; le nombre de rameaux fructifères de l’année par pied, après floraison (stade phénologique 23 de Lorenz), est inférieur ou égal",
     "enrichissement": "10 Publié au BO du MASA le 11 septembre 2025 - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES TITRE ALCOOMÉTRIQUE VOLUMIQUE COMPLEMENTAIRES, CEPAGES, COULEUR TOTAL ET TYPE DES VINS AOC « Bugey » Vins blancs et rosé 12,5 %. Vins rouges issus d",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 2 grammes par litre pour les vins rouges ; - inférieure ou égale à la teneur en acidité totale exprimée en grammes par litre d’acidité tartrique plus 2 dans la limite de 6 grammes de sucres fermentescibles par litre pour les vins blancs et de 5 gramme",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage ; - Les vins mousseux de qualité ou pétillants bénéficiant de la dénomination géographique complémentaire « Montagnieu » ne peuvent être mis en marché à destina"
    }
   },

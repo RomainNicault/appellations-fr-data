@@ -10,7 +10,7 @@
   "id_appellation": "258",
   "appellation": "Côtes du Roussillon"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -291,14 +291,19 @@
      "cordon"
     ],
     "yeux_max_par_pied": 2,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 2.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "te a) - Densité de plantation. DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement ent",
     "ecartement_rangs_max_m": "ces d’inter-rang et d’espacement entre les pieds sur un même rang. L’écartement entre les rangs et l’écartement entre les pieds sur un même rang est inférieur ou égal à 1,70 mètre. Sous réserve du respect de la densité minimale à la plantation de 4000 pieds par hectare, les vignes plantées en continuité d’un îlot existant peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. b) - Règles de taille. DISPOSITIONS GE",
     "modes_taille": "Règles de taille. DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte avec un maximum de 8 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; - Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 8 yeux francs par pied dont 6 yeux francs maximum sur le long bois et 1 courson portant un maximum de 2 yeux francs ; - Les cépages marsanne B, roussanne B et vermentino B peuvent être taillés en taille Guyot simple avec un maximum de 8 yeux francs par pied, d",
     "yeux_max_par_pied": "taille courte avec un maximum de 8 coursons par pied ; chaque courson porte un maximum de 2 yeux francs ; - Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 8 yeux francs par pied dont 6 yeux francs maximum sur le long bois et 1 courson portant un maximum de 2 yeux francs ; - Les cépages marsanne B, roussanne B et vermentino B",
-    "irrigation": "le moyenne à la parcelle est fixée à 9000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D.645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7200 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pieds"
+    "irrigation": "le moyenne à la parcelle est fixée à 9000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D.645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7200 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pieds",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre ; - Les lots de vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES APPELLATION D’ORIGINE CONTRÔLEE"
    }
   },
   "portee": "appellation"

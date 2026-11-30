@@ -10,7 +10,7 @@
   "id_appellation": "27",
   "appellation": "Côtes de Duras"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -240,7 +240,11 @@
     ],
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale de plantation de 4000 pieds par hectare. L’écartement entre les rangs est inférieur ou égal à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds sur un m",
@@ -248,7 +252,8 @@
     "modes_taille": "Règles de taille Les vignes sont taillées selon les techniques suivantes : - taille en Guyot simple ou Guyot double ; - taille à coursons (cots) en cordon de Royat ou en éventail ; - taille à longs bois (astes). 2 Publié au BO agri du MASA le 7 août 2025 Après ébourgeonnage, chaque pied porte au maximum, 15 yeux francs pour le cépage sauvignon B et le cépage sauvignon gris G, et 13 yeux francs pour les autres cépages. Pour les vignes conduites à une densité inférieure à 4000 pieds par hectare, chaque pied porte",
     "irrigation": "global de la vigne, notamment son état sanitaire et l’entretien de son sol. 2°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. 2°- Maturité du raisin a) - Les richesses en sucre des raisins et les titres alcoométriques volumiques des vins",
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées, pour les vins rouges, dans la limite d’un taux de concentration maximum de 10%. L’augmentation du titre alcoométrique volumique naturel, pour le lot faisant l’objet du traitement, est inférieure ou égale à 1% vol ; - Pour l’élaboration",
-    "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 % pour les vins rouges, rosés et blancs secs et 14 % pour les autres vins blancs. e) - Matériel interdit - L’emploi de bennes autovidantes munies de pompe à palettes est interdit. - Les pressoirs continus munis d’une vis sans fin hélicoïdale de diamètre inférie"
+    "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 % pour les vins rouges, rosés et blancs secs et 14 % pour les autres vins blancs. e) - Matériel interdit - L’emploi de bennes autovidantes munies de pompe à palettes est interdit. - Les pressoirs continus munis d’une vis sans fin hélicoïdale de diamètre inférie",
+    "sucres_max_g_l": "SUCRES FERMENTESCIBLES COULEUR DES VINS (glucose + fructose) (grammes par litre) Vins blancs secs Inférieure ou égale à 3 Autres vins blancs Supérieure à 12 Vins rosés Inférieure ou égale à 3 Vins rouges Inférieure ou égale à 3 d) - Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichiss"
    }
   },
   "portee": "appellation"

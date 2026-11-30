@@ -10,7 +10,7 @@
   "id_appellation": "94",
   "appellation": "Montlouis-sur-Loire"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -139,6 +139,10 @@
     "yeux_max_par_pied": 15,
     "enrichissement": "encadre",
     "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 5.0,
+     "max": 5.0
+    },
     "elevage_min_mois": 9
    },
    "brut": {
@@ -149,6 +153,7 @@
     "yeux_max_par_pied": "er 85800 yeux francs par hectare et 13 yeux francs par pied en moyenne, avec un maximum de 15 yeux francs par pied, chaque courson portant au maximum 3 yeux francs. - Pour les vignes taillées en taille longue le nombre d’yeux francs laissés à la taille ne peut excéder 72600 yeux francs par hectare et 11 yeux francs par pied en moyenne, avec un maximum de 1",
     "enrichissement": "vins mousseux ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 %. - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13%. Pour ces vins, dans la limite des dispositions réglementaires liées à l’enrichissement, l’au",
     "degre_total_max_pct": "s, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 %. - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13%. Pour ces vins, dans la limite des dispositions réglementaires liées à l’enrichissement, l’augmentation du titre alcoométrique volumique naturel ne p",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 5 grammes par litre et une teneur en acidité totale, exprimée en gramme d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). - Les vins mousseux élaborés par fermen",
     "elevage_min_mois": "consommateur à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage et au plus tôt le 30 septembre de l’année qui suit celle de la récolte. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés,"
    }
   },

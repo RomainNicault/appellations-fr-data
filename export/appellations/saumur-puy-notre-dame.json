@@ -10,7 +10,7 @@
   "id_appellation": "110",
   "appellation": "Saumur"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -57,6 +57,14 @@
     "irrigation": "interdite",
     "enrichissement": "interdit",
     "degre_total_max_pct": 12.5,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 6.0
+    },
+    "degre_acquis_min_pct": {
+     "min": 10.0,
+     "max": 12.0
+    },
     "elevage_min_mois": 9
    },
    "brut": {
@@ -67,6 +75,8 @@
     "irrigation": "se un travail du sol afin d’assurer la maîtrise de la végétation spontanée. 3°- Irrigation L’irrigation est interdite. Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. 2°- Maturité du raisin a) - Richesse en sucre des raisins et titre alcoométrique volumique naturel Les richesses en suc",
     "enrichissement": "dénomination géographique complémentaire « Puy-Notre- Dame », toute opération d’enrichissement est interdite. L’utilisation des morceaux de bois est soumise aux dispositions suivantes : COULEUR DES VINS, TYPE DE VIN, DISPOSITIONS RELATIVES A L’UTILISATION DES DENOMINATION GEOGRAPHIQUE MORCEAUX DE BOIS COMPLEMENTAIRE Vins tranquilles blancs et rosés Dénomination géo",
     "degre_total_max_pct": "le titre alcoométrique volumique total suivant : COULEUR DES VINS, TYPE DE VIN TITRE ALCOOMÉTRIQUE VOLUMIQUE TOTAL Vins tranquilles blancs, rosés et rouges 12,5 % Vins de base destinés à l’élaboration de 11,6 % vins mousseux blancs et rosés 13 % Vins mousseux blancs et rosés, en cas (après prise de mousse et avant adjonction de la liqueur d’enrichissement du moût d’expédition) e) - Capacité de cuverie Tout opérateur di",
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) suivantes : COULEUR DES VINS, TYPE DE VIN, TENEUR EN SUCRES FERMENTESCIBLES DENOMINATION GEOGRAPHIQUE (glucose + fructose) COMPLEMENTAIRE (grammes par litre) Inférieure ou égale à 3 Vins tranquilles blancs et rosés Inférieure ou égale à 6, si la teneur en acidité totale exprimé",
+    "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins tranquilles rosés présentent un titre alcoométrique volumique acquis minimum de 10 %. Publié au BO Agri du MAASA le 21 mai 2026 c) - Titre alcoométrique volumique acquis maximum Les vins de base destinés à l’élaboration des vins mousseux susceptibles de bénéficier de l’appellation d’origine contrôlée et obtenus en l’absence d’enrichissement présentent un titre alcoométrique volumique acq",
     "elevage_min_mois": "OMPLEMENTAIRE A l’issue de la période d’élevage, à partir du 15 janvier de Vins tranquilles blancs et rouges l’année qui suit celle de la récolte A l’issue de la période d’élevage minimale de 9 mois à Vins mousseux blancs et rosés compter de la date de tirage Dénomination géographique complémentaire A l’issue de la période d’élevage, à partir du 1er juin de « Puy-Notre-Dame » l’année qui suit ce"
    }
   },

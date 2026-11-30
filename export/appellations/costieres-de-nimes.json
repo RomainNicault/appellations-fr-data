@@ -10,7 +10,7 @@
   "id_appellation": "256",
   "appellation": "Costières de Nîmes"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -259,14 +259,19 @@
      "cordon"
     ],
     "yeux_max_par_pied": 2,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "sucres_max_g_l": {
+     "min": 14.0,
+     "max": 14.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale de 4000 pieds par hectare. Elles ne peuvent présenter un écartement entre les rangs, supérieur à 2,50 mètres et un espacement entre les pieds sur un même rang inférieur à 0,80 mètre. Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est",
     "degre_naturel_min_pct": "volumique naturel minimum répondent aux caractéristiques suivantes : APPELLATION D’ORIGINE RICHESSE MINIMALE EN TITRE ALCOOMETRIQUE CONTRÔLÉE, MENTION, SUCRE DES RAISINS VOLUMIQUE NATUREL COULEUR DES VINS (grammes par litre de moût) MINIMUM AOC « Costières de Nîmes » Vins rouges 198 11,5 % Vins rosés et vins blancs 189 11,5 % AOC « Costières de Nîmes » suivie de la mention « Villages Vins rouges 210 12 % Vins rosés et vins blancs 198 12 % VIII. – Rendements - Entrée en production 1°- Rendements Les rendements et rendeme",
     "modes_taille": "Règles de taille. - La taille est effectuée avant le 1er mai. - Les vignes sont taillées en taille courte avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Toutefois les vignes conduites en cordon de Royat peuvent être taillées avec un maximum de 10 coursons par pied, chaque courson portant un seul œil franc. - Les cépages syrah N et viognier B peuvent être taillés en taille Guyot simple avec un maximum de 10 yeux francs par pied, dont 6 yeux francs au maximum sur le long",
     "yeux_max_par_pied": "n taille courte avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Toutefois les vignes conduites en cordon de Royat peuvent être taillées avec un maximum de 10 coursons par pied, chaque courson portant un seul œil franc. - Les cépages syrah N et viognier B peuvent être taillés en taille Guyot simple avec un maximum",
-    "irrigation": "maximale moyenne à la parcelle. CHARGE MAXIMALE MOYENNE A LA PARCELLE LORSQUE L’IRRIGATION EST CHARGE MAXIMALE MOYENNE A APPELLATION D’ORIGINE AUTORISEE, CONFORMEMENT LA PARCELLE CONTRÔLÉE, MENTION AUX DISPOSITIONS DE L’ARTICLE (kilogrammes par hectare) D. 645-5 DU CODE RURAL ET DE LA PECHE MARITIME (kilogrammes par hectare) AOC « Costières de Nîme"
+    "irrigation": "maximale moyenne à la parcelle. CHARGE MAXIMALE MOYENNE A LA PARCELLE LORSQUE L’IRRIGATION EST CHARGE MAXIMALE MOYENNE A APPELLATION D’ORIGINE AUTORISEE, CONFORMEMENT LA PARCELLE CONTRÔLÉE, MENTION AUX DISPOSITIONS DE L’ARTICLE (kilogrammes par hectare) D. 645-5 DU CODE RURAL ET DE LA PECHE MARITIME (kilogrammes par hectare) AOC « Costières de Nîme",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES FERMENTESCIBLES COULEUR DES VINS (glucose + fructose) (grammes par litre) Vins rouges (avec titre alcoométrique volumique naturel inférieur ou égal à 14 %) 3 Vins rouges (avec titre alcoométrique volumique n"
    }
   },
   "portee": "appellation"

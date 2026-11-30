@@ -10,7 +10,7 @@
   "id_appellation": "72",
   "appellation": "Sainte-Croix-du-Mont"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -128,7 +128,15 @@
      "cordon"
     ],
     "enrichissement": "encadre",
-    "degre_total_max_pct": 15.0
+    "degre_total_max_pct": 15.0,
+    "sucres_max_g_l": {
+     "min": 25.0,
+     "max": 25.0
+    },
+    "degre_acquis_min_pct": {
+     "min": 12.0,
+     "max": 12.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "VI.-Conduite du vignoble a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. 1 Publié au BO-AGRI du MAASA le 15 janvier 2026 Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,20 mètres et un écartement entre les pieds sur un même rang inférieur à 0,85 mètre. b) - Règles de taille. La taille est e",
@@ -136,7 +144,9 @@
     "vendange_manuelle": "particulières de récolte. Les vins sont issus exclusivement de raisins récoltés manuellement par tries successives. 2° - Maturité du raisin : a) - Richesse en sucre des raisins. Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 238 grammes par litre de moût pour le cépage sémillon B et 2",
     "modes_taille": "Règles de taille. La taille est effectuée au plus tard le 1er juin. Les vignes sont taillées selon les techniques suivantes, avec un maximum de douze yeux francs par pied : taille Guyot double, Guyot simple et mixte, cordon de Royat bilatéral, taille à la bordelaise, taille en éventail. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé est minimum égale à 0,55 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuilla",
     "enrichissement": "itre exprimé en H2SO4 ). b) - Pratiques œnologiques et traitements physiques. L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autoris",
-    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé 3 Publié au BO-AGRI du MAASA le 15 janvier 2026 dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre al"
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé 3 Publié au BO-AGRI du MAASA le 15 janvier 2026 dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre al",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. -Tout lot de vin commercialisé présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4 ). b) - Pratiques œnologiques",
+    "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 12 %. - Les vins présentent, au conditionnement, une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. -Tout lot de vin commercialisé présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4 ). b) - Pratiques œnologiques et traitem"
    }
   },
   "portee": "appellation"

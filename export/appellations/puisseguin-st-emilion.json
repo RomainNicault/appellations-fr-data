@@ -10,7 +10,7 @@
   "id_appellation": "65",
   "appellation": "Puisseguin Saint-Emilion"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -137,7 +137,11 @@
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.5
+    "degre_total_max_pct": 13.5,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 13.2
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "RPM. 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 5500 pieds par hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2 mètres, ni un écartement entre les pieds sur un même rang inférieur à 0,50 mètre. b) - Règles de taille La taille est obligatoire. Elle est effectuée au plus tard au stad",
@@ -146,7 +150,8 @@
     "yeux_max_par_pied": "n de Royat ou en éventail ; - Taille à longs bois (astes). Chaque pied porte un maximum de 12 yeux francs. Dans tous les cas, le chevauchement des longs bois (astes) est interdit. c) - Règles de palissage et de hauteur de feuillage La hauteur de feuillage palissé est au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage palissé",
     "irrigation": "9000 kilogrammes par hectare. 2 Publié au BO du MASA le 24 août 2023 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pieds",
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit - L’utilisation du foulo-benne (benne autovidante munie d’une",
-    "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation du pressoir de type continu muni d’une vis sans fin de diamètre inférieur à 400 millimètres est interdite. f)"
+    "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation du pressoir de type continu muni d’une vis sans fin de diamètre inférieur à 400 millimètres est interdite. f)",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. - Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H2SO4). -"
    }
   },
   "portee": "appellation"

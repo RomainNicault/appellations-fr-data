@@ -10,7 +10,7 @@
   "id_appellation": "140",
   "appellation": "Bourgogne aligoté"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -424,7 +424,11 @@
     "yeux_max_par_pied": 6,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 12.5
+    "degre_total_max_pct": 12.5,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GÉNÉRALES Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 2,20 mètres. Lorsque la densité à la plantation est supérieure à 8000 pieds par hectare, les vignes présentent un écartement entre les pieds, sur un même rang, supérieur ou égal à 0,50 mètre.",
@@ -434,7 +438,8 @@
     "yeux_max_par_pied": "à la plantation supérieure à 3000 pieds par hectare ; - d’être taillées avec un maximum de 6 yeux francs par mètre carré ; - de disposer d’une surface externe de couvert végétal d’au moins 1,30 mètre carré pour la production d’un kilogramme de raisins. Le volume pouvant être revendiqué en appellation d’origine contrôlée est calculé sur la base du rendemen",
     "irrigation": "du matériel végétal sain ayant fait l’objet d’un traitement à l’eau chaude. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 12,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente",
-    "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 12,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume de vin vinifié pour la récolte de l’année précédente, et"
+    "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 12,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume de vin vinifié pour la récolte de l’année précédente, et",
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litres, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de boi"
    }
   },
   "portee": "appellation"

@@ -10,7 +10,7 @@
   "id_appellation": "36",
   "appellation": "Gaillac premières côtes"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -209,7 +209,11 @@
     "yeux_max_par_pied": 10,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.5
+    "degre_total_max_pct": 13.5,
+    "sucres_max_g_l": {
+     "min": 4.0,
+     "max": 4.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale de 4000 pieds à l’hectare, avec un écartement entre les rangs de 2,50 mètres maximum ; - L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,80 mètre ; - Pour les vignes conduites en gobelet, l’écartement entre les rangs est inférieur ou égal à 2,20 mèt",
@@ -219,7 +223,8 @@
     "yeux_max_par_pied": "taille courte (conduite en gobelet et cordon de Royat), ou Guyot simple avec un maximum de 10 yeux francs par pied ; - soit en taille Guyot double (dite « tirette ») avec un maximum de 9 yeux francs par pied ; Quelle que soit la technique de taille, le nombre de rameaux fructifères de l’année par pied, après floraison (stade phénologique 23 de Lorenz), est",
     "irrigation": "ale moyenne à la parcelle est fixée à 8000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
     "enrichissement": "température inférieure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. d) - Capacité globale de cuverie Tout opérateur dispose d’une capacité globale de cuverie équivalant à 1,5 fois le produit de la surface en production par la moyenne des rendements de l’exploitation des trois",
-    "degre_total_max_pct": "ure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. d) - Capacité globale de cuverie Tout opérateur dispose d’une capacité globale de cuverie équivalant à 1,5 fois le produit de la surface en production par la moyenne des rendements de l’exploitation des trois dernières campagnes pour l’appellation d’origine"
+    "degre_total_max_pct": "ure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. d) - Capacité globale de cuverie Tout opérateur dispose d’une capacité globale de cuverie équivalant à 1,5 fois le produit de la surface en production par la moyenne des rendements de l’exploitation des trois dernières campagnes pour l’appellation d’origine",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 4 grammes par litre. c) - Pratiques œnologiques et traitements physiques - Tout traitement thermique de la vendange faisant intervenir une température inférieure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométriq"
    }
   },
   "portee": "appellation"

@@ -10,7 +10,7 @@
   "id_appellation": "20",
   "appellation": "Cadillac"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -154,7 +154,15 @@
     ],
     "yeux_max_par_pied": 12,
     "enrichissement": "encadre",
-    "degre_total_max_pct": 15.0
+    "degre_total_max_pct": 15.0,
+    "sucres_max_g_l": {
+     "min": 25.0,
+     "max": 25.0
+    },
+    "degre_acquis_min_pct": {
+     "min": 12.0,
+     "max": 12.0
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "1° - Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4 500 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres et un écartement entre les pieds sur un même rang inférieur à 0,80 mètres. b)- Règles de taille. La taille est effectuée au plus tard au stade feuilles étalées",
@@ -163,7 +171,9 @@
     "modes_taille": "Règles de taille. La taille est effectuée au plus tard au stade feuilles étalées (stade 9 de Lorenz). Les vignes sont taillées selon les techniques suivantes : taille Guyot simple ou double ou mixte ou taille à cot, en cordon de Royat, en éventail ou à astes avec un maximum de 12 yeux francs par pied. c)- Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé est au minimum égale à 0,55 fois l’écartement entre les rangs. Cette hauteur est mesurée à partir de 0,10 mètre sous le fil de pl",
     "yeux_max_par_pied": "le ou mixte ou taille à cot, en cordon de Royat, en éventail ou à astes avec un maximum de 12 yeux francs par pied. c)- Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé est au minimum égale à 0,55 fois l’écartement entre les rangs. Cette hauteur est mesurée à partir de 0,10 mètre sous le fil de pliage et jusqu’à la limite sup",
     "enrichissement": "litre exprimé en H2SO4). b)- Pratiques œnologiques et traitements physiques. L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autoris",
-    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 19 %"
+    "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 19 %",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) supérieure ou égale à 51 grammes par litre. Tout lot de vin conditionné présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5 gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4). b)- Pratiques œnologiques et",
+    "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 12 % et une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 51 grammes par litre. Tout lot de vin conditionné présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5 gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4). b)- Pratiques œnologiques et traitements physiques. L’enrichissement par sucrage"
    }
   },
   "portee": "appellation"

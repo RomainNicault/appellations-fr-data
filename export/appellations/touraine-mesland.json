@@ -10,7 +10,7 @@
   "id_appellation": "113",
   "appellation": "Touraine"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -471,6 +471,10 @@
     ],
     "yeux_max_par_pied": 11,
     "enrichissement": "encadre",
+    "sucres_max_g_l": {
+     "min": 2.0,
+     "max": 9.0
+    },
     "elevage_min_mois": 9
    },
    "brut": {
@@ -479,6 +483,7 @@
     "modes_taille": "Règles de taille Les vignes sont taillées selon les techniques suivantes: APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES REGLES DE TAILLE COMPLEMENTAIRES, CEPAGES AOC « Touraine » Avec un maximum de 11 yeux francs par pied, soit en taille longue, soit en taille courte. Quel que soit le mode de taille, les vignes peuvent être taillées avec 2 yeux francs supplémentaires par pied sous réserve qu’au stade phénologique correspondant à 11 ou 12 feuilles, le nombre de rameaux fructifères de l'année par p",
     "yeux_max_par_pied": "EOGRAPHIQUES REGLES DE TAILLE COMPLEMENTAIRES, CEPAGES AOC « Touraine » Avec un maximum de 11 yeux francs par pied, soit en taille longue, soit en taille courte. Quel que soit le mode de taille, les vignes peuvent être taillées avec 2 yeux francs supplémentaires par pied sous réserve qu’au stade phénologique correspondant à 11 ou 12 feuilles, le nombre de",
     "enrichissement": "ns rosés ; Vins blancs et rosés élaborés La teneur en acidité totale n’est sans enrichissement et pas inférieure de plus de 1 présentant un titre Inférieure ou égale à 6 gramme par litre à la teneur en alcoométrique volumique acquis sucres fermentescibles (glucose minimum de 12,5% + fructose). - Vins rouges ; - Vins susceptibles de bénéficier de l’indi",
+    "sucres_max_g_l": "sucres fermentescibles (glucose minimum de 12,5% + fructose). - Vins rouges ; - Vins susceptibles de bénéficier de l’indication « gamay », Inférieure ou égale à 2 - vins rouges susceptibles de bénéficier de la mention «primeur» ou « nouveau » Dénomination géographique complémentaire «Amboise» La teneur en acidité totale",
     "elevage_min_mois": "che maritime. A l'issue d'une période d'élevage de 9 mois au Vins mousseux blancs et rosés moins à compter de la date de tirage Dénomination géographique complémentaire «Amboise» Selon les dispositions de l’article D. 645-17 du Vins rosés code rural et de l"
    }
   },

@@ -10,7 +10,7 @@
   "id_appellation": "284",
   "appellation": "Saint-Joseph"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -183,7 +183,11 @@
     ],
     "yeux_max_par_pied": 10,
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 13.5
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 4500 pieds par hectare ; - Chaque pied dispose d’une superficie maximale de 2,30 mètres carrés ; cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacement entre les pieds. - Les vignes présentent un écartement entre les rangs inférieur ou é",
@@ -193,7 +197,8 @@
     "modes_taille": "Règles de taille. Les vignes sont taillées avec un maximum de 10 yeux francs par pied, selon les techniques suivantes : - taille courte à courson (gobelet, cordon de Royat à un ou deux bras) ; - taille en Guyot simple. La hauteur maximale du cordon est de 0,60 mètre. Cette hauteur est mesurée à partir du sol jusqu’à la partie inférieure des bras de charpente. c) - Règles de palissage, de hauteur de feuillage et de hauteur d’échalassage Les vignes sont conduites soit sur échalas, soit en « palissage plan relevé",
     "yeux_max_par_pied": "ou égal à 2,50 mètres. b) - Règles de taille. Les vignes sont taillées avec un maximum de 10 yeux francs par pied, selon les techniques suivantes : - taille courte à courson (gobelet, cordon de Royat à un ou deux bras) ; - taille en Guyot simple. La hauteur maximale du cordon est de 0,60 mètre. Cette hauteur est mesurée à partir du sol jusqu’à la partie i",
     "enrichissement": "lisation de morceaux de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériels interdits Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification au moins égale à 0,8 fois le produit du rendement visé a",
-    "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériels interdits Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification au moins égale à 0,8 fois le produit du rendement visé au 1° du point VIII par la surface des vignes des"
+    "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériels interdits Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification au moins égale à 0,8 fois le produit du rendement visé au 1° du point VIII par la surface des vignes des",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 3 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 13,5 % ; - inférieure ou égale à 4 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel supérieur à 13,5 %. d) -"
    }
   },
   "portee": "appellation"

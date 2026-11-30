@@ -10,7 +10,7 @@
   "id_appellation": "292",
   "appellation": "Bandol"
  },
- "date_export": "2026-11-30T15:52:54+00:00",
+ "date_export": "2026-11-30T16:32:45+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -309,6 +309,10 @@
     "yeux_max_par_pied": 8,
     "irrigation": "autorisee",
     "enrichissement": "interdit",
+    "sucres_max_g_l": {
+     "min": 14.0,
+     "max": 14.0
+    },
     "elevage_min_mois": 18
    },
    "brut": {
@@ -319,6 +323,7 @@
     "yeux_max_par_pied": "Les vignes sont taillées en taille courte (gobelet ou cordon de Royat) avec un maximum de 8 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. - Les cépages syrah N et sauvignon B peuvent être taillés en Guyot avec un maximum de 8 yeux francs par pieds. - Les vignes âgées de plus de 30 ans, peuvent être taillées avec un maximum de 12",
     "irrigation": "e laquelle la plantation a été réalisée en place avant le 31 juillet. Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
     "enrichissement": "dérée et à une dose maximale de 60 grammes par hectolitre ; - Toute opération d’enrichissement est interdite. e) - Matériel interdit. L’emploi de vinificateurs continus, de pressoirs continus, d’érafloirs centrifuges, d’égouttoirs à vis de moins de 750 millimètres de diamètre et de foulo-pompes à pistons est interdit. f) - Capacité de la cuverie. Tout opérateur dis",
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) suivantes : TENEUR MAXIMALE EN SUCRES COULEUR DES VINS FERMENTESCIBLES (grammes par litre) Vins blancs et rosés 3 Vins rouges dont le titre alcoométrique volumique 3 naturel est inférieur ou égal à 14 %. Vins rouges dont le titre alcoométrique volumique 4 naturel est supérieur",
     "elevage_min_mois": "a) – Les vins rouges font l’objet d’un élevage minimum de 18 mois en fûts ou en foudres. b) - Les vins blancs et rosés font l’objet d’un élevage au moins jusqu’au 1er mars de l’année qui suit celle de la récolte. 3°- Dispositions relatives au conditionnement a) - L"
    }
   },
