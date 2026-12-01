@@ -7,6 +7,7 @@ Usage : cahiers-aop table [--export DIR]
 import argparse
 import csv
 import json
+import math
 import unicodedata
 from pathlib import Path
 
@@ -106,7 +107,7 @@ def ajouter_contrainte(lignes):
             rangs.setdefault(i, {})[nom] = round(rang if sens > 0 else 100 - rang, 1)
     for i, ligne in enumerate(lignes):
         comp = rangs.get(i, {})
-        ligne['contrainte_score'] = round(sum(comp.values()) / len(comp), 1) if len(comp) >= SEUIL_COMPOSANTES else None
+        ligne['contrainte_score'] = round(math.fsum(comp.values()) / len(comp), 1) if len(comp) >= SEUIL_COMPOSANTES else None
         ligne['contrainte_composantes'] = json.dumps(comp, ensure_ascii=False)
     return lignes
 
@@ -136,17 +137,18 @@ def mesures_douanes(id_siqo, couleur, siqo_codes, produits):
     """Surface et volume moyens par couleur : somme des produits de l'appellation et de ses dénominations, moyenne des campagnes publiées."""
     lettre = LETTRE_COULEUR.get(couleur)
     codes = [c for c in siqo_codes.get(id_siqo, {}) if lettre and c[1] == lettre]
+    # math.fsum : somme exacte, identique quelle que soit la version de Python (sum() compense depuis 3.12).
     par_campagne = {}
     for c in codes:
         for camp, (surface, volume) in (produits.get(c) or {}).items():
-            tot = par_campagne.setdefault(camp, [0.0, 0.0])
-            tot[0] += surface
-            tot[1] += volume
+            tot = par_campagne.setdefault(camp, ([], []))
+            tot[0].append(surface)
+            tot[1].append(volume)
     if not par_campagne:
         return None
     n = len(par_campagne)
-    surface = sum(t[0] for t in par_campagne.values()) / n
-    volume = sum(t[1] for t in par_campagne.values()) / n
+    surface = math.fsum(math.fsum(t[0]) for t in par_campagne.values()) / n
+    volume = math.fsum(math.fsum(t[1]) for t in par_campagne.values()) / n
     return dict(surface=round(surface, 1), volume=round(volume), campagnes='|'.join(sorted(par_campagne)),
                 rendement=round(volume / surface, 1) if surface > 0 else None)
 
