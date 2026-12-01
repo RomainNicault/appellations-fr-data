@@ -83,27 +83,52 @@ TEINTES = (('blanc', r'\bblancs?\b'), ('rouge', r'\brouges?\b'), ('rose', r'\bro
 
 
 def types_par_couleur(k):
-    """Types admis par couleur : chaque groupe « vins … » associe ses types à ses couleurs.
+    """Types admis par couleur, lus mot à mot dans chaque groupe « vins … ».
 
-    « vins tranquilles blancs et rouges et aux vins mousseux blancs et rosés » : tranquille pour blanc et rouge, mousseux pour blanc et rosé.
+    Les types placés avant la première couleur valent pour toutes les couleurs du groupe ; les types qui suivent
+    une suite de couleurs (« blancs et rosés tranquilles ») valent pour cette suite :
+    « vins tranquilles rouges, blancs secs et blancs doux » donne rouge : tranquille ; blanc : tranquille, sec, doux.
     Un groupe sans couleur s'applique à l'unique couleur de l'appellation, sinon il est ignoré.
     """
-    groupes = []
-    for g in re.split(r'\bvins?\b', k)[1:]:
-        cs = [c for c, m in TEINTES if re.search(m, g)]
-        ts = [t for t, m in TYPES if re.search(m, g)]
-        if 'vin_doux_naturel' in ts:
-            ts = [t for t in ts if t != 'doux']
-        if 'demi_sec' in ts and not re.search(r'(?<!demi )\bsecs?\b', re.sub(r'demi[- ]sec', 'demi sec', g)):
-            ts = [t for t in ts if t != 'sec']
-        if ts:
-            groupes.append((cs, ts))
-    toutes = {c for cs, _ in groupes for c in cs}
-    out = {}
-    for cs, ts in groupes:
-        for c in cs or (list(toutes) if len(toutes) == 1 else []):
-            out.setdefault(c, set()).update(ts)
-    return {c: sorted(v) for c, v in sorted(out.items())}
+    jetons = [(m.lastgroup, m.group()) for m in JETON.finditer(re.sub(r'demi[- ]sec', 'demi_sec', k.replace('doux naturel', 'vin_doux_naturel')))]
+    out, sans_couleur, toutes = {}, [], set()
+    for g in re.split(r'\bvins?\b', ' '.join(t for _, t in jetons))[1:]:
+        prefixe, suite, types_suite, vus, lie = [], [], False, False, False
+        for m in JETON.finditer(g):
+            if m.lastgroup == 'lien':
+                lie = True
+                continue
+            if m.lastgroup == 'couleur':
+                c = 'gris' if m.group() == 'gris' else COULEUR_DE[m.group().rstrip('s')]
+                if types_suite or not lie or prefixe:  # « vins tranquilles rouges et blancs secs » : sec pour le blanc seul
+                    suite, types_suite = [], False
+                suite.append(c)
+                lie = False
+                vus = True
+                toutes.add(c)
+                out.setdefault(c, set()).update(prefixe)
+            elif m.lastgroup == 'type':
+                lie = False
+                t = TYPE_DE[m.group()]
+                if not vus:
+                    prefixe.append(t)
+                else:
+                    types_suite = True
+                    for c in suite:
+                        out[c].add(t)
+        if prefixe and not vus:
+            sans_couleur.append(prefixe)
+    if len(toutes) == 1:
+        for ts in sans_couleur:
+            out[next(iter(toutes))].update(ts)
+    return {c: sorted(v) for c, v in sorted(out.items()) if v}
+
+
+COULEUR_DE = {'blanc': 'blanc', 'rouge': 'rouge', 'rose': 'rose', 'gris': 'gris'}
+TYPE_DE = {'sec': 'sec', 'secs': 'sec', 'demi_sec': 'demi_sec', 'demi_secs': 'demi_sec', 'tranquille': 'tranquille', 'tranquilles': 'tranquille',
+           'mousseux': 'mousseux', 'petillant': 'petillant', 'petillants': 'petillant', 'doux': 'doux', 'liquoreux': 'liquoreux',
+           'moelleux': 'moelleux', 'vin_doux_naturel': 'vin_doux_naturel', 'vin_doux_naturels': 'vin_doux_naturel'}
+JETON = re.compile(r'(?P<couleur>\b(?:blancs?|rouges?|roses?|gris)\b)|(?P<type>\b(?:' + '|'.join(sorted(TYPE_DE, key=len, reverse=True)) + r')\b)|(?P<vin>\bvins?\b)|(?P<lien>\b(?:et|ou)\b)')
 
 
 def cepages_liste(s):

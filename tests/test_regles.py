@@ -64,6 +64,10 @@ class RegleTest(unittest.TestCase):
         self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'tranquille'], 'rose': ['mousseux'], 'rouge': ['tranquille']})
         k = champs.n("L'appellation « Vouvray » est réservée aux vins blancs tranquilles, mousseux et pétillants.")
         self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'petillant', 'tranquille']})
+        k = champs.n("« Francs » est réservée aux vins tranquilles rouges, blancs secs et blancs doux dits « liquoreux ».")
+        self.assertEqual(champs.types_par_couleur(k), {'blanc': ['doux', 'liquoreux', 'sec', 'tranquille'], 'rouge': ['tranquille']})
+        k = champs.n("« Blaye » est réservée aux vins tranquilles rouges et blancs secs ; « Anjou » aux vins blancs et rosés mousseux.")
+        self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'sec', 'tranquille'], 'rose': ['mousseux'], 'rouge': ['tranquille']})
 
 
 if __name__ == '__main__':
