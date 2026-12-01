@@ -18,7 +18,7 @@ Usages : cartes et fiches d'appellations, comparateurs de cépages ou de rendeme
 |---|---|
 | `export/index.csv` | Une ligne par appellation : statut, date d'acte, lien du PDF officiel, empreinte du PDF, résumé des champs. |
 | `export/appellations/<slug>.json` | Fiche complète : document BO retenu, acte d'homologation, et champs extraits (`valeurs` analysées et `brut` de la section d'origine). |
-| `export/appellation_couleur.csv` | Table appellation × couleur : cahier, règles de production, date de création, surface et volumes moyens (Douanes), région, indice de contrainte. |
+| `export/appellation_couleur.csv` | Table appellation × couleur : cahier, règles de production, date de création, surface et volumes moyens (Douanes), région, indice de contrainte (estimation au mieux, avec intervalles). |
 | `export/faits.csv` | Provenance de chaque valeur : source, lien, extrait, méthode, confiance. |
 | `export/inventaire.csv` | Les 501 appellations de boissons de l'INAO (vins, cidres et poirés, spiritueux) et ce que le dépôt en couvre. |
 | `export/controle_eambrosia.csv` | Contrôle : document unique publié par l'UE (eAmbrosia) comparé à la table, écarts signalés. |

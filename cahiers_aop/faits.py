@@ -17,7 +17,7 @@ REGLES = ('densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pc
           'elevage_min_mois')
 DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'surface_moy_ha', 'volume_moy_hl')
 AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao')
-CALCUL = ('contrainte_score',)
+CALCUL = ('contrainte_score', 'diversite_score')
 URL = {'inao_siqo': 'https://www.data.gouv.fr/datasets/aires-et-produits-aoc-aop-et-igp/',
        'inao_aires': 'https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop/',
        'douane_production': 'https://www.douane.gouv.fr/la-douane/opendata',

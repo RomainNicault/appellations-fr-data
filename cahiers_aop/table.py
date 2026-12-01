@@ -68,57 +68,14 @@ def cepages_couleur(champs, couleur):
     return sorted(set(noms))
 
 
-# Composante : (indice dans la ligne, sens). Sens +1 : valeur haute = cahier plus contraignant ; -1 : valeur basse.
-COMPOSANTES = {
-    'cepages': (-1, lambda r: len(json.loads(r['cepages'])) or None if r['cepages'] else None),
-    'rendement': (-1, lambda r: r['rendement_hl_ha']),
-    'densite': (+1, lambda r: r['densite_min_pieds_ha']),
-    'aire': (-1, lambda r: r['n_communes'] or None),
-    'degre_min': (+1, lambda r: r['degre_naturel_min_pct']),
-    'elevage': (+1, lambda r: r['elevage_min_mois']),
-    'vendange_manuelle': (+1, lambda r: r['vendange_manuelle']),
-    'irrigation_interdite': (+1, lambda r: None if r['irrigation'] is None else int(r['irrigation'] == 'interdite')),
-    'enrichissement_interdit': (+1, lambda r: None if r['enrichissement'] is None else int(r['enrichissement'] == 'interdit')),
-}
-SEUIL_COMPOSANTES = 4
-
-
-def rang_percentile(valeurs):
-    """Rang centile moyen (0 à 100) de chaque valeur parmi les valeurs connues, ex æquo au rang moyen."""
-    tri = sorted(valeurs)
-    n = len(tri)
-    out = []
-    for v in valeurs:
-        bas = sum(1 for x in tri if x < v)
-        egal = sum(1 for x in tri if x == v)
-        out.append(100 * (bas + (egal - 1) / 2) / (n - 1) if n > 1 else 50.0)
-    return out
-
-
-def ajouter_contrainte(lignes):
-    """Indice de contrainte (0 = ouvert, 100 = très contraint) : moyenne des rangs centiles des composantes connues.
-
-    Au moins SEUIL_COMPOSANTES composantes sont requises, sinon l'indice reste vide. Poids égaux."""
-    rangs = {}
-    for nom, (sens, f) in COMPOSANTES.items():
-        idx = [(i, f(d)) for i, d in enumerate(lignes)]
-        idx = [(i, v) for i, v in idx if v is not None]
-        for (i, _), rang in zip(idx, rang_percentile([v for _, v in idx])):
-            rangs.setdefault(i, {})[nom] = round(rang if sens > 0 else 100 - rang, 1)
-    for i, ligne in enumerate(lignes):
-        comp = rangs.get(i, {})
-        ligne['contrainte_score'] = round(math.fsum(comp.values()) / len(comp), 1) if len(comp) >= SEUIL_COMPOSANTES else None
-        ligne['contrainte_composantes'] = json.dumps(comp, ensure_ascii=False)
-    return lignes
-
-
 COLONNES_DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'douanes_campagnes', 'douanes_perimetre')
 COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 'aire_source')
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
             'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
-            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes')
+            'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes',
+            'diversite_score', 'diversite_p10', 'diversite_p90', 'diversite_rang', 'diversite_rang_p10', 'diversite_rang_p90', 'diversite_confiance')
 
 
 def dates_creation(faits):
@@ -305,11 +262,13 @@ def construire_lignes(export=EXPORT):
                 'aire_communes_inao': aire and aire['communes'], 'aire_source': aire_source,
                 'surface_couleur_ha': dm and dm['surface'], 'volume_couleur_hl': dm and dm['volume'],
                 'rendement_effectif_hl_ha': dm and dm['rendement'], 'douanes_campagnes': dm and dm['campagnes'],
-                'douanes_perimetre': 'appellation_et_denominations' if dm else None})
+                'douanes_perimetre': 'appellation_et_denominations' if dm else None,
+                '_portee': (champs or {}).get('portee')})
     lignes, inutiles = appliquer_corrections(lignes, lire_corrections())
     for slug, champ in inutiles:
         print('correction inutile (valeur déjà identique) :', slug, champ)
-    return ajouter_contrainte(lignes)
+    from cahiers_aop import indice
+    return indice.ajouter(lignes)
 
 
 def ecrire(lignes, export=EXPORT):

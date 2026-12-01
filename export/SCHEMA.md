@@ -62,15 +62,30 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `aire_diametre_km`, `aire_departements`, `aire_communes_inao`, `aire_source` | Étendue de l'aire d'après la liste officielle des communes de l'INAO (data.gouv.fr) et les centres de communes (geo.api.gouv.fr) : plus grande distance entre deux centres de communes, nombre de départements et de communes ; `aire_source` : `nom` (aire de l'appellation) ou `mere` (aire de l'appellation mère) ; vide si aucune aire n'est rattachée. Préférer ces colonnes à `n_communes`, extrait du cahier et parfois incomplet. | appellation |
 | `surface_couleur_ha`, `volume_couleur_hl`, `rendement_effectif_hl_ha`, `douanes_campagnes`, `douanes_perimetre` | Surface en production et volume total produit par couleur (Douanes, déclarations de récolte, moyenne des campagnes publiées), rattachés par code produit INAO/Douanes : appellation et ses dénominations (premiers crus...) réunies ; rendement effectif = volume divisé par surface de la même couleur. Vides pour le gris, l'effervescent et les produits soumis au secret statistique. Les volumes comprennent les volumes non commercialisables. | couleur |
 | `qualite` | Provenance et grain de chaque valeur (JSON) ; `origine_modele` liste les clés de règles complétées par le second lecteur | |
-| `contrainte_score`, `contrainte_composantes` | Indice de contrainte et rangs par composante | |
+| `contrainte_score`, `contrainte_composantes` | Indice de contrainte (100 - diversité) et note de chaque dimension (D1, D2, D3) | couleur |
+| `diversite_score`, `diversite_p10`, `diversite_p90`, `diversite_rang`, `diversite_rang_p10`, `diversite_rang_p90`, `diversite_confiance` | Diversité réglementaire potentielle, intervalles de score et de rang, population (`reference` ou `basse`) ; voir ci-dessous | couleur |
 
 ### Second lecteur
 
 `cahiers_aop/data/lectures.json` porte, par appellation, les valeurs lues par un modèle de langage dans le chapitre Ier du cahier (degré naturel et acquis minimum, sucres fermentescibles maximum, élevage minimum), chacune avec sa citation. Une valeur n'est gardée que si sa citation figure mot pour mot dans le texte du cahier et contient le nombre lu. La lecture n'est reprise que si l'empreinte `sha256` du PDF lu est celle du cahier exporté. Elle complète une règle absente, sans jamais remplacer une valeur extraite par règles. Justesse relue sur un échantillon aléatoire de 25 valeurs : 25 conformes à leur citation, dont 3 lues dans un tableau dont la mise en page laisse un doute.
 
-### Indice de contrainte
+### Indice de contrainte et diversité réglementaire potentielle (v1.0)
 
-`contrainte_score` va de 0 (cahier ouvert) à 100 (très contraint). C'est la moyenne des rangs centiles, parmi toutes les lignes où la valeur existe, de neuf composantes à poids égaux : peu de cépages, rendement bas, aire étroite (peu de communes), densité de plantation élevée, degré naturel minimum élevé, élevage minimum long, vendange manuelle, irrigation interdite, enrichissement interdit. L'indice reste vide sous quatre composantes connues. Il mesure la rigidité écrite du cahier, pas la dispersion sensorielle des vins. Les valeurs d'une appellation sont souvent identiques entre couleurs, faute de règles distinctes. Les poids sont un choix : discutez-les en issue.
+`diversite_score` (0 à 100) mesure l'**enveloppe de vins que le cahier permet** pour une couleur : 0 pour une enveloppe étroite, 100 pour une enveloppe large. `contrainte_score` en est le complément (`100 - diversite_score`) : haut pour un cahier très contraignant. C'est une estimation au mieux à partir du texte réglementaire, pas une mesure des écarts en bouche ni de la pratique des producteurs. Depuis le contrat 1.3.0, `contrainte_score` suit cette méthode ; l'ancien indice à neuf composantes est retiré.
+
+Trois dimensions, à poids égaux (`contrainte_composantes` donne leur note) :
+
+| Dimension | Variables | Grain |
+|---|---|---|
+| D1 assemblage | nombre de cépages permis pour la couleur | couleur |
+| D2 style | nombre de types de vin permis pour la couleur ; écart entre les teneurs maximales en sucres citées | couleur ; appellation |
+| D3 terroir | plus grande distance entre deux communes de l'aire INAO (`aire_diametre_km`) | appellation |
+
+Chaque variable devient un rang centile, calculé sur la **population de référence** : lignes dont la couleur figure au cahier et dont le cahier est propre à l'appellation, soit 339 lignes. Une variable au grain appellation y compte une fois par appellation, quel que soit son nombre de couleurs. Une dimension est la moyenne de ses variables connues ; le score est la moyenne des dimensions connues. D1 et D2 sont exigées, sinon le score reste vide ; aucune valeur n'est imputée. Les lignes hors population sont notées sur la même échelle, sans rang, avec `diversite_confiance = basse` (cahier de l'appellation mère, couleur absente du cahier).
+
+Robustesse, sans calibration par un expert : 400 scénarios, tirés avec une graine fixe, font varier les poids (Dirichlet), la normalisation (rang centile ou min-max du logarithme), l'agrégation (arithmétique ou géométrique), retirent une dimension une fois sur quatre et décalent une valeur sur dix (erreur de lecture simulée). `diversite_p10` et `diversite_p90` bornent le score sur les scénarios de même échelle (largeur médiane 15 points) ; `diversite_rang_p10` et `diversite_rang_p90` bornent le rang sur tous les scénarios (largeur médiane 86 places sur 339). Mesures de sensibilité (corrélation des rangs avec le score publié) : agrégation géométrique 0,98, normalisation min-max 0,99, sans D1 0,83, sans D2 0,96, sans D3 0,84. Les dimensions sont peu corrélées entre elles (0,25 à 0,37). Un écart de rang inférieur à l'intervalle publié ne départage pas deux appellations.
+
+Limites : D2 repose surtout sur les types, souvent réduits à « tranquille » ; les sucres citent aussi les vins de base des mousseux ; une dénomination qui reprend le cahier de sa mère en hérite les valeurs. Propriétés vérifiées par `tests/test_indice.py` : sens, indépendance à l'ordre des lignes, grain appellation compté une fois, noyau exigé, déterminisme, rangs de 1 à n.
 
 ## faits.csv
 
