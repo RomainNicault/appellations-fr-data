@@ -10,7 +10,7 @@
   "id_appellation": "294",
   "appellation": "Cassis"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -182,6 +182,9 @@
     "yeux_max_par_pied": "mètre. b) - Règles de taille Les vignes sont taillées en taille courte, avec un maximum de 2 yeux francs par courson (conduite en gobelet, éventail ou cordon de Royat) et, au plus, 6 coursons par pied, soit un total de 12 yeux francs maximum par pied. c) - Règles de palissage et de hauteur de feuillage Pour les vignes conduites selon le mode «palissage pl",
     "irrigation": "le moyenne à la parcelle est fixée à 7500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

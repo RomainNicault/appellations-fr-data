@@ -10,7 +10,7 @@
   "id_appellation": "45",
   "appellation": "Listrac-Médoc"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -175,6 +175,9 @@
     "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation d’un pressoir de type continu est interdite. f) - Capacité de cuverie. - La capacité de la cuverie de vinific",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre ; - Tout lot de vin commercialisé (en vrac) ou conditionné avant le 31 juillet de l’année qui suit celle de la récolte présente une teneur en acidité volatile inférieure ou égale à 13.26 milliéquivalents par litre, soit 0,79 gramme par"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

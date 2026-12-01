@@ -10,7 +10,7 @@
   "id_appellation": "102",
   "appellation": "Pouilly-sur-Loire"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -144,6 +144,9 @@
     "degre_total_max_pct": "-Fumé » ou « Blanc Fumé de Pouilly » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins susceptibles de bénéficier de l’appellation d’origine contrôlée « Pouilly-sur-Loire » ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Est interdite l’utilisation : - des pressoirs con",
     "sucres_max_g_l": "sucres fermentescibles (glucose+fructose) inférieure ou égale à 4 grammes par litre. Les lots prêts à être commercialisés en vrac ou au stade du conditionnement présentent une teneur en acidité volatile inférieure ou égale à 14,5 milliéquivalents par litre. Les lots prêts à être commercialisés en vrac ou au stade du cond"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "32",
   "appellation": "Entre-deux-Mers"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -315,6 +315,9 @@
     "degre_total_max_pct": "s et traitements physiques. Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. Vin rouge : - L’emploi de morceaux de bois de chêne dont la dimension la plus élevée est inférieure à 5 centimètres est interdit après écoulage du vin. - Tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interd",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre. - Tout lot de vin commercialisé en vrac ou conditionné présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre (0,65 gramme par litre exprimé en H2SO4). - Tout lot de vin commercialisé en vrac pré"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Entre-deux-Mers », non restreints à la dénomination « Entre-Deux-Mers Haut-Benauge »."

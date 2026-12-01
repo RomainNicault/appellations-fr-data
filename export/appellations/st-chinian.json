@@ -10,7 +10,7 @@
   "id_appellation": "263",
   "appellation": "Saint-Chinian"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -300,6 +300,9 @@
     "yeux_max_par_pied": "« Saint-Chinian » Les vignes sont taillées en taille courte à coursons avec un maximum de 10 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 6 yeux francs maximum sur le long bois et deux coursons au plus portant un maximum de",
     "irrigation": "» 7 500 Dénomination géographique complémentaire « Roquebrun » 7 500 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à : APPELLATION D’ORIGINE CHARGE MAXIMALE MOYENNE CONTRÔLÉE, dénominations À LA"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

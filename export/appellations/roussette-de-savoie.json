@@ -10,7 +10,7 @@
   "id_appellation": "234",
   "appellation": "Roussette de Savoie"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -166,6 +166,9 @@
     "yeux_max_par_pied": "ordon de Royat) avec un maximum de 4 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Lors du rajeunissement d’une parcelle de vigne conduite en cordon de Royat, le nombre d’yeux francs par pied est inférieur ou égal à 8. - soit en taille longue (Guyot simple ou Guyot double), avec un maximum de 12 yeux francs par pied. c) – Règles de",
     "enrichissement": "ratiques œnologiques et traitements physiques. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLÉE, TITRE ALCOOMÉTRIQUE VOLUMIQUE DENOMINATIONS GEOGRAPHIQUES TOTAL COMPLEMENTAIRES « Roussette de Savoie » 13 % Dénominations géographiques complémentaires « Frangy », « Marestel"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

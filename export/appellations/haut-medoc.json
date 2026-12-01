@@ -10,7 +10,7 @@
   "id_appellation": "39",
   "appellation": "Haut-Médoc"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -198,6 +198,9 @@
     "degre_total_max_pct": "de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5%. e) - Matériel interdit. - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation du pressoir de type continu muni d’une vis sans fin de diamètre inférieur à 400 mm est interdite. f) - Capac",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. - Tout lot de vin commercialisé (en vrac) ou conditionné avant le 1er octobre de l’année qui suit celle de la récolte présente une teneur en acidité volatile inférieure ou égale à 12,25 milliéquivalents par litre (0,60 gramme par litre"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

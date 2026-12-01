@@ -10,7 +10,7 @@
   "id_appellation": "1020",
   "appellation": "Tursan"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -245,6 +245,9 @@
     "degre_total_max_pct": "et traitements physiques - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13% ; - Les techniques soustractives d’enrichissement sont autorisées pour les vins rouges et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) : - inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés ; - inférieure ou égale à 3 grammes par litre pour les vins rouges. d) - Pratiques œnologiques et traitements physiques - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumiqu"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

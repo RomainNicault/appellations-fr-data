@@ -222,6 +222,29 @@ def rendements(txt):
     return out
 
 
+MENTIONS = (('primeur', r'\bprimeur\b'), ('vendanges_tardives', r'\bvendanges? tardives?\b'),
+            ('selection_grains_nobles', r'\bselections? de grains nobles\b'), ('premier_cru', r'\bpremiers? crus?\b'),
+            ('grand_cru', r'\bgrands? crus?\b'), ('sur_lie', r'\bsur lie\b'), ('clairet', r'\bclairets?\b'),
+            ('rancio', r'\brancio\b'), ('hors_d_age', r'\bhors d age\b'), ('ambre', r'\bambres?\b'), ('tuile', r'\btuiles?\b'),
+            ('grenat', r'\bgrenats?\b'), ('methode_ancestrale', r'\bmethode ancestrale\b'), ('vin_jaune', r'\bvins? jaunes?\b'),
+            ('vin_de_paille', r'\bvins? de paille\b'))
+
+
+def mentions(seg):
+    """Mentions citées entre guillemets au chapitre Ier, sans préjuger de la couleur à laquelle elles s'appliquent.
+
+    Les guillemets écartent les descriptions du lien à l'origine (« jaune ambré », « vins clairets » de l'histoire).
+    """
+    ch2 = CHAP2.search(seg)
+    ch1 = seg[:ch2.start()] if ch2 else seg
+    lien = re.search(r'lien\s+avec\s+(?:la\s+)?zone\s+g[ée]ographique', ch1, re.I)
+    if lien:  # section X (histoire, typicité) : écartée jusqu'à la section XI
+        fin = re.search(r'^\s*XI\s*[.\-–]', ch1[lien.end():], re.M)
+        ch1 = ch1[:lien.start()] + (ch1[lien.end() + fin.start():] if fin else '')
+    cites = ' | '.join(n(x) for x in re.findall(r'[«“"]([^»”"]{2,80})[»”"]', ch1))
+    return [nom for nom, motif in MENTIONS if re.search(motif, cites)]
+
+
 def extraire(tx_layout, noms):
     seg, mode = segment(tx_layout, noms)
     if seg is None:
@@ -237,6 +260,7 @@ def extraire(tx_layout, noms):
     if 'rendements' in s:
         out['rendements'] = dict(valeurs=rendements(s['rendements']), brut=plat(s['rendements'])[:4000])
     out['regles'] = regles(seg)
+    out['mentions'] = dict(valeurs=mentions(seg))
     return out
 
 

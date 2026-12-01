@@ -10,7 +10,7 @@
   "id_appellation": "27",
   "appellation": "Côtes de Duras"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -255,6 +255,9 @@
     "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 % pour les vins rouges, rosés et blancs secs et 14 % pour les autres vins blancs. e) - Matériel interdit - L’emploi de bennes autovidantes munies de pompe à palettes est interdit. - Les pressoirs continus munis d’une vis sans fin hélicoïdale de diamètre inférie",
     "sucres_max_g_l": "SUCRES FERMENTESCIBLES COULEUR DES VINS (glucose + fructose) (grammes par litre) Vins blancs secs Inférieure ou égale à 3 Autres vins blancs Supérieure à 12 Vins rosés Inférieure ou égale à 3 Vins rouges Inférieure ou égale à 3 d) - Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichiss"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

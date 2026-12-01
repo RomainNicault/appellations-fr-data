@@ -10,7 +10,7 @@
   "id_appellation": "72",
   "appellation": "Sainte-Croix-du-Mont"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -148,6 +148,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. -Tout lot de vin commercialisé présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4 ). b) - Pratiques œnologiques",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 12 %. - Les vins présentent, au conditionnement, une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. -Tout lot de vin commercialisé présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4 ). b) - Pratiques œnologiques et traitem"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

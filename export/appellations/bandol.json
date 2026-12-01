@@ -10,7 +10,7 @@
   "id_appellation": "292",
   "appellation": "Bandol"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -321,6 +321,9 @@
     "enrichissement": "dérée et à une dose maximale de 60 grammes par hectolitre ; - Toute opération d’enrichissement est interdite. e) - Matériel interdit. L’emploi de vinificateurs continus, de pressoirs continus, d’érafloirs centrifuges, d’égouttoirs à vis de moins de 750 millimètres de diamètre et de foulo-pompes à pistons est interdit. f) - Capacité de la cuverie. Tout opérateur dis",
     "elevage_min_mois": "a) – Les vins rouges font l’objet d’un élevage minimum de 18 mois en fûts ou en foudres. b) - Les vins blancs et rosés font l’objet d’un élevage au moins jusqu’au 1er mars de l’année qui suit celle de la récolte. 3°- Dispositions relatives au conditionnement a) - L"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

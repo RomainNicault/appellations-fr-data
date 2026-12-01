@@ -10,7 +10,7 @@
   "id_appellation": "31",
   "appellation": "Crémant de Bordeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -724,6 +724,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) pour les vins de base n’ayant fait l’objet Inférieure ou égale à 15 d’aucun enrichissement. (grammes par litre) Teneur en sucres fermentescibles (glucose + fructose) pour les vins de base ayant fait l’objet Inférieure ou égale à 5 d’un enrichissement. (grammes par litre) Teneur",
     "elevage_min_mois": "consommateur à l’issue d’une période d’élevage d’au moins 12 mois à compter de la date de tirage, dont un mois au moins après le dégorgement. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

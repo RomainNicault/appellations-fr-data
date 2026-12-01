@@ -10,7 +10,7 @@
   "id_appellation": "91",
   "appellation": "Crémant de Loire"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -209,6 +209,9 @@
     "degre_total_max_pct": "aitements physiques Les vins de base ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 11,6 %. Les vins, après prise de mousse et avant adjonction de la liqueur d’expédition, et en cas d’enrichissement du moût, ne dépassent pas le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de",
     "elevage_min_mois": "consommateur A l’issue d’une période d’élevage, les vins sont mis en marché à destination du consommateur à l’issue d’une période d’au moins 12 mois à compter de la date de tirage. X - Lien avec la zone géographique 1°- Informations sur la zone géographique a) - Description des facteurs naturels contribuant au lien La zone géographique s'étend su"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

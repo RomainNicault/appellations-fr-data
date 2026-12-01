@@ -10,7 +10,7 @@
   "id_appellation": "79",
   "appellation": "Anjou Villages"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,6 +160,9 @@
     "enrichissement": "- Pratiques œnologiques et traitements physiques Les techniques soustractives d’enrichissement sont autorisées et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 %. L’utilisation de morceaux de bois est interdite. Publié au BO Agri du MAASA le 25 décembre 2025 Les vins ne dépassent pas, après enrichissement",
     "degre_total_max_pct": "u MAASA le 25 décembre 2025 Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. d) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification égale au moins à 1,4 fois le volume moyen vinifié au cours des cinq dernières années. e) - Entretien du chai et du matériel Le chai (sol et murs) et le matériel de vini"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

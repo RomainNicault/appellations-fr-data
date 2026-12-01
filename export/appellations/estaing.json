@@ -10,7 +10,7 @@
   "id_appellation": "1017",
   "appellation": "Estaing"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -224,6 +224,9 @@
     "enrichissement": "dose maximale de 60 grammes par hectolitre ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5%. f) - Matériel interdit Les pressoirs continus sont interdits. g) - Capacité de cuverie. 5 Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le volu",
     "degre_total_max_pct": "grammes par hectolitre ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5%. f) - Matériel interdit Les pressoirs continus sont interdits. g) - Capacité de cuverie. 5 Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le volume moyen de la récolte des trois dernières années"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Estaing », non restreints à la dénomination « Estaing »."

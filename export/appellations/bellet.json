@@ -10,7 +10,7 @@
   "id_appellation": "293",
   "appellation": "Bellet ou Vin de Bellet"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -219,6 +219,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. d) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois est interdite ; - L’utilisation de charbons à usage œnologique est interdite. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Ca",
     "elevage_min_mois": "b) - Les vins rouges font l’objet d’un élevage au moins jusqu’au 15 février de la 2ème année qui suit celle de la récolte dont 12 mois au moins en contenant de chêne à compter du 1er décembre de l’année de récolte. 3°- Dispositions relatives au conditionnement 5/12 a) - L’opérateur dispose d’un moyen de rinçage avec de l’eau potable"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

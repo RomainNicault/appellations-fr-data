@@ -10,7 +10,7 @@
   "id_appellation": "674",
   "appellation": "Bugey"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -301,6 +301,11 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 2 grammes par litre pour les vins rouges ; - inférieure ou égale à la teneur en acidité totale exprimée en grammes par litre d’acidité tartrique plus 2 dans la limite de 6 grammes de sucres fermentescibles par litre pour les vins blancs et de 5 gramme",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage ; - Les vins mousseux de qualité ou pétillants bénéficiant de la dénomination géographique complémentaire « Montagnieu » ne peuvent être mis en marché à destina"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "methode_ancestrale"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Bugey », non restreints à la dénomination « Bugey Cerdon »."

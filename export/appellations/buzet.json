@@ -10,7 +10,7 @@
   "id_appellation": "19",
   "appellation": "Buzet"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -252,6 +252,9 @@
     "enrichissement": "icateur concerné, pour la récolte considérée ; - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 %. L’augmentation du titre alcoométrique volumique naturel, pour le lot faisant l’objet du traitement, est inférieure ou égale à 1 % vol. - Les vins ne dépassent pas, a",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. d) - Pratiques œnologiques et traitements physiques - Pour l’élaboration des vins rosés, l’utilisation des charbons à usage œnologique est autorisée pour les moûts, dans la limite de 20% du volume de vins rosés élaborés par le vinific"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

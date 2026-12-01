@@ -17,7 +17,7 @@
   "id_appellation": "100",
   "appellation": "Muscadet Sèvre et Maine"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -176,6 +176,11 @@
     "enrichissement": "n des vins (conditionnés ou non conditionnés). Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Les pressoirs continus à vis hélicoïdale sont interdits. d) - Capacité de cuverie La capacité de la cuverie de vinification est au moins équivalente à 1,4 fois le produit du rendement fix",
     "degre_total_max_pct": "onnés ou non conditionnés). Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %. c) - Matériel interdit Les pressoirs continus à vis hélicoïdale sont interdits. d) - Capacité de cuverie La capacité de la cuverie de vinification est au moins équivalente à 1,4 fois le produit du rendement fixé au 1° du point VIII par la surface en producti"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "sur_lie"
+   ]
   },
   "portee": "appellation"
  }

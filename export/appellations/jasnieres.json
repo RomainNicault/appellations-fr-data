@@ -10,7 +10,7 @@
   "id_appellation": "92",
   "appellation": "Jasnières"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -128,6 +128,9 @@
     "degre_total_max_pct": "ure à 12 grammes par litre. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. c) Capacité de cuverie Tout opérateur justifie d’une capacité globale de cuverie équivalente au volume de la récolte précédente, à surface égale. d) Entretien global du chai et du matériel. Le chai (sols et murs) et le matériel de vinification présentent un",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre. La teneur en acidité totale exprimée en grammes d’acide tartrique par litre n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles. 3/10 Publié au BO Agri du MAASA le 5 novembre 2026 L’acidité volatil"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

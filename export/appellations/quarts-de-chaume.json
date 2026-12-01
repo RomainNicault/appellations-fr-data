@@ -10,7 +10,7 @@
   "id_appellation": "103",
   "appellation": "Quarts de Chaume"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -137,6 +137,11 @@
     "enrichissement": "ts physiques L’utilisation de morceaux de bois est interdite. Toute opération d’enrichissement est interdite. Tout traitement thermique de la vendange faisant intervenir une température inférieure à -5°C est interdit. d) - Capacité de cuverie. Tout opérateur dispose d’une capacité de cuverie de vinification égale au moins à 1,4 fois le volume moyen vinifié au cours",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) supérieure à 85 grammes par litre. Les vins présentent une teneur en acidité volatile inférieure ou égale à 25 milliéquivalents par litre. c) - Pratiques œnologiques et traitements physiques L’utilisation de morceaux de bois est interdite. Toute opération d’enrichissement est i"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "grand_cru"
+   ]
   },
   "portee": "appellation"
  }

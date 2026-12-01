@@ -10,7 +10,7 @@
   "id_appellation": "225",
   "appellation": "Rully"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -187,6 +187,11 @@
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "ratiques oenologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas les titres alcoométriques volumiques totaux suivants : APPELLA"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Rully », non restreints à la dénomination « Rully »."

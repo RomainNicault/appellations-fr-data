@@ -10,7 +10,7 @@
   "id_appellation": "1042",
   "appellation": "Terrasses du Larzac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -268,6 +268,9 @@
     "yeux_max_par_pied": "yeux francs ; - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 10 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs. c) - Règles de palissage et de hauteur de feuillage 2 Publié au BO Agri du MAASA le 12 novembre 2026 - Pour les vignes conduites selon le mode « palissage plan relevé » (3 hauteurs de fils do",
     "irrigation": "et la charge maximale moyenne à la parcelle des parcelles irriguées, lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, sont fixées à : a) Vins rouges AGE DE LA VIGNE CHARGE MAXIMALE CHARGE MAXIMALE MOYENNE A LA MOYENNE DES PARCELLE PARCELLES IRRIGUEES (kilogramme par hecta"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

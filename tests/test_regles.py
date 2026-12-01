@@ -49,6 +49,11 @@ class RegleTest(unittest.TestCase):
         self.assertEqual(v['degre_naturel_min_pct'], {'min': 15.0, 'max': 15.0})
         self.assertEqual(v['degre_acquis_min_pct'], {'min': 12.0, 'max': 12.0})
 
+    def test_mentions_du_chapitre_premier(self):
+        texte = ("CHAPITRE Ier II. - Mentions L'appellation peut être complétée par la mention « vendanges tardives » ou « sélection de grains "
+                 "nobles » et par la mention « primeur ». Les vins présentent une couleur allant jusqu'au jaune ambré.\nX. - Lien avec la zone géographique Le nom « Grands Crus » fut obtenu en 1925.\nXI. - Mesures transitoires\nCHAPITRE II\nLa mention « grand cru » n'est pas citée au chapitre Ier.")
+        self.assertEqual(champs.mentions(texte), ['primeur', 'vendanges_tardives', 'selection_grains_nobles'])
+
 
 if __name__ == '__main__':
     unittest.main()

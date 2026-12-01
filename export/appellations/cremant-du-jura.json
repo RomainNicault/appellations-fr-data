@@ -10,7 +10,7 @@
   "id_appellation": "176",
   "appellation": "Crémant du Jura"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -268,6 +268,9 @@
     "degre_total_max_pct": "ûts, les vins ne dépassent pas, après prise de mousse, et avant dégorgement, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie La capacité de cuverie de vinification est au moins équivalente à 1,2 fois le volume de vin de la déclaration de récolte ou de production de l’année précédente, à surface égale. f) - Entretien global du chai (sol et murs) et du matér",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. b) - Période au cours de laquelle les vins ne peuvent circuler entre entrepositaires agréés - Les vins de base peuvent circuler entre entrepositaires agréés au"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

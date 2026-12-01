@@ -10,7 +10,7 @@
   "id_appellation": "49",
   "appellation": "Pacherenc du Vic-Bilh"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -216,6 +216,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 4 grammes par litre pour les vins bénéficiant de la mention « sec » ; - supérieure ou égale à 45 grammes par litre pour les autres vins. c) - Pratiques œnologiques. - Pour l’AOC « Pacherenc du Vic-Bilh » suivie de la mention « sec », les vins ne dépas",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins, à l’exception des vins bénéficiant de la mention « sec », présentent un titre alcoométrique volumique acquis minimum de 11,5 %. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime e"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

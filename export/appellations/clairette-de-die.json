@@ -10,7 +10,7 @@
   "id_appellation": "269",
   "appellation": "Clairette de Die"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -212,6 +212,11 @@
     "degre_total_max_pct": "Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) - Capacité de la cuverie de vinification. Tout opérateur dispos",
     "sucres_max_g_l": "sucres fermentescibles, inférieure ou égale à 15 grammes par litre, après adjonction de la liqueur d'expédition. c) - Pratiques œnologiques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bé"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "methode_ancestrale"
+   ]
   },
   "portee": "appellation"
  }

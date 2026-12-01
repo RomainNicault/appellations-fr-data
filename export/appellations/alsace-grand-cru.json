@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -339,6 +339,13 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre e) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois est interdite. - Les vins susceptibles de bénéficier des mentions « vendanges tardives » ou « sélection de grains nobles » ne font l'objet d'aucun",
     "elevage_min_mois": "sont des vins qui doivent respecter un élevage minimum de 18 mois. 2°- Informations sur la qualité et les caractéristiques des produits Vins blancs de garde par excellence, les vins issus de l’appellation « Alsace grand cru Altenberg de Bergheim » se caractérisent"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "vendanges_tardives",
+    "selection_grains_nobles",
+    "grand_cru"
+   ]
   },
   "portee": "appellation"
  }

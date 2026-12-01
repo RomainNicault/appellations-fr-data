@@ -10,7 +10,7 @@
   "id_appellation": "167",
   "appellation": "Côte de Beaune"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -181,6 +181,9 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 %. e) - Matérie",
     "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au moins : - pour les vins blancs, au volume de vin vinifié pour la récolte"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côte de Beaune », non restreints à la dénomination « Côte de Beaune »."

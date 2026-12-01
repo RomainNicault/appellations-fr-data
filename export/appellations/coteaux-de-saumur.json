@@ -10,7 +10,7 @@
   "id_appellation": "87",
   "appellation": "Coteaux de Saumur"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -152,6 +152,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) supérieure ou égale à 34 grammes par litre. Les vins présentent une teneur en acidité volatile inférieure ou égale à 25 milliéquivalents par litre. b) - Pratiques œnologiques et traitements physiques Toute opération d’enrichissement est interdite. L’utilisation de morceaux de b",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11 %. Les vins dont le titre alcoométrique volumique naturel est supérieur ou égal à 18 % présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 10 %. VIII - Rendements, entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche mariti"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

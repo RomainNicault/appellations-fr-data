@@ -10,7 +10,7 @@
   "id_appellation": "155",
   "appellation": "Château-Chalon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -230,6 +230,11 @@
     "degre_total_max_pct": "Les vins (avant élevage sous voile) ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %. d) - Capacité de cuverie. La capacité globale de la cuverie est au moins équivalente à 1,2 fois le volume de vin revendiqué sur la déclaration de récolte de l’année précédente, à surface égale. 4/11 Publié au BO Agri du MAASA le 27 août 2026 e) - Entretien g",
     "elevage_min_mois": "inification, les vins font l’objet d’un élevage minimum, en fût de chêne, sans ouillage, jusqu’au 15 décembre de la 6ème année qui suit celle de la récolte, dont 60 mois au moins sous voile, permettant au vin d’acquérir le « goût de jaune ». 3°- Dispositions relatives au conditionnement a) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "vin_jaune"
+   ]
   },
   "portee": "appellation"
  }

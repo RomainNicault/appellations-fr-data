@@ -10,7 +10,7 @@
   "id_appellation": "29",
   "appellation": "Fronton"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -207,6 +207,9 @@
     "degre_total_max_pct": "et la couleur considérée. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériel interdit. L’emploi des pressoirs continus est interdit. f) - Capacité globale de la cuverie. Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le produit de la surface en production",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose), inférieure ou égale à 3 grammes par litre, pour les vins rouges et inférieure ou égale à 4 grammes par litre, pour les vins rosés ; - Une teneur en acidité volatile inférieure ou égale à 18 milliéquivalents par litre pour les vins rouges. d) - Pratiques œnologiques et traiteme"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "9",
   "appellation": "Béarn"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -269,6 +269,9 @@
     "enrichissement": "élange dans des préparations, est interdite. - Les vins ne dépassent pas, après enrichissement, le titre alcoolémique volumique total de 13, 5 %. f) - Matériel interdit L’utilisation de pressoirs continus est interdite. g) - Capacité de cuverie. Tout opérateur dispose d’une capacité globale de cuverie supérieure ou égale à 1,2 fois le volume moyen décl",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) : - Inférieure ou égale à 4 grammes par litre pour les vins blancs ; - Inférieure ou égale à 4 grammes par litre pour les vins rosés. Cette teneur peut être portée à 5 grammes par litre si l’acidité totale exprimée en H2SO4 est supérieure ou égale à 81,6 milliéquivalents (ou 4"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

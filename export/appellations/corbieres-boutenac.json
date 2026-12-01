@@ -10,7 +10,7 @@
   "id_appellation": "1098",
   "appellation": "Boutenac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -161,6 +161,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 3 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %; - inférieure ou égale à 4 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est supérieur à 14 %. d) Pratiques",
     "elevage_min_mois": "tiques culturales (récolte manuelle) et élevage (1 an obligatoire dont 2 mois en bouteille pour affiner les vins), contribuent à l’obtention d’un produit original, remarqué au sein des « Corbières » par une reconnaissance en appellation d’origine contrôlée en 2005. En intégran"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

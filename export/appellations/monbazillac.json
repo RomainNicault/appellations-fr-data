@@ -10,7 +10,7 @@
   "id_appellation": "54",
   "appellation": "Monbazillac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -155,6 +155,11 @@
     "degre_total_max_pct": "sucrage à sec ou moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 20 %",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de 12 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. 3°- E"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "selection_grains_nobles"
+   ]
   },
   "portee": "appellation"
  }

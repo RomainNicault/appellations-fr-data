@@ -10,7 +10,7 @@
   "id_appellation": "685",
   "appellation": "Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -313,6 +313,9 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 15 %. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLÉE, DÉNOMINATIONS GÉOGRAPHIQUES Titr",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins blancs moelleux susceptibles de bénéficier de la dénomination géographique complémentaire « Sainte-Foy » présentent un titre alcoométrique volumique acquis minimum de 11,5%. Les vins blancs doux dits « liquoreux » susceptibles de bénéficier des dénominations géographiques complémentaires « Francs » ou « Sainte-Foy » présentent un titre alcoométrique volumique acquis minimum de 12%. VIII."
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "313",
   "appellation": "Rasteau"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -251,6 +251,15 @@
     "enrichissement": "IQUES ET TYPE DE PRODUIT TRAITEMENTS PHYSIQUES Les vins ne dépassent pas, après enrichissement, Vins tranquilles un titre alcoométrique volumique total de 14 % - L’addition de tout produit susceptible de modifier la couleur des vins est interdite. - Toute opération d’enrichissement est interdite. - Pour les vins doux naturels, le mutage et les Vins doux naturels compléments de mutage, sont autorisés dans les conditions visées au 2° ci-après ; - Tout traitement thermique de la vendange faisant interve",
     "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier Supérieure ou égale à 2,80 Intensité coloran"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "rancio",
+    "hors_d_age",
+    "ambre",
+    "tuile",
+    "grenat"
+   ]
   },
   "portee": "appellation"
  }

@@ -5,7 +5,7 @@
  "appellation_id": "appellation:0d7a8471c8a4ba14b586ef5f7d23d441b845bb65196567f281b4ba5e097d591f",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -240,6 +240,15 @@
     "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) 5/15 Publié au BO du MASA le 6 juillet 2023 Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Vins susceptibles de bénéficier",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage à l’alcool neutre d’origine vinique à 96% vol. Tous les vins font l’objet, dans le cahier des charges, et selon la technique d’élaboration et d’élevage, d’une définition précise de l’intensité colorante (DO 420 + DO 520) ainsi que de la teinte (DO 420/DO 520) pour les vins bénéficiant de la mention « rosé ». Ces derniers sont élaborés à partir des cépages traditionnels des vi"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "rancio",
+    "hors_d_age",
+    "ambre",
+    "tuile",
+    "grenat"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Rivesaltes », non restreints à la dénomination « Rivesaltes Ambré »."

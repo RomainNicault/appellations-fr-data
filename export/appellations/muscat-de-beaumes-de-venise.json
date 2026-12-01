@@ -10,7 +10,7 @@
   "id_appellation": "308",
   "appellation": "Muscat de Beaumes-de-Venise"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -132,6 +132,9 @@
     "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 100 fructose) (grammes par litre) c) - Pratiques œnologiques et traitements physiques - L'addition de tout produit susceptible de modifier la couleur des vins est interdite ; - Toute opération",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage. Les vins se déclinent essentiellement en vin blanc, plus confidentiellement en vin rosé et vin rouge. Le cépage muscat à petits grains Rg représente 5% de l’encépagement et se rencontre souvent dans des parcelles, en mélange avec le cépage muscat à petits grains B et leur récolte, obligatoirement manuelle, peut être ainsi séparée. Les vins blancs (95% de la production) prése"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

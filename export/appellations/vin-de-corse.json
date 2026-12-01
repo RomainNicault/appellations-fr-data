@@ -10,7 +10,7 @@
   "id_appellation": "300",
   "appellation": "Vin de Corse ou Corse"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -398,6 +398,9 @@
     "irrigation": "Figari » 8000 Dénomination géographique « Coteaux du Cap 7500 Corse » Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à : APPELLATION D’ORIGINE CONTRÔLEE, CHARGE MAXIMALE MOYENNE A LA DÉNOMINATIONS",
     "enrichissement": "5 14 %. d) - Pratiques œnologiques et traitements physiques - Toute opération d’enrichissement est interdite ; - L’utilisation de morceaux de bois est interdite ; - L’utilisation des charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite. e) - Matériel interdit L’emploi des pressoirs continus est interdit. f) - Capacité de la cuverie"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

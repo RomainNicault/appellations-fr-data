@@ -10,7 +10,7 @@
   "id_appellation": "46",
   "appellation": "Loupiac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -150,6 +150,9 @@
     "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 21% v",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. - Tout lot de vin commercialisé présente une acidité volatile inférieure ou égale à 25 milliéquivalents par litre ou 1,5gramme par litre exprimée en acide acétique (1,225 gramme par litre exprimé en H2SO4 ). b) - Pratiques œnologique"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

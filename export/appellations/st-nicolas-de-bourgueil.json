@@ -10,7 +10,7 @@
   "id_appellation": "108",
   "appellation": "Saint-Nicolas-de-Bourgueil"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -150,6 +150,9 @@
     "enrichissement": "mélange dans des préparations, est interdite. - Les techniques soustractives d’enrichissement sont autorisées pour les vins rouges, et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 %. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique total de 13 %. f) - Matériel interdit Toute acq",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. - Les vins rosés présentent une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à4 grammes par litre et une teneur en acidité totale, exprimée en grammes d’acide tartrique, supérieure à 3,5 grammes par litre."
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

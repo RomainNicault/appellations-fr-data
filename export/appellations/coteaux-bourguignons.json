@@ -10,7 +10,7 @@
   "id_appellation": "1027",
   "appellation": "Coteaux Bourguignons ou Bourgogne grand ordinaire ou Bourgogne ordinaire"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -641,6 +641,12 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - Après enrichissement",
     "degre_total_max_pct": "parations, est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 12,5 %, pour les vins blancs et 13 %, pour les vins rouges et rosés. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au moins : - p"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur",
+    "clairet"
+   ]
   },
   "portee": "appellation"
  }

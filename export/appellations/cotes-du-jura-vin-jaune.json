@@ -7,7 +7,7 @@
   "1B264 51"
  ],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -388,6 +388,12 @@
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique acquis minimum de 14 %. d) - Titre alcoométrique volumique total Publié au BO du MASA le 29 septembre 2022 Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique total supérieur ou égal à 19 %. VIII. - Rendements. - Entrée en prod",
     "elevage_min_mois": "inification, les vins font l’objet d’un élevage minimum en fût de chêne, sans ouillage, jusqu’au 15 décembre de la 6ème année qui suit celle de la récolte, dont 60 mois au moins sous voile permettant au vin d’acquérir le « goût de jaune ». Publié au BO du MASA le 29 septembre 2022 b) - Vins susceptibles de bénéficier de la mention « vin de paille » Les raisins desti"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "vin_jaune",
+    "vin_de_paille"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côtes du Jura », non restreints à la dénomination « Côtes du Jura Vin Jaune »."

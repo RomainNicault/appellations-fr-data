@@ -10,7 +10,7 @@
   "id_appellation": "232",
   "appellation": "Seyssel"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -178,6 +178,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) fixée à : TENEUR EN SUCRES FERMENTESCIBLES TYPE DE VINS, INDICATION (glucose + fructose) inférieure ou égale à 4 grammes par litre, ou inférieure ou égale à 8 grammes par litre, si la teneur en acidité totale exprimée en grammes Vins secs élaborés à partir du cépage altesse B d",
     "elevage_min_mois": "r qu'à l'issue de la période minimale d'élevage de 9 mois à compter de la date de tirage. X. - Lien avec la zone géographique 1°- Informations sur la zone géographique a) - Description des facteurs naturels contribuant au lien La zone géographique s’étend s"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

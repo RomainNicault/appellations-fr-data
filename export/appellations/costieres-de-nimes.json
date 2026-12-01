@@ -10,7 +10,7 @@
   "id_appellation": "256",
   "appellation": "Costières de Nîmes"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -268,6 +268,9 @@
     "yeux_max_par_pied": "n taille courte avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Toutefois les vignes conduites en cordon de Royat peuvent être taillées avec un maximum de 10 coursons par pied, chaque courson portant un seul œil franc. - Les cépages syrah N et viognier B peuvent être taillés en taille Guyot simple avec un maximum",
     "irrigation": "maximale moyenne à la parcelle. CHARGE MAXIMALE MOYENNE A LA PARCELLE LORSQUE L’IRRIGATION EST CHARGE MAXIMALE MOYENNE A APPELLATION D’ORIGINE AUTORISEE, CONFORMEMENT LA PARCELLE CONTRÔLÉE, MENTION AUX DISPOSITIONS DE L’ARTICLE (kilogrammes par hectare) D. 645-5 DU CODE RURAL ET DE LA PECHE MARITIME (kilogrammes par hectare) AOC « Costières de Nîme"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

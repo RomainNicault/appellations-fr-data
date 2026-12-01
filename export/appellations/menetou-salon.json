@@ -10,7 +10,7 @@
   "id_appellation": "93",
   "appellation": "Menetou-Salon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -169,6 +169,9 @@
     "degre_total_max_pct": "n œuvre est fixé à 10 % ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. 4 Publié au BO du MAAF n° 49 du 6 décembre 2013 d) - Matériel interdit L’utilisation des pressoirs continus est interdite. e) - Capacité de la cuverie de vinification Tout opérateur justifie d’une capacité de cuverie de vinification égale au minimum à 1,4 fo",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) : - inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés ; - inférieure ou égale à 2,5 grammes par litre pour les vins rouges. c) - Pratiques œnologiques et traitements physiques - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologiqu"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Menetou-Salon », non restreints à la dénomination « Menetou-Salon »."

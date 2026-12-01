@@ -10,7 +10,7 @@
   "id_appellation": "284",
   "appellation": "Saint-Joseph"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -200,6 +200,9 @@
     "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. e) - Matériels interdits Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification au moins égale à 0,8 fois le produit du rendement visé au 1° du point VIII par la surface des vignes des",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 3 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel inférieur ou égal à 13,5 % ; - inférieure ou égale à 4 grammes par litre, pour les vins présentant un titre alcoométrique volumique naturel supérieur à 13,5 %. d) -"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

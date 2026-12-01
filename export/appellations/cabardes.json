@@ -10,7 +10,7 @@
   "id_appellation": "264",
   "appellation": "Cabardès"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -172,6 +172,9 @@
     "yeux_max_par_pied": "s en taille courte à coursons : - pour les vignes conduites en gobelet, avec un maximum de 12 yeux francs par pied, chaque courson portant un maximum de 2 yeux francs ; - pour les vignes conduites en cordon de Royat, avec un maximum de 10 yeux francs par pied, chaque courson portant un maximum de 2 yeux francs. Les cépages cabernet franc N, cabernet-sauvig",
     "irrigation": "moyenne à la parcelle est fixée à de 8000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pi"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

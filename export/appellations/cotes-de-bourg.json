@@ -10,7 +10,7 @@
   "id_appellation": "18",
   "appellation": "Côtes de Bourg, Bourg et Bourgeais"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -211,6 +211,9 @@
     "degre_total_max_pct": "de concentration de 15%. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins rouges et de 12,5 % pour les vins blancs. e) - Matériel interdit. - L’utilisation du foulo-benne (benne auto-vidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation du pressoir de type continu muni d’une vis sans fin",
     "sucres_max_g_l": "sucres fermentescibles Inférieure ou égale à 3 Inférieure ou égale à 4 (glucose et fructose) (grammes par litre) Teneur maximale en SO2 total 140 180 (milligrammes par litre) Publié au BO Agri du MAASA le 22 octobre 2026 Teneur maximale en acidité volatile (milliéquivalents par litre ou grammes par litre exprimé en acide"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

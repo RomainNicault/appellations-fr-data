@@ -10,7 +10,7 @@
   "id_appellation": "289",
   "appellation": "Côtes du Vivarais"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -178,6 +178,9 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - les vins ne dépassen",
     "degre_total_max_pct": "arations, est interdite ; - les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13 %. e)- Matériels interdits. - Les vinificateurs continus, les cuves à recyclage de marcs, les égouttoirs à vis de moins de 750 millimètres de diamètre et les érafloirs centrifuges sont interdits ; - Les pressoirs continus ne sont autorisés que pour le traitemen"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côtes du Vivarais », non restreints à la dénomination « Côtes du Vivarais »."

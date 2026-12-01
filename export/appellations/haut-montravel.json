@@ -10,7 +10,7 @@
   "id_appellation": "40",
   "appellation": "Haut-Montravel"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -165,6 +165,9 @@
     "degre_total_max_pct": "ité et par tries successives des raisins atteints par le botrytis cinerea. D’un titre alcoométrique volumique total supérieur à 14,5 %, les vins sont obtenus en s’interdisant tout recours à l’enrichissement. Très riches en sucres fermentescibles et avec une certaine rondeur en bouche, ces vins blancs doux aux arômes de fruits compotés ou confits avec parfois des notes de miel démontrent la p",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de 12%. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 3°- En"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Haut-Montravel », non restreints à la dénomination « Haut-Montravel »."

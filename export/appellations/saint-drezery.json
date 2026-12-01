@@ -10,7 +10,7 @@
   "id_appellation": "257",
   "appellation": "Languedoc"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -946,6 +946,11 @@
     "yeux_max_par_pied": "GLES GÉNÉRALES - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 12 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs ; - Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 10 yeux francs par pied, dont 6 yeux francs maximum sur le long bois et 1 ou 2 coursons de rappel à 1 ou 2 yeux",
     "irrigation": "et la charge maximale moyenne à la parcelle des parcelles irriguées, lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, sont fixées à : Publié au BO Agri du MAASA le 20 août 2026 APPELLATION D’ORIGINE CHARGE MAXIMALE CONTRÔLÉE, CÉPAGES, CHARGE MAXIMALE MOYENNE À LA PARCELLE"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Languedoc », non restreints à la dénomination « Saint-Drézéry »."

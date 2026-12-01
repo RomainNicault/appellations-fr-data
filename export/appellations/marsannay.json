@@ -11,7 +11,7 @@
   "id_appellation": "199",
   "appellation": "Marsannay"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -214,6 +214,9 @@
     "enrichissement": "s physiques 6 Publié au BO Agri le 28 mai 2020 - Les techniques soustractives d’enrichissement (TSE) sont autorisées, pour les vins rouges, dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - L’utilisation de m",
     "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 % pour les vins rouges et les vins blancs, et de 13 % pour les vins rosés. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

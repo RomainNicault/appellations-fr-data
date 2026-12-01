@@ -7,7 +7,7 @@
   "478"
  ],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -192,6 +192,9 @@
     "yeux_max_par_pied": "yeux francs ; - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 12 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs. Toutefois, le nombre de rameaux fructifères, après ébourgeonnage, ne peut être supérieur à 10. Le rajeunissement des bras d’une parcelle de vigne conduite en cordon de Royat ne peut dépasser",
     "irrigation": "et la charge maximale moyenne à la parcelle des parcelles irriguées, lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, sont fixées à : CHARGE MAXIMALE CHARGE MAXIMALE MOYENNE DES ÂGE DE LA VIGNE MOYENNE À LA PARCELLE PARCELLES IRRIGUÉES (kilogrammes par hectare) (kilogramm"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

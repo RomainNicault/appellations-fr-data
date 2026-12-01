@@ -10,7 +10,7 @@
   "id_appellation": "295",
   "appellation": "Coteaux d'Aix-en-Provence"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -257,6 +257,9 @@
     "irrigation": "ale moyenne à la parcelle est fixée à 9500 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 8000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) pour les vins rouges, blancs et rosés, après fermentation, est inférieure ou égale à 4 grammes par litre. e) - Pratiques œnologiques et traitements physiques Pour l’élaboration des vins rosés, l’utilisation des charbons à usage œnologique est autorisée pour les mouts et vins no"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

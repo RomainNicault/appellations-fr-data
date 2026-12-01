@@ -11,7 +11,7 @@
   "id_appellation": "1032",
   "appellation": "Beaujolais"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -296,6 +296,11 @@
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L'irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l’article D. 645-6 du code rural et de l",
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - Les vins ne dépassen"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

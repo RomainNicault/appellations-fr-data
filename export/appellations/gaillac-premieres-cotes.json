@@ -10,7 +10,7 @@
   "id_appellation": "36",
   "appellation": "Gaillac premières côtes"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -226,6 +226,9 @@
     "degre_total_max_pct": "ure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. d) - Capacité globale de cuverie Tout opérateur dispose d’une capacité globale de cuverie équivalant à 1,5 fois le produit de la surface en production par la moyenne des rendements de l’exploitation des trois dernières campagnes pour l’appellation d’origine",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 4 grammes par litre. c) - Pratiques œnologiques et traitements physiques - Tout traitement thermique de la vendange faisant intervenir une température inférieure à -5°C est interdit ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométriq"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

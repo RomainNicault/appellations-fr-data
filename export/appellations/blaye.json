@@ -5,7 +5,7 @@
  "appellation_id": "appellation:9807e8298a103e5293967bcdf268bfc3f55f27a3a91436a1603e8fc67cb649ff",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -170,6 +170,9 @@
     "densite_min_pieds_ha": "1° - Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 6 000 pieds à l’hectare. L’écartement entre les rangs est inférieur ou égal à 2 mètres. Chaque pied dispose d’une superficie maximale de 1,67 mètre carré, cette superficie est obtenue en multipliant la distance entre les rangs et la distance entre les pieds sur le même r",
     "enrichissement": "MASAF le 7 novembre 2024 e) - Pratiques œnologiques et traitements physiques. L’enrichissement est interdit. f) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. L’utilisation de l’égouttoir dynamique, du pressoir de type continu (tous deux munis d’une vis sans fin de diamètre inférieur à"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

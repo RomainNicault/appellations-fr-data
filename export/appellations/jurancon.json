@@ -10,7 +10,7 @@
   "id_appellation": "42",
   "appellation": "Jurançon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -203,6 +203,11 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) répondant aux valeurs suivantes : APPELLATION D’ORIGINE TENEUR EN SUCRES FERMENTESCIBLES CONTROLEE, MENTION (glucose + fructose) AOC « Jurançon » suivie de la Inférieure ou égale à 4 grammes par litre mention « sec » AOC « Jurançon » Supérieure à 40 grammes par litre AOC « Jura",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins autres que ceux susceptibles de bénéficier de la mention « sec » présentent un titre alcoométrique volumique acquis minimum de 11,5 %. VIII. ― Rendements. ― Entrée en production 1°- Rendement : a)- Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. 3 Publié au BO agri du MASA le 12 juin 2025 b)- Le rendement visé à l’articl"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "vendanges_tardives"
+   ]
   },
   "portee": "appellation"
  }

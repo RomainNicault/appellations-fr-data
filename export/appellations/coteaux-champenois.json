@@ -10,7 +10,7 @@
   "id_appellation": "6",
   "appellation": "Coteaux champenois"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -170,6 +170,9 @@
     "degre_total_max_pct": "préparations, est interdit. Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichissement. Les volumes excédentaires sont éliminés dans le respect des dispos",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. d)Pratiques œnologiques et traitements L’utilisation des morceaux de bois est interdite. Pour l’élaboration des vins rosés, l’emploi des charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdit. Après enric"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

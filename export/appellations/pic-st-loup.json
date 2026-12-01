@@ -10,7 +10,7 @@
   "id_appellation": "833",
   "appellation": "Pic Saint-Loup"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -211,6 +211,9 @@
     "yeux_max_par_pied": "yeux francs). - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 12 yeux francs par pied. - Le cépage syrah N peut être taillé en taille Guyot simple avec un maximum de 7 yeux par pied dont 5 yeux francs maximum sur le long bois et un maximum d’1 courson de rappel portant un maximum de 2 yeux francs. Toutefois, et quel que soit le",
     "irrigation": "ne à la parcelle est fixée à 7500 kilogrammes de raisins par hectare. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne des parcelles irriguées est fixée à 6000 kilogrammes par hectare pour les cépages noirs et gris. Toutefois, la charge maximale"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

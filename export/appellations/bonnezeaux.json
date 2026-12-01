@@ -10,7 +10,7 @@
   "id_appellation": "80",
   "appellation": "Bonnezeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -144,6 +144,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) supérieure ou égale à 51 grammes par litre. Les vins présentent une teneur en acidité volatile inférieure ou égale à 25 milliéquivalents par litre. b) - Pratiques œnologiques et traitements physiques L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoi",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins dont le titre alcoométrique volumique naturel est inférieur à 18 % présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11 %. VIII – Rendements, entrée en production 1°- Rendement Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement but"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

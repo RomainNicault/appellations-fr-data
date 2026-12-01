@@ -11,7 +11,7 @@
   "id_appellation": "585",
   "appellation": "Bordeaux supérieur"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -721,6 +721,9 @@
     "degre_total_max_pct": "richissement, le titre alcoométrique volumique total suivant : COULEUR DES VINS TITRE ALCOOMETRIQUE VOLUMIQUE TOTAL MAXIMUM Vins rouges 13,5 % Vins blancs 15 % f) - Matériel interdit. - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite ; - L’utilisation de l’égouttoir dynamique, du pressoir de type continu (tous deux munis d’une vis sans fin d",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins blancs présentent un titre alcoométrique volumique acquis minimum de 11 %. VIII. − Rendements, entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 49 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "837",
   "appellation": "Côtes d'Auvergne"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -226,6 +226,9 @@
     "degre_total_max_pct": "n œuvre est fixé à 10 % ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. e) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification supérieure ou égale à 1,3 fois le produit du rendement moyen de l’exploitation par la surface en production vinifiée au chai. f) - Entretien du chai et du matériel Le c",
     "sucres_max_g_l": "sucres fermentescibles (glucose plus fructose) inférieure ou égale à 3 grammes par litre ; - une teneur en acidité totale inférieure ou égale à 112 milliéquivalents par litre. d) - Pratiques œnologiques et traitements physiques Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en m"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

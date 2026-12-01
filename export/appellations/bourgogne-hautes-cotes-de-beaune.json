@@ -10,7 +10,7 @@
   "id_appellation": "138",
   "appellation": "Bourgogne"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -647,6 +647,11 @@
     "irrigation": "0, 872 et 927 ; - Pour le cépage chardonnay B, les clones n° 75, 78 et 121. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - L’utilisation de mor"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "clairet"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Hautes-Côtes de Beaune »."

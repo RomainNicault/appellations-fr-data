@@ -54,6 +54,7 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `cahier_statut`, `cahier_date_acte`, `cahier_pdf_url`, `couleur_au_cahier` | Cahier retenu ; la couleur figure-t-elle au cahier (1 ou 0) | appellation |
 | `cepages`, `rendement_hl_ha`, `rendement_butoir_hl_ha`, `rendements`, `n_communes` | Cépages et rendements du cahier ; rendement vide si ambigu entre couleurs | couleur si le cahier distingue, sinon appellation |
 | `densite_min_pieds_ha`, `degre_naturel_min_pct`, `degre_naturel_max_pct`, `vendange_manuelle`, `irrigation`, `enrichissement`, `elevage_min_mois`, `regles` | Règles de production (voir `champs.regles`) | appellation |
+| `mentions` | Mentions citées au chapitre Ier du cahier (JSON) : `primeur`, `vendanges_tardives`, `selection_grains_nobles`, `premier_cru`, `grand_cru`, `sur_lie`, `clairet`, `rancio`, `hors_d_age`, `ambre`, `tuile`, `grenat`, `methode_ancestrale`, `vin_jaune`, `vin_de_paille` ; présence du mot dans le texte, sans rattachement à une couleur ni preuve d'autorisation | appellation |
 | `date_creation`, `date_creation_approximative`, `date_creation_source` | Première reconnaissance, ISO jour ou année ; approximative signalée | appellation |
 | `surface_moy_ha` | Surface moyenne déclarée (Douanes, campagnes publiques) | appellation seulement |
 | `volume_moy_hl`, `campagnes` | Volume annuel moyen par couleur (Douanes) ; vide pour le gris et quand la répartition est exclue | couleur |

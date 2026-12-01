@@ -10,7 +10,7 @@
   "id_appellation": "270",
   "appellation": "Condrieu"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -141,6 +141,9 @@
     "enrichissement": "ulture. b) - Pratiques œnologiques et traitements physiques - Toute opération d’enrichissement ou d’acidification est interdite pour l’élaboration des vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre. - L’utilisation de morceaux de bois est interdite; - Les vins ne dépassent pas, après enrichissement, le titre alcoo",
     "degre_total_max_pct": "ux de bois est interdite; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %. - Les vins présentant une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 45 grammes par litre ont un titre alcoométrique volumique total supérieur ou égal à 13 %. c) - Matériels interdits. Les pressoirs continus sont interdits."
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

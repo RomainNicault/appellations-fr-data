@@ -10,7 +10,7 @@
   "id_appellation": "259",
   "appellation": "Côtes du Roussillon Villages"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -218,6 +218,9 @@
     "irrigation": "le moyenne à la parcelle est fixée à 8000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D.645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare ; - Pour les dénominations géographiques compléme",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre ; - Les lots de vins ayant un titre alcoométrique volumique naturel supérieur ou égal à 14 %, prêts à être commercialisés en vrac ou conditionnés, présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égal"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côtes du Roussillon Villages », non restreints à la dénomination « Côtes du Roussillon-Villages Les Aspres »."

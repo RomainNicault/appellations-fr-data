@@ -10,7 +10,7 @@
   "id_appellation": "291",
   "appellation": "Ajaccio"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -234,6 +234,9 @@
     "irrigation": "imale moyenne à la parcelle est fixée à 7500 kilogrammes par hectare. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e)- Seuil de manquants Le pourcentage de pieds",
     "enrichissement": "uges 16 d) - Pratiques œnologiques et traitements physiques - Toute opération d’enrichissement est interdite ; - L’utilisation de morceaux de bois est interdite ; - L’utilisation des charbons à usage œnologique est interdite ; - L’emploi d’acide sorbique est interdit. 4 Publié au BO-AGRI le 12 décembre 2019 e)- Matériel interdit L’emploi des pressoirs continus est"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "74",
   "appellation": "Saussignac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -164,6 +164,9 @@
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres par hectare. 3°- E",
     "elevage_min_mois": "n d’obtenir un équilibre harmonieux, un élevage de 12 mois, jusqu’à la récolte suivante, est obligatoire. Au XVIème siècle, François RABELAIS fait état des moines défricheurs de Monestier, grands buveurs de « Saussignac », dipsodes (assoiffés, ivrognes) de l"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

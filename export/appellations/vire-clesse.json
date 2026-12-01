@@ -10,7 +10,7 @@
   "id_appellation": "246",
   "appellation": "Viré-Clessé"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -183,6 +183,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) suivantes : APPELLATION D’ORIGINE TENEUR EN SUCRES FERMENTESCIBLES CONTROLEE, MENTION (glucose et fructose) - Inférieure ou égale à 3 grammes par litre ; - ou inférieure ou égale à 4 grammes par litre, si AOC « Viré-Clessé » l’acidité totale est supérieure ou égale à 55,10 mill",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins susceptibles de bénéficier de la mention « Levrouté » présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 14 %. VIII. - Rendements. - Entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Publié au BO Agri du MAASA le 13 août 2026 APPELLATION"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

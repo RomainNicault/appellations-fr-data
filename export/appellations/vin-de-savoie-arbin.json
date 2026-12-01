@@ -10,7 +10,7 @@
   "id_appellation": "235",
   "appellation": "Vin de Savoie ou Savoie"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -464,6 +464,9 @@
     "enrichissement": "ualité blancs Dénomination géographique complémentaire 13 %. « Ayze » (en cas d’enrichissement du moût) (après prise de mousse et avant dégorgement) f) - Matériel interdit L’utilisation de pressoirs continus est interdite. g) – Capacité de la cuverie - Le chai dispose d’un volume, en cuverie de vinification, équivalent au moins au produit de la surface en production par le rendement visé au 1° du point VIII ; - Pour l’élaborati",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES SUCRES FERMENTESCIBLES COMPLEMENTAIRES, COULEUR ET TYPE (glucose et fructose) DES VINS Vins rouges Inférieure ou égale à 3 grammes par litre Vins rosés Inférieure ou égale à 5 gramme"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Vin de Savoie ou Savoie », non restreints à la dénomination « Vin de Savoie Arbin »."

@@ -10,7 +10,7 @@
   "id_appellation": "279",
   "appellation": "Crémant de Die"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -190,6 +190,9 @@
     "sucres_max_g_l": "sucres fermentescibles, inférieure ou égale à 15 grammes par litre. d) - Pratiques œnologiques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique acquis de 13,5 %. e) - Capacité de la cuverie de vinification. Tout opérateur dispose d’une capa",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 12 mois minimum à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est déte"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

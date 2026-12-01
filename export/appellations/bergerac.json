@@ -10,7 +10,7 @@
   "id_appellation": "10",
   "appellation": "Bergerac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -339,6 +339,9 @@
     "enrichissement": "icateur concerné, pour la récolte considérée ; - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite 5 Publié au BO du MAA le 2 septembre 2021 d’un taux de concentration maximum de 10 %. L’augmentation du titre alcoométrique volumique naturel, pour le lot faisant l’objet du traitement, est inférieure",
     "degre_total_max_pct": "inférieure ou égale à 1%. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5% pour les vins rouges et 13% pour les vins rosés et les vins blancs. e) - Matériel interdit. Les pressoirs continus dont le diamètre de la vis est inférieur à 400 millimètres et les foulo-bennes (bennes autovidantes munies d’une pompe à palette dite centrifuge"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

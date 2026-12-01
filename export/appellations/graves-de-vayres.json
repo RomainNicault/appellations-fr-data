@@ -10,7 +10,7 @@
   "id_appellation": "38",
   "appellation": "Graves de Vayres"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -199,6 +199,9 @@
     "enrichissement": "ratiques œnologiques et traitements physiques. - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 15 %. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. - Les vins blancs secs ne dépassent pas, après enrichiss",
     "degre_total_max_pct": "entration de 15 %. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. - Les vins blancs secs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. - Les autres vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 15 %. f) - Matériel interdit. - L’utilis"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -11,7 +11,7 @@
   "id_appellation": "583",
   "appellation": "Mâcon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -284,6 +284,11 @@
     "irrigation": "du matériel végétal sain ayant fait l’objet d’un traitement à l’eau chaude. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "Pratiques œnologiques et traitements physiques - les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique, seuls ou en mélange dans des préparations, est interdite ; - pour l’élaboration d"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

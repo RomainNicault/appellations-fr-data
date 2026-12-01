@@ -10,7 +10,7 @@
   "id_appellation": "64",
   "appellation": "Premières Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -183,6 +183,9 @@
     "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10% des volumes ainsi enrichis. Il peut permettre de porter le titre 3 Publié au BO du MAASA le 15 janvier 2026 alcoomé",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 11,5 % et une teneur en sucres fermentescibles (glucose et fructose) supérieure ou égale à 34 grammes par litre. b) - Pratiques œnologiques et traitements physiques. L’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15%. L’enrichissement par concentration partielle des moût"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

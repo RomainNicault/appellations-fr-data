@@ -10,7 +10,7 @@
   "id_appellation": "61",
   "appellation": "Pessac-Léognan"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -199,6 +199,9 @@
     "degre_total_max_pct": "ntration de 15 % ; - Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13%. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. - L’utilisation du foulo-benne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. - L’utilisation",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 4 grammes par litre pour les vins blancs et à 2 grammes par litre pour les vins rouges ; - une teneur en acidité volatile inférieure ou égale à 16,33 milliéquivalents par litre, soit 0,80 gramme par litre exprimé en H2SO4 ou 0,98 gramme par litre exprimé e"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

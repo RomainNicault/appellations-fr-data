@@ -5,7 +5,7 @@
  "appellation_id": "appellation:d6f13b3298dc88cfabae324fa0d13e952a9b58c69f5941ab5bfe6a0d39389b27",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -212,6 +212,15 @@
     "degre_total_max_pct": "DOUX NATURELS 6/18 Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Intensité colorante Vins susceptibles de bénéficier Supérieure ou égale à 2,",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage. Les vins bénéficiant de l’indication « grenat » sont issus du seul cépage grenache N ou d’un assemblage dans lequel ce cépage est largement majoritaire. La pratique habituelle du « mutage sur grains » confère aux vins une belle robe pourpre et livre des senteurs de fruits rouges et noirs avec des notes épicées. Les vins bénéficiant de l’indication « blanc », production confi"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "rancio",
+    "hors_d_age",
+    "ambre",
+    "tuile",
+    "grenat"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Maury », non restreints à la dénomination « Maury Grenat »."

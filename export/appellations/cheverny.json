@@ -10,7 +10,7 @@
   "id_appellation": "84",
   "appellation": "Cheverny"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -211,6 +211,9 @@
     "degre_total_max_pct": "rés sans enrichissement ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 %. - Pour l’élaboration des vins rouges, tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interdit. e) - Capacité de cuverie Tout opérateur justifie d’une capacité globale de cuverie équivalente au moins au rende",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin présente, après conditionnement, les normes analytiques suivantes : Publié au BO Agri du MAASA le 12 novembre 2026 TENEUR EN SUCRES FERMENTESCIBLES TYPE DE VIN (glucose+fructose) (grammes par litre) Vins blancs ; inféri"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

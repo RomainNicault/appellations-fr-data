@@ -10,7 +10,7 @@
   "id_appellation": "60",
   "appellation": "Pécharmant"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -145,6 +145,9 @@
     "degre_total_max_pct": "ans la limite de 1% vol ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification équivalente à 2 fois le produit de la surface en production par le rendement visé au 1° du point VIII. g)",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre ; - une teneur en acidité volatile inférieure ou égale à 16,32 milliéquivalents par litre (0,80 gramme par litre exprimée en H2SO4). Les vins présentent, au conditionnement, un indice de polyphénols totaux (IPT), mesuré à 280 nanomètre"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

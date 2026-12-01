@@ -10,7 +10,7 @@
   "id_appellation": "840",
   "appellation": "Coteaux d'Ancenis"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -187,6 +187,9 @@
     "degre_total_max_pct": "s en œuvre est fixé à 10 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS TOTAL Vins blancs 13,5 % Vins rouges 12,5 % Vins rosés 12 % e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Le chai dispose d’un volume en cuverie de vinification au moins équivalent à 1,4 fois le volume moyen vinifié au cours des 5 dernières an",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins blancs présentent un titre alcoométrique volumique acquis minimum de 10 %. VIII. – Rendements, entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir, visés à l’article D. 645-7 du code rural et de la pêche maritime, sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins blancs 50 55 Vins rou"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

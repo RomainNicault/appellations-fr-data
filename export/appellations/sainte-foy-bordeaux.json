@@ -10,7 +10,7 @@
   "id_appellation": "685",
   "appellation": "Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -212,6 +212,9 @@
     "degre_total_max_pct": "un enrichissement. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. - Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins secs et 15 % pour les vins moelleux. f) - Matériel interdit. - L’utilisation du foulo-benne (benne auto-vidante munie d’une pompe à palette",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) est inférieure ou égale à 4 grammes par litre sont présentés avec la mention « sec ». b) - Les vins dont la teneur en sucres fermentescibles (glucose et fructose) est comprise entre 17 et 45 grammes par litre sont présentés avec la mention « moelleux ». c) - L’étiquetage des v"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "21",
   "appellation": "Cahors"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -194,6 +194,9 @@
     "degre_total_max_pct": "de concentration de 10% ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. f) - Capacité de cuverie Tout opérateur dispose d’une capacité de cuverie de vinification et de stockage au moins équivalente à 1,5 fois le produit de la surface en production par le rendement visé au point 1° du point VIII. g) - Entretien global du chai et",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose), inférieure ou égale à 3 grammes par litre pour les lots de vin présentant un titre alcoométrique volumique naturel inférieur ou égal à 14 %, et inférieure ou égale à 4 grammes par litre pour les lots de vin présentant un titre alcoométrique volumique naturel supérieur à 14 % ;"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Cahors », non restreints à la dénomination « Cahors »."

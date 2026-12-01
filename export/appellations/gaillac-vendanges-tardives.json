@@ -10,7 +10,7 @@
   "id_appellation": "34",
   "appellation": "Gaillac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -389,6 +389,13 @@
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum. COULEUR DES VINS, TYPE DE VIN, TITRE ALCOOMETRIQUE VOLUMIQUE MENTION ACQUIS MINIMUM Vins mousseux susceptibles de bénéficier de la mention « méthode ancestrale » et de la 7% mention « doux » Vins mousseux susceptibles de bénéficier de 8% la mention « méthode ancestrale » Vins blancs tranquilles susceptibles de 10 % bénéficier de la mention « doux » Vins susceptibles de bénéficier de la mention 1",
     "elevage_min_mois": "vendanges tardives » font l’objet d’un élevage au moins jusqu’au 15 mai de la 2ème année qui suit celle de la récolte, dont 2 mois au moins en bouteille. 3°- Dispositions relatives au conditionnement a) - Pour tout lot conditionné, l’opérateur adresse à l’organisme de contrôle agréé un extrait du registre des manipulations, visé"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur",
+    "vendanges_tardives",
+    "methode_ancestrale"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Gaillac », non restreints à la dénomination « Gaillac Vendanges Tardives »."

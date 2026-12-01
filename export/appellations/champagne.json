@@ -10,7 +10,7 @@
   "id_appellation": "5",
   "appellation": "Champagne"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -168,6 +168,12 @@
     "degre_total_max_pct": "ite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichissement. Les volumes excédentaires sont détruits par envoi aux usages indus",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 10 grammes par litre. f) Pratiques œnologiques et traitements physiques L’utilisation de morceaux de bois est interdite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru",
+    "grand_cru"
+   ]
   },
   "portee": "appellation"
  }

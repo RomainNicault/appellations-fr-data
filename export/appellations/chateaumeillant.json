@@ -10,7 +10,7 @@
   "id_appellation": "836",
   "appellation": "Châteaumeillant"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -171,6 +171,9 @@
     "enrichissement": "lisation de morceaux de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50 %. e) - Matériel interdit L'utilisation des pressoirs continus est interdite. f) - Capacité globale de la cuverie de vinification Tout opérateur dispose d'une capacité de cuverie de vinification égale au minimu",
     "degre_total_max_pct": "x de bois est interdite ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,50 %. e) - Matériel interdit L'utilisation des pressoirs continus est interdite. f) - Capacité globale de la cuverie de vinification Tout opérateur dispose d'une capacité de cuverie de vinification égale au minimum à 1,4 fois le volume moyen vinifié sur l'exploita"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Châteaumeillant », non restreints à la dénomination « Châteaumeillant »."

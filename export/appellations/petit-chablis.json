@@ -10,7 +10,7 @@
   "id_appellation": "214",
   "appellation": "Petit Chablis"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -156,6 +156,9 @@
     "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 12,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d’une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume de vin vinifié pour la récolte de l’année précédente, et",
     "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

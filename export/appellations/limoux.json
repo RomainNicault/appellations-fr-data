@@ -10,7 +10,7 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -229,6 +229,11 @@
     "degre_total_max_pct": "t interdite ; - Les vins tranquilles ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ne dépassent pas, en cas d’enrichissement du moût, et après dégorgement, le titre alcoométrique volumique acquis de 13 %. f) - Matériels interdits 9 Pour les vins blancs t",
     "elevage_min_mois": "blanquette de A l’issue de la période d’élevage de 9 mois Limoux » minimum à compter de la date de tirage. Vins bénéficiant de la mention « méthode A l’issue de la période d’élevage de 2 mois ancestrale » minimum à compter de la date de tirage. DISPOSITION"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "methode_ancestrale"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Limoux », non restreints à la dénomination « Limoux »."

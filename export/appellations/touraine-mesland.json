@@ -10,7 +10,7 @@
   "id_appellation": "113",
   "appellation": "Touraine"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -486,6 +486,11 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose minimum de 12,5% + fructose). - Vins rouges ; - Vins susceptibles de bénéficier de l’indication « gamay », Inférieure ou égale à 2 - vins rouges susceptibles de bénéficier de la mention «primeur» ou « nouveau » Dénomination géographique complémentaire «Amboise» La teneur en acidité totale",
     "elevage_min_mois": "che maritime. A l'issue d'une période d'élevage de 9 mois au Vins mousseux blancs et rosés moins à compter de la date de tirage Dénomination géographique complémentaire «Amboise» Selon les dispositions de l’article D. 645-17 du Vins rosés code rural et de l"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Touraine », non restreints à la dénomination « Touraine Mesland »."

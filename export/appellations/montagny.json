@@ -10,7 +10,7 @@
   "id_appellation": "205",
   "appellation": "Montagny"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -144,6 +144,11 @@
     "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas les titres alcoométriques volumiques totaux suivants : APPELLATION D’ORIGINE CONTRÔLEE, TITRE ALCOOMÉTRIQUE VOLUMIQUE MENTION TOTAL MAXIMAL AOC « Montagny » 13,5 % Vins susceptibles de bénéficier de la mention 14 % « premier cru » c",
     "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques oenologiques et traitements physiques - L’utilisation de morceaux de boi"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Montagny », non restreints à la dénomination « Montagny »."

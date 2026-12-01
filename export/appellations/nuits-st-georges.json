@@ -10,7 +10,7 @@
   "id_appellation": "212",
   "appellation": "Nuits-Saint-Georges"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -192,6 +192,11 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées, pour les vins rouges, dans la 7/16 Publié au BO du MASA du 27 février 2025 limite d’un taux de concentration de 10 % ; - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoom",
     "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 14 %. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru"
+   ]
   },
   "portee": "appellation"
  }

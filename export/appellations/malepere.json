@@ -10,7 +10,7 @@
   "id_appellation": "608",
   "appellation": "Malepère"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -211,6 +211,9 @@
     "yeux_max_par_pied": "GENERALES Les vignes sont taillées en taille courte avec un Conduite en gobelet maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte, avec un Conduite en cordon de Royat maximum de 10 yeux francs par pied, chaque courson portant un maximum de 2 yeux francs. DISPOSITIONS PARTICULIERE",
     "irrigation": "ale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D 645-4 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pie"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

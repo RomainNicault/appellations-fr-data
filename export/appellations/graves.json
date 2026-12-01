@@ -10,7 +10,7 @@
   "id_appellation": "37",
   "appellation": "Graves"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -239,6 +239,9 @@
     "degre_total_max_pct": "ion de 15 % ; - Les vins blancs secs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % ; - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 % ; - Pour les vins blancs avec sucres résiduels l’enrichissement par sucrage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum. Les vins blancs avec sucres résiduels présentent un titre alcoométrique volumique acquis minimum de 12 %. VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 55 hectolitres par hectare pour les vins rouges ; - 58 hectolitres par hectare pour les vins blancs secs ; - 40 hectolitres par hectare pour"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

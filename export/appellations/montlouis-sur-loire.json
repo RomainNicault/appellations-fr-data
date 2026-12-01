@@ -10,7 +10,7 @@
   "id_appellation": "94",
   "appellation": "Montlouis-sur-Loire"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -156,6 +156,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 5 grammes par litre et une teneur en acidité totale, exprimée en gramme d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). - Les vins mousseux élaborés par fermen",
     "elevage_min_mois": "consommateur à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage et au plus tôt le 30 septembre de l’année qui suit celle de la récolte. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés,"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

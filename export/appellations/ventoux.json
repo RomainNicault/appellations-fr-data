@@ -10,7 +10,7 @@
   "id_appellation": "278",
   "appellation": "Ventoux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -294,6 +294,11 @@
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d'enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d'un taux de concentration de 10 % ; - Pour l'élaboration des vins rosés, l’utilisation des charbons à usage œnologiques est autorisée chez le vinificateur, exclusivement sur les moûts issus de presse",
     "degre_total_max_pct": "MAASA le 12 novembre 2026 - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins blancs et rosés et 13,5 % pour les vins rouges. e) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie supérieure ou égale au produit du rendement visé au 1° du point VIII par la surface des vignes destinées à être vin"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

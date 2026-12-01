@@ -11,7 +11,7 @@
   "id_appellation": "2",
   "appellation": "Crémant d'Alsace"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -321,6 +321,9 @@
     "degre_total_max_pct": "rise de mousse, avant dégorgement et après enrichissement, ne dépassent pas, le titre alcoométrique volumique total de 13 %. e) - Capacité de cuverie de vinification Tout opérateur dispose d’une capacité de cuverie de vinification équivalente à 1,2 fois le volume de la récolte précédente. 8 f) - Entretien du chai et du matériel Le chai (sols et murs) et le matériel de vinification",
     "elevage_min_mois": "nsommateur qu'à l'issue d'une période d'élevage de 12 mois minimum à compter de la date de tirage. Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est déterm"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

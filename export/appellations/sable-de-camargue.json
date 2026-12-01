@@ -8,7 +8,7 @@
   "id_appellation": "1260",
   "appellation": "Sable de Camargue"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -228,6 +228,11 @@
     "yeux_max_par_pied": "nes sont taillées en taille courte avec un maximum de 8 coursons par pied et un maximum de 2 yeux francs par courson. DISPOSITIONS PARTICULIÈRES Les cépages cabernet franc N, cabernet-sauvignon N, chardonnay B, sauvignon B, syrah N, peuvent être taillés en taille « Guyot simple » avec un maximum de 12 yeux francs par pied : - dont 8 yeux francs maximum su",
     "irrigation": "e moyenne à la parcelle est fixée à 14000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 11500 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pied"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

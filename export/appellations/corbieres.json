@@ -10,7 +10,7 @@
   "id_appellation": "255",
   "appellation": "Corbières"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -331,6 +331,9 @@
     "yeux_max_par_pied": "un Conduite en gobelet. maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte : - soit avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux Conduite en cordon de Royat francs ; - soit avec un maximum de 10 coursons par pied, chaque courson portant au maxim",
     "irrigation": "s vins rouges et 9000 kilogrammes par hectare pour les vins blancs; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

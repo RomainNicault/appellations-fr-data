@@ -10,7 +10,7 @@
   "id_appellation": "4",
   "appellation": "Côtes de Toul"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -202,6 +202,9 @@
     "degre_total_max_pct": "ases liquides et solides. - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS TOTAL Vins gris 12 % Vins blancs 12,5 % Vins rouges 13 % f) - Matériel interdit - Les pressoirs continus sont interdits. 4 Publié au BO Agri du MAASA le 10 septembre 2026 - Les pompes centrifuges pour le transfert de la vendange sont interdites. g) - Capacité de la cuverie de vin",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. - Les vins blancs et gris présentent, après fermentation, une teneur en sucres fermentescibles (glucose + fructose) qui n’est pas supérieure de plus de 2 grammes par litre à la teneur en acidité totale exprimée en grammes d’acide tartr"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

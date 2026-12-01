@@ -10,7 +10,7 @@
   "id_appellation": "741",
   "appellation": "Saint-Mont"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -320,6 +320,9 @@
     "enrichissement": "ficateur concerné, pour la récolte considérée. − Les techniques soustractives d’enrichissement sont autorisées pour les vins rouges et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 % ; − Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 % pour les vins rouges",
     "degre_total_max_pct": "n œuvre est fixé à 10 % ; − Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 12,5 %, pour les vins blancs et rosés. e) - Capacité globale de cuverie Le chai dispose d’un volume de cuverie globale équivalent à 1,5 fois le produit de la surface en production en appellation d’origine par le rendement visé au 1°"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

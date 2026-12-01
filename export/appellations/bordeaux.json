@@ -12,7 +12,7 @@
   "id_appellation": "14",
   "appellation": "Bordeaux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -856,6 +856,11 @@
     "sucres_max_g_l": "sucres résiduels inférieure ou égale à 4 grammes par litre les variétés alvarinho B, floréal B, liliorila B, sauvignac B et souvignier gris sous réserve de la signature entre l’INAO, l’ODG et les opérateurs habilités concernés, d’une convention conforme à la convention cadre approuvée par le comité national compéte",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum. - Les vins blancs avec sucres fermentescibles présentent un titre alcoométrique volumique acquis minimum de 10 %. - Les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge » présentent un titre alcoométrique volumique acquis minimum de 11 %. 5 / 55 Publié au BO Agri du MAASA le 21 mai 2026 VIII. – Rendements, entrée en production 1°- Rendement a) - Le rendement visé à"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "clairet"
+   ]
   },
   "portee": "appellation"
  }

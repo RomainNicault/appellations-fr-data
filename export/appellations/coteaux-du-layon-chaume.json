@@ -10,7 +10,7 @@
   "id_appellation": "88",
   "appellation": "Coteaux du Layon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -151,6 +151,12 @@
     "degre_total_max_pct": "rage à sec ou par moût concentré rectifié ne peut avoir pour effet de porter le titre alcoométrique volumique total après enrichissement au-delà de 15 %. L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins est autorisé dans la limite d’une concentration de 10 % des volumes ainsi enrichis. Il peut permettre de porter le titre alcoométrique volumique total à un niveau de 18 %",
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins dont le titre alcoométrique volumique naturel est inférieur à 18 % présentent, après fermentation, un titre alcoométrique volumique acquis minimum de 11 %. VIII - Rendements, entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT MENTION (hectolitres par hectare) « Coteaux du"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "selection_grains_nobles",
+    "premier_cru"
+   ]
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Coteaux du Layon », non restreints à la dénomination « Coteaux du Layon Chaume »."

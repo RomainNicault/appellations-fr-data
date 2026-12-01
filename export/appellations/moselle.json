@@ -10,7 +10,7 @@
   "id_appellation": "690",
   "appellation": "Moselle"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -222,6 +222,9 @@
     "degre_total_max_pct": "is est interdite ; - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12,5 % ; - Les vins rosés et blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 12 %, à l’exception des vins blancs issus exclusivement du cépage müller-thurgau B dont le titre alcoométrique volumique total ne dépasse pas 11 %.",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) qui n’est pas supérieure de plus de 2 grammes par litre à la teneur en acidité totale exprimée en grammes d’acide tartrique par litre, dans la limite maximale de 8 grammes par litre. Les lots de vins rosés prêts à être commercialisés en vrac ou au stade du conditionnement prése"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

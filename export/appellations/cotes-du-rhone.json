@@ -10,7 +10,7 @@
   "id_appellation": "275",
   "appellation": "Côtes du Rhône"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -501,6 +501,11 @@
     "enrichissement": "ratiques œnologiques et traitements physiques. - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges, dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique est autorisée chez le vinificateur, exclusivement sur les moûts issus de presse e",
     "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5 %. e) - Matériel utilisé pour l’élaboration des vins. Le matériel utilisé pour l’élaboration des vins ne doit pas affecter le potentiel qualitatif. Ce matériel pour l’élaboration des vins peut faire l’objet d’une classification des opérateurs selon les modalité"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

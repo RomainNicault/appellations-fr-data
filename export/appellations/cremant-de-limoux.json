@@ -10,7 +10,7 @@
   "id_appellation": "250",
   "appellation": "Crémant de Limoux"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -183,6 +183,9 @@
     "enrichissement": "ceaux de bois est interdite. - Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique acquis de 13 %. e) - Capacité globale de la cuverie Tout opérateur dispose d’une capacité de cuverie de vinification équivalente à 1,2 fois le volume vinifié au cours de la récolte précédente, à surface égale. f) - Et",
     "elevage_min_mois": "r qu’à l’issue d’une période minimale d’élevage de 12 mois à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d’élevage est déterminée à"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

@@ -10,7 +10,7 @@
   "id_appellation": "297",
   "appellation": "Côtes de Provence"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -342,6 +342,9 @@
     "irrigation": "le moyenne à la parcelle est fixée à 8500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7000 kilogrammes par hectare et à 6500 kilogrammes par hectare pour les parc",
     "enrichissement": "e passage entre l’Italie, l’Espagne et la Vallée du Rhône, contribua autant à l’enrichissement des savoir-faire qu’à l’introduction de nouvelles variétés qui se marièrent aux variétés locales plus anciennes. La proximité de la mer avec la présence de ports de commerce, tels ceux de Saint-Tropez et de Toulon, a également favorisé l’exportation de ces vi"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation_mere",
   "avertissement": "Champs du cahier de l'appellation mère « Côtes de Provence », non restreints à la dénomination « Côtes de Provence Ste-Victoire »."

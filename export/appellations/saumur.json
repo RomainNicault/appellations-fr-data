@@ -12,7 +12,7 @@
   "id_appellation": "110",
   "appellation": "Saumur"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -81,6 +81,11 @@
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins tranquilles rosés présentent un titre alcoométrique volumique acquis minimum de 10 %. Publié au BO Agri du MAASA le 21 mai 2026 c) - Titre alcoométrique volumique acquis maximum Les vins de base destinés à l’élaboration des vins mousseux susceptibles de bénéficier de l’appellation d’origine contrôlée et obtenus en l’absence d’enrichissement présentent un titre alcoométrique volumique acq",
     "elevage_min_mois": "OMPLEMENTAIRE A l’issue de la période d’élevage, à partir du 15 janvier de Vins tranquilles blancs et rouges l’année qui suit celle de la récolte A l’issue de la période d’élevage minimale de 9 mois à Vins mousseux blancs et rosés compter de la date de tirage Dénomination géographique complémentaire A l’issue de la période d’élevage, à partir du 1er juin de « Puy-Notre-Dame » l’année qui suit ce"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

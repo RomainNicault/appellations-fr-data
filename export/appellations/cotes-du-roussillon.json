@@ -10,7 +10,7 @@
   "id_appellation": "258",
   "appellation": "Côtes du Roussillon"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -305,6 +305,11 @@
     "irrigation": "le moyenne à la parcelle est fixée à 9000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D.645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7200 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pieds",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre ; - Les lots de vins prêts à être commercialisés en vrac ou conditionnés présentent une teneur en sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES APPELLATION D’ORIGINE CONTRÔLEE"
    }
+  },
+  "mentions": {
+   "valeurs": [
+    "primeur"
+   ]
   },
   "portee": "appellation"
  }

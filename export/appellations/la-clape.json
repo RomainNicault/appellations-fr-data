@@ -10,7 +10,7 @@
   "id_appellation": "831",
   "appellation": "La Clape"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -192,6 +192,9 @@
     "yeux_max_par_pied": "ers yeux francs. Les vignes sont taillées en taille courte, à coursons, avec un maximum de 10 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Les cépages syrah N et roussanne B peuvent être taillés en taille guyot simple, avec un maximum de 9 yeux francs par pied, dont, après ébourgeonnage, au stade fermeture de la grappe, 5 yeux fr",
     "irrigation": "arcelle est fixée à : a) Vins rouges : - 7000 kilogrammes par hectare Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à : - 5500 kilogrammes par hectare b) Vins blancs - 8500 kilogrammes par hectar"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

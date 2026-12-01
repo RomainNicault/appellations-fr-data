@@ -10,7 +10,7 @@
   "id_appellation": "828",
   "appellation": "Duché d'Uzès"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -282,6 +282,9 @@
     "yeux_max_par_pied": "de la récolte ; - Les vignes sont taillées en taille courte à coursons, avec un maximum de 12 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs ; - Les cépages Syrah N et Viognier B peuvent être conduits en taille longue avec un maximum de 10 yeux par pied dont 6 au maximum sur le long bois et 2 coursons portant au maximum 2 yeux fran",
     "irrigation": "le moyenne à la parcelle est fixée à 8000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants Le pourcentage de pieds de vigne mo"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

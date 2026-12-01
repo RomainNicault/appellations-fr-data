@@ -10,7 +10,7 @@
   "id_appellation": "156",
   "appellation": "Chénas"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -151,6 +151,9 @@
     "enrichissement": "tilisation de morceaux de bois est interdite ; - Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 10 % ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13 %. e) - Capacité de cuverie La capacité de cuverie est au moins équivalente au",
     "degre_total_max_pct": "taux de concentration de 10 % ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13 %. e) - Capacité de cuverie La capacité de cuverie est au moins équivalente au produit de la surface en production en appellation d’origine contrôlée par le rendement fixé au 1° du point VIII. f) - Maîtrise de la température - Le chai de vinification présente l"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

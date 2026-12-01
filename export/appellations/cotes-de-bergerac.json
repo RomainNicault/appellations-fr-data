@@ -11,7 +11,7 @@
   "id_appellation": "12",
   "appellation": "Côtes de Bergerac"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -289,6 +289,9 @@
     "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum Les vins blancs présentent un titre alcoométrique volumique acquis minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 55 Vins rouges 50 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et d",
     "elevage_min_mois": "es conditions de production une durée d’élevage d’au moins 12 mois, dont au moins 2 mois en bouteilles, les producteurs se fixent pour objectif de mieux sauvegarder la qualité et la spécificité du produit et par conséquent la réputation de l’appellation d’origine co"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

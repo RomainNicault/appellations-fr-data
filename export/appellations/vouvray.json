@@ -10,7 +10,7 @@
   "id_appellation": "119",
   "appellation": "Vouvray"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -156,6 +156,9 @@
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; Vins tranquilles secs - une teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). c) - Pratiques",
     "elevage_min_mois": "BO du MASA le 7 décembre 2023 période d’élevage de 12 mois au moins à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est dét"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }

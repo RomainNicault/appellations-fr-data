@@ -10,7 +10,7 @@
   "id_appellation": "733",
   "appellation": "Picpoul de Pinet"
  },
- "date_export": "2026-12-01T09:03:55+00:00",
+ "date_export": "2026-12-01T09:34:13+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -133,6 +133,9 @@
     "yeux_max_par_pied": "ers yeux francs. Les vignes sont taillées en taille courte, à coursons, avec un maximum de 10 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. c) - Règles de palissage et de hauteur de feuillage - Pour les vignes conduites en mode « palissage plan relevé », la hauteur de feuillage palissé doit être au minimum égale à 0,45 fois l’écar",
     "irrigation": "charge maximale moyenne est fixée à 10000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 8500 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pied"
    }
+  },
+  "mentions": {
+   "valeurs": []
   },
   "portee": "appellation"
  }
