@@ -10,7 +10,7 @@
   "id_appellation": "831",
   "appellation": "La Clape"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -191,7 +191,8 @@
      "taille courte"
     ],
     "yeux_max_par_pied": 10,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "elevage_echeance": "jusqu’au 15 août de l’année suivant celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "e de conduite a) - Densité de plantation Les parcelles de vignes présentent une densité minimale à la plantation de 4400 pieds par hectare ; leur écartement entre les rangs ne peut être supérieur à 2,50 mètres et chaque pied dispose d’une superficie maximale de 2,25 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds s",

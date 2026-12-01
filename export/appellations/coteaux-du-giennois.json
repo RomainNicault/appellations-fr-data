@@ -10,7 +10,7 @@
   "id_appellation": "125",
   "appellation": "Coteaux du Giennois"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -188,7 +188,8 @@
     "sucres_max_g_l": {
      "min": 2.5,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1° - Modes de conduite a) Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5 700 pieds à l’hectare avec un écartement entre les rangs de 1,40 mètre maximum. L’écartement entre les pieds sur un même rang est compris entre 0,80 mètre et 1,25 mètre. b) Règles de taille. Les vignes sont taillées selon les techniques suivantes : CÉPAGES RÈGLES DE TA",

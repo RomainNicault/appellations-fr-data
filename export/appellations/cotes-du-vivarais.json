@@ -10,13 +10,13 @@
   "id_appellation": "289",
   "appellation": "Côtes du Vivarais"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Côtes du Vivarais",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "2d9a3ab2-ed48-4059-ae9b-c2727a5234bb",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2d9a3ab2-ed48-4059-ae9b-c2727a5234bb",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2d9a3ab2-ed48-4059-ae9b-c2727a5234bb/telechargement",
@@ -141,6 +141,10 @@
       {
        "nom": "clairette",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
       }
      ]
     }
@@ -198,7 +202,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Côtes du Vivarais », non restreints à la dénomination « Côtes du Vivarais »."
+  "portee": "appellation"
  }
 }

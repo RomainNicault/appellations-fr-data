@@ -10,7 +10,7 @@
   "id_appellation": "292",
   "appellation": "Bandol"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -320,6 +320,7 @@
     "yeux_max_par_pied": 8,
     "irrigation": "autorisee",
     "enrichissement": "interdit",
+    "elevage_echeance": "jusqu’au 1er mars de l’année qui suit celle de la récolte",
     "elevage_min_mois": 18
    },
    "brut": {

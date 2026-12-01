@@ -10,7 +10,7 @@
   "id_appellation": "255",
   "appellation": "Corbières"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -241,6 +241,10 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
        "nom": "marselan",
        "couleur_baie": "N"
       },
@@ -254,6 +258,10 @@
       },
       {
        "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
        "couleur_baie": "B"
       },
       {
@@ -275,10 +283,6 @@
       {
        "nom": "terret blanc",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "terret noir",
-       "couleur_baie": "N"
       },
       {
        "nom": "vermentino",

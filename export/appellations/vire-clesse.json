@@ -10,7 +10,7 @@
   "id_appellation": "246",
   "appellation": "Viré-Clessé"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -106,7 +106,7 @@
        "couleur_baie": "G"
       },
       {
-       "nom": "les variétés melon",
+       "nom": "melon",
        "couleur_baie": "B"
       },
       {
@@ -174,7 +174,8 @@
     "degre_acquis_min_pct": {
      "min": 14.0,
      "max": 14.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er février de l’année qui suit celle de la récolte Les vins font l’objet d’un éle"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 7000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",

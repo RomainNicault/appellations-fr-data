@@ -10,7 +10,7 @@
   "id_appellation": "1020",
   "appellation": "Tursan"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -81,6 +81,10 @@
      "Landes"
     ],
     "communes": [
+     "COMMUNES DONT LE TERRITOIRE",
+     "DANS SA TOTALITÉ",
+     "APPARTIENT À L’AIRE GÉOGRAPHIQUE",
+     "Ségos",
      "Aubagnan",
      "Bahus-Soubiran",
      "Bats-Tursan",
@@ -117,7 +121,7 @@
      "Pimbo",
      "Renung"
     ],
-    "n_communes": 35
+    "n_communes": 39
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes : COMMUNES DONT LE TERRITOIRE, DANS SA TOTALITÉ, APPARTIENT À L’AIRE GÉOGRAPHIQUE - Dans le département du Gers : Ségos ; - Dans le département des Landes : Aubagnan, Bahus-Soubiran, Bats-Tursan, Buanes, Castelnau- Tursan, Classun, Clèdes, Coudures, Eugénie-les-Bains, Fargues, Geaune, Latrille, Lauret, Mauries, Miramont-Sensacq, , Montsoué, Payros-Cazautets, Pécorade, Puyol-Cazalet, Saint-Agnet, Saint- Loubouer, Sarraziet, Sarron, Serres-Gaston, Sorbets, Urgons, Vielle-Tursan. COMMUNES DONT LE TERRITOIRE APPARTIENT, POUR PARTIE, À L’AIRE GÉOGRAPHIQUE Dans le département des Landes : Aire-sur-l'Adour, Arboucave, Duhort-Bachen, Eyres-Moncube, Larrivière, Montgaillard, Pimbo, Renung. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire de production ainsi approuvées."
   },

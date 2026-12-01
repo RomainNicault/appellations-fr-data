@@ -10,13 +10,13 @@
   "id_appellation": "71",
   "appellation": "Saint-Julien"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Saint-Julien",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "c17fe7fc-3afa-439b-9444-3f5d5fee5659",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c17fe7fc-3afa-439b-9444-3f5d5fee5659",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c17fe7fc-3afa-439b-9444-3f5d5fee5659/telechargement",
@@ -151,7 +151,8 @@
     "sucres_max_g_l": {
      "min": 2.0,
      "max": 13.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er juin de l’année qui suit la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "° - Modes de conduite : a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 7 000 pieds à l’hectare. - Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 1, 50 mètre, et un écartement entre les pieds sur un même rang inférieur à 0, 80 mètre. b) - Règles de taille. La taille est effectuée au plus tard au stade feuilles étal",
@@ -167,7 +168,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Saint-Julien », non restreints à la dénomination « St-Julien »."
+  "portee": "appellation"
  }
 }

@@ -54,5 +54,20 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(inutiles, [])
 
 
+class PorteeMereTest(unittest.TestCase):
+    def test_denomination_sans_champs_de_la_mere(self):
+        ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',
+                 'qualite': '{}'}
+        out = table.omettre_portee_mere(ligne)
+        self.assertIsNone(out['n_communes'])
+        self.assertIsNone(out['cepages'])
+        self.assertEqual(out['irrigation'], 'interdite')
+        self.assertIn('n_communes', __import__('json').loads(out['qualite'])['omis_portee_mere'])
+
+    def test_appellation_propre_inchangee(self):
+        ligne = {'_portee': 'appellation', 'n_communes': 18, 'qualite': '{}'}
+        self.assertEqual(table.omettre_portee_mere(dict(ligne))['n_communes'], 18)
+
+
 if __name__ == '__main__':
     unittest.main()

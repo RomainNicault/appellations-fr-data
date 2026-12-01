@@ -10,7 +10,7 @@
   "id_appellation": "295",
   "appellation": "Coteaux d'Aix-en-Provence"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -81,10 +81,57 @@
      "Var"
     ],
     "communes": [
+     "Aix-en-Provence",
+     "Alleins",
+     "Aurons",
+     "La Barben",
+     "Les Baux-de-Provence",
+     "Berre-l’Etang",
+     "Charleval",
+     "Châteauneuf-les-Martigues",
+     "Cornillon-Confoux",
+     "Coudoux",
+     "Eguilles",
+     "Ensuès-la-Redonne",
+     "Eygalières",
+     "Eyguières",
+     "La Fare-les-Oliviers",
+     "Fontvielle",
+     "Gignac-la-Nerthe",
+     "Istres",
+     "Jouques",
+     "Lamanon",
+     "Lambesc",
+     "Lançon-Provence",
+     "Mallemort",
+     "Martigues",
+     "Maussane-les-Alpilles",
+     "Meyrargues",
+     "Mouriès",
+     "Paradou",
+     "Pelissanne",
+     "Peyrolles-en-Provence",
+     "Port-deBouc",
+     "Le Puy-Sainte-Réparade",
+     "Rognac",
+     "Rognes",
+     "Saint-Cannat",
+     "Saint-Chamas",
+     "Saint-Estève-Janson",
+     "Saint-Etienne-du-Grès",
+     "Saint-Marc-Jaumegarde",
+     "Saint-Mitre-les-Remparts",
+     "Saint-Rémy-de-Provence",
+     "Salon-de-Provence",
+     "Vauvenargues",
+     "Velaux",
+     "Venelles",
+     "Ventabren",
+     "Vernègues",
      "Artigues",
      "Rians"
     ],
-    "n_communes": 2
+    "n_communes": 49
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2019 : - Dans le département des Bouches-du-Rhône : Aix-en-Provence, Alleins, Aurons, La Barben, Les Baux-de-Provence, Berre-l’Etang, Charleval, Châteauneuf-les-Martigues, Cornillon-Confoux, Coudoux, Eguilles, Ensuès-la-Redonne, Eygalières, Eyguières, La Fare-les-Oliviers, Fontvielle, Gignac-la-Nerthe, Istres, Jouques, Lamanon, Lambesc, Lançon-Provence, Mallemort, Martigues, Maussane-les-Alpilles, Meyrargues, Mouriès, Paradou, Pelissanne, Peyrolles-en-Provence, Port- deBouc, Le Puy-Sainte-Réparade, Rognac, Rognes, Saint-Cannat, Saint-Chamas, Saint-Estève- Janson, Saint-Etienne-du-Grès, Saint-Marc-Jaumegarde, Saint-Mitre-les-Remparts, Saint- Rémy-de-Provence, Salon-de-Provence, Vauvenargues, Velaux, Venelles, Ventabren, Vernègues ; - Dans le département du Var : Artigues, Rians."
   },
@@ -260,7 +307,8 @@
     "sucres_max_g_l": {
      "min": 4.0,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 avril de l’année qui suit celle de la récolte "
    },
    "brut": {
     "ecartement_rangs_max_m": "pliant les distances d’inter-rang et d’espacement entre les pieds. L’écartement entre les rangs est inférieur ou égal à 2,50 mètres et l’écartement entre les pieds sur un même rang est supérieur ou égal à 0,80 mètre. b) - Règles de taille. - Les vignes sont taillées en taille courte (conduite en gobelet ou cordon de Royat). - Chaque pied porte au maximum 8 coursons à un ou 2 yeux fra",

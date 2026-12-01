@@ -17,7 +17,7 @@
   "id_appellation": "100",
   "appellation": "Muscadet Sèvre et Maine"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -169,7 +169,8 @@
     "yeux_max_par_pied": 12,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 12.0
+    "degre_total_max_pct": 12.0,
+    "elevage_echeance": "jusqu’au 1er octobre de la 2ème année qui suit celle de la récolte et se trouvent encore sur leur"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. L’écartement entre les rangs est inférieur ou égal à 2,20 mètres et l’écartement entre les pieds sur un même rang est compris entre 0,90 mètre et 1,10 mètre. b) - Règles de taille DISPOSITIONS GENERALES Les vignes sont taillées avec un maximum de",

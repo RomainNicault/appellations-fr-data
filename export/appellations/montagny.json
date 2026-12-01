@@ -10,13 +10,13 @@
   "id_appellation": "205",
   "appellation": "Montagny"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Montagny",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "a6d08a6a-3210-42d2-8c23-0869f0c8fd25",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a6d08a6a-3210-42d2-8c23-0869f0c8fd25",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a6d08a6a-3210-42d2-8c23-0869f0c8fd25/telechargement",
@@ -138,7 +138,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 3.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er février de l’année qui suit celle de la récolte Les vins font l’objet d’un éle"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",
@@ -155,7 +156,6 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Montagny », non restreints à la dénomination « Montagny »."
+  "portee": "appellation"
  }
 }

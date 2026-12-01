@@ -11,7 +11,7 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -148,6 +148,10 @@
       {
        "nom": "grenache",
        "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
       }
      ],
      "accessoires": [
@@ -160,6 +164,10 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "chenin",
        "couleur_baie": "B"
       },
@@ -168,7 +176,7 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "chardonnay",
+       "nom": "susceptibles de bénéficier de la mauzac",
        "couleur_baie": "B"
       }
      ]
@@ -226,6 +234,7 @@
     "irrigation": "autorisee",
     "enrichissement": "encadre",
     "degre_total_max_pct": 13.0,
+    "elevage_echeance": "jusqu’au 15 avril de l’année suivant celle de la récolte",
     "elevage_min_mois": 2
    },
    "brut": {

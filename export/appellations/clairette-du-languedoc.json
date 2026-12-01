@@ -10,13 +10,13 @@
   "id_appellation": "253",
   "appellation": "Clairette du Languedoc"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Clairette du Languedoc",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "7b3c14e3-4105-489a-91a6-3e8b7ee78017",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017/telechargement",
@@ -44,7 +44,6 @@
  },
  "champs": {
   "segment": "groupe_non_isole",
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Clairette du Languedoc », non restreints à la dénomination « Clairette du Languedoc »."
+  "portee": "appellation"
  }
 }

@@ -10,13 +10,13 @@
   "id_appellation": "165",
   "appellation": "Corton"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Corton",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "7b3c14e3-4105-489a-91a6-3e8b7ee78017",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7b3c14e3-4105-489a-91a6-3e8b7ee78017/telechargement",
@@ -176,7 +176,8 @@
     "yeux_max_par_pied": 8,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 14.5
+    "degre_total_max_pct": 14.5,
+    "elevage_echeance": "jusqu’au 15 juin de l’année qui suit celle de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 9000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,25 mètre, et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,50 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à",
@@ -193,7 +194,6 @@
     "grand_cru"
    ]
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Corton », non restreints à la dénomination « Corton »."
+  "portee": "appellation"
  }
 }

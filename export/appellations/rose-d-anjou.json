@@ -10,7 +10,7 @@
   "id_appellation": "106",
   "appellation": "Rosé d'Anjou"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -192,6 +192,10 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
        "nom": "vidoc",
        "couleur_baie": "N"
       },
@@ -210,10 +214,6 @@
       {
        "nom": "voltis",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "piquepoul noir",
-       "couleur_baie": "N"
       }
      ],
      "principaux": [

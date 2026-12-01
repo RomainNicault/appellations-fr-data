@@ -10,7 +10,7 @@
   "id_appellation": "1098",
   "appellation": "Boutenac"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -152,8 +152,7 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 4.0
-    },
-    "elevage_min_mois": 2
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "gnoble a) Densité de plantation. DISPOSITION GENERALE Les vignes présentent une densité minimale de 4400 pieds à l’hectare. L’écartement entre rangs ne peut être supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,25 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds sur un même",
@@ -163,8 +162,7 @@
     "modes_taille": "Règles de taille. CONDUITE DE LA VIGNE, CÉPAGES RÈGLES DE TAILLE DISPOSITIONS GENERALES Les vignes sont taillées en taille courte avec un Conduite en gobelet. maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte : - soit avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux Conduite en cordon de Royat francs ; - soit avec un maximum de 10 coursons par pied, chaque courson portant au maximum 1 œil franc. DISPOSIT",
     "yeux_max_par_pied": "un Conduite en gobelet. maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte : - soit avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux Conduite en cordon de Royat francs ; - soit avec un maximum de 10 coursons par pied, chaque courson portant au maxim",
     "irrigation": "imale moyenne à la parcelle est fixée à 7000 kilogrammes par hectare. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5500 kilogrammes par hectare. e) Seuils de manquants. Le pourcentage de pieds",
-    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 3 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %; - inférieure ou égale à 4 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est supérieur à 14 %. d) Pratiques",
-    "elevage_min_mois": "tiques culturales (récolte manuelle) et élevage (1 an obligatoire dont 2 mois en bouteille pour affiner les vins), contribuent à l’obtention d’un produit original, remarqué au sein des « Corbières » par une reconnaissance en appellation d’origine contrôlée en 2005. En intégran"
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 3 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %; - inférieure ou égale à 4 grammes par litre, pour les vins dont le titre alcoométrique volumique naturel est supérieur à 14 %. d) Pratiques"
    }
   },
   "mentions": {

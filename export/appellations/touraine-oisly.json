@@ -10,7 +10,7 @@
   "id_appellation": "113",
   "appellation": "Touraine"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -268,6 +268,10 @@
      "couleurs": [],
      "sous_convention": [
       {
+       "nom": "pineau d’aunis",
+       "couleur_baie": "N"
+      },
+      {
        "nom": "grolleau",
        "couleur_baie": "N"
       }
@@ -358,6 +362,10 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "susceptibles de bénéficier de la gamay",
+       "couleur_baie": "N"
+      },
+      {
        "nom": "grolleau",
        "couleur_baie": "N"
       },
@@ -388,6 +396,10 @@
       {
        "nom": "orbois",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "côt",
+       "couleur_baie": "N"
       },
       {
        "nom": "sauvignon",
@@ -520,6 +532,7 @@
      "min": 2.0,
      "max": 9.0
     },
+    "elevage_echeance": "jusqu’au 30 avril de l’année qui suit celle de la récolte",
     "elevage_min_mois": 9
    },
    "brut": {

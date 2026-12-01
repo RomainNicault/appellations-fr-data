@@ -70,5 +70,32 @@ class RegleTest(unittest.TestCase):
         self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'sec', 'tranquille'], 'rose': ['mousseux'], 'rouge': ['tranquille']})
 
 
+class JustesseTest(unittest.TestCase):
+    """Défauts relevés à la relecture du 01/12/2026 (30 cahiers) : un cas témoin par cause."""
+
+    def test_communes_sans_aire_de_proximite(self):
+        # Moselle : 18 communes ; les 7 de l'aire de proximité immédiate ne comptent pas.
+        txt = ("1. Aire géographique Le périmètre englobe le territoire des communes suivantes : - Dans le département de Meurthe-et-Moselle : Arnaville "
+               "- Dans le département de Moselle : Ancy-Dornot, Ars-sur-Moselle, Jussy. 2. Aire parcellaire Les parcelles sont délimitées. "
+               "3. Aire de proximité immédiate Le territoire des communes suivantes du département de Moselle : Ay-sur-Moselle, Malling, Marsal.")
+        self.assertEqual(champs.aires(txt)['communes'], ['Arnaville', 'Ancy-Dornot', 'Ars-sur-Moselle', 'Jussy'])
+
+    def test_commune_a_article_minuscule(self):
+        # Saint-Sardos : « le Burgaud » ne doit pas faire rejeter tout le département.
+        txt = "1°- Aire géographique Le territoire des communes suivantes : - Département de la Haute-Garonne : Bellesserre, le Burgaud, Lagraulet-Saint-Nicolas ; - Département de Tarn-et-Garonne : Beaupuy, Belbèse."
+        self.assertEqual(champs.aires(txt)['n_communes'], 5)
+
+    def test_cepages_prefixes_empiles(self):
+        liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')
+        self.assertEqual([c['nom'] for c in liste], ['aligoté', 'chenin', 'arinarnoa', 'sémillon', 'brun argenté'])
+
+    def test_elevage_echeance_datee_et_sous_durees(self):
+        v = champs.regles('CHAPITRE Ier Les vins font l’objet d’un élevage au moins jusqu’au 31 mars de l’année qui suit celle de la récolte. CHAPITRE II')['valeurs']
+        self.assertNotIn('elevage_min_mois', v)
+        self.assertIn('31 mars', v['elevage_echeance'])
+        v = champs.regles('CHAPITRE Ier Les vins font l’objet d’un élevage de douze mois minimum. Le délai de conservation en bouteilles sur lies ne peut être inférieur à 9 mois. CHAPITRE II')['valeurs']
+        self.assertEqual(v['elevage_min_mois'], 12)
+
+
 if __name__ == '__main__':
     unittest.main()

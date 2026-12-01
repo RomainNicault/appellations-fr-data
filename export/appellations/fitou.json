@@ -10,7 +10,7 @@
   "id_appellation": "261",
   "appellation": "Fitou"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -149,7 +149,8 @@
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "elevage_echeance": "jusqu’au 15 avril de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entr",

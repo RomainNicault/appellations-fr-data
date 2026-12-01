@@ -10,13 +10,13 @@
   "id_appellation": "254",
   "appellation": "Collioure"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Collioure",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "5e47eafe-fe6c-4ea2-a395-34477a2325b8",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5e47eafe-fe6c-4ea2-a395-34477a2325b8/telechargement",
@@ -44,7 +44,6 @@
  },
  "champs": {
   "segment": "groupe_non_isole",
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Collioure », non restreints à la dénomination « Collioure »."
+  "portee": "appellation"
  }
 }

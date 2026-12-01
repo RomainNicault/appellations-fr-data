@@ -189,6 +189,25 @@ def appliquer_corrections(lignes, corrections):
     return lignes, inutiles
 
 
+# Champs que l'extraction lit dans le cahier de l'appellation mère entier : faux pour une dénomination complémentaire (relecture du 01/12/2026 :
+# degrés 18 faux sur 29, communes 26 sur 29, élevage 12 sur 15, cépages et types 9 faux). Non publiés tant qu'aucune lecture propre à la dénomination n'existe.
+CHAMPS_MERE_OMIS = ('cepages', 'types', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct',
+                    'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles')
+
+
+def omettre_portee_mere(ligne):
+    """Vide les champs mère-seulement d'une dénomination (portée appellation_mere) et le note dans `qualite`."""
+    if ligne.get('_portee') != 'appellation_mere':
+        return ligne
+    omis = [c for c in CHAMPS_MERE_OMIS if ligne.get(c) is not None]
+    for c in omis:
+        ligne[c] = None
+    q = json.loads(ligne['qualite'])
+    q['omis_portee_mere'] = omis
+    ligne['qualite'] = json.dumps(q, ensure_ascii=False)
+    return ligne
+
+
 def construire_lignes(export=EXPORT):
     identite = lire_json('appellations.json')
     faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
@@ -264,6 +283,7 @@ def construire_lignes(export=EXPORT):
                 'rendement_effectif_hl_ha': dm and dm['rendement'], 'douanes_campagnes': dm and dm['campagnes'],
                 'douanes_perimetre': 'appellation_et_denominations' if dm else None,
                 '_portee': (champs or {}).get('portee')})
+    lignes = [omettre_portee_mere(l) for l in lignes]
     lignes, inutiles = appliquer_corrections(lignes, lire_corrections())
     for slug, champ in inutiles:
         print('correction inutile (valeur déjà identique) :', slug, champ)

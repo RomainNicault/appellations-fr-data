@@ -11,13 +11,13 @@
   "id_appellation": "109",
   "appellation": "Sancerre"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Sancerre",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "c5b06e73-5c8e-40fc-81cb-26d1b8a0135a",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c5b06e73-5c8e-40fc-81cb-26d1b8a0135a",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c5b06e73-5c8e-40fc-81cb-26d1b8a0135a/telechargement",
@@ -184,7 +184,8 @@
     "sucres_max_g_l": {
      "min": 2.5,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 6100 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 1,30 mètre et un écartement entre les pieds sur un même rang inférieur à 0,80 mètre et supérieur à 1,25 mètre. b) - Règles de taille. Les vignes sont taillées : - soit en t",
@@ -200,7 +201,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Sancerre », non restreints à la dénomination « Sancerre »."
+  "portee": "appellation"
  }
 }

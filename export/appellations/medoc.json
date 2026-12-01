@@ -10,7 +10,7 @@
   "id_appellation": "53",
   "appellation": "Médoc"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -156,7 +156,7 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "des variétés alvarinho",
+       "nom": "alvarinho",
        "couleur_baie": "B"
       },
       {
@@ -204,7 +204,7 @@
        "couleur_baie": "N"
       },
       {
-       "nom": "des variétés arinarnoa",
+       "nom": "arinarnoa",
        "couleur_baie": "N"
       },
       {
@@ -255,7 +255,8 @@
      "cordon"
     ],
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.5
+    "degre_total_max_pct": 13.5,
+    "elevage_echeance": "jusqu’au 31 mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "PM. 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. L’écartement entre les rangs est inférieur ou égal à 2 mètres. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,70 mètre. b) - Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuilles é",

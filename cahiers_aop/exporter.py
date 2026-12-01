@@ -110,7 +110,7 @@ def main():
                           pno_en_tete_pdf=(r1.get('controle_pdf') or {}).get('pno_en_tete'))
         elif r2 and r2.get('retenu'):
             b = r2['retenu']
-            cahier = dict(methode='passe2_titre_pdf', recherche=b['cible'], via='mere' if b['cible'] == r2.get('mere') else 'nom',
+            cahier = dict(methode='passe2_titre_pdf', recherche=b['cible'], via='mere' if b['cible'] == r2.get('mere') and CHM.n(b["cible"]) != CHM.n(j["nom"]) else 'nom',
                           bo_uuid=uuid_of(b['url']), page_url=b['url'], pdf_url=b['url'] + '/telechargement', type_bo='Cahier des charges',
                           date_bo=b['date_bo'], objet=b['objet'], groupe=None,
                           acte=dict(date=b['date'] or None, date_source='titre_pdf' if b['date'] else 'date_bo', legifrance=[]),

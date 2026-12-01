@@ -10,13 +10,13 @@
   "id_appellation": "252",
   "appellation": "Clairette de Bellegarde"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Clairette de Bellegarde",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-302391de-0e09-4b5c-95d4-ddadcaf4ebeb/telechargement",
@@ -140,7 +140,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Clairette de Bellegarde », non restreints à la dénomination « Clairette de Bellegarde »."
+  "portee": "appellation"
  }
 }

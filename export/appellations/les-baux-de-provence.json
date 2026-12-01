@@ -10,7 +10,7 @@
   "id_appellation": "301",
   "appellation": "Les Baux de Provence"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -245,7 +245,8 @@
     "sucres_max_g_l": {
      "min": 4.0,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er avril de l’année qui suit celle de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds par hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 2,50 mètres et un écartement entre les pieds sur un même rang supérieur ou égal à 0,80 mètre. b) - Règles de taille. - Les vignes sont taillées en taille courte (conduite en",

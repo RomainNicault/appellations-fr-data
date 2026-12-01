@@ -10,7 +10,7 @@
   "id_appellation": "1018",
   "appellation": "Haut-Poitou"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -140,6 +140,10 @@
       },
       {
        "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cabernet franc",
        "couleur_baie": "N"
       }
      ]

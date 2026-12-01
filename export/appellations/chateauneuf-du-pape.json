@@ -10,13 +10,13 @@
   "id_appellation": "267",
   "appellation": "Châteauneuf-du-Pape"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Châteauneuf-du-Pape",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "dc972687-14a5-4be7-96fd-a01742f70956",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc972687-14a5-4be7-96fd-a01742f70956",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-dc972687-14a5-4be7-96fd-a01742f70956/telechargement",
@@ -228,7 +228,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Châteauneuf-du-Pape », non restreints à la dénomination « Châteauneuf-du-Pape »."
+  "portee": "appellation"
  }
 }

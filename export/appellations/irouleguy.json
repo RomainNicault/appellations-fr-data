@@ -10,7 +10,7 @@
   "id_appellation": "41",
   "appellation": "Irouléguy"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -222,7 +222,8 @@
      "cordon"
     ],
     "irrigation": "autorisee",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "elevage_echeance": "jusqu’au 1er janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ble 1°- Modes de conduite a)- Densité de plantation - Les vignes présentent une densité minimale de 4 000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieurs à 2,50 mètres. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre. Ces dispositions ne s’appliquent pas aux parcelles de vigne plantées en terr",

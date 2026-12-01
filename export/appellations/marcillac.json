@@ -10,7 +10,7 @@
   "id_appellation": "51",
   "appellation": "Marcillac"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -156,7 +156,8 @@
     "yeux_max_par_pied": 17,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "elevage_echeance": "jusqu’au 15 janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ation A l’exception des vignes plantées en terrasses, les vignes présentent une densité minimale à la plantation de 4 000 pieds à l’hectare. L’écartement entre les rangs est inférieur ou égal à 2,50 mètres. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,85 mètre et inférieur ou égal à 1,25 mètre. Pour les vignes plantées en terrasse avec au moins deux rangs, c",

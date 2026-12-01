@@ -10,7 +10,7 @@
   "id_appellation": "293",
   "appellation": "Bellet ou Vin de Bellet"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -147,6 +147,10 @@
        "couleur_baie": "B"
       },
       {
+       "nom": "blanqueiron",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "clairette",
        "couleur_baie": "B"
       },
@@ -160,10 +164,6 @@
       },
       {
        "nom": "vermentino",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "blanqueiron",
        "couleur_baie": "B"
       },
       {
@@ -218,7 +218,7 @@
      "min": 3.0,
      "max": 3.0
     },
-    "elevage_min_mois": 12
+    "elevage_echeance": "jusqu’au 1er mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "1°- Modes de conduite a) - Densité de plantation 2/12 Les vignes présentent une densité minimale à la plantation de 5000 pieds à l’hectare. Chaque pied dispose d’une superficie maximale de 2 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds. L'écartement entre les rangs est inférieur ou égal à 2 mètres et l’écartemen",
@@ -227,8 +227,7 @@
     "modes_taille": "Règles de taille - La taille est effectuée avant le 15 avril. - Les vignes sont taillées en taille courte (conduite en gobelet, en éventail ou en cordon de Royat), avec un maximum de 5 coursons à 2 yeux francs, par pied. - Les cépages braquet N et chardonnay B peuvent être taillés en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs au plus sur le long bois. c) - Règles de palissage et de hauteur de feuillage - Pour les vignes conduites selon le mode «palissage plan relevé», la h",
     "yeux_max_par_pied": "s braquet N et chardonnay B peuvent être taillés en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs au plus sur le long bois. c) - Règles de palissage et de hauteur de feuillage - Pour les vignes conduites selon le mode «palissage plan relevé», la hauteur de feuillage palissé, après écimage, doit être au moins égale à 0,5",
     "irrigation": "ale moyenne à la parcelle est fixée à 6500 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pieds",
-    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. d) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois est interdite ; - L’utilisation de charbons à usage œnologique est interdite. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Ca",
-    "elevage_min_mois": "b) - Les vins rouges font l’objet d’un élevage au moins jusqu’au 15 février de la 2ème année qui suit celle de la récolte dont 12 mois au moins en contenant de chêne à compter du 1er décembre de l’année de récolte. 3°- Dispositions relatives au conditionnement 5/12 a) - L’opérateur dispose d’un moyen de rinçage avec de l’eau potable"
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. d) - Pratiques œnologiques et traitements physiques - L’utilisation de morceaux de bois est interdite ; - L’utilisation de charbons à usage œnologique est interdite. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Ca"
    }
   },
   "mentions": {

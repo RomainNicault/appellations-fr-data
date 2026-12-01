@@ -10,7 +10,7 @@
   "id_appellation": "690",
   "appellation": "Moselle"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -81,6 +81,7 @@
      "Moselle"
     ],
     "communes": [
+     "Arnaville",
      "Ancy-Dornot",
      "Ars-sur-Moselle",
      "Contz-les-Bains",
@@ -97,16 +98,9 @@
      "Scy-Chazelles",
      "Sierck-les-Bains",
      "Vaux",
-     "Vic-sur-Seille",
-     "Ay-sur-Moselle",
-     "Berg-sur-Moselle",
-     "Lorry-lès-Metz",
-     "Malling",
-     "Marsal",
-     "Montigny-lès-Metz",
-     "Moulin-lès-Metz"
+     "Vic-sur-Seille"
     ],
-    "n_communes": 24
+    "n_communes": 18
    },
    "brut": "1. Aire géographique Toutes les étapes de la production (la récolte des raisins, la vinification et l’élaboration) ont lieu dans l’aire géographique approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 16 novembre 2010. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2017: - Dans le département de Meurthe-et-Moselle : Arnaville - Dans le département de Moselle : Ancy-Dornot, Ars-sur-Moselle, Contz-les-Bains, Féy, Jussy, Haute- Kontz, Lessy, Lorry-Mardigny, Marange-Silvange, Marieulles, Novéant-sur-Moselle, Plappeville, Rozérieulles, Scy-Chazelles, Sierck-les-Bains, Vaux, Vic-sur-Seille. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. 1/14 Publié au BO AGRI du MAASA du jeudi 25 juin 2026 2. Aire parcellaire délimitée Les vins sont issus exclusivement des vignes situées dans l’aire parcellaire délimitée telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 20 juin 2018. Les documents cartographiques représentant l’aire parcellaire délimitée sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. 3. Aire de proximité immédiate L’aire de proximité immédiate, définie par dérogation pour la vinification et l’élaboration des vins, est constituée par le territoire des communes suivantes du département de Moselle : Ay-sur-Moselle, Berg- sur-Moselle, Lorry-lès-Metz, Malling, Marsal, Montigny-lès-Metz, Moulin-lès-Metz."
   },

@@ -10,13 +10,13 @@
   "id_appellation": "40",
   "appellation": "Haut-Montravel"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Haut-Montravel",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "c142e23c-3854-4c0e-bdb3-97c3b983b620",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c142e23c-3854-4c0e-bdb3-97c3b983b620",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c142e23c-3854-4c0e-bdb3-97c3b983b620/telechargement",
@@ -174,7 +174,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Haut-Montravel », non restreints à la dénomination « Haut-Montravel »."
+  "portee": "appellation"
  }
 }

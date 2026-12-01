@@ -10,7 +10,7 @@
   "id_appellation": "67",
   "appellation": "Saint-Emilion"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -165,7 +165,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 3.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 31 mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "1° - Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5 500 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur un même rang ne peut être inférieur à 0,50 mètre. b) - Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuill",

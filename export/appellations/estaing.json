@@ -10,13 +10,13 @@
   "id_appellation": "1017",
   "appellation": "Estaing"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Estaing",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "7bf0d04d-86d4-4be1-9c78-d2ee70b9627e",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7bf0d04d-86d4-4be1-9c78-d2ee70b9627e",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7bf0d04d-86d4-4be1-9c78-d2ee70b9627e/telechargement",
@@ -122,10 +122,6 @@
        "couleur_baie": "N"
       },
       {
-       "nom": "dénommé localement gamay saint-laurent",
-       "couleur_baie": "N"
-      },
-      {
        "nom": "castet",
        "couleur_baie": "N"
       },
@@ -222,7 +218,8 @@
     "yeux_max_par_pied": 15,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 12.5
+    "degre_total_max_pct": 12.5,
+    "elevage_echeance": "jusqu’au 15 mars de l’année qui suit celle de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "e a) - Densité de plantation DISPOSITIONS GENERALES - Les vignes présentent une densité minimale à la plantation de 5000 pieds à l’hectare ; - Ces vignes présentent un écartement entre les rangs inférieur ou égal à 2,50 mètres et un écartement entre les pieds sur un même rang supérieur ou égal à 0.80 mètre. DISPOSITIONS PARTICULIERES - Dans les parcelles de vigne plantées en terrasse",
@@ -239,7 +236,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Estaing », non restreints à la dénomination « Estaing »."
+  "portee": "appellation"
  }
 }

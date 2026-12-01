@@ -10,13 +10,13 @@
   "id_appellation": "836",
   "appellation": "Châteaumeillant"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Châteaumeillant",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "502c86f8-8cdb-4663-91e7-0f54372010e5",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5/telechargement",
@@ -77,12 +77,15 @@
      "Indre"
     ],
     "communes": [
+     "Châteaumeillant",
+     "Saint-Maur",
+     "Vesdun",
      "Champillet",
      "Feusines",
      "Néret",
      "Urciers"
     ],
-    "n_communes": 4
+    "n_communes": 7
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification, et l’élaboration des vins sont assurées sur le territoire des communes suivantes : - Dans le département du Cher : Châteaumeillant, Saint-Maur, Vesdun ; - Dans le département de l’Indre : Champillet, Feusines, Néret, Urciers."
   },
@@ -183,7 +186,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Châteaumeillant », non restreints à la dénomination « Châteaumeillant »."
+  "portee": "appellation"
  }
 }

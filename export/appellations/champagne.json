@@ -10,7 +10,7 @@
   "id_appellation": "5",
   "appellation": "Champagne"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -165,7 +165,8 @@
     "sucres_max_g_l": {
      "min": 10.0,
      "max": 10.0
-    }
+    },
+    "elevage_min_mois": 15
    },
    "brut": {
     "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII. ― Rendements. ― Entrée en production 1° Rendement : 7/28 Publié au BO agri du MASA le 7 août 2025 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3° Mise en réserve d’une pa",
@@ -174,7 +175,8 @@
     "irrigation": "e contrôlée est interdite, à l’exclusion des travaux de défonçage classique. 3° Irrigation : L’irrigation est interdite. VII. ― Récolte, transport et maturité du raisin 1° Récolte : a) Les vins proviennent de raisins récoltés à bonne maturité La date de début des vendanges est fixée selon les dispositions de l’article D. 645-6 du code rural et de l",
     "enrichissement": "et traitements physiques L’utilisation de morceaux de bois est interdite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors d",
     "degre_total_max_pct": "ite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation du volume de moût en fermentation mis en œuvre ne peut être supérieure à 1,12 %, pour 1 % d’augmentation du titre alcoométrique volumique, lors de l’opération d’enrichissement. Les volumes excédentaires sont détruits par envoi aux usages indus",
-    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 10 grammes par litre. f) Pratiques œnologiques et traitements physiques L’utilisation de morceaux de bois est interdite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation"
+    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 10 grammes par litre. f) Pratiques œnologiques et traitements physiques L’utilisation de morceaux de bois est interdite. Après enrichissement, les vins ne dépassent pas, après prise de mousse, le titre alcoométrique volumique total de 13 %. L’augmentation",
+    "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de quinze mois minimum à compter de la date du tirage en bouteille. Les vins susceptibles d’être présentés avec l’indication du millésime (millésimés) ne sont mis en marché à destination du consommateur qu’à l’issu"
    }
   },
   "mentions": {

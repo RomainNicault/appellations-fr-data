@@ -10,7 +10,7 @@
   "id_appellation": "45",
   "appellation": "Listrac-Médoc"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -109,7 +109,7 @@
        "couleur_baie": "N"
       },
       {
-       "nom": "des variétés arinarnoa",
+       "nom": "arinarnoa",
        "couleur_baie": "N"
       },
       {
@@ -169,7 +169,8 @@
     "sucres_max_g_l": {
      "min": 2.0,
      "max": 2.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er juin de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "du SIQO, au titre du CRPM. 1°- Modes de conduite a) - Densité de plantation. La densité minimale de plantation est de 7000 pieds à l’hectare. L’écartement entre les rangs est inférieur ou égal à 1,50 mètre. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,70 mètre. b) - Règles de taille. Publié au BO agri du MASA le 14 août 2025 La taille est obligatoire. Elle es",
