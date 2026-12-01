@@ -10,7 +10,7 @@
   "id_appellation": "71",
   "appellation": "Saint-Julien"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -79,7 +79,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1",
+     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N.",
      "couleurs": [],
      "cepages": [
       {
@@ -109,7 +109,7 @@
      ]
     }
    ],
-   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1"
+   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N."
   },
   "rendements": {
    "valeurs": {
@@ -153,7 +153,7 @@
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 57 hectolitres par hectare. 2° - Rendement butoir : a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 63 hectolitres par hectare. b) - Pour les vignes dont l’écartement est compris entre 1, 40 mètre et 1, 50 mètre inclus e",
     "modes_taille": "Règles de taille. La taille est effectuée au plus tard au stade feuilles étalées (stade 9 de Lorenz). Les vignes sont taillées selon les techniques suivantes avec un maximum de 12 yeux francs par pied : - la taille dite « médocaine » à astes, ou la taille à cots et à astes, le pied portant deux astes à 4 yeux maximum par aste pour les cépages cot N, cabernet-sauvignon N, merlot N et petit verdot N, ou 5 yeux maximum par aste pour les cépages cabernet franc N et carmenère N. Les cots de retour sont taillés à deu",
     "yeux_max_par_pied": "e 9 de Lorenz). Les vignes sont taillées selon les techniques suivantes avec un maximum de 12 yeux francs par pied : - la taille dite « médocaine » à astes, ou la taille à cots et à astes, le pied portant deux astes à 4 yeux maximum par aste pour les cépages cot N, cabernet-sauvignon N, merlot N et petit verdot N, ou 5 yeux maximum par aste pour les cépage",
-    "irrigation": "la connaissance de la situation viticole et des potentialités de celle-ci. 3° - Irrigation : L’irrigation pendant la période de végétation de la vigne peut être autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime. 2 VII. ― Récolte, transport et maturité du raisin 1° - Récolte : Les vins proviennent de",
+    "irrigation": "la connaissance de la situation viticole et des potentialités de celle-ci. 3° - Irrigation : L’irrigation pendant la période de végétation de la vigne peut être autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime. VII. ― Récolte, transport et maturité du raisin 1° - Récolte : Les vins proviennent de r",
     "enrichissement": "Pratiques œnologiques et traitements physiques. Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. d) - Capacité de cuverie. Tout opérateur dispose d’une capacité de cuverie de vinifica",
     "degre_total_max_pct": "x de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. d) - Capacité de cuverie. Tout opérateur dispose d’une capacité de cuverie de vinification équivalente au moins à 1, 5 fois la production moyenne décennale revendiquée de l’exploitation. La capacité de vinification disponible au moment de la récolte correspo",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 2 grammes par litre. Tout lot de vin commercialisé en vrac présente une teneur en acidité volatile inférieure ou égale à 13, 26 milliéquivalents par litre, soit 0, 79 gramme par litre exprimé en acide acétique (0, 65 gramme par litre exprimé en H2SO4) jus"

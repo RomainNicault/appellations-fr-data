@@ -10,7 +10,7 @@
   "id_appellation": "241",
   "appellation": "Vosne-Romanée"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -107,6 +107,10 @@
    "valeurs": {
     "rendement": [
      {
+      "libelle": "AOC « Vosne-Romanée »",
+      "hl_ha": 50.0
+     },
+     {
       "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
       "hl_ha": 48.0
      }
@@ -114,7 +118,7 @@
     "rendement_butoir": [
      {
       "libelle": "AOC « Vosne-Romanée »",
-      "hl_ha": 50.0
+      "hl_ha": 58.0
      },
      {
       "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
@@ -122,7 +126,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Vosne-Romanée » 5 Publié au BO AGRI du MASA du 27 mars 2025 50 58 Vins susceptibles de bénéficier de la mention « premier cru » 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Vosne-Romanée » Publié au BO AGRI du MASA du 27 mars 2025 50 58 Vins susceptibles de bénéficier de la mention « premier cru » 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -151,7 +155,7 @@
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 9000 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,25 mètre et un écartement entre les pieds sur un même rang supérieur ou égal à 0,50 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à la pl",
     "ecartement_rangs_max_m": "densité minimale à la plantation de 9000 pieds par hectare, avec un écartement entre les rangs inférieur ou égal à 1,25 mètre et un écartement entre les pieds sur un même rang supérieur ou égal à 0,50 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à la plantation et un écartement, entre les pieds, supérieur à 0,50 mètre. b) - Rè",
-    "degre_naturel_min_pct": "VOLUMIQUE NATUREL MINIMUM (grammes par litre de moût) AOC « Vosne-Romanée » 180 10,5 % Vins susceptibles de bénéficier de la mention « premier cru » 189 11 % VIII. - Rendements. - Entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Vosne-Romanée » 5 Publié au BO AGRI du MASA du 27 mars 2025 50 58 Vins susceptibles de bé",
+    "degre_naturel_min_pct": "VOLUMIQUE NATUREL MINIMUM (grammes par litre de moût) AOC « Vosne-Romanée » 180 10,5 % Vins susceptibles de bénéficier de la mention « premier cru » 189 11 % VIII. - Rendements. - Entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Vosne-Romanée » Publié au BO AGRI du MASA du 27 mars 2025 50 58 Vins susceptibles de béné",
     "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GENERALES Les vignes sont avec un maximum de 8 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, gobelet et éventail) ; - soit en taille longue Guyot simple. DISPOSITIONS PARTICULIERES La période d'établissement du cordon est limitée à 2 ans. Durant cette période, la taille Guyot double, avec un maximum de 5 yeux francs sur chaque long bois, est autorisée",
     "yeux_max_par_pied": "lon les dispositions suivantes : DISPOSITIONS GENERALES Les vignes sont avec un maximum de 8 yeux francs par pied : - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, gobelet et éventail) ; - soit en taille longue Guyot simple. DISPOSITIONS PARTICULIERES La période d'établissement du cordon est limitée à 2 ans. Durant cette pé",
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant son",

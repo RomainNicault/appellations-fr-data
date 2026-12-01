@@ -10,7 +10,7 @@
   "id_appellation": "69",
   "appellation": "Saint-Estèphe"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -76,7 +76,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1 Publié au BO Agri du MAASA le 7 mai 2026",
+     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. Publié au BO Agri du MAASA le 7 mai 2026",
      "couleurs": [],
      "cepages": [
       {
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1 Publié au BO Agri du MAASA le 7 mai 2026"
+   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. Publié au BO Agri du MAASA le 7 mai 2026"
   },
   "rendements": {
    "valeurs": {

@@ -10,7 +10,7 @@
   "id_appellation": "243",
   "appellation": "Côtes du Forez"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -93,7 +93,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1 Les vins rouges et rosés sont issus du seul cépage gamay N.",
+     "contexte": "Les vins rouges et rosés sont issus du seul cépage gamay N.",
      "couleurs": [
       "rouge",
       "rose"
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "brut": "1 Les vins rouges et rosés sont issus du seul cépage gamay N."
+   "brut": "Les vins rouges et rosés sont issus du seul cépage gamay N."
   },
   "rendements": {
    "valeurs": {

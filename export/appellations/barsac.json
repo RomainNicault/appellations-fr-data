@@ -10,7 +10,7 @@
   "id_appellation": "8",
   "appellation": "Barsac"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -76,7 +76,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. 1 Publié au BO Agri du MAASA le 2 avril 2026",
+     "contexte": "Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. Publié au BO Agri du MAASA le 2 avril 2026",
      "couleurs": [],
      "cepages": [
       {
@@ -98,7 +98,7 @@
      ]
     }
    ],
-   "brut": "Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. 1 Publié au BO Agri du MAASA le 2 avril 2026"
+   "brut": "Les vins sont issus des cépages suivants : muscadelle B, sauvignon B, sauvignon gris G, sémillon B. Publié au BO Agri du MAASA le 2 avril 2026"
   },
   "rendements": {
    "valeurs": {
@@ -115,7 +115,7 @@
      }
     ]
    },
-   "brut": "1° Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 28 hectolitres par hectare. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la deuxième année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 4° Coefficient K : - Il ne peut être revendiqué pour les vins produits sur une même superficie déterminée de vignes en production que les appellations d’origine contrôlées « Barsac » et « Bordeaux ». Dans ce cas, la quantité déclarée dans l’appellation d’origine contrôlée « Bordeaux » ne doit pas être supérieure à la différence entre celle susceptible d’être revendiquée dans cette appellation conformément à l’article D.645-7 du code rural et de la pêche maritime et celle déclarée dans l’appellation d’origine contrôlée « Barsac » affectée d’un coefficient K. - Le coefficient K est égal au quotient obtenu en divisant le rendement établi pour la récolte en cause en ce qui concerne l’appellation d’origine contrôlée « Bordeaux » par celui de l’appellation d’origine contrôlée « Barsac ». 3 Publié au BO Agri du MAASA le 2 avril 2026"
+   "brut": "1° Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2° Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 28 hectolitres par hectare. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la troisième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la deuxième année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. 4° Coefficient K : - Il ne peut être revendiqué pour les vins produits sur une même superficie déterminée de vignes en production que les appellations d’origine contrôlées « Barsac » et « Bordeaux ». Dans ce cas, la quantité déclarée dans l’appellation d’origine contrôlée « Bordeaux » ne doit pas être supérieure à la différence entre celle susceptible d’être revendiquée dans cette appellation conformément à l’article D.645-7 du code rural et de la pêche maritime et celle déclarée dans l’appellation d’origine contrôlée « Barsac » affectée d’un coefficient K. - Le coefficient K est égal au quotient obtenu en divisant le rendement établi pour la récolte en cause en ce qui concerne l’appellation d’origine contrôlée « Bordeaux » par celui de l’appellation d’origine contrôlée « Barsac ». Publié au BO Agri du MAASA le 2 avril 2026"
   },
   "regles": {
    "valeurs": {

@@ -10,7 +10,7 @@
   "id_appellation": "40",
   "appellation": "Haut-Montravel"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -88,7 +88,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. 1 Publié au BO-AGRI le 26 j",
+     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. Publié au BO-AGRI le 26 jui",
      "couleurs": [],
      "principaux": [
       {
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. 1 Publié au BO-AGRI le 26 juin 2014"
+   "brut": "1°- Encépagement Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sauvignon B, sauvignon gris G, sémillon B ; - cépage accessoire : ondenc B. Publié au BO-AGRI le 26 juin 2014"
   },
   "rendements": {
    "valeurs": {
@@ -158,7 +158,7 @@
    "brut": {
     "densite_min_pieds_ha": "noble 1°- Mode de conduite a) - Densité de plantation Les vignes présentent une densité minimale de plantation de 5000 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur le même rang ne peut être inférieur à 0,80 mètre. b) - Règles de taille Les vignes sont taillées selon les techniques suivantes : taille Guyot, tai",
     "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 17%. c) - Titre alcoométrique volumique acquis minimum Les vins présentent un titre alcoométrique volumique acquis minimum de 12%. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 25 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hect",
-    "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement par tries successives. 2 Publié au BO-AGRI le 26 juin 2014 2°- Maturité du raisin a) - Richesse en sucre des raisins Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 255 grammes par litre de moû",
+    "vendange_manuelle": "- Dispositions particulières de récolte Les vins sont issus de raisins récoltés manuellement par tries successives. Publié au BO-AGRI le 26 juin 2014 2°- Maturité du raisin a) - Richesse en sucre des raisins Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre inférieure à 255 grammes par litre de moût.",
     "modes_taille": "Règles de taille Les vignes sont taillées selon les techniques suivantes : taille Guyot, taille à coursons en cordon de Royat ou taille à cots. Chaque pied porte au maximum 10 yeux fructifères. c) - Règles de palissage et de hauteur de feuillage La hauteur de feuillage palissé doit être au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage étant mesurée à partir de 0,10 mètre sous le fil de pliage et jusqu’à la limite supérieure de rognage, en fin de période culturale. d) - Charge ma",
     "irrigation": "état cultural global notamment leur état sanitaire et l’entretien des sols. 2°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à surmaturité avec action ou non de la pourriture noble (botrytis cynerea). b) - Dispositions particulières de récolte Les vi",
     "enrichissement": "culture. c) - Pratiques œnologiques et traitements physiques - Toute pratique d’enrichissement est interdite. - Tout traitement thermique de la vendange faisant intervenir une température inférieure à -5°C et toute utilisation de tunnels ou de chambre de passerillage sont interdits. - L’utilisation de morceaux de bois et l’addition de tanins sont interdites. d) - M",

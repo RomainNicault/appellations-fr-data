@@ -214,6 +214,7 @@ cremant-de-bordeaux,EUGI00000001616,66419,2021-07-06,2026-06-04,cepages_principa
 cremant-de-die,EUGI00000000405,38159,,2024-12-09,rendement_butoir_hl_ha,[70.0],[70.0],1
 cremant-de-die,EUGI00000000405,38159,,2024-12-09,degre_naturel_min_pct,9.0,9.0,1
 cremant-de-die,EUGI00000000405,38159,,2024-12-09,cepages_principaux_absents_de_la_table,[],[],1
+cremant-de-limoux,EUGI00000000881,49074,,2017-10-10,rendement_butoir_hl_ha,[78.0],[78.0],1
 cremant-de-limoux,EUGI00000000881,49074,,2017-10-10,densite_min_pieds_ha,4000,4000,1
 cremant-de-limoux,EUGI00000000881,49074,,2017-10-10,degre_naturel_min_pct,9.5,9.5,1
 cremant-de-limoux,EUGI00000000881,49074,,2017-10-10,cepages_principaux_absents_de_la_table,[],[],1
@@ -459,6 +460,7 @@ st-amour,EUGI00000002827,68702,2021-12-22,2024-02-20,cepages_principaux_absents_
 st-emilion,EUGI00000001803,47784,,2023-07-27,rendement_butoir_hl_ha,[65.0],[65.0],1
 st-emilion,EUGI00000001803,47784,,2023-07-27,densite_min_pieds_ha,5500,5500,1
 st-emilion,EUGI00000001803,47784,,2023-07-27,cepages_principaux_absents_de_la_table,[],[],1
+st-joseph,EUGI00000000241,53063,2019-08-05,2024-07-04,rendement_butoir_hl_ha,[46.0],[46.0],1
 st-joseph,EUGI00000000241,53063,2019-08-05,2024-07-04,densite_min_pieds_ha,4500,4500,1
 st-joseph,EUGI00000000241,53063,2019-08-05,2024-07-04,degre_naturel_min_pct,10.5,10.5,1
 st-joseph,EUGI00000000241,53063,2019-08-05,2024-07-04,cepages_principaux_absents_de_la_table,[],[],1
@@ -477,27 +479,21 @@ tavel,EUGI00000000201,40733,,2017-04-24,rendement_butoir_hl_ha,[50.0],[50.0],1
 tavel,EUGI00000000201,40733,,2017-04-24,densite_min_pieds_ha,4000,3500,0
 tavel,EUGI00000000201,40733,,2017-04-24,degre_naturel_min_pct,11.5,11.5,1
 tavel,EUGI00000000201,40733,,2017-04-24,cepages_principaux_absents_de_la_table,[],"[""bourboulenc"", ""clairette"", ""grenache blanc"", ""piquepoul blanc""]",0
-touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,9.5,10.0,0
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
-touraine-amboise,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine-amboise,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine-amboise,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,9.5,10.0,0
 touraine-amboise,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
-touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,9.5,10.0,0
 touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
-touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,11.0,10.0,0
 touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
-touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,9.5,10.0,0
 touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
-touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[15.0],"[66.0, 72.0, 78.0]",0
 touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,11.0,10.0,0
 touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0

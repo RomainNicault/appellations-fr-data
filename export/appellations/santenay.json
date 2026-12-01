@@ -10,7 +10,7 @@
   "id_appellation": "230",
   "appellation": "Santenay"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,7 @@
      "tranquille"
     ]
    },
-   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, COULEUR ET TYPE DE PRODUIT DÉNOMINATION GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Santenay » Vins tranquilles blancs ou rouges AOC « Santenay » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et suivie du nom d’un des climats visés au point Vins tranquilles blancs ou rouges II ; - ou suivie du nom d’un des climats visés au point II. 1 Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune »"
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, COULEUR ET TYPE DE PRODUIT DÉNOMINATION GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Santenay » Vins tranquilles blancs ou rouges AOC « Santenay » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et suivie du nom d’un des climats visés au point Vins tranquilles blancs ou rouges II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune »"
   },
   "aire_geographique": {
    "valeurs": {
@@ -95,7 +95,7 @@
      ]
     },
     {
-     "contexte": "b) - Les vins rouges sont issus des cépages suivants : 3 - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G.",
      "couleurs": [
       "rouge"
      ],
@@ -121,7 +121,7 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : 3 - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
   },
   "rendements": {
    "valeurs": {

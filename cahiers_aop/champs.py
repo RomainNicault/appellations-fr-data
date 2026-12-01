@@ -245,7 +245,12 @@ def mentions(seg):
     return [nom for nom, motif in MENTIONS if re.search(motif, cites)]
 
 
+PIED_DE_PAGE = re.compile(r'\n[ \t]*\d{1,3}[ \t]*\n(?=[ \t\n]*\f)')
+
+
 def extraire(tx_layout, noms):
+    # Numéro de page seul avant un saut de page : sinon lu comme une colonne de tableau (butoir de Touraine à 15 hl/ha).
+    tx_layout = PIED_DE_PAGE.sub('\n', tx_layout)
     seg, mode = segment(tx_layout, noms)
     if seg is None:
         return dict(segment=mode)

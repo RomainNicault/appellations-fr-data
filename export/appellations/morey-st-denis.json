@@ -10,7 +10,7 @@
   "id_appellation": "208",
   "appellation": "Morey-Saint-Denis"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,7 @@
      "tranquille"
     ]
    },
-   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Morey-Saint-Denis » Vins tranquilles blancs ou rouges AOC « Morey-Saint-Denis » : - complétée par la mention « premier cru » ; - ou complété par la mention « premier cru » et Vins tranquilles blancs ou rouges suivi du nom d’un des climats visés au point II ; - ou suivi du nom d’un des climats visés au point II. 1"
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Morey-Saint-Denis » Vins tranquilles blancs ou rouges AOC « Morey-Saint-Denis » : - complétée par la mention « premier cru » ; - ou complété par la mention « premier cru » et Vins tranquilles blancs ou rouges suivi du nom d’un des climats visés au point II ; - ou suivi du nom d’un des climats visés au point II."
   },
   "aire_geographique": {
    "valeurs": {
@@ -93,7 +93,7 @@
      ]
     },
     {
-     "contexte": "b) - Les vins blancs provenant de parcelles de vigne situées dans le climat « Monts Luisants » sont issus des cépages aligoté B, chardonnay B et pinot blanc B. 3",
+     "contexte": "b) - Les vins blancs provenant de parcelles de vigne situées dans le climat « Monts Luisants » sont issus des cépages aligoté B, chardonnay B et pinot blanc B.",
      "couleurs": [
       "blanc"
      ],
@@ -139,7 +139,7 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins blancs provenant de parcelles de vigne situées dans le climat « Monts Luisants » sont issus des cépages aligoté B, chardonnay B et pinot blanc B. 3 c) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages chardonnay B et pinot blanc B. b) - Les vins blancs provenant de parcelles de vigne situées dans le climat « Monts Luisants » sont issus des cépages aligoté B, chardonnay B et pinot blanc B. c) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G."
   },
   "rendements": {
    "valeurs": {

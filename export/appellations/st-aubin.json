@@ -10,7 +10,7 @@
   "id_appellation": "227",
   "appellation": "Saint-Aubin"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,7 @@
      "tranquille"
     ]
    },
-   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, DÉNOMINATION COULEUR ET TYPE DE PRODUIT GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Saint-Aubin » Vins tranquilles blancs ou rouges 1 Publié au BO du MAAF n° 49 du 6 décembre 2013 AOC « Saint-Aubin » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune »"
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, DÉNOMINATION COULEUR ET TYPE DE PRODUIT GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Saint-Aubin » Vins tranquilles blancs ou rouges Publié au BO du MAAF n° 49 du 6 décembre 2013 AOC « Saint-Aubin » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges «Côte de Beaune »"
   },
   "aire_geographique": {
    "valeurs": {
@@ -160,7 +160,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Saint-Aubin » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; 6 Publié au BO du MAAF n° 49 du 6 décembre 2013 - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Saint-Aubin » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; Publié au BO du MAAF n° 49 du 6 décembre 2013 - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {

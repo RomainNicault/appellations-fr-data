@@ -10,7 +10,7 @@
   "id_appellation": "1097",
   "appellation": "Beaumes de Venise"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "a_verifier",
  "motif": "Le PDF retenu porte en tête une procédure nationale d'opposition : projet, pas cahier homologué.",
  "cahier": {
@@ -179,7 +179,7 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, 1 Procédure nationale d’opposition suite à l’avis du Comité national des appellations d’origine relatives aux vins et aux boissons alcoolisées, et des boissons spiritueuses du 16 juin 2020 viognier B. b) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
+   "brut": "1°- Encépagement a) - Les vins sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, Procédure nationale d’opposition suite à l’avis du Comité national des appellations d’origine relatives aux vins et aux boissons alcoolisées, et des boissons spiritueuses du 16 juin 2020 viognier B. b) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
   },
   "rendements": {
    "valeurs": {
@@ -224,7 +224,7 @@
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l'hectare. - L’écartement entre les rangs ne peut être supérieur à 2,50 mètres ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacements entre les pieds",
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. VIII. - Rendements - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 38 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 42 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un re",
-    "vendange_manuelle": "turité. b) - Dispositions particulières de récolte. - Les raisins sont récoltés manuellement. - Le tri de la vendange est obligatoire soit sur la parcelle, soit sur la table de tri. c) - Dispositions particulières de transport de la vendange. Le contenu des bennes de transport de la vendange est limité à 3000 kilogrammes. 2°- Maturité du raisin 3 Pro",
+    "vendange_manuelle": "turité. b) - Dispositions particulières de récolte. - Les raisins sont récoltés manuellement. - Le tri de la vendange est obligatoire soit sur la parcelle, soit sur la table de tri. c) - Dispositions particulières de transport de la vendange. Le contenu des bennes de transport de la vendange est limité à 3000 kilogrammes. 2°- Maturité du raisin Procé",
     "modes_taille": "Règles de taille. - Les vignes sont taillées en taille courte (conduite en gobelet ou cordon de Royat) avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 5 ans. Durant cette période, la taille Guyot, simple ou double, est autorisée avec un maximum de 8 yeux francs par pied après ébourgeonnage. - Le rajeunissement d'une parcelle de vigne taillée en cordon de Royat ne peut dépasser 10 % des pieds existants pa",
     "yeux_max_par_pied": "sont taillées en taille courte (conduite en gobelet ou cordon de Royat) avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 5 ans. Durant cette période, la taille Guyot, simple ou double, est autorisée avec un maximum de 8 yeux francs par pied après ébo",
     "irrigation": "le moyenne à la parcelle est fixée à 7000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",

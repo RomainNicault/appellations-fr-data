@@ -10,7 +10,7 @@
   "id_appellation": "294",
   "appellation": "Cassis"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -150,7 +150,12 @@
   },
   "rendements": {
    "valeurs": {
-    "rendement": [],
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 45.0
+     }
+    ],
     "rendement_butoir": [
      {
       "libelle": "général (énoncé en texte)",
@@ -158,7 +163,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. 4 Publié au BO Agri du MAASA le 25 décembre 2025 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 2 ème année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. Publié au BO Agri du MAASA le 25 décembre 2025 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 2 ème année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -177,7 +182,7 @@
     "irrigation": "autorisee"
    },
    "brut": {
-    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent le titre alcoométrique volumique naturel minimum suivant : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM Vins blancs et rosés 11 % Vins rouges 11,5 % VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. 4 Publié au BO Agri du MAASA le 25 décembre 2025 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent le titre alcoométrique volumique naturel minimum suivant : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM Vins blancs et rosés 11 % Vins rouges 11,5 % VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. Publié au BO Agri du MAASA le 25 décembre 2025 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la p",
     "modes_taille": "Règles de taille Les vignes sont taillées en taille courte, avec un maximum de 2 yeux francs par courson (conduite en gobelet, éventail ou cordon de Royat) et, au plus, 6 coursons par pied, soit un total de 12 yeux francs maximum par pied. c) - Règles de palissage et de hauteur de feuillage Pour les vignes conduites selon le mode «palissage plan relevé», la hauteur de feuillage palissé, après écimage, doit être au moins égale à 0,35 fois l’écartement entre les rangs. La hauteur de feuillage palissé est mesurée",
     "yeux_max_par_pied": "mètre. b) - Règles de taille Les vignes sont taillées en taille courte, avec un maximum de 2 yeux francs par courson (conduite en gobelet, éventail ou cordon de Royat) et, au plus, 6 coursons par pied, soit un total de 12 yeux francs maximum par pied. c) - Règles de palissage et de hauteur de feuillage Pour les vignes conduites selon le mode «palissage pl",
     "irrigation": "le moyenne à la parcelle est fixée à 7500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie"

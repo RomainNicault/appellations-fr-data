@@ -10,7 +10,7 @@
   "id_appellation": "216",
   "appellation": "Pouilly-Fuissé"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -74,12 +74,12 @@
     ],
     "n_communes": 4
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Saône-et-Loire sur la base du code officiel géographique de l’année 2019 : Chaintré, Fuissé, Solutré-Pouilly et Vergisson. 1 Publié au BO agri le 26/11/2020 Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Saône-et-Loire sur la base du code officiel géographique de l’année 2019 : Chaintré, Fuissé, Solutré-Pouilly et Vergisson. Publié au BO agri le 26/11/2020 Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
   },
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus du seul cépage chardonnay B. 3 Publié au BO agri le 26/11/2020",
+     "contexte": "Les vins sont issus du seul cépage chardonnay B. Publié au BO agri le 26/11/2020",
      "couleurs": [],
      "cepages": [
       {
@@ -89,7 +89,7 @@
      ]
     }
    ],
-   "brut": "Les vins sont issus du seul cépage chardonnay B. 3 Publié au BO agri le 26/11/2020"
+   "brut": "Les vins sont issus du seul cépage chardonnay B. Publié au BO agri le 26/11/2020"
   },
   "rendements": {
    "valeurs": {
@@ -143,7 +143,7 @@
     "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie (vinification et stockage)",
     "degre_total_max_pct": "morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume de vin vinifié pour la récolte de l’année précédente, et",
-    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; 6 Publié au BO agri le 26/11/2020 - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques oenologiques et traitements physiques"
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; Publié au BO agri le 26/11/2020 - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques oenologiques et traitements physiques -"
    }
   },
   "mentions": {

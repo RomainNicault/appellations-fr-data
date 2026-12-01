@@ -10,7 +10,7 @@
   "id_appellation": "183",
   "appellation": "Givry"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,7 @@
      "tranquille"
     ]
    },
-   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Givry » Vins tranquilles blancs ou rouges 1 AOC « Givry » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Givry » Vins tranquilles blancs ou rouges AOC « Givry » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
   },
   "aire_geographique": {
    "valeurs": {
@@ -123,7 +123,7 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement 3 a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages accessoires : pinot blanc B et pinot gris G. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B et pinot gris G."
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépage principal : chardonnay B ; - cépages accessoires : pinot blanc B et pinot gris G. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B et pinot gris G."
   },
   "rendements": {
    "valeurs": {

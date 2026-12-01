@@ -10,7 +10,7 @@
   "id_appellation": "67",
   "appellation": "Saint-Emilion"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -88,7 +88,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1° - Encépagement : 1 Publié au BO du MASA le 24 août 2023 Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), mer",
+     "contexte": "1° - Encépagement : Publié au BO du MASA le 24 août 2023 Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlo",
      "couleurs": [],
      "principaux": [
       {
@@ -120,7 +120,7 @@
      ]
     }
    ],
-   "brut": "1° - Encépagement : 1 Publié au BO du MASA le 24 août 2023 Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N ; - cépage accessoire : petit verdot N."
+   "brut": "1° - Encépagement : Publié au BO du MASA le 24 août 2023 Les vins sont issus des cépages suivants : - cépages principaux : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N ; - cépage accessoire : petit verdot N."
   },
   "rendements": {
    "valeurs": {
@@ -164,11 +164,11 @@
    },
    "brut": {
     "densite_min_pieds_ha": "1° - Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5 500 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur un même rang ne peut être inférieur à 0,50 mètre. b) - Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuill",
-    "degre_naturel_min_pct": "volumique naturel minimum. 3 Publié au BO du MASA le 24 août 2023 Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes : Le bénéfice",
+    "degre_naturel_min_pct": "volumique naturel minimum. Publié au BO du MASA le 24 août 2023 Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3° - Entrée en production des jeunes vignes : Le bénéfice de",
     "modes_taille": "Règles de taille. La taille est obligatoire. Elle est effectuée au plus tard au stade feuilles étalées (stade 9 de Lorenz). Les vignes sont taillées selon les techniques suivantes favorisant l’étalement et l’aération de la végétation sur un seul plan de palissage, tout en limitant le nombre de grappes : - taille en Guyot simple ou Guyot double ; - taille à coursons (cots) en cordon de Royat ou en éventail ; - taille à longs bois (astes). Chaque pied porte un maximum de 12 yeux francs. Dans tous les cas, le chev",
     "yeux_max_par_pied": "n de Royat ou en éventail ; - taille à longs bois (astes). Chaque pied porte un maximum de 12 yeux francs. Dans tous les cas, le chevauchement des longs bois (astes) est interdit. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé est au minimum égale à 0,6 fois l’écartement entre les rangs, la hauteur de feuillage palissé",
-    "irrigation": "9 000 kilogrammes par hectare. 2 Publié au BO du MASA le 24 août 2023 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6 500 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
-    "enrichissement": "hysiques. 4 Publié au BO du MASA le 24 août 2023 Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pomp",
+    "irrigation": "à 9 000 kilogrammes par hectare. Publié au BO du MASA le 24 août 2023 Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6 500 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
+    "enrichissement": "physiques. Publié au BO du MASA le 24 août 2023 Les techniques soustractives d’enrichissement (TSE) sont autorisées dans la limite d’un taux de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pomp",
     "degre_total_max_pct": "x de concentration de 15 %. Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13,5 %. e) - Matériel interdit. L’utilisation du foulobenne (benne autovidante munie d’une pompe à palette dite centrifuge) est interdite. L’utilisation du pressoir de type continu muni d’une vis sans fin de diamètre inférieur à 400 millimètres est interdite. f) - C",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes par litre. Tout lot de vin commercialisé (en vrac) présente une teneur en acidité volatile inférieure ou égale à 13,26 milliéquivalents par litre, soit 0,79 gramme par litre exprimé en acide acétique (0,65 gramme par litre exprimé en H2SO4). Tou"
    }

@@ -54,6 +54,11 @@ class RegleTest(unittest.TestCase):
                  "nobles » et par la mention « primeur ». Les vins présentent une couleur allant jusqu'au jaune ambré.\nX. - Lien avec la zone géographique Le nom « Grands Crus » fut obtenu en 1925.\nXI. - Mesures transitoires\nCHAPITRE II\nLa mention « grand cru » n'est pas citée au chapitre Ier.")
         self.assertEqual(champs.mentions(texte), ['primeur', 'vendanges_tardives', 'selection_grains_nobles'])
 
+    def test_numero_de_page_hors_tableau(self):
+        texte = "Vins blancs                                     72\n\n                                                      17\n\fPublié au BO\n"
+        self.assertNotIn('17', champs.PIED_DE_PAGE.sub('\n', texte))
+        self.assertIn('72', champs.PIED_DE_PAGE.sub('\n', texte))
+
 
 if __name__ == '__main__':
     unittest.main()

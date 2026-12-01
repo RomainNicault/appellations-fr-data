@@ -10,7 +10,7 @@
   "id_appellation": "105",
   "appellation": "Reuilly"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -96,7 +96,7 @@
      ]
     },
     {
-     "contexte": "b) - Les vins rouges sont issus du seul cépage pinot noir N ; 1 Publié au BO du MAA le 10 février 2022",
+     "contexte": "b) - Les vins rouges sont issus du seul cépage pinot noir N ; Publié au BO du MAA le 10 février 2022",
      "couleurs": [
       "rouge"
      ],
@@ -124,7 +124,7 @@
      ]
     }
    ],
-   "brut": "a) - Les vins blancs sont issus du seul cépage sauvignon B ; b) - Les vins rouges sont issus du seul cépage pinot noir N ; 1 Publié au BO du MAA le 10 février 2022 c) - Les vins rosés sont issus des cépages pinot gris G et pinot noir N."
+   "brut": "a) - Les vins blancs sont issus du seul cépage sauvignon B ; b) - Les vins rouges sont issus du seul cépage pinot noir N ; Publié au BO du MAA le 10 février 2022 c) - Les vins rosés sont issus des cépages pinot gris G et pinot noir N."
   },
   "rendements": {
    "valeurs": {
@@ -157,7 +157,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : 3 Publié au BO du MAA le 10 février 2022 RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 75 Vins rosés 69 Vins rouges 69 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : Publié au BO du MAA le 10 février 2022 RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 75 Vins rosés 69 Vins rouges 69 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation."
   },
   "regles": {
    "valeurs": {
@@ -186,7 +186,7 @@
     "degre_naturel_min_pct": "volumique naturel minimum. Le titre alcoométrique volumique naturel des vins répond aux caractéristiques suivantes : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM Vins blancs 10,5 % Vins rouges et rosés 10,5 % VIII. - Rendements, entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 2°- Rendement butoir Le rendement butoir visé à l’articl",
     "modes_taille": "Règles de taille Les vignes sont taillées : - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille Guyot double avec un maximum de 12 yeux francs par pied, deux baguettes à 4 yeux francs maximum, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille cordon de Royat avec un maximum de 14 yeux francs par pied, une charpente simple ou double, portant des coursons à 2 yeux francs ma",
     "yeux_max_par_pied": "gles de taille Les vignes sont taillées : - soit en taille Guyot simple avec un maximum de 10 yeux francs par pied dont 8 yeux francs maximum sur le long bois, et un ou 2 coursons à 2 yeux francs maximum ; - soit en taille Guyot double avec un maximum de 12 yeux francs par pied, deux baguettes à 4 yeux francs maximum, et un ou 2 coursons à 2 yeux francs ma",
-    "irrigation": "talus, fossés adjacents aux parcelles de vignes est réalisée mécaniquement. 3°- Irrigation 2 Publié au BO du MAA le 10 février 2022 L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l’ar",
+    "irrigation": "talus, fossés adjacents aux parcelles de vignes est réalisée mécaniquement. 3°- Irrigation Publié au BO du MAA le 10 février 2022 L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selon les dispositions de l’arti",
     "enrichissement": "de bois est interdite ; - Pour les vins rouges, les techniques soustractives d’enrichissement sont autorisées et le taux maximum de concentration partielle par rapport aux volumes mis en œuvre est fixé à 10 % ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. d) - Matériel interdit. L’utilisation des p",
     "degre_total_max_pct": "n œuvre est fixé à 10 % ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 %. d) - Matériel interdit. L’utilisation des pressoirs continus est interdite. e) - Capacité globale de la cuverie Tout opérateur justifie d’une capacité de cuverie de vinification égale au moins à 1,4 fois le volume moyen vinifié sur l’exploitation au cours de",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) : - inférieure ou égale à 4 grammes par litre pour les vins blancs et rosés ; - inférieure ou égale à 2,5 grammes par litre pour les vins rouges. c) - Pratiques œnologiques et traitements physiques - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologiqu"

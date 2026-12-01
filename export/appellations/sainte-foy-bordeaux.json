@@ -10,7 +10,7 @@
   "id_appellation": "685",
   "appellation": "Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -185,9 +185,18 @@
       "hl_ha": 60.0
      }
     ],
-    "rendement_butoir": []
+    "rendement_butoir": [
+     {
+      "libelle": "les vins blancs liquoreux ",
+      "hl_ha": 40.0
+     },
+     {
+      "libelle": "les vins blancs moelleux ",
+      "hl_ha": 55.0
+     }
+    ]
    },
-   "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 37 hectolitres par hectare pour les vins blancs liquoreux ; - 45 hectolitres par hectare pour les vins blancs moelleux ; - 50 hectolitres par hectare pour les vins rouges ; - 60 hectolitres par hectare pour les vins blancs secs. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres par hectare pour les vins blancs liquoreux ; - 55 hectolitres par hectare pour les vins blancs moelleux ; 4 Publié au BO-AGRI le 4 décembre 2014 - 65 hectolitres par hectare pour les vins rouges ; - 72 hectolitres par hectare pour les vins blancs secs. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 37 hectolitres par hectare pour les vins blancs liquoreux ; - 45 hectolitres par hectare pour les vins blancs moelleux ; - 50 hectolitres par hectare pour les vins rouges ; - 60 hectolitres par hectare pour les vins blancs secs. 2° - Rendement butoir : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres par hectare pour les vins blancs liquoreux ; - 55 hectolitres par hectare pour les vins blancs moelleux ; Publié au BO-AGRI le 4 décembre 2014 - 65 hectolitres par hectare pour les vins rouges ; - 72 hectolitres par hectare pour les vins blancs secs. 3° Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la première année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -205,9 +214,9 @@
     }
    },
    "brut": {
-    "densite_min_pieds_ha": "le 1° Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4500 pieds par hectare. 2 Publié au BO-AGRI le 4 décembre 2014 Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres, et un écartement entre les pieds sur un même rang inférieur à 0,85 mètre. b) - Règles de taille. La taille est effectuée",
+    "densite_min_pieds_ha": "le 1° Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4500 pieds par hectare. Publié au BO-AGRI le 4 décembre 2014 Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres, et un écartement entre les pieds sur un même rang inférieur à 0,85 mètre. b) - Règles de taille. La taille est effectuée a",
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique minimum de : Titre alcoométrique volumique minimum naturel Vins rouges 11, 5 % Vins blancs secs 10, 5 % TITRE ALCOOMÉTRIQUE TITRE ALCOOMÉTRIQUE VOLUMIQUE VOLUMIQUE minimum naturel acquis minimum Vins blancs moelleux 13, 5 % 11, 5 % Vins blancs liquoreux 15 % 12 % VIII. ― Rendements. ― Entrée en production 1° - Rendement : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 37 hectolitres par hectare po",
-    "vendange_manuelle": "es de récolte. Les vins liquoreux proviennent exclusivement de raisins récoltés manuellement par tries successives. 2° - Maturité du raisin : a) - Richesse en sucre des raisins. Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre 3 Publié au BO-AGRI le 4 décembre 2014 inférieure à : RICHESSE MINIMALE D",
+    "vendange_manuelle": "es de récolte. Les vins liquoreux proviennent exclusivement de raisins récoltés manuellement par tries successives. 2° - Maturité du raisin : a) - Richesse en sucre des raisins. Ne peuvent être considérés comme étant à bonne maturité les raisins présentant une richesse en sucre Publié au BO-AGRI le 4 décembre 2014 inférieure à : RICHESSE MINIMALE DES",
     "enrichissement": "rammes par litre) 0, 3 e) - Pratiques œnologiques et traitements physiques. - L’enrichissement par concentration partielle des moûts destinés à l’élaboration de vins rouges est autorisé dans la limite d’une concentration de 15 % des volumes ainsi enrichis. - Les vins blancs liquoreux ne font l’objet d’aucun enrichissement. - Les vins rouges ne dépassen",
     "degre_total_max_pct": "un enrichissement. - Les vins rouges ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13, 5 %. - Les vins blancs ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 13 % pour les vins secs et 15 % pour les vins moelleux. f) - Matériel interdit. - L’utilisation du foulo-benne (benne auto-vidante munie d’une pompe à palette",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) est inférieure ou égale à 4 grammes par litre sont présentés avec la mention « sec ». b) - Les vins dont la teneur en sucres fermentescibles (glucose et fructose) est comprise entre 17 et 45 grammes par litre sont présentés avec la mention « moelleux ». c) - L’étiquetage des v"

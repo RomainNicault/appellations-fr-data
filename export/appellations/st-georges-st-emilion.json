@@ -10,7 +10,7 @@
   "id_appellation": "70",
   "appellation": "Saint-Georges-Saint-Emilion"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -76,7 +76,7 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1 Pour toute nouvelle plantation réalisée à compter du 31",
+     "contexte": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. Pour toute nouvelle plantation réalisée à compter du 31 j",
      "couleurs": [],
      "cepages": [
       {
@@ -106,7 +106,7 @@
      ]
     }
    ],
-   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. 1 Pour toute nouvelle plantation réalisée à compter du 31 juillet 2009 les porte-greffes SO4 et 5 BB sont interdits."
+   "brut": "Les vins sont issus des cépages suivants : cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. Pour toute nouvelle plantation réalisée à compter du 31 juillet 2009 les porte-greffes SO4 et 5 BB sont interdits."
   },
   "rendements": {
    "valeurs": {
@@ -152,7 +152,7 @@
    "brut": {
     "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 5500 pieds par hectare. L’écartement entre les rangs ne peut être supérieur à 2 mètres et l’écartement entre les pieds sur un même rang ne peut être inférieur à 0,80 mètre. b) - Règles de taille. La taille est réalisée avant le 1er mai de chaque année. Les vignes sont t",
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 53 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut êtr",
-    "vendange_manuelle": "par le biais d’une ou plusieurs techniques manuelle et/ou mécanique (éraflage, vendanges manuelles...). 3 b) - Fermentation malolactique. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. c) - Normes analytiques. - Tout lot de vin commercialisé (en vrac) ou conditionné p",
+    "vendange_manuelle": "par le biais d’une ou plusieurs techniques manuelle et/ou mécanique (éraflage, vendanges manuelles...). b) - Fermentation malolactique. Tout lot de vin commercialisé (en vrac) ou conditionné présente une teneur en acide malique inférieure ou égale à 0,3 gramme par litre. c) - Normes analytiques. - Tout lot de vin commercialisé (en vrac) ou conditionné pré",
     "modes_taille": "Règles de taille. La taille est réalisée avant le 1er mai de chaque année. Les vignes sont taillées selon les techniques suivantes avec maximum de 12 yeux francs par pied : - taille courte à coursons (cots) en cordon ou en éventail ; - taille en Guyot simple ou Guyot double ou mixte ; - taille à longs bois (astes). c) - Règles de palissage et de hauteur de feuillage. Seuls les palissages en mode « palissage plan relevé » sont autorisés. La hauteur de feuillage palissé est au minimum égale à 0,60 fois l’écarteme",
     "yeux_max_par_pied": "i de chaque année. Les vignes sont taillées selon les techniques suivantes avec maximum de 12 yeux francs par pied : - taille courte à coursons (cots) en cordon ou en éventail ; - taille en Guyot simple ou Guyot double ou mixte ; - taille à longs bois (astes). c) - Règles de palissage et de hauteur de feuillage. Seuls les palissages en mode « palissage pla",
     "irrigation": "imale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 7000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",

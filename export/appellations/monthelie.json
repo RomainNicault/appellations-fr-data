@@ -10,7 +10,7 @@
   "id_appellation": "206",
   "appellation": "Monthélie"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,7 @@
      "tranquille"
     ]
    },
-   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, COULEUR ET TYPE DE PRODUIT DÉNOMINATION GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Monthélie » Vins tranquilles blancs ou rouges 1 AOC « Monthélie » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges « Côte de Beaune »"
+   "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM DE CLIMAT, COULEUR ET TYPE DE PRODUIT DÉNOMINATION GÉOGRAPHIQUE COMPLÉMENTAIRE AOC « Monthélie » Vins tranquilles blancs ou rouges AOC « Monthélie » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II. Dénomination géographique complémentaire Vins tranquilles rouges « Côte de Beaune »"
   },
   "aire_geographique": {
    "valeurs": {
@@ -160,7 +160,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Monthélie » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; 6 - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) AOC « Monthélie » Vins blancs 57 64 Vins rouges 50 58 Vins susceptibles de bénéficier de la mention « premier cru » Vins blancs 55 62 Vins rouges 48 56 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -187,7 +187,7 @@
     "ecartement_rangs_max_m": "densité minimale à la plantation de 9000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,25 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,50 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à la plantation et un écartement, entre les pieds, supérieur à 0,50 mètre. b) -",
     "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GÉNÉRALES COULEUR DES VINS RÈGLES DE TAILLE Les vignes sont taillées : - soit en taille courte (vignes conduites en cordon de Royat et cordon bilatéral), avec un nombre Vins blancs d’yeux francs par pied inférieur ou égal à 10 ; - soit en taille longue Guyot simple, avec un nombre d’yeux francs par pied inférieur ou égal à 8. Les vignes sont avec un maximum de 8 yeux francs par pied : Vins rouges - soit en",
     "yeux_max_par_pied": "un nombre d’yeux francs par pied inférieur ou égal à 8. Les vignes sont avec un maximum de 8 yeux francs par pied : Vins rouges - soit en taille courte (vignes conduites en cordon de Royat, cordon bilatéral, gobelet et éventail) ; - soit en taille longue Guyot simple. DISPOSITIONS PARTICULIÈRES La période d'établissement du cordon est limitée à 2 ans. Dur",
-    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange 5 La vendange est protégée de la pluie pendant",
+    "irrigation": "de ou toute autre méthode permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant so",
     "enrichissement": "Pratiques œnologiques et traitements physiques - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges dans la limite d’un taux de concentration de 10 % ; - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 % ; - Après enr",
     "degre_total_max_pct": "ux de bois est interdite ; - Après enrichissement, les vins ne dépassent pas le titre alcoométrique volumique total de 13,5 % ; - Après enrichissement, les vins susceptibles de bénéficier de la mention « premier cru », ne dépassent pas le titre alcoométrique volumique total de 14 %. e) - Matériel interdit Les pressoirs continus sont interdits. f) - Capacité de cuverie Tout opérateur"
    }

@@ -10,7 +10,7 @@
   "id_appellation": "289",
   "appellation": "Côtes du Vivarais"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -138,7 +138,12 @@
   },
   "rendements": {
    "valeurs": {
-    "rendement": [],
+    "rendement": [
+     {
+      "libelle": "général (énoncé en texte)",
+      "hl_ha": 52.0
+     }
+    ],
     "rendement_butoir": [
      {
       "libelle": "général (énoncé en texte)",
@@ -146,7 +151,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement 3 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -169,9 +174,9 @@
     "degre_total_max_pct": 13.0
    },
    "brut": {
-    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale de 4000 pieds par hectare. Elles ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. 2 La distance entre les pieds sur un même rang est comprise entre 0,80 mètre et 1,50 mètre. b) - Règles de taille. Les vignes sont taillées en taille courte (gobele",
-    "ecartement_rangs_max_m": "omprise entre 3300 pieds par hectare et 4000 pieds par hectare et un écartement entre les rangs inférieur ou égal à 2,50 mètres continuent à bénéficier, pour leur récolte, du droit à l’appellation d’origine contrôlée jusqu’à leur arrachage, sous réserve que la hauteur de feuillage permette 9 de disposer de 1,40 mètre carré de surface externe de couvert végétal pour la production",
-    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement 3 Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut ê",
+    "densite_min_pieds_ha": "ble 1°- Modes de conduite a) - Densité de plantation. Les vignes présentent une densité minimale de 4000 pieds par hectare. Elles ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. La distance entre les pieds sur un même rang est comprise entre 0,80 mètre et 1,50 mètre. b) - Règles de taille. Les vignes sont taillées en taille courte (gobelet,",
+    "ecartement_rangs_max_m": "omprise entre 3300 pieds par hectare et 4000 pieds par hectare et un écartement entre les rangs inférieur ou égal à 2,50 mètres continuent à bénéficier, pour leur récolte, du droit à l’appellation d’origine contrôlée jusqu’à leur arrachage, sous réserve que la hauteur de feuillage permette de disposer de 1,40 mètre carré de surface externe de couvert végétal pour la production d’",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 11 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 52 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut êtr",
     "modes_taille": "Règles de taille. Les vignes sont taillées en taille courte (gobelet, éventail, cordon de Royat) avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. - Pour les vignes conduites selon le mode « palissage plan relevé », la hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage établie à 0,30 mètre au moins au-dessus du sol et la limite supérie",
     "yeux_max_par_pied": "nes sont taillées en taille courte (gobelet, éventail, cordon de Royat) avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. - Pour les vignes conduites selon le mode « palissage plan relevé », la hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuill",
     "irrigation": "ale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pi",

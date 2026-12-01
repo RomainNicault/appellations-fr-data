@@ -11,7 +11,7 @@
   "id_appellation": "674",
   "appellation": "Bugey"
  },
- "date_export": "2026-12-01T09:48:47+00:00",
+ "date_export": "2026-12-01T09:55:03+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -264,9 +264,50 @@
       "hl_ha": 75.0
      }
     ],
-    "rendement_butoir": []
+    "rendement_butoir": [
+     {
+      "libelle": "AOC « Bugey » / Vins blancs",
+      "hl_ha": 74.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rouges issus du cépage gamay N",
+      "hl_ha": 68.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rouges issus des cépages mondeuse N ou pinot noir N",
+      "hl_ha": 66.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins rosés",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "AOC « Bugey » / Vins mousseux de qualité ou pétillants blancs et rosés",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Manicle » / Vins blancs",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Manicle » / Vins rouges",
+      "hl_ha": 61.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins rouges",
+      "hl_ha": 61.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins mousseux de qualité ou pétillants blancs",
+      "hl_ha": 78.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Cerdon » / Vins mousseux de qualité rosés de type aromatique",
+      "hl_ha": 78.0
+     }
+    ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 67 Vins rouges issus du cépage gamay N 60 Vins rouges issus des cépages mondeuse N ou 58 pinot noir N Vins rosés 65 Vins mousseux de qualité ou pétillants blancs et 75 rosés 8 Publié au BO du MASA le 11 septembre 2025 Dénomination géographique complémentaire « Manicle » Vins blancs 63 Vins rouges 53 Dénomination géographique complémentaire « Montagnieu » Vins rouges 53 Vins mousseux de qualité ou pétillants blancs 75 Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type 75 aromatique 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT BUTOIR COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 74 Vins rouges issus du cépage gamay N 68 Vins rouges issus des cépages mondeuse N ou 66 pinot noir N Vins rosés 72 Vins mousseux de qualité ou pétillants blancs et 78 rosés Dénomination géographique complémentaire « Manicle » Vins blancs 69 Vins rouges 61 Dénomination géographique complémentaire « Montagnieu » Vins rouges 61 Vins mousseux de qualité ou pétillants blancs 78 Dénomination géographique complémentaire « Cerdon » 9 Publié au BO du MASA le 11 septembre 2025 Vins mousseux de qualité rosés de type 78 aromatique 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 67 Vins rouges issus du cépage gamay N 60 Vins rouges issus des cépages mondeuse N ou 58 pinot noir N Vins rosés 65 Vins mousseux de qualité ou pétillants blancs et 75 rosés Publié au BO du MASA le 11 septembre 2025 Dénomination géographique complémentaire « Manicle » Vins blancs 63 Vins rouges 53 Dénomination géographique complémentaire « Montagnieu » Vins rouges 53 Vins mousseux de qualité ou pétillants blancs 75 Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type 75 aromatique 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT BUTOIR COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 74 Vins rouges issus du cépage gamay N 68 Vins rouges issus des cépages mondeuse N ou 66 pinot noir N Vins rosés 72 Vins mousseux de qualité ou pétillants blancs et 78 rosés Dénomination géographique complémentaire « Manicle » Vins blancs 69 Vins rouges 61 Dénomination géographique complémentaire « Montagnieu » Vins rouges 61 Vins mousseux de qualité ou pétillants blancs 78 Dénomination géographique complémentaire « Cerdon » Publié au BO du MASA le 11 septembre 2025 Vins mousseux de qualité rosés de type 78 aromatique 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -298,7 +339,7 @@
     "degre_naturel_min_pct": "volumique naturel minimum, répondent aux caractéristiques suivantes : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS RICHESSE MINIMALE EN TITRE ALCOOMÉTRIQUE GÉOGRAPHIQUES SUCRE DES RAISINS VOLUMIQUE NATUREL COMPLEMENTAIRES, (grammes par litre de moût) MINIMUM CEPAGES, COULEUR ET TYPE DES VINS AOC « Bugey » Vins blancs et rosé 153 9,5 %. Vins rouges issus du cépage 162 9,5 % gamay N ou pinot noir N Vins rouges issus du cépage 153 9% mondeuse N Vins de base destinés à la production de vins pétillants et 144 9 %. mousseux",
     "vendange_manuelle": "ation géographique complémentaire « Montagnieu » sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange. - Le transport de la vendange est effectué dans des remorques ou récipients manuels ne présentant pas d’altération de leur surface de contact avec les raisins. - L’ensemble du matériel utilisé lors",
     "modes_taille": "Règles de taille. Les vignes sont taillées selon les techniques suivantes : - taille courte à coursons pour les vignes conduites en gobelet, cordon de Royat double, cordon de Royat unilatéral ; le nombre de rameaux fructifères de l’année par pied, après floraison (stade phénologique 23 de Lorenz), est inférieur ou égal à 10 ; - tailles mixtes ou longues en Guyot simple ou Guyot double ; le nombre de rameaux fructifères de l’année par pied, après floraison (stade phénologique 23 de Lorenz), est inférieur ou égal",
-    "enrichissement": "10 Publié au BO du MASA le 11 septembre 2025 - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES TITRE ALCOOMÉTRIQUE VOLUMIQUE COMPLEMENTAIRES, CEPAGES, COULEUR TOTAL ET TYPE DES VINS AOC « Bugey » Vins blancs et rosé 12,5 %. Vins rouges issus d",
+    "enrichissement": "e. Publié au BO du MASA le 11 septembre 2025 - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES TITRE ALCOOMÉTRIQUE VOLUMIQUE COMPLEMENTAIRES, CEPAGES, COULEUR TOTAL ET TYPE DES VINS AOC « Bugey » Vins blancs et rosé 12,5 %. Vins rouges issus d",
     "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) : - inférieure ou égale à 2 grammes par litre pour les vins rouges ; - inférieure ou égale à la teneur en acidité totale exprimée en grammes par litre d’acidité tartrique plus 2 dans la limite de 6 grammes de sucres fermentescibles par litre pour les vins blancs et de 5 gramme",
     "elevage_min_mois": "nsommateur qu’à l’issue d’une période d’élevage de 9 mois minimum à compter de la date de tirage ; - Les vins mousseux de qualité ou pétillants bénéficiant de la dénomination géographique complémentaire « Montagnieu » ne peuvent être mis en marché à destina"
    }
