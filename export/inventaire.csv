@@ -86,7 +86,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 80,Bonnezeaux,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 1}",1,1,0.0,1,bonnezeaux
 14,Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 8}",8,501,155.2,1,bordeaux
 585,Bordeaux supérieur,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,501,155.2,1,bordeaux-superieur
-138,Bourgogne,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 40}",40,315,235.4,1,bourgogne-cotes-d-auxerre
+138,Bourgogne,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 40}",40,315,235.4,1,bourgogne
 144,Bourgogne Passe-tout-grains,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,386,258.6,0,
 140,Bourgogne aligoté,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1, ""Vin primeur"": 1}",2,301,226.8,1,bourgogne-aligote
 141,Bourgogne mousseux,vin,AOC,2 Centre-Est,"{""Vin mousseux"": 1}",1,386,258.6,0,
@@ -180,7 +180,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 903,Coteaux des Baronnies,vin,IGP,3 Sud-Est,"{""Vin primeur"": 3, ""Vin tranquille"": 3}",6,,,0,
 893,Coteaux du Cher et de l'Arnon,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 3}",3,,,0,
 125,Coteaux du Giennois,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,14,44.6,1,coteaux-du-giennois
-88,Coteaux du Layon,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 8, ""Vin de sélection de grains nobles"": 7}",15,27,40.2,1,coteaux-du-layon-chaume
+88,Coteaux du Layon,vin,AOC,7 Val de Loire,"{""Vin de triees successives"": 8, ""Vin de sélection de grains nobles"": 7}",15,27,40.2,1,coteaux-du-layon
 89,Coteaux du Loir,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 3}",3,21,32.8,1,coteaux-du-loir
 172,Coteaux du Lyonnais,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,49,37.7,1,coteaux-du-lyonnais
 909,Coteaux du Pont du Gard,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",9,,,0,
@@ -210,7 +210,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 956,Côtes Catalanes,vin,IGP,4 Occitanie,"{""Vin tranquille"": 12, ""Vin primeur"": 6}",18,,,0,
 837,Côtes d'Auvergne,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 8}",8,59,57.2,1,cotes-d-auvergne
 12,Côtes de Bergerac,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,90,67.2,1,cotes-de-bergerac
-685,Côtes de Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 10, ""Vin de triees successives"": 2}",12,111,93.0,1,sainte-foy-bordeaux
+685,Côtes de Bordeaux,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 10, ""Vin de triees successives"": 2}",12,111,93.0,1,cotes-de-bordeaux
 25,Côtes de Bordeaux-Saint-Macaire,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2, ""Vin de triees successives"": 1}",3,10,11.4,0,
 18,"Côtes de Bourg, Bourg et Bourgeais",vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 2}",2,15,12.5,1,cotes-de-bourg
 27,Côtes de Duras,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 4}",4,15,17.6,1,cotes-de-duras
@@ -218,7 +218,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 947,Côtes de Meuse,vin,IGP,1 Nord-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
 731,Côtes de Millau,vin,AOC,4 Occitanie,"{""Vin tranquille"": 3}",3,17,44.1,0,
 28,Côtes de Montravel,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,13,16.1,1,cotes-de-montravel
-297,Côtes de Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 14}",14,84,145.4,1,cotes-de-provence-pierrefeu
+297,Côtes de Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 14}",14,84,145.4,1,cotes-de-provence
 1001,Côtes de Thau,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
 1002,Côtes de Thongue,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin mousseux"": 3, ""Vin primeur"": 3, ""Vin de raisins surmuris"": 3}",12,,,0,
 4,Côtes de Toul,vin,AOC,1 Nord-Est,"{""Vin tranquille"": 3}",3,8,16.9,1,cotes-de-toul
@@ -308,13 +308,13 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 192,Ladoix,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 20}",20,1,0.0,1,ladoix
 44,Lalande-de-Pomerol,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,2,2.3,1,lalande-de-pomerol
 932,Landes,vin,IGP,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 15, ""Vin de raisins surmuris"": 5, ""Vin mousseux"": 14, ""Vin primeur"": 15}",49,,,0,
-257,Languedoc,vin,AOC,4 Occitanie,"{""Vin tranquille"": 15, ""Vin primeur"": 2}",17,530,206.0,1,cabrieres
+257,Languedoc,vin,AOC,4 Occitanie,"{""Vin tranquille"": 15, ""Vin primeur"": 2}",17,530,206.0,1,languedoc
 193,Latricières-Chambertin,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 1}",1,1,0.0,0,
 1267,Laudun,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 2}",2,3,8.1,0,
 1015,Lavilledieu,vin,IGP,4 Occitanie,"{""Vin tranquille"": 2}",2,,,0,
 1009,Le Pays Cathare,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
 301,Les Baux de Provence,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,7,14.6,1,les-baux-de-provence
-251,Limoux,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2, ""Vin mousseux"": 2}",4,41,27.2,1,blanquette-de-limoux
+251,Limoux,vin,AOC,4 Occitanie,"{""Vin tranquille"": 2, ""Vin mousseux"": 2}",4,41,27.2,1,limoux
 283,Lirac,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3}",3,4,6.6,1,lirac
 45,Listrac-Médoc,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 1}",1,1,0.0,1,listrac-medoc
 1246,Lorraine,vin,IGP,1 Nord-Est,"{""Vin mousseux"": 3}",3,,,0,
@@ -473,7 +473,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 1042,Terrasses du Larzac,vin,AOC,4 Occitanie,"{""Vin tranquille"": 1}",1,32,51.9,1,terrasses-du-larzac
 1182,Terres du Midi,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,,,0,
 942,Thézac-Perricard,vin,IGP,4 Occitanie,"{""Vin tranquille"": 3, ""Vin de raisins surmuris"": 1, ""Vin primeur"": 1}",5,,,0,
-113,Touraine,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 14, ""Vin mousseux"": 2, ""Vin primeur"": 1}",17,143,112.3,1,touraine-oisly
+113,Touraine,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 14, ""Vin mousseux"": 2, ""Vin primeur"": 1}",17,143,112.3,1,touraine
 123,Touraine Noble Joué,vin,AOC,7 Val de Loire,"{""Vin tranquille"": 1}",1,5,11.5,0,
 1020,Tursan,vin,AOC,5 Aquitaine - Poitou-Charentes,"{""Vin tranquille"": 3}",3,36,26.8,1,tursan
 935,Urfé,vin,IGP,7 Val de Loire,"{""Vin tranquille"": 4, ""Vin de raisins surmuris"": 3, ""Vin mousseux"": 3}",10,,,0,
@@ -487,7 +487,7 @@ id_appellation_inao,appellation,secteur,signe,delegation_inao,categories,produit
 278,Ventoux,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 3, ""Vin primeur"": 3}",6,51,52.3,1,ventoux
 1008,Vicomté d'Aumelas,vin,IGP,4 Occitanie,"{""Vin tranquille"": 6, ""Vin primeur"": 6}",12,,,0,
 300,Vin de Corse ou Corse,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 18}",18,182,175.2,1,vin-de-corse
-235,Vin de Savoie ou Savoie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 22, ""Vin mousseux"": 2}",24,,,1,vin-de-savoie-chignin
+235,Vin de Savoie ou Savoie,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 22, ""Vin mousseux"": 2}",24,,,1,vin-de-savoie
 1023,Vin des Allobroges,vin,IGP,2 Centre-Est,"{""Vin tranquille"": 5, ""Vin mousseux"": 2}",7,,,0,
 1130,Vinsobres,vin,AOC,3 Sud-Est,"{""Vin tranquille"": 1}",1,1,0.0,1,vinsobres
 246,Viré-Clessé,vin,AOC,2 Centre-Est,"{""Vin tranquille"": 2}",2,4,11.5,1,vire-clesse

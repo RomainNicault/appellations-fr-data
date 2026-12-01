@@ -14,7 +14,7 @@ Les fichiers de `export/` sont **générés**. Ne les modifiez pas à la main : 
 | la liste ou l'identité des appellations | `cahiers_aop/data/appellations.json` |
 | une description, une limite, un champ | `cahiers_aop/SCHEMA.md` |
 
-Le cron de Talaria régénère `export/` à partir des sources et le publie : votre correction apparaît dans l'export après fusion.
+Le mainteneur régénère `export/` à partir des sources, par une collecte lancée ponctuellement (pas de tâche planifiée) : votre correction apparaît dans l'export à la publication suivante. La CI rejoue la table, les faits et l'inventaire depuis les sources du dépôt (`tests/test_regeneration.py`) et refuse un export qui ne leur correspond pas ; seule la collecte réseau (BO Agri, eAmbrosia) n'est pas rejouée.
 
 ## Corriger une valeur : `corrections/corrections.csv`
 
@@ -29,7 +29,7 @@ Ouvrez une issue « Erreur dans une fiche » avec : l'appellation (`slug`), le c
 1. Une pull request par sujet, avec l'appellation témoin qui motive le changement.
 2. `python tests/check_export.py` et `python -m unittest discover tests` doivent passer.
 3. Un changement d'extraction ajoute un cas dans `tests/test_regles.py` : un extrait de cahier et la valeur attendue.
-4. Le schéma est versionné (`schema_version`). Ajouter un champ est compatible ; renommer ou retirer un champ change la version et se discute d'abord en issue.
+4. Le schéma est versionné (`schema_version` des fiches, `cahiers_aop/data/contrat.json` pour la table). Ajouter un champ est compatible (version mineure) ; renommer ou retirer un champ change la version majeure et se discute d'abord en issue.
 
 ## Ce que le dépôt ne contient pas
 

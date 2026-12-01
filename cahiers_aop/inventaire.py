@@ -31,8 +31,9 @@ def lignes(export=EXPORT):
     inv = json.loads((DATA / 'siqo_inventaire.json').read_text(encoding='utf-8'))
     aires = json.loads((DATA / 'aires_etendue.json').read_text(encoding='utf-8'))
     suivies = {}
-    for f in (Path(export) / 'appellations').glob('*.json'):
-        d = json.loads(f.read_text(encoding='utf-8'))
+    # Ordre stable : l'appellation dont le nom est celui de l'INAO d'abord, puis l'ordre des slugs (glob dépend du disque).
+    fiches = [json.loads(f.read_text(encoding='utf-8')) for f in sorted((Path(export) / 'appellations').glob('*.json'))]
+    for d in sorted(fiches, key=lambda d: (norm(d.get('nom', '')) != norm((d.get('siqo') or {}).get('appellation', '')), d['slug'])):
         ident = (d.get('siqo') or {}).get('id_appellation')
         if ident:
             suivies.setdefault(ident, d['slug'])
