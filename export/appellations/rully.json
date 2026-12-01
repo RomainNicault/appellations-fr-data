@@ -10,7 +10,7 @@
   "id_appellation": "225",
   "appellation": "Rully"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE PRODUIT MENTION, NOM DE CLIMAT AOC « Rully » Vins tranquilles blancs ou rouges 1/15 AOC « Rully » : - complétée par la mention « premier cru » ; - ou complétée par la mention « premier cru » et Vins tranquilles blancs ou rouges suivie du nom d’un des climats visés au point II ; - ou suivie du nom d’un des climats visés au point II."
   },

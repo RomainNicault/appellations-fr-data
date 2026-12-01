@@ -116,7 +116,7 @@ COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
             'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
-            'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'date_creation', 'date_creation_approximative',
+            'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
             'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes')
 
 
@@ -163,6 +163,14 @@ def lectures_modele():
     """Valeurs lues par le second lecteur (citation vérifiée mot pour mot), par appellation ; absentes si le fichier n'existe pas."""
     f = DATA / 'lectures.json'
     return json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+
+
+def types_couleur(champs, couleur):
+    """Types admis pour une couleur de la table ; la ligne effervescent reçoit les types mousseux et pétillant de toutes les couleurs."""
+    par = (champs.get('couleurs_types') or {}).get('valeurs', {}).get('types_par_couleur') or {}
+    if couleur == 'effervescent':
+        return sorted({t for ts in par.values() for t in ts if t in ('mousseux', 'petillant')})
+    return par.get(couleur, [])
 
 
 def valeurs_lues(lecture, cahier):
@@ -285,6 +293,7 @@ def construire_lignes(export=EXPORT):
                 'vendange_manuelle': int(rg['vendange_manuelle']) if 'vendange_manuelle' in rg else None,
                 'irrigation': rg.get('irrigation'), 'enrichissement': rg.get('enrichissement'), 'elevage_min_mois': rg.get('elevage_min_mois'),
                 'regles': json.dumps(rg, ensure_ascii=False) if rg else None,
+                'types': json.dumps(types_couleur(champs, c), ensure_ascii=False) if champs and champs.get('couleurs_types') else None,
                 'mentions': json.dumps(((champs or {}).get('mentions') or {}).get('valeurs') or [], ensure_ascii=False) if champs else None,
                 'date_creation': d and d['date'], 'date_creation_approximative': int(d['approximative']) if d else None,
                 'date_creation_source': d and d['source'], 'surface_moy_ha': nombre(rf.get('surface_moy_ha')) if rf else None,

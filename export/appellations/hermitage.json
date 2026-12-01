@@ -10,7 +10,7 @@
   "id_appellation": "282",
   "appellation": "Hermitage ou Ermitage ou l'Hermitage ou l'Ermitage"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -59,7 +59,15 @@
     "types": [
      "tranquille",
      "vin_de_paille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "1°- L’appellation d’origine contrôlée « Hermitage » ou « l’Hermitage », avec ou sans H, est réservée aux vins tranquilles blancs et rouges. 2°- La mention « vin de paille » est réservée aux vins blancs tranquilles."
   },

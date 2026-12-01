@@ -59,6 +59,12 @@ class RegleTest(unittest.TestCase):
         self.assertNotIn('17', champs.PIED_DE_PAGE.sub('\n', texte))
         self.assertIn('72', champs.PIED_DE_PAGE.sub('\n', texte))
 
+    def test_types_par_couleur(self):
+        k = champs.n("L'appellation « Anjou » est réservée aux vins tranquilles blancs et rouges et aux vins mousseux blancs et rosés.")
+        self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'tranquille'], 'rose': ['mousseux'], 'rouge': ['tranquille']})
+        k = champs.n("L'appellation « Vouvray » est réservée aux vins blancs tranquilles, mousseux et pétillants.")
+        self.assertEqual(champs.types_par_couleur(k), {'blanc': ['mousseux', 'petillant', 'tranquille']})
+
 
 if __name__ == '__main__':
     unittest.main()

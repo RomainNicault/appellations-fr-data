@@ -17,7 +17,7 @@
   "id_appellation": "100",
   "appellation": "Muscadet Sèvre et Maine"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -64,7 +64,12 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "L’appellation d’origine contrôlée « Muscadet Sèvre et Maine », complétée ou non par la mention « sur lie » ou par une dénomination géographique complémentaire, est réservée aux vins blancs tranquilles."
   },

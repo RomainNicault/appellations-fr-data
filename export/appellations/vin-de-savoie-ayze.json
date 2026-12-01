@@ -10,7 +10,7 @@
   "id_appellation": "235",
   "appellation": "Vin de Savoie ou Savoie"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,20 @@
     "types": [
      "tranquille",
      "mousseux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux",
+      "tranquille"
+     ],
+     "rose": [
+      "mousseux",
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS COULEUR ET TYPE DE PRODUIT GEOGRAPHIQUES COMPLEMENTAIRES Vins tranquilles blancs, rouges et rosés et vins « Vin de Savoie » ou « Savoie » mousseux de qualité rosés. Vins susceptibles de bénéficier de l’indication Vins mousseux de qualité blancs « Crémant » Dénomination géographique complémentaire Vins tranquilles blancs « Abymes » ou « Les Abymes » 1/39 Publié au BO-AGRI du MASA du 6 juillet 2023 Dénomination géographique complémentaire Vins tranquilles blancs « Apremont » Dénomination géographique complémentaire Vins tranquilles rouges « Arbin » Dénomination géographique complémentaire Vins tranquilles blancs et vins mousseux de qualité « Ayze » blancs Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Chautagne » Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Chignin » Dénomination géographique complémentaire Vins tranquilles blancs « Chignin-Bergeron » Dénomination géographique complémentaire Vins tranquilles blancs « Crépy » Dénomination géographique complémentaire Vins tranquilles blancs « Cruet » Dénomination géographique complémentaire Vins tranquilles blancs et rouges « Jongieux » Dénomination géographique complémentaire Vins tranquilles blancs « Marignan » Dénomination géographique complémentaire Vins tranquilles blancs « Marin » Dénomination géographique complémentaire Vins tranquilles blancs « Montmélian » Dénomination géographique complémentaire Vins tranquilles blancs « Ripaille » Dénomination géographique complémentaire Vins tranquilles rouges « Saint-Jean-de-la-Porte » Dénomination géographique complémentaire Vins tranquilles blancs « Saint-Jeoire-Prieuré »"
   },

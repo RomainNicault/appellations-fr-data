@@ -10,7 +10,7 @@
   "id_appellation": "285",
   "appellation": "Saint-Péray"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,13 @@
     "types": [
      "tranquille",
      "mousseux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux",
+      "tranquille"
+     ]
+    }
    },
    "brut": "L’appellation d’origine contrôlée « Saint-Péray » est réservée aux vins blancs tranquilles et aux vins blancs mousseux."
   },

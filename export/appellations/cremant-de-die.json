@@ -10,7 +10,7 @@
   "id_appellation": "279",
   "appellation": "Crémant de Die"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -57,7 +57,12 @@
     ],
     "types": [
      "mousseux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux"
+     ]
+    }
    },
    "brut": "L’appellation d’origine contrôlée « Crémant de Die » est réservée aux vins mousseux blancs."
   },

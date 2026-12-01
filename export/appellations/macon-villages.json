@@ -10,7 +10,7 @@
   "id_appellation": "583",
   "appellation": "Mâcon"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -59,7 +59,18 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, DENOMINATIONS GEOGRAPHIQUES COULEUR ET TYPE DE PRODUIT COMPLEMENTAIRES, MENTION AOC « Mâcon » Vins tranquilles blancs, rouges et rosés Dénominations géographiques complémentaires « Azé », « Bray », « Burgy », « Bussières », « Chaintré », « Chardonnay », « Charnay-lès- Mâcon », « Cruzille », « Davayé », « Igé », Vins tranquilles blancs, rouges et rosés « Lugny », « Mancey », « Milly-Lamartine », « Péronne », « Pierreclos », « Prissé », « La Roche- Vineuse », « Saint-Gengoux-le-National », « Verzé ». Dénomination géographique complémentaire « Vins tranquilles rouges et rosés Serrières » Dénominations géographiques complémentaires « Fuissé », « Loché », « Montbellet » , «Solutré- Vins tranquilles blancs Pouilly », « Uchizy », « Vergisson », « Vinzelles ». Mention « Villages » Vins tranquilles blancs Mention « primeur » ou « nouveau » Vins tranquilles blancs et rosés"
   },

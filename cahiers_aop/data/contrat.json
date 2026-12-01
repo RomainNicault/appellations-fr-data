@@ -1,5 +1,5 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "politique": "Ajouter une colonne : version mineure. Retirer, renommer ou changer le type d'une colonne : version majeure, annoncée une version mineure à l'avance dans la colonne `deprecie`.",
  "cle": [
   "appellation_id",
@@ -32,6 +32,7 @@
   "elevage_min_mois": "entier",
   "regles": "json",
   "mentions": "json",
+  "types": "json",
   "date_creation": "texte",
   "date_creation_approximative": "entier",
   "date_creation_source": "texte",

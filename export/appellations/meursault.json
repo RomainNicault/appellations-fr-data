@@ -10,7 +10,7 @@
   "id_appellation": "204",
   "appellation": "Meursault"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE MENTION, NOM DE CLIMAT, DENOMINATION PRODUIT GEOGRAPHIQUE COMPLEMENTAIRE AOC « Meursault » Vins tranquilles blancs ou rouges AOC « Meursault » pour les vins issus des parcelles incluses dans l’aire parcellaire délimitée de l’appellation d’origine contrôlée Vins tranquilles blancs « Blagny » Publié au BO Agri du MAASA le 11 juin 2026 AOC « Meursault » complétée par la mention « premier cru » Vins tranquilles blancs ou rouges « Blagny » Vins tranquilles blancs « Charmes » Vins tranquilles blancs ou rouges « Clos des Perrières » Vins tranquilles blancs ou rouges « Genevrières » Vins tranquilles blancs ou rouges « La Jeunellotte » Vins tranquilles blancs « La Pièce sous le Bois » Vins tranquilles blancs « Le Porusot » Vins tranquilles blancs ou rouges « Les Bouchères » Vins tranquilles blancs ou rouges AOC « Meursault » : - complétée par la mention « Les Caillerets » Vins tranquilles blancs ou rouges « premier cru » et suivie du nom « Les Cras » Vins tranquilles blancs ou rouges d’un des climats ci-contre ; - ou suivie du nom d’un des « Les Gouttes d’Or » Vins tranquilles blancs ou rouges climats ci-contre. « Les Plures » Vins tranquilles blancs « Les Ravelles » Vins tranquilles blancs « Les Santenots Blancs » Vins tranquilles blancs « Les Santenots du Milieu » Vins tranquilles blancs « Perrières » Vins tranquilles blancs ou rouges « Porusot » Vins tranquilles blancs ou rouges « Sous Blagny » Vins tranquilles blancs « Sous le Dos d’Ane » Vins tranquilles blancs Dénomination géographique complémentaire « Côte de Beaune » Vins tranquilles rouges"
   },

@@ -10,7 +10,7 @@
   "id_appellation": "219",
   "appellation": "Puligny-Montrachet"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM COULEUR ET TYPE DE DE CLIMAT, DENOMINATION GEOGRAPHIQUE PRODUIT COMPLEMENTAIRE AOC « Puligny-Montrachet » Vins tranquilles blancs ou rouges AOC « Puligny-Montrachet » pour les vins issus des parcelles incluses dans l’aire parcellaire délimitée de l’appellation Vins tranquilles blancs d’origine contrôlée «Blagny » « Champ Canet » Vins tranquilles blancs ou rouges « Champ Gain » Vins tranquilles blancs ou rouges « Clavaillon » Vins tranquilles blancs ou rouges « Clos de la Garenne » Vins tranquilles blancs ou rouges « Clos de la Mouchère » Vins tranquilles blancs ou rouges « Hameau de Blagny » Vins tranquilles blancs « La Garenne » Vins tranquilles blancs AOC « Puligny-Montrachet » : - complétée par la mention « La Truffière » Vins tranquilles blancs ou rouges « premier cru » et suivie du nom « Le Cailleret » Vins tranquilles blancs ou rouges d’un des climats ci-contre ; - ou suivie du nom d’un des « Les Chalumaux » Vins tranquilles blancs ou rouges climats ci-contre. « Les Combettes » Vins tranquilles blancs ou rouges « Les Demoiselles » Vins tranquilles blancs ou rouges « Les Folatières » Vins tranquilles blancs ou rouges « Les Perrières » Vins tranquilles blancs ou rouges « Les Pucelles » Vins tranquilles blancs ou rouges « Les Referts » Vins tranquilles blancs ou rouges « Sous le Puits » Vins tranquilles blancs Dénomination géographique complémentaire «Côte de Beaune » Vins tranquilles rouges"
   },

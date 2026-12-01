@@ -7,7 +7,7 @@
   "1S105S"
  ],
  "siqo": null,
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -56,7 +56,18 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "1°- L’appellation d’origine contrôlée « Bordeaux » est réservée aux vins tranquilles blancs, rosés, ou rouges. 2°- La mention « claret » est réservée aux vins rouge clair. 3°- La mention « clairet » est réservée aux vins rosé foncé. 4°- La dénomination géographique « Haut-Benauge » est réservée aux vins tranquilles blancs."
   },

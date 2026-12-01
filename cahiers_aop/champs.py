@@ -73,7 +73,37 @@ def couleurs(txt):
                        ('doux', r'\bdoux\b'), ('liquoreux', r'\bliquoreux\b'), ('moelleux', r'\bmoelleux\b'),
                        ('vin_jaune', r'\bvins? jaunes?\b'), ('vin_de_paille', r'\bvins? de paille\b'), ('vin_doux_naturel', r'\bvins? doux naturels?\b'))
          if re.search(p, k)]
-    return dict(couleurs=c, types=t)
+    return dict(couleurs=c, types=t, types_par_couleur=types_par_couleur(k))
+
+
+TYPES = (('sec', r'\bsecs?\b'), ('demi_sec', r'\bdemi[- ]secs?\b'), ('tranquille', r'\btranquilles?\b'), ('mousseux', r'\bmousseux\b'),
+         ('petillant', r'\bpetillants?\b'), ('doux', r'\bdoux\b'), ('liquoreux', r'\bliquoreux\b'), ('moelleux', r'\bmoelleux\b'),
+         ('vin_doux_naturel', r'\bdoux naturels?\b'))
+TEINTES = (('blanc', r'\bblancs?\b'), ('rouge', r'\brouges?\b'), ('rose', r'\broses?\b'), ('gris', r'\bgris\b'))
+
+
+def types_par_couleur(k):
+    """Types admis par couleur : chaque groupe « vins … » associe ses types à ses couleurs.
+
+    « vins tranquilles blancs et rouges et aux vins mousseux blancs et rosés » : tranquille pour blanc et rouge, mousseux pour blanc et rosé.
+    Un groupe sans couleur s'applique à l'unique couleur de l'appellation, sinon il est ignoré.
+    """
+    groupes = []
+    for g in re.split(r'\bvins?\b', k)[1:]:
+        cs = [c for c, m in TEINTES if re.search(m, g)]
+        ts = [t for t, m in TYPES if re.search(m, g)]
+        if 'vin_doux_naturel' in ts:
+            ts = [t for t in ts if t != 'doux']
+        if 'demi_sec' in ts and not re.search(r'(?<!demi )\bsecs?\b', re.sub(r'demi[- ]sec', 'demi sec', g)):
+            ts = [t for t in ts if t != 'sec']
+        if ts:
+            groupes.append((cs, ts))
+    toutes = {c for cs, _ in groupes for c in cs}
+    out = {}
+    for cs, ts in groupes:
+        for c in cs or (list(toutes) if len(toutes) == 1 else []):
+            out.setdefault(c, set()).update(ts)
+    return {c: sorted(v) for c, v in sorted(out.items())}
 
 
 def cepages_liste(s):

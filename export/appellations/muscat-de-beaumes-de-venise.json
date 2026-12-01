@@ -10,7 +10,7 @@
   "id_appellation": "308",
   "appellation": "Muscat de Beaumes-de-Venise"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,18 @@
     "types": [
      "doux",
      "vin_doux_naturel"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "vin_doux_naturel"
+     ],
+     "rose": [
+      "vin_doux_naturel"
+     ],
+     "rouge": [
+      "vin_doux_naturel"
+     ]
+    }
    },
    "brut": "L'appellation d'origine contrôlée « Muscat de Beaumes-de-Venise » est réservée aux vins doux naturels blancs, rosés et rouges."
   },

@@ -10,7 +10,7 @@
   "id_appellation": "257",
   "appellation": "Languedoc"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -59,7 +59,18 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, DÉNOMINATIONS COULEUR ET TYPES DE PRODUIT GÉOGRAPHIQUES COMPLEMENTAIRES AOC « Languedoc » Vins tranquilles blancs, rouges et rosés AOC « Languedoc » complétée par la mention Vins tranquilles rouges et rosés « primeur » ou « nouveau » Dénomination géographique complémentaire Vins tranquilles rouges et rosés « Cabrières » Dénomination géographique complémentaire Vins tranquilles rouges « La Méjanelle » Dénomination géographique complémentaire Vins tranquilles rouges « Pézenas » Dénomination géographique complémentaire Vins tranquilles rouges « Quatourze » Dénomination géographique complémentaire Vins tranquilles rouges « Saint-Christol » Publié au BO Agri du MAASA le 20 août 2026 Dénomination géographique complémentaire Vins tranquilles rouges « Saint-Drézéry » Dénomination géographique complémentaire Vins tranquilles rouges « Saint-Georges-d’Orques » Dénomination géographique complémentaire Vins tranquilles rouges et rosés « Saint-Saturnin » Dénomination géographique complémentaire Vins tranquilles rouges « Sommières »"
   },

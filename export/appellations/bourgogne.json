@@ -10,7 +10,7 @@
   "id_appellation": "138",
   "appellation": "Bourgogne"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -59,7 +59,18 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, DÉNOMINATIONS COULEUR ET TYPE DE PRODUIT GÉOGRAPHIQUES COMPLÉMENTAIRES AOC « Bourgogne » Vins tranquilles blancs, rouges ou rosés. Mention « clairet » Vins tranquilles rosés Dénomination géographique complémentaire «La Chapelle Notre-Dame » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Le Chapitre » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Chitry » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Côtes d’Auxerre » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Côte d’Or » Vins tranquilles blancs ou rouges. Dénomination géographique complémentaire Vins tranquilles blancs, rouges ou rosés. «Côte Chalonnaise » Dénomination géographique complémentaire Vins tranquilles blancs ou rouges «Côtes du Couchois » Dénomination géographique complémentaire Vins tranquilles blancs, rouges ou rosés. «Côte Saint-Jacques » Dénomination géographique complémentaire Vins tranquilles blancs, rouges ou rosés. «Coulanges-la-Vineuse » Dénomination géographique complémentaire «Epineuil » Vins tranquilles rouges ou rosés Dénomination géographique complémentaire «Hautes Côtes de Beaune » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Hautes Côtes de Nuits » Vins tranquilles blancs, rouges ou rosés. Dénomination géographique complémentaire «Montrecul » ou « Montre-Cul » ou « En Vins tranquilles blancs, rouges ou rosés. Montre-Cul » Dénomination géographique complémentaire «Tonnerre » Vins tranquilles blancs."
   },

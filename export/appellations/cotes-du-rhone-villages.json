@@ -10,7 +10,7 @@
   "id_appellation": "276",
   "appellation": "Côtes du Rhône Villages"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -59,7 +59,18 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "1°- L'appellation d'origine contrôlée « Côtes du Rhône Villages » est réservée aux vins tranquilles blancs, rouges ou rosés. 2°- Les dénominations géographiques complémentaires « Roaix », « Rochegude », « Rousset-les-Vignes », « Sablet », « Saint-Gervais », « Saint-Maurice », « Saint-Pantaléon-les-Vignes », « Séguret », « Valréas », et « Visan » sont réservées aux vins tranquilles blancs, rouges ou rosés. 3°- La dénomination géographique complémentaire « Chusclan » est réservée aux vins tranquilles rouges ou rosés. 1/17 Publié au BO agri du MASAF le 28 novembre 2024 4°- Les dénominations géographiques complémentaires « Gadagne », « Massif d'Uchaux », « Nyons », « Plan de Dieu », « Puyméras », « Saint-Andéol », « Sainte-Cécile », « Signargues », « Suze-la-Rousse » et « Vaison- la-Romaine » sont réservées aux vins tranquilles rouges."
   },

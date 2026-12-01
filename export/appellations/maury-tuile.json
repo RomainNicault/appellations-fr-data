@@ -5,7 +5,7 @@
  "appellation_id": "appellation:83c092a8aff7fd4b7aa2b80994ac689ee0bfeae7fa9905ea0b863dcf09ef2762",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -55,7 +55,15 @@
      "tranquille",
      "doux",
      "vin_doux_naturel"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "vin_doux_naturel"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "L'appellation d'origine contrôlée « Maury » est réservée aux vins tranquilles rouges et aux vins doux naturels uniquement élaborés selon les conditions de production fixées pour le bénéfice des mentions «ambré », « blanc », « grenat » ou « tuilé »."
   },

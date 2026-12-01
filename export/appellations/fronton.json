@@ -10,7 +10,7 @@
   "id_appellation": "29",
   "appellation": "Fronton"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "L’appellation d’origine protégée « Fronton » est réservée aux vins tranquilles rouges ou rosés."
   },

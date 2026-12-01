@@ -10,7 +10,7 @@
   "id_appellation": "113",
   "appellation": "Touraine"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -60,7 +60,20 @@
     "types": [
      "tranquille",
      "mousseux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux",
+      "tranquille"
+     ],
+     "rose": [
+      "mousseux",
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, INDICATION, DÉNOMINATIONS COULEUR ET TYPES DE PRODUIT GÉOGRAPHIQUES COMPLEMENTAIRES Vins tranquilles blancs, rouges et rosés et vins AOC « Touraine » mousseux blancs et rosés. AOC « Touraine » complétée par la mention Vins tranquilles rouges « primeur » ou « nouveau » Indication « gamay » Vins tranquilles rouges Dénominations géographiques complémentaires «Amboise» et «Mesland» Vins tranquilles blancs, rouges et rosés Dénomination géographique complémentaire Vins tranquilles blancs et rosés «Azay-le-Rideau» Publié au BO Agri du MAASA le 5 novembre 2026 Dénomination géographique complémentaire Vins tranquilles blancs et rouges «Chenonceaux» Dénomination géographique complémentaire «Oisly» Vins tranquilles blancs"
   },

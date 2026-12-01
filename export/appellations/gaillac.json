@@ -10,7 +10,7 @@
   "id_appellation": "34",
   "appellation": "Gaillac"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -61,7 +61,19 @@
      "tranquille",
      "mousseux",
      "doux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux",
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE, PROTEGEE COULEUR ET TYPES DE PRODUIT MENTION Vins tranquilles blancs, rouges et rosés et AOC « Gaillac » vins mousseux blancs Mention « primeur » Vins tranquilles blancs et rouges Mention « méthode ancestrale » Vins mousseux de type aromatique Vins tranquilles blancs et vins mousseux Mention « doux » bénéficiant de la mention « méthode ancestrale » Mention « vendanges tardives » Vins tranquilles blancs Publié au BO Agri du MASA le 11 septembre 2025"
   },

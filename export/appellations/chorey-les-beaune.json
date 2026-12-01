@@ -10,7 +10,7 @@
   "id_appellation": "159",
   "appellation": "Chorey-lès-Beaune"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "1°- L’appellation d’origine contrôlée « Chorey-lès-Beaune » est réservée aux vins tranquilles blancs ou rouges. 2°- La dénomination géographique complémentaire « Côte de Beaune » est réservée aux vins tranquilles rouges."
   },

@@ -10,7 +10,7 @@
   "id_appellation": "213",
   "appellation": "Pernand-Vergelesses"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, MENTION, NOM COULEUR ET TYPE DE DE CLIMAT, DÉNOMINATION GÉOGRAPHIQUE PRODUIT COMPLÉMENTAIRE AOC « Pernand-Vergelesses » Vins tranquilles blancs ou rouges AOC « Pernand-Vergelesses » complétée par la mention Vins tranquilles blancs ou rouges «premier cru » AOC « Pernand-Vergelesses » : « Clos Berthet » Vins tranquilles blancs - complétée par la mention «premier cru » et suivie du nom « Creux de la Net » Vins tranquilles blancs ou rouges d’un des climats ci-contre ; - ou suivie du nom d’un des « En Caradeux » Vins tranquilles blancs ou rouges « Ile des Vergelesses » Vins tranquilles blancs ou rouges « Les Fichots » Vins tranquilles blancs ou rouges « Sous Frétille » Vins tranquilles blancs climats ci-contre. « Vergelesses » Vins tranquilles blancs ou rouges « Village de Pernand » Vins tranquilles blancs Dénomination géographique complémentaire « Côte de Beaune » Vins tranquilles rouges"
   },

@@ -10,7 +10,7 @@
   "id_appellation": "192",
   "appellation": "Ladoix"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -58,7 +58,15 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "APPELLATION D’ORIGINE CONTRÔLÉE, COULEUR ET TYPE DE MENTION, NOM DE CLIMAT, DENOMINATION PRODUIT GEOGRAPHIQUE COMPLEMENTAIRE AOC « Ladoix » Vins tranquilles blancs ou rouges AOC « Ladoix » complétée par la mention « premier cru » Vins tranquilles blancs ou rouges AOC « Ladoix » : « Basses Mourottes » Vins tranquilles blancs ou rouges - complétée par la mention « Bois Roussot » Vins tranquilles rouges « premier cru » et suivie du nom « En Naget » Vins tranquilles blancs d’un des climats ci-contre ; « Hautes Mourottes » Vins tranquilles blancs ou rouges - ou suivie du nom d’un des « La Corvée » Vins tranquilles blancs ou rouges Publié au BO Agri du MAASA le 10 septembre 2026 climats ci-contre. « La Micaude » Vins tranquilles blancs ou rouges « Le Clou d’Orge » Vins tranquilles blancs ou rouges « Le Rognet et Corton » Vins tranquilles blancs « Les Buis » Vins tranquilles rouges « Les Grêchons et Foutrières » Vins tranquilles blancs « Les Joyeuses » Vins tranquilles rouges Dénomination géographique complémentaire « Côte de Beaune » Vins tranquilles rouges"
   },

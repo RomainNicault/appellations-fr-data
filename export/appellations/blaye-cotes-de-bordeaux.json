@@ -10,7 +10,7 @@
   "id_appellation": "685",
   "appellation": "Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -62,7 +62,23 @@
      "doux",
      "liquoreux",
      "moelleux"
-    ]
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "doux",
+      "liquoreux",
+      "moelleux",
+      "sec",
+      "tranquille"
+     ],
+     "rouge": [
+      "doux",
+      "liquoreux",
+      "moelleux",
+      "sec",
+      "tranquille"
+     ]
+    }
    },
    "brut": "L’appellation d’origine contrôlée « Côtes de Bordeaux » est réservée aux vins tranquilles rouges. Les dénominations géographiques complémentaires « Cadillac » et « Castillon » sont réservées aux vins tranquilles rouges. La dénomination géographique complémentaire « Blaye » est réservée aux vins tranquilles rouges et blancs secs. La dénomination géographique complémentaire « Francs » est réservée aux vins tranquilles rouges, blancs secs et blancs doux dits « liquoreux ». La dénomination géographique complémentaire « Sainte-Foy » est réservée aux vins tranquilles rouges, blancs secs, blancs moelleux et blancs doux dits « liquoreux »."
   },

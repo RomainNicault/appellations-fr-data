@@ -10,7 +10,7 @@
   "id_appellation": "62",
   "appellation": "Pomerol"
  },
- "date_export": "2026-12-01T09:55:03+00:00",
+ "date_export": "2026-12-01T10:03:47+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -57,7 +57,12 @@
     ],
     "types": [
      "tranquille"
-    ]
+    ],
+    "types_par_couleur": {
+     "rouge": [
+      "tranquille"
+     ]
+    }
    },
    "brut": "L’appellation d’origine contrôlée « Pomerol » est réservée aux vins rouges tranquilles."
   },
