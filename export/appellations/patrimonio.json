@@ -10,7 +10,7 @@
   "id_appellation": "299",
   "appellation": "Patrimonio"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -164,7 +164,8 @@
     ],
     "yeux_max_par_pied": 10,
     "irrigation": "interdite",
-    "enrichissement": "interdit"
+    "enrichissement": "interdit",
+    "elevage_echeance": "jusqu’au 15 décembre de l’année de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,80 mètres et un écartement entre les pieds sur un même rang inférieur à 0,80 mètre. b) - Règles de taille Les vignes sont taillées en taille courte à courson (conduite en",

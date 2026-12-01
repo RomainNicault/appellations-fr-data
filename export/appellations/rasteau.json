@@ -10,7 +10,7 @@
   "id_appellation": "313",
   "appellation": "Rasteau"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -250,7 +250,8 @@
     "yeux_max_par_pied": 2,
     "irrigation": "autorisee",
     "enrichissement": "interdit",
-    "degre_total_max_pct": 21.5
+    "degre_total_max_pct": 21.5,
+    "elevage_echeance": "jusqu'au 1er mai de l'année qui « blanc » ou « grenat » suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "un même rang est inférieur ou égal à 1,70 mètre. Sous réserve du respect de la densité minimale à la plantation de 4000 pieds à l’hectare, les vignes plantées après le 13 octobre 2009, en continuité d’un îlot existant, peuvent présenter un écartement entre les rangs supérieur à 2,30 mètres. b) - Règles de taille - Les vignes sont taillées avec un maximum de 6 coursons par pied. Chaq",

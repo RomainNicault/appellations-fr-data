@@ -10,13 +10,13 @@
   "id_appellation": "225",
   "appellation": "Rully"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Rully",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "0703ae3c-1410-4bc8-9ac0-97f4132558c4",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0703ae3c-1410-4bc8-9ac0-97f4132558c4",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0703ae3c-1410-4bc8-9ac0-97f4132558c4/telechargement",
@@ -185,7 +185,8 @@
     ],
     "yeux_max_par_pied": 10,
     "irrigation": "interdite",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "elevage_echeance": "jusqu’au 1er avril de l’année qui suit celle de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",
@@ -201,7 +202,6 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Rully », non restreints à la dénomination « Rully »."
+  "portee": "appellation"
  }
 }

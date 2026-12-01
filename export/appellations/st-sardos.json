@@ -10,13 +10,13 @@
   "id_appellation": "686",
   "appellation": "Saint-Sardos"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Saint-Sardos",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "79ea026e-4653-4237-b6d3-7d5ce4572023",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-79ea026e-4653-4237-b6d3-7d5ce4572023",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-79ea026e-4653-4237-b6d3-7d5ce4572023/telechargement",
@@ -77,6 +77,9 @@
      "Tarn-et-Garonne"
     ],
     "communes": [
+     "Bellesserre",
+     "Burgaud",
+     "Lagraulet-Saint-Nicolas",
      "Beaupuy",
      "Beaumont-de-Lomagne",
      "Belbèse",
@@ -98,7 +101,7 @@
      "Verdun-sur-Garonne",
      "Vigueron"
     ],
-    "n_communes": 20
+    "n_communes": 23
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage sont assurés sur le territoire des communes suivantes : - Département de la Haute-Garonne : Bellesserre, le Burgaud, Lagraulet-Saint-Nicolas ; - Département de Tarn-et-Garonne : Beaupuy, Beaumont-de-Lomagne, Belbèse, Bouillac, Bourret, Comberouger, Cordes-Tolosannes, Escazeaux, Faudoas, Gariès, Labourgade, Lafitte, Larrazet, Mas- Grenier, Montaïn, Saint-Sardos, Savenès, Sérignac, Verdun-sur-Garonne, Vigueron."
   },
@@ -167,7 +170,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 14.3
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare ; - Elles ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres ; - L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre. b) - Règles de taille Les vignes sont taillées selon les techniques suivante",
@@ -183,7 +187,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Saint-Sardos », non restreints à la dénomination « St-Sardos »."
+  "portee": "appellation"
  }
 }

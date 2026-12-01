@@ -10,7 +10,7 @@
   "id_appellation": "1097",
   "appellation": "Beaumes de Venise"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "a_verifier",
  "motif": "Le PDF retenu porte en tête une procédure nationale d'opposition : projet, pas cahier homologué.",
  "cahier": {
@@ -224,7 +224,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 3.0
-    }
+    },
+    "elevage_echeance": "jusqu'au 15 mars de l’année suivant celle de la récolte, et définie dans le cahier des "
    },
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l'hectare. - L’écartement entre les rangs ne peut être supérieur à 2,50 mètres ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacements entre les pieds",

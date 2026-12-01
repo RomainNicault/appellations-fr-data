@@ -10,7 +10,7 @@
   "id_appellation": "108",
   "appellation": "Saint-Nicolas-de-Bourgueil"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -147,7 +147,8 @@
     "sucres_max_g_l": {
      "min": 2.0,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 14 décembre de l’année de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4500 pieds à l’hectare, avec un écartement entre les rangs de 2,10 mètres maximum. L’écartement entre les pieds sur un même rang est supérieur ou égal à 1 mètre. b) - Règles de taille Les vignes sont taillées, avant le 1er mai, selon les techniques suivantes : - taille",

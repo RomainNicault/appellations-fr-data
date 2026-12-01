@@ -10,7 +10,7 @@
   "id_appellation": "1019",
   "appellation": "Brulhois"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -152,7 +152,8 @@
    "valeurs": {
     "densite_min_pieds_ha": 4000,
     "irrigation": "autorisee",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "elevage_echeance": "jusqu‘au 15 avril de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "noble 1° - Modes de conduite a) Densité de plantation Les vignes présentent une densité minimale à la plantation de 4 000 pieds par hectare. Elles ne peuvent présenter un écartement entre rangs supérieur à 2,50 mètres et l'écartement entre pieds sur un même rang doit être compris entre 0,90 mètre et 1,10 mètre. b) Règles de palissage et de hauteur de feuillage Le palissage est obligat",

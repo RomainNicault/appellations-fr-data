@@ -10,7 +10,7 @@
   "id_appellation": "1130",
   "appellation": "Vinsobres"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -264,7 +264,8 @@
     "yeux_max_par_pied": 2,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 14.5
+    "degre_total_max_pct": 14.5,
+    "elevage_echeance": "jusqu’au 15 mars de l’année suivant celle de la récolte"
    },
    "brut": {
     "modes_taille": "Règles de taille DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte, (conduite en gobelet ou en cordon de Royat), avec un maximum de 6 coursons par pied. - Chaque courson porte un maximum de 2 yeux francs ; - La période d'établissement du cordon de Royat pour tous les cépages conduits selon ce mode est limitée à 2 ans. Durant cette période, la taille Guyot est autorisée, soit en taille Guyot simple avec un maximum de 8 yeux francs sur le long bois et 1 ou 2 coursons à 2 yeux francs au maximum, s",

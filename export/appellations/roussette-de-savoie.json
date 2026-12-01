@@ -10,7 +10,7 @@
   "id_appellation": "234",
   "appellation": "Roussette de Savoie"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -74,6 +74,35 @@
      "Savoie"
     ],
     "communes": [
+     "Chapareillan",
+     "Apremont",
+     "Arbin",
+     "Barby",
+     "Billième",
+     "Le Bourget-du-Lac",
+     "Brison-Saint-Innocent",
+     "Challes-les-Eaux",
+     "Chanaz",
+     "Chignin",
+     "Chindrieux",
+     "Cruet",
+     "Entrelacs",
+     "Fréterive",
+     "Jongieux",
+     "Lucey",
+     "Montmélian",
+     "Motz",
+     "Myans",
+     "Porte-de-Savoie",
+     "Ruffieux",
+     "Saint-Alban-Leysse",
+     "Saint-Baldoph",
+     "Saint-Jean-de-Chevelu",
+     "Saint-Jean-de-la-Porte",
+     "Saint-Jeoire-Prieuré",
+     "Saint-Pierre-d’Albigny",
+     "Serrières-en-Chautagne",
+     "Yenne",
      "Ayse",
      "Ballaison",
      "Bassy",
@@ -98,7 +127,7 @@
      "Vanzy",
      "Ville-la-Grand"
     ],
-    "n_communes": 23
+    "n_communes": 52
    },
    "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2020 : - Dans le département de l’Isère : Chapareillan ; - Dans le département de la Savoie : Apremont, Arbin, Barby, Billième, Le Bourget-du-Lac, Brison-Saint- Innocent, Challes-les-Eaux, Chanaz, Chignin, Chindrieux, Cruet, Entrelacs (uniquement pour la partie correspondante au territoire de l’ancienne commune de Saint-Germain-la-Chambotte), Fréterive, Jongieux, Lucey, Montmélian, Motz, Myans, Porte-de-Savoie, Ruffieux, Saint-Alban-Leysse, Saint-Baldoph, Saint- Jean-de-Chevelu, Saint-Jean-de-la-Porte, Saint-Jeoire-Prieuré, Saint-Pierre-d’Albigny, Serrières-en- Chautagne et Yenne ; - Dans le département de Haute-Savoie : Ayse, Ballaison, Bassy, Bonneville, Challonges, Chaumont, Chessenaz, Clarafond-Arcine, Desingy, Douvaine, Franclens, Frangy, Loisin, Marignier, Marin, Massongy, Musièges, Publier, Sciez, Thonon-les-Bains, Usinens, Vanzy et Ville-la-Grand. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO. Publié au BO Agri du 7 octobre 2021 b) - Pour chacune des dénominations géographiques complémentaires, la récolte des raisins, la vinification et l’élaboration des vins ont lieu sur le territoire des communes suivantes : DENOMINATIONS GEOGRAPHIQUES COMMUNES COMPLEMENTAIRES Dénomination géographique complémentaire « Chaumont, Desingy, Frangy (Département de Frangy » Haute-Savoie) Dénomination géographique complémentaire « Jongieux, Lucey (Département de la Savoie) Marestel » Dénomination géographique complémentaire « Saint-Alban-Leysse (Département de la Savoie) Monterminod » Dénomination géographique complémentaire « Saint-Jean-de-Chevelu (Département de la Monthoux » Savoie)"
   },

@@ -10,7 +10,7 @@
   "id_appellation": "29",
   "appellation": "Fronton"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -203,7 +203,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 18.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "e 1°- Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare, avec un écartement entre les rangs de 2,50 mètres maximum, et un écartement entre les pieds sur un même rang de 0, 80 mètre minimum. b) - Règles de taille. Les vignes sont taillées, soit en taille courte à coursons (gobelet, cordon de Royat unila",

@@ -10,7 +10,7 @@
   "id_appellation": "75",
   "appellation": "Sauternes"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -144,7 +144,8 @@
     "degre_acquis_min_pct": {
      "min": 12.0,
      "max": 12.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 mars de l’année suivant celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "lantation. Publié au BO Agri du MAASA le 2 avril 2026 Les vignes présentent une densité minimale à la plantation de 6500 pieds à l’hectare. L’écartement entre les pieds sur un même rang ne peut être inférieur à 0,80 mètre. L’écartement moyen entre les rangs ne peut être supérieur à 1,90 mètre. b) Règles de taille. La taille est effectuée au plus tard le 1er mai. Les vignes sont taill",

@@ -10,7 +10,7 @@
   "id_appellation": "56",
   "appellation": "Montravel"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -197,7 +197,8 @@
     "irrigation": "interdite",
     "enrichissement": "encadre",
     "degre_total_max_pct": 13.5,
-    "elevage_min_mois": 3
+    "elevage_echeance": "jusqu’au 31 mars de la 2ème année qui suit celle de la récolte dont au moins 3 mois en boutei",
+    "elevage_min_mois": 8
    },
    "brut": {
     "densite_min_pieds_ha": "noble 1°- Mode de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. Elles ne peuvent présenter un écartement entre les rangs supérieur à 2 mètres et un espacement entre les pieds sur le même rang inférieur à 0,80 mètre. b) - Règles de taille Les vignes sont taillées en taille Guyot, en taille cordon de Royat ou e",
@@ -207,7 +208,7 @@
     "irrigation": "tat sanitaire et l’entretien Publié au BO AGRI le 23 octobre 2014 des sols. 2°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte Les vins proviennent de raisins récoltés à bonne maturité. 2°- Maturité du raisin La richesse en sucre des raisins et le titre alcoométrique volumique naturel minimum répo",
     "enrichissement": "vins. - L’addition de tanins est interdite. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 13 % pour les vins blancs. e) - Matériel interdit Les pressoirs continus et les foulo-bennes (bennes autovidantes munies d’une pompe à palettes dite centrifuge) sont interdits. f) -",
     "degre_total_max_pct": "de tanins est interdite. - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 13,5 % pour les vins rouges et de 13 % pour les vins blancs. e) - Matériel interdit Les pressoirs continus et les foulo-bennes (bennes autovidantes munies d’une pompe à palettes dite centrifuge) sont interdits. f) - Capacité de cuverie Tout opérateur doit disposer d",
-    "elevage_min_mois": "oduit Les vins rouges font l’objet d’un élevage au moins jusqu’au 31 mars de la 2ème année qui suit celle de la récolte dont au moins 3 mois en bouteille. 3°- Dispositions relatives au conditionnement Publié au BO AGRI le 23 octobre 2014 Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé : - les in"
+    "elevage_min_mois": "ttes. Les vins rouges font l’objet d’un élevage d’au moins dix huit mois dont une durée minimale de trois mois en bouteilles. En intégrant dans les conditions de production une durée d’élevage en bouteille dans la zone géographique délimitée et la zone de proximité immédi"
    }
   },
   "mentions": {

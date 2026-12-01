@@ -10,7 +10,7 @@
   "id_appellation": "119",
   "appellation": "Vouvray"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,7 +160,7 @@
      "min": 8.0,
      "max": 8.0
     },
-    "elevage_min_mois": 12
+    "elevage_echeance": "jusqu’au 15 janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6000 pieds à l’hectare, avec un écartement entre les rangs de 1,60 mètre maximum. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre. b) - Règles de taille - Les vignes sont taillées en taille courte à coursons, chaque bras portant un ou 2c",
@@ -169,8 +169,7 @@
     "yeux_max_par_pied": "rancs maximum. - Le nombre d’yeux francs par pied est de 10 en moyenne, avec un maximum de 13 yeux francs par pied. - Toutefois, pour les vignes âgées de moins de 10 ans, le nombre d’yeux francs par pied est de 8 au maximum. - On entend par œil franc tout œil détaché de plus de 5 millimètres de la couronne. c) - Règles de palissage et de hauteur de feuilla",
     "enrichissement": "vins mousseux ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; Publié au BO du MASA le 7 décembre 2023 - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométriq",
     "degre_total_max_pct": "s, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; Publié au BO du MASA le 7 décembre 2023 - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométrique volumique naturel ne peut pas dépasser une limite inv",
-    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; Vins tranquilles secs - une teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). c) - Pratiques",
-    "elevage_min_mois": "BO du MASA le 7 décembre 2023 période d’élevage de 12 mois au moins à compter de la date de tirage. - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée par un opérateur, la période minimale d'élevage est dét"
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; Vins tranquilles secs - une teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). c) - Pratiques"
    }
   },
   "mentions": {

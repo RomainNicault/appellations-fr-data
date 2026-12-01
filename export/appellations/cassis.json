@@ -10,7 +10,7 @@
   "id_appellation": "294",
   "appellation": "Cassis"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -190,7 +190,8 @@
      "cordon"
     ],
     "yeux_max_par_pied": 2,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "elevage_echeance": "jusqu’au 15 janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent le titre alcoométrique volumique naturel minimum suivant : TITRE ALCOOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM Vins blancs et rosés 11 % Vins rouges 11,5 % VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 45 hectolitres par hectare. Publié au BO Agri du MAASA le 25 décembre 2025 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la p",

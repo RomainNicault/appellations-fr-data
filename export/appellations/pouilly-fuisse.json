@@ -10,7 +10,7 @@
   "id_appellation": "216",
   "appellation": "Pouilly-Fuissé"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -138,7 +138,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 3.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er février de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,75 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",

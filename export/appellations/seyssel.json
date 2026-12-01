@@ -10,7 +10,7 @@
   "id_appellation": "232",
   "appellation": "Seyssel"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -173,16 +173,14 @@
     "sucres_max_g_l": {
      "min": 4.0,
      "max": 15.0
-    },
-    "elevage_min_mois": 9
+    }
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale de 6 000 pieds à l'hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieurs à 2 mètres et un écartement entre les pieds sur un même rang inférieur à 0,80 mètre. b) - Règles de taille - Les vignes sont taillées annuellement en taille courte (conduite",
     "modes_taille": "Règles de taille - Les vignes sont taillées annuellement en taille courte (conduite en gobelet, éventail, cordon de Royat simple ou double) avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. - Les vignes destinées à la production de vins susceptibles de bénéficier de l’indication « molette » sont taillées avec un maximum de 8 yeux francs par pied. - Lors du rajeunissement d'une parcelle de vigne conduite en cordon de Royat, le nombre d'yeux francs par pied est inférieur ou",
     "yeux_max_par_pied": "mple ou double) avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. - Les vignes destinées à la production de vins susceptibles de bénéficier de l’indication « molette » sont taillées avec un maximum de 8 yeux francs par pied. - Lors du rajeunissement d'une parcelle de vigne conduite en cordon de Royat, le nombre d'ye",
     "enrichissement": "ette » c) - Pratiques œnologiques et physiques Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total suivant : TITRE ALCOOMETRIQUE VOLUMIQUE TYPE DE VINS, INDICATION TOTAL Vins tranquilles 13% Vins tranquilles susceptibles de bénéficier de 12% l’indication « molette » Vins mousseux de qualité (après prise de 13% mousse",
-    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) fixée à : TENEUR EN SUCRES FERMENTESCIBLES TYPE DE VINS, INDICATION (glucose + fructose) inférieure ou égale à 4 grammes par litre, ou inférieure ou égale à 8 grammes par litre, si la teneur en acidité totale exprimée en grammes Vins secs élaborés à partir du cépage altesse B d",
-    "elevage_min_mois": "r qu'à l'issue de la période minimale d'élevage de 9 mois à compter de la date de tirage. X. - Lien avec la zone géographique 1°- Informations sur la zone géographique a) - Description des facteurs naturels contribuant au lien La zone géographique s’étend s"
+    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) fixée à : TENEUR EN SUCRES FERMENTESCIBLES TYPE DE VINS, INDICATION (glucose + fructose) inférieure ou égale à 4 grammes par litre, ou inférieure ou égale à 8 grammes par litre, si la teneur en acidité totale exprimée en grammes Vins secs élaborés à partir du cépage altesse B d"
    }
   },
   "mentions": {

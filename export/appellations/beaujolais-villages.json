@@ -10,7 +10,7 @@
   "id_appellation": "1032",
   "appellation": "Beaujolais"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -296,7 +296,8 @@
     ],
     "yeux_max_par_pied": 8,
     "irrigation": "interdite",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "elevage_echeance": "jusqu’au 1er janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare. Ces vignes présentent un écartement, entre les rangs, inférieur ou égal à 2,50 mètres et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. Publié au BO Agri du MAASA le 20 août 2026 DISPOSITIONS PARTICULIERES Sous r",

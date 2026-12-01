@@ -10,7 +10,7 @@
   "id_appellation": "187",
   "appellation": "L'Etoile"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -104,7 +104,7 @@
        "couleur_baie": "N"
       },
       {
-       "nom": "les variétés aligoté",
+       "nom": "aligoté",
        "couleur_baie": "B"
       },
       {
@@ -160,7 +160,7 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "des variétés enfariné",
+       "nom": "enfariné",
        "couleur_baie": "N"
       },
       {
@@ -221,7 +221,7 @@
      "min": 14.0,
      "max": 14.0
     },
-    "elevage_min_mois": 18
+    "elevage_echeance": "jusqu’au 15 décembre de la 6ème année qui suit celle de la récolte, dont 60 mois au moins sous vo"
    },
    "brut": {
     "densite_min_pieds_ha": "26 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 5000 pieds par hectare, à l’exception des vignes plantées en terrasses. - Pour les vignes qui ne sont pas plantées en terrasses et pour les terrasses avec au moins 2 rangs de vigne, chaque pied dispose d’une superficie maximale de 2 mètres carrés. Cette superficie est o",
@@ -231,8 +231,7 @@
     "enrichissement": "lisation des morceaux de bois est interdite; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %. d) - Capacité globale de la cuverie de vinification et d’élevage. - La capacité de cuverie de vinification est au moins équivalente à 1,2 fois le volume de vin de la déclaration de récolte de l’année précédente",
     "degre_total_max_pct": "s vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique total supérieur ou égal à 19 %. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritim",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre. - Les vins susceptibles de bénéficier de la mention « vin de paille » présentent une teneur en acidité volatile inférieure à 25 milliéquivalents par litre. c) - Pratiques œnologiques et traitements physiques. - L’utilisation des morcea",
-    "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum. Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique acquis minimum de 14 %. d) - Titre alcoométrique volumique total. Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique total supérieur ou égal à 19 %. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement v",
-    "elevage_min_mois": "inification, les vins font l’objet d’un élevage minimum, en fût de chêne, sans ouillage, jusqu’au 15 décembre de la 6ème année qui suit celle de la récolte, dont 60 mois au moins sous voile permettant au vin d’acquérir le « goût de jaune ». b) - Vins susceptibles de bénéficier de la mention « vin de paille ». - Les raisins destinés à l’élaboration des vins susceptibl"
+    "degre_acquis_min_pct": "Titre alcoométrique volumique acquis minimum. Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique acquis minimum de 14 %. d) - Titre alcoométrique volumique total. Les vins susceptibles de bénéficier de la mention « vin de paille » présentent un titre alcoométrique volumique total supérieur ou égal à 19 %. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement v"
    }
   },
   "mentions": {

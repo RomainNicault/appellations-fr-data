@@ -10,13 +10,13 @@
   "id_appellation": "243",
   "appellation": "Côtes du Forez"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Côtes du Forez",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "502c86f8-8cdb-4663-91e7-0f54372010e5",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-502c86f8-8cdb-4663-91e7-0f54372010e5/telechargement",
@@ -159,7 +159,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Côtes du Forez », non restreints à la dénomination « Côtes du Forez »."
+  "portee": "appellation"
  }
 }

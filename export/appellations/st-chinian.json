@@ -10,7 +10,7 @@
   "id_appellation": "263",
   "appellation": "Saint-Chinian"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -77,9 +77,7 @@
   "aire_geographique": {
    "valeurs": {
     "departements": [
-     "Aude Argeliers",
-     "Hérault",
-     "Hérault Autignac"
+     "Hérault"
     ],
     "communes": [
      "Assignan",
@@ -101,28 +99,9 @@
      "Saint-Chinian",
      "Saint-Nazaire-de-Ladarez",
      "Vieussan",
-     "Villespassans",
-     "Département de l’Aude Argeliers",
-     "Bize-Minervois",
-     "Ouveillan",
-     "Département de l’Hérault Autignac",
-     "Cabrerolles",
-     "Capestang",
-     "Cazouls-lès-Béziers",
-     "Les Aires",
-     "Maureilhan",
-     "Mons",
-     "Montouliers",
-     "Olargues",
-     "Pailhès",
-     "Pardailhan",
-     "Riols",
-     "Saint-Etienne-d’Albagnan",
-     "Saint-Geniès-de-Fontedit",
-     "Saint-Jean-de-Minervois",
-     "Thézan-lès-Béziers"
+     "Villespassans"
     ],
-    "n_communes": 39
+    "n_communes": 20
    },
    "brut": "1o Aire géographique : a) La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault, sur la base du code officiel géographique de l’année 2023 : Assignan, Babeau-Bouldoux, Berlou, Causses-et-Veyran, Cazedarnes, Cébazan, Cessenon-sur-Orb, Creissan, Cruzy, Ferrières-Poussarou, Murviel-lès-Béziers, Pierrerue, Prades-sur-Vernazobre, Puisserguier, Quarante, Roquebrun, Saint-Chinian, Saint-Nazaire-de-Ladarez, Vieussan, Villespassans. b) Pour la dénomination géographique complémentaire « Berlou », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault : Berlou, Cessenon-sur-Orb, Prades-sur-Vernazobre, Roquebrun, Vieussan. c) Pour la dénomination géographique complémentaire « Roquebrun », la récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de l’Hérault : Cessenon-sur-Orb, Roquebrun, Saint-Nazaire-de-Ladarez, Vieussan. 2o Aire parcellaire délimitée : a) Les vins sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent du 18 février 1982 et du 30 novembre 2023. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o a les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. b) Les vins susceptibles de bénéficier de la dénomination géographique complémentaire « Berlou » sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 11 et 12 février 2004. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o b les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. Publié au BO agri du MASAF le 19 décembre 2024 c) Les vins susceptibles de bénéficier de la dénomination géographique complémentaire « Roquebrun » sont issus exclusivement des vignes situées dans l’aire parcellaire de production telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 11 et 12 février 2004. L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes mentionnées au 1o c les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. 3o Aire de proximité immédiate : a) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins est constituée par le territoire des communes suivantes sur la base du code officiel géographique de l’année 2023 : Département de l’Aude Argeliers, Bize-Minervois, Ouveillan ; Département de l’Hérault Autignac, Cabrerolles, Capestang, Cazouls-lès-Béziers, Les Aires, Maureilhan, Mons, Montouliers, Olargues, Pailhès, Pardailhan, Riols, Saint-Etienne-d’Albagnan, Saint-Geniès-de-Fontedit, Saint-Jean-de- Minervois, Thézan-lès-Béziers. b) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins susceptibles de bénéficier de la dénomination géographique complémentaire « Berlou » est constituée par le territoire des communes suivantes du département de l’Hérault : Assignan, Babeau- Bouldoux, Capestang, Causses-et-Veyran, Cazedarnes, Cazouls-lès-Béziers, Cébazan, Creissan, Cruzy, Ferrières-Poussarou, Murviel-lès-Béziers, Pierrerue, Puisserguier, Quarante, Saint-Chinian, Saint-Nazaire- de-Ladarez, Villespassans. c) L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins susceptibles de bénéficier de la dénomination géographique complémentaire « Roquebrun » est constituée par le territoire des communes suivantes du département de l’Hérault : Causses-et-Veyran, Murviel-lès-Béziers."
   },
@@ -302,7 +281,8 @@
      "cordon"
     ],
     "yeux_max_par_pied": 10,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "elevage_echeance": "jusqu’au 1er janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ble 1o -Modes de conduite : a) Densité de plantation. Les vignes présentent une densité minimale de 4 000 pieds à l’hectare. L’écartement entre les rangs ne peut être supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter rangs et d’espacements entre les pieds. Toute",

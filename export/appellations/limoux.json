@@ -10,13 +10,13 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Limoux",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "ad444512-1fcb-4224-9e1f-3dc537bd5b88",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ad444512-1fcb-4224-9e1f-3dc537bd5b88/telechargement",
@@ -147,6 +147,10 @@
       {
        "nom": "grenache",
        "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
       }
      ],
      "accessoires": [
@@ -159,6 +163,10 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "chenin",
        "couleur_baie": "B"
       },
@@ -167,7 +175,7 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "chardonnay",
+       "nom": "susceptibles de bénéficier de la mauzac",
        "couleur_baie": "B"
       }
      ]
@@ -225,6 +233,7 @@
     "irrigation": "autorisee",
     "enrichissement": "encadre",
     "degre_total_max_pct": 13.0,
+    "elevage_echeance": "jusqu’au 15 avril de l’année suivant celle de la récolte",
     "elevage_min_mois": 2
    },
    "brut": {
@@ -244,7 +253,6 @@
     "methode_ancestrale"
    ]
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Limoux », non restreints à la dénomination « Limoux »."
+  "portee": "appellation"
  }
 }

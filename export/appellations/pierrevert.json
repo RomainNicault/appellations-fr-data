@@ -10,7 +10,7 @@
   "id_appellation": "290",
   "appellation": "Pierrevert"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -163,10 +163,6 @@
        "couleur_baie": "N"
       },
       {
-       "nom": "localement dénommé manosquin",
-       "couleur_baie": "N"
-      },
-      {
        "nom": "ugni blanc",
        "couleur_baie": "B"
       },
@@ -230,10 +226,6 @@
       },
       {
        "nom": "téoulier",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "localement dénommé manosquin",
        "couleur_baie": "N"
       },
       {

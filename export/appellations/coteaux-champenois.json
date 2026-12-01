@@ -10,7 +10,7 @@
   "id_appellation": "6",
   "appellation": "Coteaux champenois"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -170,7 +170,8 @@
     "sucres_max_g_l": {
      "min": 3.0,
      "max": 3.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 août de l’année qui suit celle de la récolte"
    },
    "brut": {
     "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII – Rendements - Entrée en production 1° - Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3°- Entrée en production des vignes : Le bénéfice de l’appellation d’origine",

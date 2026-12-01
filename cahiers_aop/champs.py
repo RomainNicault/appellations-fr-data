@@ -131,13 +131,27 @@ TYPE_DE = {'sec': 'sec', 'secs': 'sec', 'demi_sec': 'demi_sec', 'demi_secs': 'de
 JETON = re.compile(r'(?P<couleur>\b(?:blancs?|rouges?|roses?|gris)\b)|(?P<type>\b(?:' + '|'.join(sorted(TYPE_DE, key=len, reverse=True)) + r')\b)|(?P<vin>\bvins?\b)|(?P<lien>\b(?:et|ou)\b)')
 
 
+PREFIXE_NOM = re.compile(r'^(?:et|ou|les|le|la|des|du|de|seuls?|vari[ée]t[ée]s?|vari[ée]t[ée]s?\s+d.int[ée]r[êe]t)\s+', re.I)
+ENTETE_VINS = re.compile(r'^vins?\s+(?:(?:tranquilles?|blancs?|rouges?|ros[ée]s?|gris|mousseux|p[ée]tillants?|et|ou)\s+)+', re.I)
+
+
+def nom_cepage(brut):
+    """Nom de cépage nettoyé : préfixes empilés (« et les variétés aligoté »), en-tête « Vins rouges et rosés » collé, noms locaux."""
+    nom = re.sub(r'^.*\bc[ée]pages?\s+', '', brut.strip(' -,;:'), flags=re.I)
+    nom = re.sub(r'\s+', ' ', nom).strip().lower()
+    for _ in range(6):
+        avant = nom
+        nom = PREFIXE_NOM.sub('', ENTETE_VINS.sub('', nom)).strip()
+        if nom == avant:
+            break
+    return nom
+
+
 def cepages_liste(s):
     out = []
     for m in ITEM.finditer(s):
-        nom = re.sub(r'^.*\bc[ée]pages?\s+', '', m[1].strip(' -,;:'), flags=re.I)
-        nom = re.sub(r'^(?:et|ou|les|le|la|des|du|de|seuls?)\s+', '', nom.strip(), flags=re.I).strip().lower()
-        nom = re.sub(r'\s+', ' ', nom)
-        if 2 < len(nom) < 40 and not re.search(r'\b(?:suivants?|issus|vins?|sont|cepages?|cépages?)\b', nom):
+        nom = nom_cepage(m[1])
+        if 2 < len(nom) < 40 and not re.search(r'\b(?:suivants?|issus|vins?|sont|cepages?|cépages?|localement|d[ée]nomm[ée]e?s?)\b', nom):
             code = m[2]
             if (nom, code) not in out:
                 out.append((nom, code))
@@ -179,6 +193,10 @@ def aires(txt):
     s1 = sous(txt, 1) or txt
     # Recoller les coupures de ligne (« Corcoué- sur-Logne ») ; « (partie) » marque une commune partielle.
     p = re.sub(r'(\w)- (\w)', r'\1-\2', plat(s1))
+    # Aire parcellaire et aire de proximité immédiate : hors de l'aire géographique comptée (Moselle : 7 communes de proximité).
+    fin = re.search(r'(?:^|\s)(?:\d\s*[°.]\s*[-–]?\s*)?Aire\s+(?:de\s+proximit[ée]|parcellaire)', p)
+    if fin:
+        p = p[:fin.start()]
     p = re.sub(r'\s*\([^)]*\)', '', p)  # « (partie) », « (pour le seul territoire des communes déléguées…) »
     deps = re.findall(r'(?i:d[ée]partements?)\s+(?:de\s+la\s+|de\s+l.|du\s+|des\s+|de\s+)([A-ZÉÈ][\w’\'\-]+(?:[ -](?:et-|de-|du-|sur-)?[A-ZÉÈ][\w’\'\-]+)*)', p)
     communes = []
@@ -188,11 +206,12 @@ def aires(txt):
         communes.append(seule[1])
     # « communes de X dans le département … et de Y dans le département … »
     communes += re.findall(r"(?:\bcommunes? d(?:e |’|')|\bet d(?:e |’|'))" + NOM + r"(?= dans le d[ée]partement)", p)
-    for m in re.finditer(r':\s*([^:]+?)(?=\s*-\s*D[ée]partement\b|\.\s|\.$|$)', p):
+    for m in re.finditer(r':\s*([^:]+?)(?=\s*-\s*D(?:[ée]partement|ans\s+le\s+d[ée]partement)\b|\.\s|\.$|$)', p):
         frag = m[1]
         avant = p[max(0, m.start() - 160):m.start()]
         # « et » seulement entre espaces : « Bonneville-et-Saint-Avit-de-Fumadières » reste entier.
         noms = [x.strip(' ;.') for x in re.split(r',|;|\s+et\s+', frag) if x.strip(' ;.')]
+        noms = [re.sub(r'^(?:les?|la|l[’\'])\s*(?=[A-ZÉÈÎÂ])', '', x) for x in noms]  # « le Burgaud » (article minuscule)
         mini = 1 if re.search(r'commune suivante|d[ée]partement', avant, re.I) else 2
         if len(noms) >= mini and all(re.match(r"^[A-ZÉÈÎÂ][\w’'\- ]{1,60}$", x) for x in noms[:3]):
             communes.extend(x for x in noms if x not in communes)
@@ -330,6 +349,10 @@ MODES_TAILLE = (('guyot simple', r'guyot\s+simple'), ('guyot double', r'guyot\s+
                 ('taille courte', r'taille\s+courte'), ('taille longue', r'taille\s+longue'), ('cordon', r'\bcordon\b'))
 
 
+MOIS_LETTRES_VAL = {'six': 6, 'sept': 7, 'huit': 8, 'neuf': 9, 'dix': 10, 'onze': 11, 'douze': 12, 'quinze': 15, 'dix-huit': 18, 'vingt-quatre': 24, 'trente-six': 36}
+MOIS_LETTRES = '|'.join(sorted(MOIS_LETTRES_VAL, key=len, reverse=True))
+
+
 def _nb(texte):
     return float(re.sub(r'\s+', '', texte).replace(',', '.'))
 
@@ -414,10 +437,22 @@ def regles(seg):
         if vals:
             valeurs['degre_acquis_min_pct'] = dict(min=min(vals), max=max(vals))
             brut['degre_acquis_min_pct'] = _contexte(k, ancre, 0, 400)
-    mois = []
-    for m in re.finditer(r'[ée]levage[^.;]{0,160}?(\d{1,2})\s*mois', k, re.I):
-        mois.append(int(m[1]))
+    mois, echeances = [], []
+    for m in re.finditer(r'[ée]levage[^.;]{0,160}?(\d{1,2}|' + MOIS_LETTRES + r')\s*mois', k, re.I):
+        avant = k[max(0, m.start() - 250):m.start()]
+        contexte = k[m.start():m.end()]
+        # Durées de conservation sur lies (mousseux, méthode ancestrale) et « dont N mois » : sous-durées, pas l'élevage des vins.
+        if re.search(r'sur\s+lies|conservation|dont\s+\d', contexte, re.I) or re.search(r'mousseux|p[ée]tillants?|ancestrale|conservation', avant, re.I):
+            continue
+        if re.search(r'jusqu.au\s+\d', k[m.start():m.end()], re.I):
+            continue
+        mois.append(int(m[1]) if m[1].isdigit() else MOIS_LETTRES_VAL[m[1].lower()])
         brut.setdefault('elevage_min_mois', _contexte(k, m, 40, 200))
+    # Échéance datée (« jusqu'au 31 mars de l'année qui suit la récolte ») : ni convertie en mois, ni lue comme une durée.
+    for m in re.finditer(r'[ée]levage[^.;]{0,80}?jusqu.au\s+(\d{1,2}(?:er)?\s+[a-zéû]+)\s+de\s+(?:l.ann[ée]e|la\s+\d[eè]?\w*\s+ann[ée]e)[^.;]{0,60}', k, re.I):
+        echeances.append(m[0][m[0].lower().index('jusqu'):])
+    if echeances:
+        valeurs['elevage_echeance'] = echeances[0]
     if mois:
         valeurs['elevage_min_mois'] = min(mois)
     return dict(valeurs=valeurs, brut=brut)

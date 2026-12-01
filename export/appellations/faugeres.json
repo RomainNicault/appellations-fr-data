@@ -10,13 +10,13 @@
   "id_appellation": "260",
   "appellation": "Faugères"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Faugères",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "6d8683b3-0d77-4bd6-b1c3-8ae16e2331fa",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6d8683b3-0d77-4bd6-b1c3-8ae16e2331fa",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-6d8683b3-0d77-4bd6-b1c3-8ae16e2331fa/telechargement",
@@ -44,7 +44,6 @@
  },
  "champs": {
   "segment": "groupe_non_isole",
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Faugères », non restreints à la dénomination « Faugères »."
+  "portee": "appellation"
  }
 }

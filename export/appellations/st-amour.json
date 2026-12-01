@@ -10,7 +10,7 @@
   "id_appellation": "226",
   "appellation": "Saint-Amour"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -142,7 +142,8 @@
     "yeux_max_par_pied": 10,
     "irrigation": "interdite",
     "enrichissement": "encadre",
-    "degre_total_max_pct": 13.0
+    "degre_total_max_pct": 13.0,
+    "elevage_echeance": "jusqu’au 15 janvier de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "ite a) - Densité de plantation DISPOSITIONS GENERALES Les vignes présentent une densité minimale à la plantation de 6000 pieds par hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 2,10 mètres et un écartement entre les pieds sur un même rang supérieur ou égal à 0,80 mètre. DISPOSITIONS PARTICULIERES Sous réserve du respect de la densité minimale de 600",

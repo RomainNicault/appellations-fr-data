@@ -10,13 +10,13 @@
   "id_appellation": "183",
   "appellation": "Givry"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Givry",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "1fbaf2c5-d402-4eae-87ac-c9f35fdd144a",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbaf2c5-d402-4eae-87ac-c9f35fdd144a",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-1fbaf2c5-d402-4eae-87ac-c9f35fdd144a/telechargement",
@@ -190,7 +190,8 @@
     ],
     "yeux_max_par_pied": 10,
     "irrigation": "interdite",
-    "enrichissement": "encadre"
+    "enrichissement": "encadre",
+    "elevage_echeance": "jusqu’au 1er avril de l’année qui suit celle de la récolte "
    },
    "brut": {
     "densite_min_pieds_ha": "le 1°- Modes de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 8000 pieds à l’hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre ; - Les vignes peuvent être plantées en foule sous réserve de respecter la densité minimale à l",
@@ -206,7 +207,6 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Givry », non restreints à la dénomination « Givry »."
+  "portee": "appellation"
  }
 }

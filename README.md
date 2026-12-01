@@ -39,7 +39,7 @@ fiche["champs"]["rendements"]["valeurs"]["rendement"]    # [{'libelle': 'génér
 
 ## Fiabilité
 
-L'extraction est automatique, par règles, sur le texte des PDF. Mesure du 2026-11-27 sur 20 cahiers relus à la main (5 champs chacun) : 71 % de champs justes, 17 % partiels, 6 % faux, 5 % absents. Les erreurs courantes : listes de communes à restriction partielle, catégories de rendement fusionnées. Chaque champ garde son texte `brut` : en cas de doute, il prime sur `valeurs`. Voir `export/SCHEMA.md`.
+L'extraction est automatique, par règles, sur le texte des PDF. Mesure du 2026-12-01 sur 30 cahiers relus contre le texte officiel (13 champs par couleur, 999 verdicts) : précision (justes sur justes, partiels et faux) de 69 % avant correction, **86 % après** ; 20 appellations propres (86 %) et 10 dénominations complémentaires (44 % avant, 86 % après). Par champ, avant → après : cépages 42 → 63 %, communes 45 → 76 %, élevage 28 → 73 %, degré naturel 76-80 → 100 %, densité 79 → 95 %, vendange manuelle 59 → 100 %, types 57 → 68 %. Prix de la correction : pour une dénomination complémentaire, les champs lus dans le cahier de l'appellation mère entière (cépages, types, communes, densité, degrés, vendange manuelle, enrichissement, élevage) ne sont plus publiés ; la couverture globale reste de 60 %. Erreurs résiduelles : communes de listes à `…` ou à communes partielles, cépages de blocs mêlant des couleurs, mentions. Chaque champ garde son texte `brut` : en cas de doute, il prime sur `valeurs`. Voir `export/SCHEMA.md`.
 
 ## Régénérer
 

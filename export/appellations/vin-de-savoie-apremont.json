@@ -10,7 +10,7 @@
   "id_appellation": "235",
   "appellation": "Vin de Savoie ou Savoie"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -248,7 +248,7 @@
      ],
      "accessoires": [
       {
-       "nom": "variétés suivantes corbeau",
+       "nom": "suivantes corbeau",
        "couleur_baie": "N"
       },
       {
@@ -264,7 +264,7 @@
        "couleur_baie": "G"
       },
       {
-       "nom": "variétés suivantes bia",
+       "nom": "suivantes bia",
        "couleur_baie": "B"
       },
       {
@@ -276,7 +276,11 @@
        "couleur_baie": "G"
       },
       {
-       "nom": "variétés suivantes mondeuse grise",
+       "nom": "qualité rosés corbeau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "suivantes mondeuse grise",
        "couleur_baie": "G"
       },
       {

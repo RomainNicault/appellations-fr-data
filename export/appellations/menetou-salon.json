@@ -10,13 +10,13 @@
   "id_appellation": "93",
   "appellation": "Menetou-Salon"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Menetou-Salon",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-42902e2c-ccf0-41b5-8e8a-cb34b2f6f4d9/telechargement",
@@ -180,7 +180,8 @@
     "sucres_max_g_l": {
      "min": 2.5,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 1er mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6200 pieds à l’hectare. Ces vignes présentent un écartement entre les rangs inférieur ou égal à 1,40 mètre et un écartement entre les pieds sur un même rang compris entre 0,80 mètre et 1,15 mètre. b) - Règles de taille Les vignes sont taillées : - soit en taille Guyot s",
@@ -197,7 +198,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Menetou-Salon », non restreints à la dénomination « Menetou-Salon »."
+  "portee": "appellation"
  }
 }

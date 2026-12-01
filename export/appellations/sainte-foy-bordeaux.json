@@ -10,7 +10,7 @@
   "id_appellation": "685",
   "appellation": "Côtes de Bordeaux"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -219,7 +219,8 @@
     "sucres_max_g_l": {
      "min": 4.0,
      "max": 4.0
-    }
+    },
+    "elevage_echeance": "jusqu’au 15 mars de l’année qui suit celle de la récolte"
    },
    "brut": {
     "densite_min_pieds_ha": "le 1° Modes de conduite : a) - Densité de plantation. Les vignes présentent une densité minimale à la plantation de 4500 pieds par hectare. Publié au BO-AGRI le 4 décembre 2014 Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres, et un écartement entre les pieds sur un même rang inférieur à 0,85 mètre. b) - Règles de taille. La taille est effectuée a",

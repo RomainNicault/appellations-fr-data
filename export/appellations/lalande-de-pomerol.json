@@ -10,13 +10,13 @@
   "id_appellation": "44",
   "appellation": "Lalande-de-Pomerol"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe2_titre_pdf",
   "recherche": "Lalande-de-Pomerol",
-  "via": "mere",
+  "via": "nom",
   "bo_uuid": "20aadb0e-f761-435d-9622-52b2bcce088f",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-20aadb0e-f761-435d-9622-52b2bcce088f",
   "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-20aadb0e-f761-435d-9622-52b2bcce088f/telechargement",
@@ -170,7 +170,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Lalande-de-Pomerol », non restreints à la dénomination « Lalande-de-Pomerol »."
+  "portee": "appellation"
  }
 }

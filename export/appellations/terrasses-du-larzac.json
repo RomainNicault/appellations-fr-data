@@ -10,7 +10,7 @@
   "id_appellation": "1042",
   "appellation": "Terrasses du Larzac"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -271,7 +271,9 @@
      "taille courte"
     ],
     "yeux_max_par_pied": 10,
-    "irrigation": "autorisee"
+    "irrigation": "autorisee",
+    "elevage_echeance": "jusqu’au 15 août de l’année suivant celle de la récolte",
+    "elevage_min_mois": 6
    },
    "brut": {
     "densite_min_pieds_ha": "ble 1°- Mode de conduite a) - Densité de plantation - Les vignes présentent une densité minimale à la plantation de 4400 pieds par hectare ; - L’écartement entre les rangs est inférieur ou égal à 2,25 mètres ; - Chaque pied dispose d’une superficie maximale de 2,25 mètres carrés ; cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds s",
@@ -279,7 +281,8 @@
     "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. VIII. - Rendements. - Entrée en production 1°- Rendement et rendement butoir a) Vins rouges Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : - 35 hectolitres par hectare pour les vignes en 5ème feuille ; - 45 hectolitres par hectare à compter de la 6ème feuille. b) Vins blancs Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime",
     "modes_taille": "Règles de taille. - La taille est effectuée avant le stade E, trois feuilles étalées sur les 2 premiers yeux francs ; - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 10 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs. c) - Règles de palissage et de hauteur de feuillage Publié au BO Agri du MAASA le 12 novembre 2026 - Pour les vignes conduites selon le mode « palissage plan relevé » (3 hauteurs de fils dont le fil porteur) la hauteur de feuillage palissé doit ê",
     "yeux_max_par_pied": "yeux francs ; - Les vignes sont taillées en taille courte, à coursons, avec un maximum de 10 yeux francs par pied ; chaque courson porte un maximum de 2 yeux francs. c) - Règles de palissage et de hauteur de feuillage Publié au BO Agri du MAASA le 12 novembre 2026 - Pour les vignes conduites selon le mode « palissage plan relevé » (3 hauteurs de fils dont",
-    "irrigation": "et la charge maximale moyenne à la parcelle des parcelles irriguées, lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, sont fixées à : a) Vins rouges AGE DE LA VIGNE CHARGE MAXIMALE CHARGE MAXIMALE MOYENNE A LA MOYENNE DES PARCELLE PARCELLES IRRIGUEES (kilogramme par hecta"
+    "irrigation": "et la charge maximale moyenne à la parcelle des parcelles irriguées, lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, sont fixées à : a) Vins rouges AGE DE LA VIGNE CHARGE MAXIMALE CHARGE MAXIMALE MOYENNE A LA MOYENNE DES PARCELLE PARCELLES IRRIGUEES (kilogramme par hecta",
+    "elevage_min_mois": "tenu du profil qualitatif recherché, un élevage de six mois minimum, plus long que de coutume dans la région, permet d’affiner les vins. Publié au BO Agri du MAASA le 12 novembre 2026 2°– Informations sur la qualité et les caractéristiques des produits Les vi"
    }
   },
   "mentions": {

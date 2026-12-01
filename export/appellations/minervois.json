@@ -10,7 +10,7 @@
   "id_appellation": "262",
   "appellation": "Minervois"
  },
- "date_export": "2026-12-01T11:05:10+00:00",
+ "date_export": "2026-12-01T15:35:12+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -220,6 +220,10 @@
       },
       {
        "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
        "couleur_baie": "B"
       },
       {
