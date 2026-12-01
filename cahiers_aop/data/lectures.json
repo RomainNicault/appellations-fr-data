@@ -151,12 +151,12 @@
 }
 },
 "anjou": {
-"sha256": "a39fd864e29e83df88fb2e29de4ad9f7c95ad4517cfb09f4b620a8d9480ced12",
+"sha256": "c0fd3442d1d866131a25ec765d87448a757b11693bf1ae88e7d1816218ac28ad",
 "valeurs": {
 "degre_naturel_min_pct": [
 {
 "valeur": 11.0,
-"citation": "« Anjou » Vins tranquilles blancs 187 11 %"
+"citation": "Vins tranquilles blancs 187 11 %"
 },
 {
 "valeur": 10.5,
@@ -164,7 +164,7 @@
 },
 {
 "valeur": 10.5,
-"citation": "production de vins mousseux 161 10,50 % blancs et rosés"
+"citation": "Vins de base destinés à la production de vins mousseux 161 10,50 %"
 },
 {
 "valeur": 10.5,
@@ -185,24 +185,24 @@
 "citation": "« Anjou » Vins tranquilles blancs 9,50 %"
 },
 {
-"valeur": 9.5,
-"citation": "« Cabernet d’Anjou » Vins tranquilles rosés 9,5 %"
+"valeur": 10.0,
+"citation": "« Cabernet d’Anjou » Vins tranquilles rosés 10 %"
 },
 {
-"valeur": 8.5,
-"citation": "« Rosé d’Anjou » Vins tranquilles rosés 8,5 %"
+"valeur": 9.0,
+"citation": "« Rosé d’Anjou » Vins tranquilles rosés 9%"
 }
 ],
 "elevage_min_mois": [
 {
 "valeur": 9.0,
-"citation": "La durée de conservation en bouteilles sur lies ne peut être inférieure à 9 mois."
+"citation": "A l’issue de la période d’élevage minimale de 9 mois à compter de la"
 }
 ],
 "sucres_max_g_l": [
 {
 "valeur": 3.0,
-"citation": "« Anjou » Inférieure ou égale à 3, pouvant être portée à 8 au maximum"
+"citation": "Inférieure ou égale à 3, pouvant être portée à 8 au maximum si la teneur en acidité totale exprimée en gramme d’acide tartrique par litre"
 },
 {
 "valeur": 3.0,
@@ -222,7 +222,7 @@
 },
 {
 "valeur": 2.0,
-"citation": "Indication « gamay » complétée par la mention « primeur » ou Inférieure ou égale à 2"
+"citation": "complétée par la mention « primeur » ou Inférieure ou égale à 2"
 }
 ]
 }
