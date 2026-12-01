@@ -325,6 +325,10 @@ def main(argv=None):
     print(inventaire.ecrire(a.export), 'appellations INAO ->', Path(a.export) / 'inventaire.csv')
     print(n_faits, 'faits ->', Path(a.export) / 'faits.csv')
     print(len(lignes), 'lignes,', len({r['appellation_id'] for r in lignes}), 'appellations ->', chemin)
+    from cahiers_aop import eambrosia
+    if (eambrosia.CACHE / 'lien.json').exists():
+        controle, lignes_controle = eambrosia.ecrire(a.export)
+        print(sum(1 for x in lignes_controle if not x['accord']), 'écarts eAmbrosia ->', controle)
 
 
 if __name__ == '__main__':

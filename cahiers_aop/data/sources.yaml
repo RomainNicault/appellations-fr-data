@@ -47,3 +47,9 @@ calcul:
   licence: Licence Ouverte 2.0
   mise_a_jour: à chaque régénération
   perimetre: indice dérivé, best effort
+eambrosia:
+  nom: Commission européenne, registre eAmbrosia des indications géographiques (document unique)
+  url: https://webgate.ec.europa.eu/eambrosia-api/
+  licence: réutilisation autorisée avec mention de la source (décision 2011/833/UE)
+  mise_a_jour: par appellation (date d'approbation de la modification)
+  perimetre: contrôle seulement (export/controle_eambrosia.csv), jamais source d'une valeur de la table
