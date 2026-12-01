@@ -59,8 +59,12 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `volume_moy_hl`, `campagnes` | Volume annuel moyen par couleur (Douanes) ; vide pour le gris et quand la répartition est exclue | couleur |
 | `aire_diametre_km`, `aire_departements`, `aire_communes_inao`, `aire_source` | Étendue de l'aire d'après la liste officielle des communes de l'INAO (data.gouv.fr) et les centres de communes (geo.api.gouv.fr) : plus grande distance entre deux centres de communes, nombre de départements et de communes ; `aire_source` : `nom` (aire de l'appellation) ou `mere` (aire de l'appellation mère) ; vide si aucune aire n'est rattachée. Préférer ces colonnes à `n_communes`, extrait du cahier et parfois incomplet. | appellation |
 | `surface_couleur_ha`, `volume_couleur_hl`, `rendement_effectif_hl_ha`, `douanes_campagnes`, `douanes_perimetre` | Surface en production et volume total produit par couleur (Douanes, déclarations de récolte, moyenne des campagnes publiées), rattachés par code produit INAO/Douanes : appellation et ses dénominations (premiers crus...) réunies ; rendement effectif = volume divisé par surface de la même couleur. Vides pour le gris, l'effervescent et les produits soumis au secret statistique. Les volumes comprennent les volumes non commercialisables. | couleur |
-| `qualite` | Provenance et grain de chaque valeur (JSON) | |
+| `qualite` | Provenance et grain de chaque valeur (JSON) ; `origine_modele` liste les clés de règles complétées par le second lecteur | |
 | `contrainte_score`, `contrainte_composantes` | Indice de contrainte et rangs par composante | |
+
+### Second lecteur
+
+`cahiers_aop/data/lectures.json` porte, par appellation, les valeurs lues par un modèle de langage dans le chapitre Ier du cahier (degré naturel et acquis minimum, sucres fermentescibles maximum, élevage minimum), chacune avec sa citation. Une valeur n'est gardée que si sa citation figure mot pour mot dans le texte du cahier et contient le nombre lu. La lecture n'est reprise que si l'empreinte `sha256` du PDF lu est celle du cahier exporté. Elle complète une règle absente, sans jamais remplacer une valeur extraite par règles. Justesse relue sur un échantillon aléatoire de 25 valeurs : 25 conformes à leur citation, dont 3 lues dans un tableau dont la mise en page laisse un doute.
 
 ### Indice de contrainte
 

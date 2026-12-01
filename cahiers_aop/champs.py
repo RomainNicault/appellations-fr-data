@@ -274,7 +274,7 @@ def regles(seg):
     ancre = re.search(r'volumiques?\s+naturels?\s+minimum', k, re.I)
     if ancre:
         zone = k[ancre.start():ancre.start() + 700]
-        coupe = re.search(r'enrichissement|rendements?|\b[IVX]{1,5}\s*[.\-–]\s*[A-ZÉ]', zone[40:])
+        coupe = re.search(r'enrichissement|rendements?|\bacquis\b|\b[IVX]{1,5}\s*[.\-–]\s*[A-ZÉ]', zone[40:])
         if coupe:
             zone = zone[:40 + coupe.start()]
         nombres = [_nb(x) for x in re.findall(NOMBRE, zone) if 7 <= _nb(x) <= 18]
@@ -315,7 +315,7 @@ def regles(seg):
     sucres = []
     for m in re.finditer(r'sucres?\s+(?:fermentescibles|r[ée]siduels?)', k, re.I):
         zone = k[m.end():m.end() + 260]
-        for v in re.finditer(r'(?:inf[ée]rieure?\s+ou\s+[ée]gale?|maximale?\s+de|maximum\s+de)\s*[àa]?\s*(\d{1,3}(?:[,.]\d)?)', zone, re.I):
+        for v in re.finditer(r'(?:inf[ée]rieure?\s+ou\s+[ée]gale?|maximale?\s+de|maximum\s+de)\s*[àa]?\s*(\d{1,3}(?:[,.]\d)?)(?!\d|[,.]\d|\s*(?:[,.]\s*\d+)?\s*%)', zone, re.I):
             if 0.5 <= _nb(v[1]) <= 60:
                 sucres.append(_nb(v[1]))
             brut.setdefault('sucres_max_g_l', _contexte(k, m, 0, 300))

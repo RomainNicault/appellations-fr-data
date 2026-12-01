@@ -10,7 +10,7 @@
   "id_appellation": "608",
   "appellation": "Malepère"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -202,19 +202,14 @@
      "cordon"
     ],
     "yeux_max_par_pied": 12,
-    "irrigation": "autorisee",
-    "sucres_max_g_l": {
-     "min": 14.0,
-     "max": 14.0
-    }
+    "irrigation": "autorisee"
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a)- Densité de plantation. Les vignes présentent une densité minimale de 4 000 pieds à l'hectare. L'écartement entre rangs ne peut être supérieur à 2,50 mètres et l'espacement entre les pieds sur le même rang ne peut être inférieur à 0,90 mètre. Chaque pied dispose d'une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue e",
     "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 12 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 50 hectolitres par hectare. 2°- Rendement butoir Le rendement prévu à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être acco",
     "modes_taille": "Règles de taille. La taille est effectuée avant le 30 avril. 2 Publié au BO du MASA le 15 septembre 2022 CONDUITE DE LA VIGNE, CÉPAGES RÈGLES DE TAILLE DISPOSITIONS GENERALES Les vignes sont taillées en taille courte avec un Conduite en gobelet maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte, avec un Conduite en cordon de Royat maximum de 10 yeux francs par pied, chaque courson portant un maximum de 2 yeux francs. DISPOSITIONS PARTI",
     "yeux_max_par_pied": "GENERALES Les vignes sont taillées en taille courte avec un Conduite en gobelet maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte, avec un Conduite en cordon de Royat maximum de 10 yeux francs par pied, chaque courson portant un maximum de 2 yeux francs. DISPOSITIONS PARTICULIERE",
-    "irrigation": "ale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D 645-4 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pie",
-    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES COULEUR DES VINS FERMENTESCIBLES (glucose + fructose) (en grammes par litre) Vins rouges (avec titre alcoométrique volumique 3 naturel inférieur ou égal à 14%.) Vins rouges (avec titre alcoométrique volumique 4 nature"
+    "irrigation": "ale moyenne à la parcelle est fixée à 9000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D 645-4 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuils de manquants. Le pourcentage de pie"
    }
   },
   "portee": "appellation"

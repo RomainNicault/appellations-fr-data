@@ -10,7 +10,7 @@
   "id_appellation": "280",
   "appellation": "Crozes-Hermitage ou Crozes-Ermitage"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -164,7 +164,7 @@
     "degre_total_max_pct": 13.0,
     "sucres_max_g_l": {
      "min": 3.0,
-     "max": 13.5
+     "max": 4.0
     }
    },
    "brut": {

@@ -7,7 +7,7 @@
   "1B264 51"
  ],
  "siqo": null,
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -356,7 +356,7 @@
     "densite_min_pieds_ha": 5000,
     "degre_naturel_min_pct": {
      "min": 10.0,
-     "max": 14.0
+     "max": 10.5
     },
     "vendange_manuelle": true,
     "modes_taille": [

@@ -34,6 +34,21 @@ class RegleTest(unittest.TestCase):
         self.assertEqual(v['sucres_max_g_l'], {'min': 3.0, 'max': 3.0})
         self.assertEqual(v['degre_acquis_min_pct'], {'min': 10.5, 'max': 11.0})
 
+    def test_seuil_de_degre_pas_lu_comme_sucres(self):
+        # Bandol : « inférieur ou égal à 14 % » qualifie le degré des rouges, pas la teneur en sucres.
+        texte = ("CHAPITRE Ier Les vins présentent une teneur en sucres fermentescibles (glucose et fructose) inférieure ou égale à 3 grammes "
+                 "pour les vins dont le titre alcoométrique volumique naturel est inférieur ou égal à 14 %. CHAPITRE II")
+        self.assertEqual(champs.regles(texte)['valeurs']['sucres_max_g_l'], {'min': 3.0, 'max': 3.0})
+
+    def test_degre_acquis_hors_degre_naturel(self):
+        # Barsac : le titre acquis (12 %) suit le titre naturel (15 %) sans être un minimum naturel.
+        texte = ("CHAPITRE Ier b) - Titre alcoométrique volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel "
+                 "minimum de 15 %. c) - Titre alcoométrique volumique acquis minimum. Les vins présentent un titre alcoométrique volumique "
+                 "acquis minimum de 12 %. CHAPITRE II")
+        v = champs.regles(texte)['valeurs']
+        self.assertEqual(v['degre_naturel_min_pct'], {'min': 15.0, 'max': 15.0})
+        self.assertEqual(v['degre_acquis_min_pct'], {'min': 12.0, 'max': 12.0})
+
 
 if __name__ == '__main__':
     unittest.main()

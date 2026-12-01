@@ -6,6 +6,12 @@ from cahiers_aop import table
 
 
 class CepagesTest(unittest.TestCase):
+    def test_lecture_sur_autre_pdf_ignoree(self):
+        lecture = {'sha256': 'a', 'valeurs': {'sucres_max_g_l': [{'valeur': 3.0, 'citation': '3 grammes'}]}}
+        self.assertEqual(table.valeurs_lues(lecture, {'pdf': {'sha256': 'a'}}), lecture['valeurs'])
+        self.assertEqual(table.valeurs_lues(lecture, {'pdf': {'sha256': 'b'}}), {})
+        self.assertEqual(table.valeurs_lues(lecture, {}), {})
+
     def test_monocepage_sans_couleur_de_bloc(self):
         champs = {'encepagement': {'valeurs': [{'contexte': 'Les vins sont issus exclusivement du cépage chardonnay B.',
                                                 'couleurs': [], 'cepages': [{'nom': 'chardonnay', 'couleur_baie': 'B'}]}]}}

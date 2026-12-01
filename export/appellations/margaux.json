@@ -10,7 +10,7 @@
   "id_appellation": "52",
   "appellation": "Margaux"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -151,7 +151,7 @@
     "degre_total_max_pct": 13.5,
     "sucres_max_g_l": {
      "min": 2.0,
-     "max": 13.2
+     "max": 2.0
     }
    },
    "brut": {

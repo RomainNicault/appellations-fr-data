@@ -10,7 +10,7 @@
   "id_appellation": "28",
   "appellation": "Côtes de Montravel"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -120,7 +120,7 @@
    "valeurs": {
     "densite_min_pieds_ha": 5000,
     "degre_naturel_min_pct": {
-     "min": 11.0,
+     "min": 12.0,
      "max": 12.0
     },
     "modes_taille": [

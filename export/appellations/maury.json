@@ -10,7 +10,7 @@
   "id_appellation": "306",
   "appellation": "Maury"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -201,10 +201,6 @@
     "irrigation": "interdite",
     "enrichissement": "interdit",
     "degre_total_max_pct": 21.5,
-    "sucres_max_g_l": {
-     "min": 2.5,
-     "max": 2.5
-    },
     "degre_acquis_min_pct": {
      "min": 15.0,
      "max": 15.0
@@ -219,7 +215,6 @@
     "irrigation": "global de la vigne, notamment son état sanitaire et l'entretien de son sol. 2°- Irrigation L'irrigation des parcelles destinées à la production de vins doux naturels est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. La date de début des vendanges est fixée selo",
     "enrichissement": "r à 14% d) – Pratiques œnologiques et traitements physiques - Toute opération d’enrichissement est interdite ; - Pour les vins doux naturels, le mutage et les compléments de mutage, sont autorisés dans les conditions visées au 2° ci-après ; - Pour l’élaboration des vins doux naturels, l'addition de tout produit susceptible de modifier la couleur des vins est interd",
     "degre_total_max_pct": "DOUX NATURELS 6/18 Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Intensité colorante Vins susceptibles de bénéficier Supérieure ou égale à 2,",
-    "sucres_max_g_l": "sucres fermentescibles (glucose et Supérieure ou égale à 45 fructose) (grammes par litre) Vins susceptibles de bénéficier Inférieure ou égale à 2,50 de la mention « ambré » Intensité colorante Vins susceptibles de bénéficier Supérieure ou égale à 2,80 (DO 420 + DO 520) de la mention « tuilé » Vins susceptibles de bénéfic",
     "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage. Les vins bénéficiant de l’indication « grenat » sont issus du seul cépage grenache N ou d’un assemblage dans lequel ce cépage est largement majoritaire. La pratique habituelle du « mutage sur grains » confère aux vins une belle robe pourpre et livre des senteurs de fruits rouges et noirs avec des notes épicées. Les vins bénéficiant de l’indication « blanc », production confi"
    }
   },

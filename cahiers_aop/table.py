@@ -165,6 +165,14 @@ def lectures_modele():
     return json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
 
 
+def valeurs_lues(lecture, cahier):
+    """Valeurs du second lecteur, seulement si elles ont été lues sur la version exportée du PDF (même sha256)."""
+    sha = (cahier.get('pdf') or {}).get('sha256')
+    if not lecture or not sha or lecture.get('sha256') != sha:
+        return {}
+    return lecture.get('valeurs') or {}
+
+
 def complete(valeur, lu, cle, mini=True):
     """Valeur par règle si elle existe, sinon plus petite valeur lue par le modèle (ou la plus grande si mini est faux)."""
     if valeur is not None:
@@ -240,17 +248,18 @@ def construire_lignes(export=EXPORT):
         id_siqo = (fiche.get('siqo') or {}).get('id_appellation')
         aire, aire_source = aire_de(appellation['nom'], apps[0][1] if len(apps) == 1 else None, aires)
         rg = dict(((champs or {}).get('regles') or {}).get('valeurs') or {})
-        lu = (lectures.get(slug) or {}).get('valeurs') or {}
+        lu = valeurs_lues(lectures.get(slug), cahier)
         origine = {}
         for cle, source_cle, mini in (('elevage_min_mois', 'elevage_min_mois', True),):
             valeur, o = complete(rg.get(cle), lu, source_cle, mini)
             if o == 'modele':
                 rg[cle] = int(valeur)
                 origine[cle] = 'modele'
-        if 'degre_naturel_min_pct' not in rg and lu.get('degre_naturel_min_pct'):
-            vals = [v['valeur'] for v in lu['degre_naturel_min_pct']]
-            rg['degre_naturel_min_pct'] = dict(min=min(vals), max=max(vals))
-            origine['degre_naturel_min_pct'] = 'modele'
+        for cle in ('degre_naturel_min_pct', 'degre_acquis_min_pct', 'sucres_max_g_l'):
+            if cle not in rg and lu.get(cle):
+                vals = [v['valeur'] for v in lu[cle]]
+                rg[cle] = dict(min=min(vals), max=max(vals))
+                origine[cle] = 'modele'
         n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
             rend, rd = rendements_couleur(champs, c)

@@ -10,7 +10,7 @@
   "id_appellation": "255",
   "appellation": "Corbières"
  },
- "date_export": "2026-11-30T18:29:49+00:00",
+ "date_export": "2026-12-01T09:03:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -322,19 +322,14 @@
      "cordon"
     ],
     "yeux_max_par_pied": 2,
-    "irrigation": "autorisee",
-    "sucres_max_g_l": {
-     "min": 14.0,
-     "max": 14.0
-    }
+    "irrigation": "autorisee"
    },
    "brut": {
     "densite_min_pieds_ha": "uite a) - Densité de plantation. DISPOSITION GENERALE Les vignes présentent une densité minimale à la plantation de 4000 pieds à l’hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. Chaque pied dispose d’une superficie maximale de 2,5 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entr",
     "degre_naturel_min_pct": "volumique naturel minimum Le titre alcoométrique volumique des vins répond aux caractéristiques suivantes : TITRE ALCOMETRIQUE VOLUMIQUE COULEUR DES VINS NATUREL MINIMUM vins blancs 11 ,5% vins rosés. 11,5 % vins rouges. 12 % VIII. - Rendements. - Entrée en production 1°- Rendement a) le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS RENDEMENT (hectolitre par hectare) vins blancs et rosés. 50 vins rouges. 48 2°- Rendement butoir : Le rendement butoir visé à l’arti",
     "modes_taille": "Règles de taille. CONDUITE DE LA VIGNE, CÉPAGES RÈGLES DE TAILLE DISPOSITIONS GENERALES Les vignes sont taillées en taille courte avec un Conduite en gobelet. maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte : - soit avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux Conduite en cordon de Royat francs ; - soit avec un maximum de 10 coursons par pied, chaque courson portant au maximum 1 œil franc. DISPOSIT",
     "yeux_max_par_pied": "un Conduite en gobelet. maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs. Les vignes sont taillées en taille courte : - soit avec un maximum de 6 coursons par pied, chaque courson portant un maximum de 2 yeux Conduite en cordon de Royat francs ; - soit avec un maximum de 10 coursons par pied, chaque courson portant au maxim",
-    "irrigation": "s vins rouges et 9000 kilogrammes par hectare pour les vins blancs; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied",
-    "sucres_max_g_l": "sucres fermentescibles (glucose et fructose) répondant aux valeurs suivantes : TENEUR MAXIMALE EN SUCRES COULEUR DES VINS FERMENTESCIBLES (glucose + fructose) (grammes par litre) vins rouges (avec titre alcoométrique volumique naturel inférieur ou égal à 14 % 3 vins rouges (avec titre alcoométrique volumique naturel supé"
+    "irrigation": "s vins rouges et 9000 kilogrammes par hectare pour les vins blancs; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pied"
    }
   },
   "portee": "appellation"
