@@ -10,7 +10,7 @@
   "id_appellation": "187",
   "appellation": "L'Etoile"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -88,21 +88,7 @@
      "couleurs": [
       "blanc"
      ],
-     "principaux": [
-      {
-       "nom": "chardonnay",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "savagnin",
-       "couleur_baie": "B"
-      }
-     ],
-     "accessoires": [
-      {
-       "nom": "poulsard",
-       "couleur_baie": "N"
-      },
+     "sous_convention": [
       {
        "nom": "aligoté",
        "couleur_baie": "B"
@@ -131,6 +117,22 @@
        "nom": "sacy",
        "couleur_baie": "B"
       }
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      }
      ]
     },
     {
@@ -154,17 +156,19 @@
     {
      "contexte": "c) - Les vins susceptibles de bénéficier de la mention « vin jaune » sont issus du cépage savagnin B et des variétés enfariné N, gringet B, sous réserve de la signature entre l’INAO, l’ODG et les opér",
      "couleurs": [],
-     "cepages": [
-      {
-       "nom": "savagnin",
-       "couleur_baie": "B"
-      },
+     "sous_convention": [
       {
        "nom": "enfariné",
        "couleur_baie": "N"
       },
       {
        "nom": "gringet",
+       "couleur_baie": "B"
+      }
+     ],
+     "cepages": [
+      {
+       "nom": "savagnin",
        "couleur_baie": "B"
       }
      ]

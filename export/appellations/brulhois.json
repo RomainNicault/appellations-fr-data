@@ -10,7 +10,7 @@
   "id_appellation": "1019",
   "appellation": "Brulhois"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -94,7 +94,10 @@
    "valeurs": [
     {
      "contexte": "1° - Encépagement : Les vins rouges et rosés sont issus des cépages suivants : - Cépages principaux : cabernet franc N, merlot N, tannat N, - Cépages complémentaires : cabernet-sauvignon N, cot N, fer",
-     "couleurs": [],
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
      "principaux": [
       {
        "nom": "cabernet franc",
@@ -126,8 +129,7 @@
        "nom": "abouriou",
        "couleur_baie": "N"
       }
-     ],
-     "couleurs_melees": true
+     ]
     }
    ],
    "brut": "1° - Encépagement : Les vins rouges et rosés sont issus des cépages suivants : - Cépages principaux : cabernet franc N, merlot N, tannat N, - Cépages complémentaires : cabernet-sauvignon N, cot N, fer-servadou N, abouriou N."

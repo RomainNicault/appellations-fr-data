@@ -10,7 +10,7 @@
   "id_appellation": "61",
   "appellation": "Pessac-Léognan"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -98,6 +98,16 @@
      "couleurs": [
       "blanc"
      ],
+     "sous_convention": [
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ],
      "cepages": [
       {
        "nom": "muscadelle",
@@ -114,14 +124,6 @@
       {
        "nom": "sémillon",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sauvignac",
-       "couleur_baie": "B"
       }
      ]
     },
@@ -129,6 +131,16 @@
      "contexte": "b) - Les vins rouges sont issus des cépages suivants: cabernet franc N, cabernet-sauvignon N, carmenère N, cot N (ou malbec), merlot N et petit verdot N. - Et des variétés arinarnoa N, castets N, sous",
      "couleurs": [
       "rouge"
+     ],
+     "sous_convention": [
+      {
+       "nom": "arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      }
      ],
      "cepages": [
       {
@@ -153,14 +165,6 @@
       },
       {
        "nom": "petit verdot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "arinarnoa",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "castets",
        "couleur_baie": "N"
       }
      ]

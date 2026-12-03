@@ -7,7 +7,7 @@
   "1S105S"
  ],
  "siqo": null,
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -584,6 +584,24 @@
      "couleurs": [
       "blanc"
      ],
+     "sous_convention": [
+      {
+       "nom": "alvarinho",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ],
      "principaux": [
       {
        "nom": "sémillon",
@@ -613,18 +631,6 @@
       },
       {
        "nom": "ugni blanc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "liliorila",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sauvignac",
        "couleur_baie": "B"
       }
      ]
@@ -719,6 +725,28 @@
       "rouge",
       "rose"
      ],
+     "sous_convention": [
+      {
+       "nom": "arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      }
+     ],
      "cepages": [
       {
        "nom": "cabernet-sauvignon",
@@ -742,26 +770,6 @@
       },
       {
        "nom": "petit verdot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "arinarnoa",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "castets",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "marselan",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "touriga nacional",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "vidoc",
        "couleur_baie": "N"
       }
      ]

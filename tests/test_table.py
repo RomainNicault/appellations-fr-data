@@ -38,6 +38,16 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(table.cepages_couleur(champs, 'rouge'), ['niellucio'])
         self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['vermentino'])
 
+    def test_bloc_filtre_sans_role_ni_unique(self):
+        """Rosette rosé (couleur absente du cahier) : appartenance déduite de la baie, aucun rôle affirmé."""
+        champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [], 'cepages': [
+            {'nom': 'sauvignon gris', 'couleur_baie': 'G'}, {'nom': 'semillon', 'couleur_baie': 'B'}]}]}}
+        self.assertEqual(table.cepages_roles_couleur(champs, 'rose', au_cahier=False),
+                         [{'nom': 'sauvignon gris', 'role': None, 'couleur_baie': 'G'}])
+        melees = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [], 'couleurs_melees': True,
+                                                'principaux': [{'nom': 'cabernet franc', 'couleur_baie': 'N'}]}]}}
+        self.assertEqual(table.cepages_roles_couleur(melees, 'rose'), [{'nom': 'cabernet franc', 'role': None, 'couleur_baie': 'N'}])
+
     def test_liste_sans_couleur_vaut_pour_toutes(self):
         """Champagne : « Les vins sont issus des cépages suivants » ; le pinot noir entre dans le blanc."""
         champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [],

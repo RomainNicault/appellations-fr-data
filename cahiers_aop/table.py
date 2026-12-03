@@ -67,7 +67,8 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
     d'une autre teinte compris ; un bloc aux couleurs mêlées (tableau non lu, plusieurs listes de cépages principaux) ou une
     couleur absente du cahier filtre tous les blocs sans couleur par la couleur de la baie.
     Un cépage (nom et couleur de baie) cité sous plusieurs rôles garde le premier dans l'ordre de ROLES ; un cépage seul
-    d'une liste sans rôle est `unique` (« issus exclusivement du cépage chenin B »).
+    d'une liste sans rôle, lue sans filtre, est `unique` (« issus exclusivement du cépage chenin B ») ; un bloc filtré
+    par la baie ne publie aucun rôle ordinaire (appartenance déduite, rôle non attribué par le cahier).
     """
     blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
     explicites = [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])]
@@ -79,9 +80,11 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
         for b in retenus:
             for c in b.get(cle, []):
                 if (filtre is None or c.get('couleur_baie') in filtre) and (c['nom'], c.get('couleur_baie')) not in out:
-                    out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=role, couleur_baie=c.get('couleur_baie'))
+                    # Bloc mêlé : appartenance à la couleur déduite de la baie, rôle non attribué par le cahier.
+                    r = role if role == 'sous_convention' or not melees else None
+                    out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=r, couleur_baie=c.get('couleur_baie'))
     ordinaires = [c for c in out.values() if c['role'] != 'sous_convention']
-    if len(ordinaires) == 1 and ordinaires[0]['role'] is None:
+    if not melees and len(ordinaires) == 1 and ordinaires[0]['role'] is None:
         ordinaires[0]['role'] = 'unique'
     return sorted(out.values(), key=lambda c: (c['nom'], c['couleur_baie'] or ''))
 
@@ -285,8 +288,8 @@ def construire_lignes(export=EXPORT):
                 'delegation_inao': app_siqo.get('delegation'), 'produits_siqo': app_siqo.get('couleurs', {}).get(c, 0),
                 'cahier_statut': fiche.get('statut'), 'cahier_date_acte': (cahier.get('acte') or {}).get('date') or cahier.get('date_bo'),
                 'cahier_pdf_url': cahier.get('pdf_url'), 'couleur_au_cahier': int(c in couleurs_cahier),
-                'cepages': json.dumps(cepages_couleur(champs, c, c in couleurs_cahier), ensure_ascii=False) if champs else None,
-                'cepages_roles': json.dumps(cepages_roles_couleur(champs, c, c in couleurs_cahier), ensure_ascii=False) if champs else None,
+                'cepages': json.dumps(cepages_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
+                'cepages_roles': json.dumps(cepages_roles_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
                 'rendement_hl_ha': rend['rendement'], 'rendement_butoir_hl_ha': rend['rendement_butoir'],
                 'rendements': json.dumps(rd, ensure_ascii=False) if rd else None, 'n_communes': n_com,
                 'densite_min_pieds_ha': rg.get('densite_min_pieds_ha'),

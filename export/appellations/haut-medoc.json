@@ -10,7 +10,7 @@
   "id_appellation": "39",
   "appellation": "Haut-Médoc"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -110,6 +110,24 @@
     {
      "contexte": "1° - Encépagement Les vins sont issus des cépages suivants : - cabernet franc N, cabernet-sauvignon N, carmenère N, merlot N, cot N (ou malbec) et petit verdot N. - et des variétés arinarnoa N, castet",
      "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      }
+     ],
      "cepages": [
       {
        "nom": "cabernet franc",
@@ -133,22 +151,6 @@
       },
       {
        "nom": "petit verdot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "arinarnoa",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "castets",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "marselan",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "touriga nacional",
        "couleur_baie": "N"
       }
      ]

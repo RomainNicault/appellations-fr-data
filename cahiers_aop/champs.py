@@ -158,9 +158,9 @@ def cepages_liste(s):
     return [dict(nom=a, couleur_baie=b) for a, b in out]
 
 
-VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*(.+?)sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", re.I)
+VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b(?:[^:]{0,80}:\s*(.+?)|\s+((?:(?!c[ée]page)[^:;]){1,200}?))sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", re.I)
 # « et marselan N (sous réserve de … convention …) » : cépage seul admis sous convention, dans une liste ordinaire.
-CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?([a-zà-ÿœ][\wà-ÿœ’'\- ]{1,38}?\s+" + COUL + r")\s*\(\s*sous\s+r[ée]serve[^)]{0,400}?convention[^)]*\)", re.I)
+CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?([a-zà-ÿœ](?:[\wà-ÿœ’'\-]|\s(?!(?:N|B|G|Rs|Rg)\b)){1,38}?\s+" + COUL + r")\s*\(\s*(?i:sous\s+r[ée]serve)[^)]{0,400}?(?i:convention)[^)]*\)")
 LIGNE_TABLEAU = re.compile(r'(?:-\s*)?c[ée]pages?\s+principa(?:l|ux)\b', re.I)
 ETIQUETTE_COULEUR = re.compile(r"\bvins?\s+((?:(?:rouges?|ros[ée]s?|blancs?|gris)(?:\s*,\s*|\s+(?:et|ou)\s+)?)+)", re.I)
 
@@ -193,7 +193,7 @@ def roles_cepages(b):
     """Cépages d'un bloc par rôle ; les variétés admises sous convention forment le rôle `sous_convention`."""
     roles, conv = {}, []
     for m in VARIETES_CONVENTION.finditer(b):
-        conv += [x for x in cepages_liste(m[1]) if x not in conv]
+        conv += [x for x in cepages_liste(m[1] or m[2]) if x not in conv]
     b = VARIETES_CONVENTION.sub(' ', b)
     for m in CEPAGE_CONVENTION.finditer(b):
         conv += [x for x in cepages_liste(m[1]) if x not in conv]
@@ -230,7 +230,9 @@ def encepagement(txt):
             continue
         roles = roles_cepages(b)
         if roles:
-            tete = re.split(r'\bissus\b|:', ent, maxsplit=1)[0]
+            # « 1° - Encépagement : Les vins rouges et rosés sont issus » : la tête court jusqu'à « issus » s'il figure.
+            m_issus = re.search(r'\bissus\b', ent)
+            tete = ent[:m_issus.start()] if m_issus else ent.split(':', 1)[0]
             bloc = dict(contexte=ent, couleurs=couleurs(tete)['couleurs'], **roles)
             if not bloc['couleurs'] and (re.search(r'couleur\s+des\s+vins', b, re.I) or ETIQUETTE_COULEUR.search(b)
                                          or len(LIGNE_TABLEAU.findall(b)) > 1):

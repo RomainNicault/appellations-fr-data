@@ -13,7 +13,7 @@
   "id_appellation": "173",
   "appellation": "Côtes du Jura"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -192,29 +192,7 @@
      "couleurs": [
       "blanc"
      ],
-     "principaux": [
-      {
-       "nom": "chardonnay",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "savagnin",
-       "couleur_baie": "B"
-      }
-     ],
-     "accessoires": [
-      {
-       "nom": "pinot noir",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "poulsard",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "trousseau",
-       "couleur_baie": "N"
-      },
+     "sous_convention": [
       {
        "nom": "aligoté",
        "couleur_baie": "B"
@@ -243,6 +221,30 @@
        "nom": "sacy",
        "couleur_baie": "B"
       }
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "savagnin",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "poulsard",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "trousseau",
+       "couleur_baie": "N"
+      }
      ]
     },
     {
@@ -250,6 +252,24 @@
      "couleurs": [
       "rouge",
       "rose"
+     ],
+     "sous_convention": [
+      {
+       "nom": "béclan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "enfariné",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "franc noir de haute-saône",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      }
      ],
      "principaux": [
       {
@@ -273,22 +293,6 @@
       {
        "nom": "savagnin",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "béclan",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "enfariné",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "franc noir de haute-saône",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "gamay",
-       "couleur_baie": "N"
       }
      ]
     },
@@ -317,17 +321,19 @@
     {
      "contexte": "d) - Les vins susceptibles de bénéficier de la mention « vin jaune » sont issus du cépage savagnin B et des variétés enfariné N, gringet B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateu",
      "couleurs": [],
-     "cepages": [
-      {
-       "nom": "savagnin",
-       "couleur_baie": "B"
-      },
+     "sous_convention": [
       {
        "nom": "enfariné",
        "couleur_baie": "N"
       },
       {
        "nom": "gringet",
+       "couleur_baie": "B"
+      }
+     ],
+     "cepages": [
+      {
+       "nom": "savagnin",
        "couleur_baie": "B"
       }
      ]

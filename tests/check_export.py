@@ -36,9 +36,14 @@ with (RACINE / 'appellation_couleur.csv').open(newline='') as _f:
     _manquantes = [c for c in _contrat['colonnes'] if c not in (_lecteur.fieldnames or [])]
     if _manquantes:
         erreurs.append(f'colonnes du contrat absentes : {_manquantes}')
-    _cles = [(r['appellation_id'], r['couleur']) for r in _lecteur]
+    _lignes = list(_lecteur)
+    _cles = [(r['appellation_id'], r['couleur']) for r in _lignes]
     if len(_cles) != len(set(_cles)):
         erreurs.append('clé appellation_id × couleur dupliquée')
+    for r in _lignes:
+        _noms = sorted({c['nom'] for c in json.loads(r['cepages_roles'] or '[]') if c['role'] != 'sous_convention'})
+        if _noms != json.loads(r['cepages'] or '[]'):
+            erreurs.append(f"cepages et cepages_roles discordants : {r['slug']} {r['couleur']}")
 if not (RACINE / 'inventaire.csv').exists():
     erreurs.append('inventaire.csv absent')
 print(len(index), 'appellations,', len(erreurs), 'erreur(s)')

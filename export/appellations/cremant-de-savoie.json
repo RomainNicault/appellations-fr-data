@@ -13,7 +13,7 @@
   "1B436MCV"
  ],
  "siqo": null,
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -159,6 +159,48 @@
     {
      "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLÉE, INDICATION, DENOMINATIONS ENCÉPAGEMENT GEOGRAPHIQUES COMPLEMENTAIRES, COULEUR ET TYPE DES VINS - cépages pr",
      "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "suivantes corbeau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "dousset",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "hibou noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mondeuse grise",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "suivantes bia",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "petite sainte-marie",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "qualité rosés corbeau",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "suivantes mondeuse grise",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marie",
+       "couleur_baie": "B"
+      }
+     ],
      "principaux": [
       {
        "nom": "gamay",
@@ -251,42 +293,6 @@
      ],
      "accessoires": [
       {
-       "nom": "suivantes corbeau",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "dousset",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "hibou noir",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "mondeuse grise",
-       "couleur_baie": "G"
-      },
-      {
-       "nom": "suivantes bia",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "petite sainte-marie",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "pinot gris",
-       "couleur_baie": "G"
-      },
-      {
-       "nom": "qualité rosés corbeau",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "suivantes mondeuse grise",
-       "couleur_baie": "G"
-      },
-      {
        "nom": "aligoté",
        "couleur_baie": "B"
       },
@@ -315,12 +321,28 @@
        "couleur_baie": "B"
       },
       {
+       "nom": "suivantes bia",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "petite sainte-marie",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot gris",
+       "couleur_baie": "G"
+      },
+      {
        "nom": "saint-jean-de- mondeuse",
        "couleur_baie": "N"
       },
       {
        "nom": "précoce",
        "couleur_baie": "Rs"
+      },
+      {
+       "nom": "mondeuse grise",
+       "couleur_baie": "G"
       },
       {
        "nom": "cabernet franc",
@@ -340,10 +362,6 @@
       },
       {
        "nom": "roussette d’ayze",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "marie",
        "couleur_baie": "B"
       }
      ],

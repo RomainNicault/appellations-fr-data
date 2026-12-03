@@ -111,6 +111,20 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut', 'terret noir'])
         self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
 
+    def test_convention_ne_prend_que_le_cepage_qui_la_precede(self):
+        txt = "1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N et marselan N (sous réserve de la signature d'une convention)"
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
+
+    def test_varietes_sous_convention_sans_deux_points(self):
+        """Château-Chalon : « du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve … convention »."""
+        txt = ("1°- Encépagement Les vins sont issus du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve "
+               "de la signature entre l'INAO, l'ODG et les opérateurs habilités concernés d'une convention conforme à la convention cadre.")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['principaux']], ['savagnin'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['enfariné', 'gringet'])
+
     def test_elevage_echeance_datee_et_sous_durees(self):
         v = champs.regles('CHAPITRE Ier Les vins font l’objet d’un élevage au moins jusqu’au 31 mars de l’année qui suit celle de la récolte. CHAPITRE II')['valeurs']
         self.assertNotIn('elevage_min_mois', v)

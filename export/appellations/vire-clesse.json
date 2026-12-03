@@ -10,7 +10,7 @@
   "id_appellation": "246",
   "appellation": "Viré-Clessé"
  },
- "date_export": "2026-12-03T17:30:55+00:00",
+ "date_export": "2026-12-03T17:41:16+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -86,6 +86,16 @@
     {
      "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : - cépage principal : chardonnay B - cépages accessoires : aligote B, pinot blanc B, pinot gris G, et les variétés melon B, sacy B, sous rése",
      "couleurs": [],
+     "sous_convention": [
+      {
+       "nom": "melon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sacy",
+       "couleur_baie": "B"
+      }
+     ],
      "principaux": [
       {
        "nom": "chardonnay",
@@ -104,14 +114,6 @@
       {
        "nom": "pinot gris",
        "couleur_baie": "G"
-      },
-      {
-       "nom": "melon",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sacy",
-       "couleur_baie": "B"
       }
      ]
     }
