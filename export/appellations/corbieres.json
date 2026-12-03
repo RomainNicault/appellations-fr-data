@@ -10,7 +10,7 @@
   "id_appellation": "255",
   "appellation": "Corbières"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -175,8 +175,16 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : carignan N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : cins",
-     "couleurs": [],
+     "contexte": "- cépages principaux : carignan N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : cinsaut N, grenache gris G, piquepoul noir N et   terret noir N. et marselan N (sous rése",
+     "couleurs": [
+      "rouge"
+     ],
+     "sous_convention": [
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      }
+     ],
      "principaux": [
       {
        "nom": "carignan",
@@ -197,11 +205,123 @@
       {
        "nom": "syrah",
        "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : carignan N, cinsaut N, grenache N, lledoner pelut N, mourvèdre N, syrah N. - cépages accessoires : bourboulenc B, carignan blanc B, clairette B,   grenache blanc B, grenache gri",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
       },
       {
        "nom": "cinsaut",
        "couleur_baie": "N"
       },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : bourboulenc B, grenache blanc B, macabeu B, marsanne B, roussanne B, vermentino B ;   - cépages accessoires : carignan blanc B, clairette B, muscat à petits grains B, piquepoul",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
       {
        "nom": "bourboulenc",
        "couleur_baie": "B"
@@ -229,30 +349,6 @@
      ],
      "accessoires": [
       {
-       "nom": "cinsaut",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "grenache gris",
-       "couleur_baie": "G"
-      },
-      {
-       "nom": "piquepoul noir",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "terret noir",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "marselan",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "bourboulenc",
-       "couleur_baie": "B"
-      },
-      {
        "nom": "carignan blanc",
        "couleur_baie": "B"
       },
@@ -261,15 +357,7 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "grenache blanc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "macabeu",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "marsanne",
+       "nom": "muscat à petits grains",
        "couleur_baie": "B"
       },
       {
@@ -277,23 +365,11 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "roussanne",
-       "couleur_baie": "B"
-      },
-      {
        "nom": "terret blanc",
        "couleur_baie": "B"
       },
       {
-       "nom": "vermentino",
-       "couleur_baie": "B"
-      },
-      {
        "nom": "viognier",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "muscat à petits grains",
        "couleur_baie": "B"
       }
      ]

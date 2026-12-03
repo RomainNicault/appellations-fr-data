@@ -10,7 +10,7 @@
   "id_appellation": "1018",
   "appellation": "Haut-Poitou"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -146,7 +146,8 @@
        "nom": "cabernet franc",
        "couleur_baie": "N"
       }
-     ]
+     ],
+     "couleurs_melees": true
     }
    ],
    "brut": "Les vins sont issus des cépages suivants : Publié au BO Agri du MAASA le 12 février 2026 COULEUR DES VINS ENCEPAGEMENT Vins blancs Sauvignon B, sauvignon gris G. - Cépage principal : cabernet franc N. Vins rouges - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N. Vins rosés Cabernet franc N, gamay N, pinot noir N."

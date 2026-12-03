@@ -10,7 +10,7 @@
   "id_appellation": "258",
   "appellation": "Côtes du Roussillon"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -190,8 +190,10 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, ENCÉPAGEMENT COULEUR DES VINS - cépages principaux : carignan N, grenache N, mourvèdre N, syrah N ; Vins ro",
-     "couleurs": [],
+     "contexte": "- cépages principaux : carignan N, grenache N, mourvèdre N, syrah N ;   - cépages accessoires : cinsaut N, lledoner pelut N,",
+     "couleurs": [
+      "rouge"
+     ],
      "principaux": [
       {
        "nom": "carignan",
@@ -208,18 +210,6 @@
       {
        "nom": "syrah",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "grenache blanc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "macabeu",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "tourbat",
-       "couleur_baie": "B"
       }
      ],
      "accessoires": [
@@ -230,7 +220,25 @@
       {
        "nom": "lledoner pelut",
        "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : grenache N, syrah N, grenache gris   - cépages accessoires : carignan N, mourvèdre N, cinsaut N, lledoner pelut N, macabeu B",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
       },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
       {
        "nom": "carignan",
        "couleur_baie": "N"
@@ -240,15 +248,35 @@
        "couleur_baie": "N"
       },
       {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "macabeu",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : grenache blanc B, macabeu B, tourbat B (dénommé localement malvoisie du Roussillon),   - cépages complémentaires : grenache gris G, marsanne B, roussanne B, vermentino B -cépage",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "macabeu",
        "couleur_baie": "B"
       },
       {
-       "nom": "viognier",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "carignan",
+       "nom": "tourbat",
        "couleur_baie": "B"
       }
      ],
@@ -267,6 +295,16 @@
       },
       {
        "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "carignan",
        "couleur_baie": "B"
       }
      ]

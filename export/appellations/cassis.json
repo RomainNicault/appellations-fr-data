@@ -10,7 +10,7 @@
   "id_appellation": "294",
   "appellation": "Cassis"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -89,8 +89,10 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : clairette B, marsanne B ; - cépages accessoires : bourboulenc B (dénommé Vins blancs localem",
-     "couleurs": [],
+     "contexte": "- cépages principaux : clairette B, marsanne B ; - cépages accessoires : bourboulenc B (dénommé   localement « doucillon blanc »), pascal B, sauvignon B, terret blanc B et ugni blanc B.",
+     "couleurs": [
+      "blanc"
+     ],
      "principaux": [
       {
        "nom": "clairette",
@@ -99,18 +101,6 @@
       {
        "nom": "marsanne",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "cinsaut",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "grenache",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "mourvèdre",
-       "couleur_baie": "N"
       }
      ],
      "accessoires": [
@@ -133,10 +123,36 @@
       {
        "nom": "ugni blanc",
        "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux: cinsaut N, grenache N et mourvèdre N ; - cépages accessoires: barbaroux Rs,   bourboulenc B (dénommé localement « doucillon blanc »), carignan N, clairette B, marsanne B, pascal",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
       },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
       {
        "nom": "barbaroux",
        "couleur_baie": "Rs"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
       },
       {
        "nom": "carignan",
@@ -149,6 +165,52 @@
       {
        "nom": "marsanne",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "pascal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "terret noir",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux: cinsaut N, grenache N et mourvèdre N ;   - cépages accessoires: barbaroux Rs, carignan N et terret noir N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "principaux": [
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "barbaroux",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
       },
       {
        "nom": "terret noir",

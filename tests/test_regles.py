@@ -89,6 +89,28 @@ class JustesseTest(unittest.TestCase):
         liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')
         self.assertEqual([c['nom'] for c in liste], ['aligoté', 'chenin', 'arinarnoa', 'sémillon', 'brun argenté'])
 
+    def test_tableau_couleur_des_vins_lu_par_ligne(self):
+        """Cassis : étiquettes de couleur intercalées dans les listes par pdftotext."""
+        txt = ("1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : clairette B, "
+               "marsanne B ; - cépages accessoires : bourboulenc B (dénommé Vins blancs localement « doucillon blanc »), pascal B. "
+               "- cépages principaux: cinsaut N, grenache N ; - cépages accessoires: barbaroux Rs, Vins rosés clairette B, terret noir N. "
+               "- cépages principaux: cinsaut N, grenache N ; Vins rouges - cépages accessoires: barbaroux Rs, carignan N et terret noir N. "
+               "2°- Règles de proportion à l'exploitation - cépages principaux : cinsaut N.")
+        blocs = {b['couleurs'][0]: b for b in champs.encepagement(txt)}
+        self.assertEqual(sorted(blocs), ['blanc', 'rose', 'rouge'])
+        self.assertEqual([c['nom'] for c in blocs['blanc']['accessoires']], ['bourboulenc', 'pascal'])
+        self.assertEqual([c['nom'] for c in blocs['rose']['accessoires']], ['barbaroux', 'clairette', 'terret noir'])
+        self.assertEqual([c['nom'] for c in blocs['rouge']['accessoires']], ['barbaroux', 'carignan', 'terret noir'])
+
+    def test_cepage_sous_convention_dans_une_liste(self):
+        """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
+        txt = ("1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, terret noir N. "
+               "et marselan N (sous réserve de la signature entre l'INAO, l'ODG et l'opérateur habilité concerné, d'une convention "
+               "conforme à la convention cadre approuvée par le comité national compétent)")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut', 'terret noir'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
+
     def test_elevage_echeance_datee_et_sous_durees(self):
         v = champs.regles('CHAPITRE Ier Les vins font l’objet d’un élevage au moins jusqu’au 31 mars de l’année qui suit celle de la récolte. CHAPITRE II')['valeurs']
         self.assertNotIn('elevage_min_mois', v)

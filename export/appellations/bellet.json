@@ -10,7 +10,7 @@
   "id_appellation": "293",
   "appellation": "Bellet ou Vin de Bellet"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -89,8 +89,10 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : braquet N, fuella nera N ; Vins rouges - cépages accessoires : cinsaut N, grenache N. 1/12 - cépages principa",
-     "couleurs": [],
+     "contexte": "- cépages principaux : braquet N, fuella nera N ;   - cépages accessoires : cinsaut N, grenache N. 1/12",
+     "couleurs": [
+      "rouge"
+     ],
      "principaux": [
       {
        "nom": "braquet",
@@ -99,38 +101,6 @@
       {
        "nom": "fuella nera",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "vermentino",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "cinsaut",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "clairette",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "blanqueiron",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "bourboulenc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "mayorquin",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "ugni blanc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "muscat à petits grains",
-       "couleur_baie": "B"
       }
      ],
      "accessoires": [
@@ -141,7 +111,25 @@
       {
        "nom": "grenache",
        "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : braquet N, fuella nera N ; - cépages accessoires : bourboulenc B,   blanqueiron B, cinsaut N, clairette B, grenache N, mayorquin B, ugni blanc B (dénommé localement « roussan »)",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "braquet",
+       "couleur_baie": "N"
       },
+      {
+       "nom": "fuella nera",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
       {
        "nom": "bourboulenc",
        "couleur_baie": "B"
@@ -151,8 +139,16 @@
        "couleur_baie": "B"
       },
       {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
        "nom": "clairette",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
       },
       {
        "nom": "mayorquin",
@@ -165,13 +161,47 @@
       {
        "nom": "vermentino",
        "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépage principal : vermentino B ; - cépages accessoires : blanqueiron B,   bourboulenc B, chardonnay B, clairette B, mayorquin B, muscat à petits grains B, ugni blanc B (dénommé localement « roussan",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "blanqueiron",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
       },
       {
        "nom": "chardonnay",
        "couleur_baie": "B"
       },
       {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "mayorquin",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "muscat à petits grains",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
        "couleur_baie": "B"
       }
      ]

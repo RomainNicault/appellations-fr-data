@@ -10,7 +10,7 @@
   "id_appellation": "289",
   "appellation": "Côtes du Vivarais"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -103,8 +103,11 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : grenache N, syrah N ; Vins rouges et rosés - cépages accessoires : cinsaut N, marselan N. - ",
-     "couleurs": [],
+     "contexte": "- cépages principaux : grenache N, syrah N ;   - cépages accessoires : cinsaut N, marselan N.",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
      "principaux": [
       {
        "nom": "grenache",
@@ -113,10 +116,6 @@
       {
        "nom": "syrah",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "grenache blanc",
-       "couleur_baie": "B"
       }
      ],
      "accessoires": [
@@ -127,13 +126,17 @@
       {
        "nom": "marselan",
        "couleur_baie": "N"
-      },
+      }
+     ]
+    },
+    {
+     "contexte": "- cépage principal : grenache blanc B ; - cépages complémentaires : clairette B,   marsanne B ; - cépages accessoires : viognier B, roussanne B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
       {
-       "nom": "viognier",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "roussanne",
+       "nom": "grenache blanc",
        "couleur_baie": "B"
       }
      ],
@@ -144,6 +147,16 @@
       },
       {
        "nom": "marsanne",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
        "couleur_baie": "B"
       }
      ]

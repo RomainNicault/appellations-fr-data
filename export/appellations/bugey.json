@@ -10,7 +10,7 @@
   "id_appellation": "674",
   "appellation": "Bugey"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:30:55+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -241,7 +241,8 @@
        "nom": "qualité rosés de type gamay",
        "couleur_baie": "N"
       }
-     ]
+     ],
+     "couleurs_melees": true
     }
    ],
    "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES ENCÉPAGEMENT COMPLEMENTAIRES, COULEUR ET TYPE DES VINS AOC « Bugey » - cépage principal : chardonnay B ; Vins blancs - cépages accessoires : aligoté B, altesse B, jacquère B, mondeuse blanche B, pinot gris G. Vins rouges gamay N, mondeuse N, pinot noir N. - cépages principaux : gamay N, pinot noir N ; Vins rosés - cépages accessoires : mondeuse N, pinot gris G, poulsard N. - cépages principaux : chardonnay B, jacquère B, molette B, altesse B, mondeuse N ; Vins mousseux de qualité ou pétillants blancs - cépages accessoires : aligoté B, gamay N, mondeuse blanche B, pinot gris G, pinot noir N, poulsard N. - cépages principaux : gamay N, pinot noir N, Vins mousseux de qualité ou pétillants rosés mondeuse N ; - cépages accessoires : pinot gris G, poulsard N. Dénomination géographique complémentaire « Manicle » Vins blancs chardonnay B Vins rouges pinot noir N Dénomination géographique complémentaire « Montagnieu » Vins rouges mondeuse N - cépages principaux : altesse B, chardonnay B, mondeuse N ; Vins mousseux de qualité ou pétillants blancs - cépages accessoires : gamay N, jacquère B, molette B, pinot noir N. Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type gamay N, poulsard N. aromatique"

@@ -16,6 +16,7 @@ class CepagesTest(unittest.TestCase):
         champs = {'encepagement': {'valeurs': [{'contexte': 'Les vins sont issus exclusivement du cépage chardonnay B.',
                                                 'couleurs': [], 'cepages': [{'nom': 'chardonnay', 'couleur_baie': 'B'}]}]}}
         self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['chardonnay'])
+        self.assertEqual(table.cepages_roles_couleur(champs, 'blanc'), [{'nom': 'chardonnay', 'role': 'unique', 'couleur_baie': 'B'}])
 
     def test_bloc_par_couleur(self):
         champs = {'encepagement': {'valeurs': [
@@ -31,11 +32,23 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(m['surface'], 115.0)
         self.assertEqual(table.mesures_douanes('215', 'gris', codes, produits), None)
 
-    def test_filtre_par_couleur_de_baie(self):
-        champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [], 'cepages': [
+    def test_filtre_par_couleur_de_baie_si_couleurs_melees(self):
+        champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [], 'couleurs_melees': True, 'cepages': [
             {'nom': 'niellucio', 'couleur_baie': 'N'}, {'nom': 'vermentino', 'couleur_baie': 'B'}]}]}}
         self.assertEqual(table.cepages_couleur(champs, 'rouge'), ['niellucio'])
         self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['vermentino'])
+
+    def test_liste_sans_couleur_vaut_pour_toutes(self):
+        """Champagne : « Les vins sont issus des cépages suivants » ; le pinot noir entre dans le blanc."""
+        champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [],
+                                                'principaux': [{'nom': 'chardonnay', 'couleur_baie': 'B'}, {'nom': 'pinot noir', 'couleur_baie': 'N'}],
+                                                'sous_convention': [{'nom': 'voltis', 'couleur_baie': 'B'}]}]}}
+        self.assertEqual(table.cepages_couleur(champs, 'blanc'), ['chardonnay', 'pinot noir'])
+        self.assertEqual(table.cepages_roles_couleur(champs, 'blanc'), [
+            {'nom': 'chardonnay', 'role': 'principal', 'couleur_baie': 'B'},
+            {'nom': 'pinot noir', 'role': 'principal', 'couleur_baie': 'N'},
+            {'nom': 'voltis', 'role': 'sous_convention', 'couleur_baie': 'B'}])
+        self.assertEqual(table.cepages_couleur(champs, 'rouge', au_cahier=False), ['pinot noir'])
 
     def test_correction_sans_preuve_refusee(self):
         import tempfile

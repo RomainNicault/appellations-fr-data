@@ -158,6 +158,59 @@ def cepages_liste(s):
     return [dict(nom=a, couleur_baie=b) for a, b in out]
 
 
+VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*(.+?)sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", re.I)
+# « et marselan N (sous réserve de … convention …) » : cépage seul admis sous convention, dans une liste ordinaire.
+CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?([a-zà-ÿœ][\wà-ÿœ’'\- ]{1,38}?\s+" + COUL + r")\s*\(\s*sous\s+r[ée]serve[^)]{0,400}?convention[^)]*\)", re.I)
+LIGNE_TABLEAU = re.compile(r'(?:-\s*)?c[ée]pages?\s+principa(?:l|ux)\b', re.I)
+ETIQUETTE_COULEUR = re.compile(r"\bvins?\s+((?:(?:rouges?|ros[ée]s?|blancs?|gris)(?:\s*,\s*|\s+(?:et|ou)\s+)?)+)", re.I)
+
+
+def lignes_tableau(b):
+    """Tableau « COULEUR DES VINS | CÉPAGES » aplati par pdftotext : une ligne par « cépage(s) principal(aux) ».
+
+    Chaque ligne porte son étiquette (« Vins rouges ») à une place quelconque, intercalée dans les listes.
+    Renvoie [(couleurs, texte sans étiquette)], ou [] si une ligne n'a pas exactement une étiquette.
+    """
+    if not re.search(r'couleur\s+des\s+vins', b, re.I):
+        return []
+    debuts = [m.start() for m in LIGNE_TABLEAU.finditer(b)]
+    if len(debuts) < 2:
+        return []
+    out = []
+    for i, d in enumerate(debuts):
+        ligne = b[d:debuts[i + 1] if i + 1 < len(debuts) else len(b)]
+        etiquettes = list(ETIQUETTE_COULEUR.finditer(ligne))
+        if len(etiquettes) != 1:
+            return []
+        teintes = couleurs(etiquettes[0][1])['couleurs']
+        if not teintes:
+            return []
+        out.append((teintes, ligne[:etiquettes[0].start()] + ' ' + ligne[etiquettes[0].end():]))
+    return out
+
+
+def roles_cepages(b):
+    """Cépages d'un bloc par rôle ; les variétés admises sous convention forment le rôle `sous_convention`."""
+    roles, conv = {}, []
+    for m in VARIETES_CONVENTION.finditer(b):
+        conv += [x for x in cepages_liste(m[1]) if x not in conv]
+    b = VARIETES_CONVENTION.sub(' ', b)
+    for m in CEPAGE_CONVENTION.finditer(b):
+        conv += [x for x in cepages_liste(m[1]) if x not in conv]
+    b = CEPAGE_CONVENTION.sub(' ', b)
+    if conv:
+        roles['sous_convention'] = conv
+    for m in ROLE.finditer(b):
+        r = m[1].lower()
+        r = 'principaux' if r.startswith('princ') else 'accessoires' if r.startswith('access') else 'complementaires'
+        roles.setdefault(r, []).extend(x for x in cepages_liste(m[2]) if x not in roles.get(r, []))
+    if not [k for k in roles if k != 'sous_convention']:
+        lst = [x for x in cepages_liste(b) if x not in conv]
+        if lst:
+            roles['cepages'] = lst
+    return roles
+
+
 def encepagement(txt):
     s1 = sous(txt, 1) or txt
     p = plat(s1)
@@ -167,25 +220,22 @@ def encepagement(txt):
         if not re.search(r'c[ée]page', b, re.I):
             continue
         ent = b[:200]
-        roles = {}
-        # Variétés d'intérêt à fin d'adaptation : listées « sous réserve de … convention », hors rôles ordinaires.
-        conv = []
-        for m in re.finditer(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*(.+?)sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", b, re.I):
-            conv += [x for x in cepages_liste(m[1]) if x not in conv]
-        b = re.sub(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b[^:]{0,80}:\s*.+?sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", ' ', b, flags=re.I)
-        if conv:
-            roles['sous_convention'] = conv
-        for m in ROLE.finditer(b):
-            r = m[1].lower()
-            r = 'principaux' if r.startswith('princ') else 'accessoires' if r.startswith('access') else 'complementaires'
-            roles.setdefault(r, []).extend(x for x in cepages_liste(m[2]) if x not in roles.get(r, []))
-        if not [k for k in roles if k != 'sous_convention']:
-            lst = [x for x in cepages_liste(b) if x not in conv]
-            if lst:
-                roles['cepages'] = lst
+        b = re.split(r'\s2\s*°\s*[-–]', b)[0]
+        tableau = lignes_tableau(b)
+        if tableau:
+            for teintes, ligne in tableau:
+                roles = roles_cepages(ligne)
+                if roles:
+                    out.append(dict(contexte=ligne[:200].strip(), couleurs=teintes, **roles))
+            continue
+        roles = roles_cepages(b)
         if roles:
             tete = re.split(r'\bissus\b|:', ent, maxsplit=1)[0]
-            out.append(dict(contexte=ent, couleurs=couleurs(tete)['couleurs'], **roles))
+            bloc = dict(contexte=ent, couleurs=couleurs(tete)['couleurs'], **roles)
+            if not bloc['couleurs'] and (re.search(r'couleur\s+des\s+vins', b, re.I) or ETIQUETTE_COULEUR.search(b)
+                                         or len(LIGNE_TABLEAU.findall(b)) > 1):
+                bloc['couleurs_melees'] = True
+            out.append(bloc)
     return out
 
 
