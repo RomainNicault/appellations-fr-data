@@ -48,6 +48,15 @@ class CepagesTest(unittest.TestCase):
                                                 'principaux': [{'nom': 'cabernet franc', 'couleur_baie': 'N'}]}]}}
         self.assertEqual(table.cepages_roles_couleur(melees, 'rose'), [{'nom': 'cabernet franc', 'role': None, 'couleur_baie': 'N'}])
 
+    def test_titulaire_des_mesures_douanes(self):
+        """Une dénomination qui partage l'identifiant SIQO de sa mère ne reçoit pas les mesures de toute l'appellation."""
+        fiches = {'cotes-de-provence': {'nom': 'Côtes de Provence', 'siqo': {'id_appellation': '297', 'appellation': 'Côtes de Provence'}},
+                  'cotes-de-provence-la-londe': {'nom': 'Côtes de Provence La Londe', 'siqo': {'id_appellation': '297', 'appellation': 'Côtes de Provence'}},
+                  'vin-de-savoie': {'nom': 'Vin de Savoie', 'siqo': {'id_appellation': '235', 'appellation': 'Vin de Savoie ou Savoie'}},
+                  'vin-de-savoie-arbin': {'nom': 'Vin de Savoie Arbin', 'siqo': {'id_appellation': '235', 'appellation': 'Vin de Savoie ou Savoie'}},
+                  'sancerre': {'nom': 'Sancerre', 'siqo': {'id_appellation': '12', 'appellation': 'Sancerre'}}}
+        self.assertEqual(table.titulaires_siqo(fiches), {'cotes-de-provence', 'vin-de-savoie', 'sancerre'})
+
     def test_liste_sans_couleur_vaut_pour_toutes(self):
         """Champagne : « Les vins sont issus des cépages suivants » ; le pinot noir entre dans le blanc."""
         champs = {'encepagement': {'valeurs': [{'contexte': 'x', 'couleurs': [],
