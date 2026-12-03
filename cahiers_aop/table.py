@@ -238,8 +238,9 @@ def titulaires_siqo(fiches):
     """Appellations porteuses des mesures Douanes de leur identifiant SIQO.
 
     Plusieurs appellations peuvent partager un identifiant SIQO (dénominations de Côtes de Provence, de Bourgogne...) :
-    seule celle dont le nom est celui du SIQO (« Vin de Savoie ou Savoie » compris) garde les mesures, qui couvrent
-    l'appellation et toutes ses dénominations. Identifiant non partagé : l'appellation reste titulaire.
+    seule celle dont le nom est celui du SIQO ou l'un de ses alias (« Vin de Savoie ou Savoie ») garde les mesures, qui
+    couvrent l'appellation et toutes ses dénominations ; un groupe sans titulaire unique fait échouer l'export.
+    Identifiant non partagé : l'appellation reste titulaire.
     """
     from collections import defaultdict
     from cahiers_aop.champs import n
@@ -253,7 +254,12 @@ def titulaires_siqo(fiches):
         if len(membres) == 1:
             titulaires.add(membres[0][0])
             continue
-        titulaires |= {slug for slug, nom, siqo in membres if nom and (siqo == nom or siqo.startswith(nom + ' ou '))}
+        nom_siqo = membres[0][2]
+        alias = set(nom_siqo.split(' ou ')) | {nom_siqo}
+        retenus = {slug for slug, nom, siqo in membres if nom in alias}
+        if len(retenus) != 1:
+            raise ValueError(f"identifiant SIQO partagé sans titulaire unique : {sorted(s for s, _, _ in membres)} -> {sorted(retenus)}")
+        titulaires |= retenus
     return titulaires
 
 

@@ -56,6 +56,11 @@ class CepagesTest(unittest.TestCase):
                   'vin-de-savoie-arbin': {'nom': 'Vin de Savoie Arbin', 'siqo': {'id_appellation': '235', 'appellation': 'Vin de Savoie ou Savoie'}},
                   'sancerre': {'nom': 'Sancerre', 'siqo': {'id_appellation': '12', 'appellation': 'Sancerre'}}}
         self.assertEqual(table.titulaires_siqo(fiches), {'cotes-de-provence', 'vin-de-savoie', 'sancerre'})
+        fiches['vin-de-savoie']['nom'] = 'Savoie'
+        self.assertEqual(table.titulaires_siqo(fiches), {'cotes-de-provence', 'vin-de-savoie', 'sancerre'})
+        fiches['cotes-de-provence']['nom'] = 'Provence'
+        with self.assertRaises(ValueError):
+            table.titulaires_siqo(fiches)
 
     def test_liste_sans_couleur_vaut_pour_toutes(self):
         """Champagne : « Les vins sont issus des cépages suivants » ; le pinot noir entre dans le blanc."""
