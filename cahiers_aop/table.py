@@ -56,22 +56,48 @@ def rendements_couleur(champs, couleur):
 BAIES = {'rouge': {'N', 'Rg'}, 'rose': {'N', 'Rg', 'G', 'Rs'}, 'blanc': {'B', 'G', 'Rs'}}
 
 
-def cepages_couleur(champs, couleur):
-    """Cépages de la couleur : blocs qui la citent ; sinon blocs sans couleur, filtrés par la couleur de la baie (N, B, G, Rs, Rg)."""
+ROLES = (('principaux', 'principal'), ('accessoires', 'accessoire'), ('complementaires', 'complementaire'), ('cepages', None),
+         ('sous_convention', 'sous_convention'))
+
+
+def cepages_roles_couleur(champs, couleur, au_cahier=True):
+    """Cépages de la couleur avec leur rôle : blocs qui la citent ; sinon blocs sans couleur.
+
+    Un bloc sans couleur vaut pour toutes les couleurs (« Les vins sont issus des cépages suivants »), cépages d'appoint
+    d'une autre teinte compris ; un bloc aux couleurs mêlées (tableau non lu, plusieurs listes de cépages principaux) ou une
+    couleur absente du cahier filtre tous les blocs sans couleur par la couleur de la baie.
+    Un cépage (nom et couleur de baie) cité sous plusieurs rôles garde le premier dans l'ordre de ROLES ; un cépage seul
+    d'une liste sans rôle, lue sans filtre, est `unique` (« issus exclusivement du cépage chenin B ») ; un bloc filtré
+    par la baie ne publie aucun rôle ordinaire (appartenance déduite, rôle non attribué par le cahier).
+    """
     blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
     explicites = [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])]
-    retenus, filtre = (explicites, None) if explicites else ([b for b in blocs if not b['couleurs']], BAIES.get(couleur))
-    noms = []
-    for b in retenus:
-        for cle in ('principaux', 'accessoires', 'complementaires', 'cepages'):
-            noms += [c['nom'] for c in b.get(cle, []) if filtre is None or c.get('couleur_baie') in filtre]
-    return sorted(set(noms))
+    retenus = explicites or [b for b in blocs if not b['couleurs']]
+    melees = not explicites and (not au_cahier or any(b.get('couleurs_melees') for b in retenus))
+    filtre = BAIES.get(couleur) if melees else None
+    out = {}
+    for cle, role in ROLES:
+        for b in retenus:
+            for c in b.get(cle, []):
+                if (filtre is None or c.get('couleur_baie') in filtre) and (c['nom'], c.get('couleur_baie')) not in out:
+                    # Bloc mêlé : appartenance à la couleur déduite de la baie, rôle non attribué par le cahier.
+                    r = role if role == 'sous_convention' or not melees else None
+                    out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=r, couleur_baie=c.get('couleur_baie'))
+    ordinaires = [c for c in out.values() if c['role'] != 'sous_convention']
+    if not melees and len(ordinaires) == 1 and ordinaires[0]['role'] is None:
+        ordinaires[0]['role'] = 'unique'
+    return sorted(out.values(), key=lambda c: (c['nom'], c['couleur_baie'] or ''))
+
+
+def cepages_couleur(champs, couleur, au_cahier=True):
+    """Noms des cépages de la couleur, hors variétés admises sous convention."""
+    return sorted({c['nom'] for c in cepages_roles_couleur(champs, couleur, au_cahier) if c['role'] != 'sous_convention'})
 
 
 COLONNES_DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'douanes_campagnes', 'douanes_perimetre')
 COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 'aire_source')
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
-            'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
+            'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'cepages_roles', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
             'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes',
@@ -191,7 +217,7 @@ def appliquer_corrections(lignes, corrections):
 
 # Champs que l'extraction lit dans le cahier de l'appellation mère entier : faux pour une dénomination complémentaire (relecture du 01/12/2026 :
 # degrés 18 faux sur 29, communes 26 sur 29, élevage 12 sur 15, cépages et types 9 faux). Non publiés tant qu'aucune lecture propre à la dénomination n'existe.
-CHAMPS_MERE_OMIS = ('cepages', 'types', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct',
+CHAMPS_MERE_OMIS = ('cepages', 'cepages_roles', 'types', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct',
                     'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles')
 
 
@@ -262,7 +288,8 @@ def construire_lignes(export=EXPORT):
                 'delegation_inao': app_siqo.get('delegation'), 'produits_siqo': app_siqo.get('couleurs', {}).get(c, 0),
                 'cahier_statut': fiche.get('statut'), 'cahier_date_acte': (cahier.get('acte') or {}).get('date') or cahier.get('date_bo'),
                 'cahier_pdf_url': cahier.get('pdf_url'), 'couleur_au_cahier': int(c in couleurs_cahier),
-                'cepages': json.dumps(cepages_couleur(champs, c), ensure_ascii=False) if champs else None,
+                'cepages': json.dumps(cepages_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
+                'cepages_roles': json.dumps(cepages_roles_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
                 'rendement_hl_ha': rend['rendement'], 'rendement_butoir_hl_ha': rend['rendement_butoir'],
                 'rendements': json.dumps(rd, ensure_ascii=False) if rd else None, 'n_communes': n_com,
                 'densite_min_pieds_ha': rg.get('densite_min_pieds_ha'),

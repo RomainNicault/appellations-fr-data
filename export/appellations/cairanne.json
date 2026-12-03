@@ -10,7 +10,7 @@
   "id_appellation": "819",
   "appellation": "Cairanne"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -64,24 +64,14 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "a) - Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépage principal : Grenache N - cépages complémentaires : carignan N, cinsault N, mourvèdre N, syrah N - cépages accessoires ",
-     "couleurs": [],
+     "contexte": "- cépage principal : Grenache N - cépages complémentaires : carignan N, cinsault N, mourvèdre N, syrah N - cépages accessoires : bourboulenc B, brun argenté N (localement   dénommé camarèse ou vaccarè",
+     "couleurs": [
+      "rouge"
+     ],
      "principaux": [
       {
        "nom": "grenache",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "clairette",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "grenache blanc",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "roussanne",
-       "couleur_baie": "B"
       }
      ],
      "complementaires": [
@@ -154,6 +144,52 @@
       {
        "nom": "terret noir",
        "couleur_baie": "N"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : clairette B, grenache blanc B, roussanne B   - cépages accessoires : bourboulenc B, clairette rose Rs, grenache gris G, marsanne B, piquepoul blanc B, viognier B.",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "grenache gris",
+       "couleur_baie": "G"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
       },
       {
        "nom": "viognier",

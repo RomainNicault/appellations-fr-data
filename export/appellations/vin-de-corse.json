@@ -10,7 +10,7 @@
   "id_appellation": "300",
   "appellation": "Vin de Corse ou Corse"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -273,24 +273,14 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES, ENCÉPAGEMENT COULEUR DES VINS AOC « Vin de Corse » ou « Corse » suivie ou non des dénominations géographiques « Calvi », ",
-     "couleurs": [],
+     "contexte": "- cépage principal : vermentino B (malvoisie de Corse) ;   - cépages accessoires : biancu gentile B, codivarta B, genovèse B, ugni blanc B (rossola).",
+     "couleurs": [
+      "blanc"
+     ],
      "principaux": [
       {
        "nom": "vermentino",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "grenache",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "nielluccio",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "sciaccarello",
-       "couleur_baie": "N"
       }
      ],
      "accessoires": [
@@ -309,7 +299,30 @@
       {
        "nom": "ugni blanc",
        "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : grenache N, nielluccio N, sciaccarello N ; - cépages accessoires : aléatico N, barbaroux Rs   (barbarossa), carcajolo N, carignan N, cinsaut N, morrastel N (minustello), mourvèd",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
       },
+      {
+       "nom": "nielluccio",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "sciaccarello",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
       {
        "nom": "aléatico",
        "couleur_baie": "N"
@@ -332,6 +345,91 @@
       },
       {
        "nom": "morrastel",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "mourvèdre",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépage principal : vermentino B (malvoisie de Corse) ;   - cépages accessoires : biancu gentile B, codivarta B, genovèse B, ugni blanc B (rossola).",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "biancu gentile",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "codivarta",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "genovèse",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépages principaux : grenache N, nielluccio N, sciaccarello N ; - cépages accessoires : aléatico N, barbaroux Rs   (barbarossa), carcajolo N, carignan N, cinsaut N, mourvèdre N, syrah N, vermentino",
+     "couleurs": [
+      "rouge",
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "nielluccio",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "sciaccarello",
+       "couleur_baie": "N"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "aléatico",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "barbaroux",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "carcajolo",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "carignan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
        "couleur_baie": "N"
       },
       {

@@ -10,7 +10,7 @@
   "id_appellation": "204",
   "appellation": "Meursault"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -89,15 +89,7 @@
      "couleurs": [
       "blanc"
      ],
-     "principaux": [
-      {
-       "nom": "chardonnay",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "pinot blanc",
-       "couleur_baie": "B"
-      },
+     "sous_convention": [
       {
        "nom": "aligoté",
        "couleur_baie": "B"
@@ -110,12 +102,28 @@
        "nom": "sacy",
        "couleur_baie": "B"
       }
+     ],
+     "principaux": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "pinot blanc",
+       "couleur_baie": "B"
+      }
      ]
     },
     {
      "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : pinot noir N ; - cépages accessoires : chardonnay B, pinot blanc B, pinot gris G, - et la variété césar N, sous réserve de l",
      "couleurs": [
       "rouge"
+     ],
+     "sous_convention": [
+      {
+       "nom": "césar",
+       "couleur_baie": "N"
+      }
      ],
      "principaux": [
       {
@@ -135,10 +143,6 @@
       {
        "nom": "pinot gris",
        "couleur_baie": "G"
-      },
-      {
-       "nom": "césar",
-       "couleur_baie": "N"
       }
      ]
     }

@@ -11,7 +11,7 @@
   "id_appellation": "585",
   "appellation": "Bordeaux supérieur"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -583,6 +583,20 @@
      "couleurs": [
       "blanc"
      ],
+     "sous_convention": [
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
+       "couleur_baie": "B"
+      }
+     ],
      "principaux": [
       {
        "nom": "muscadelle",
@@ -613,18 +627,6 @@
       {
        "nom": "ugni blanc",
        "couleur_baie": "B"
-      },
-      {
-       "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "liliorila",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sauvignac",
-       "couleur_baie": "B"
       }
      ]
     },
@@ -632,6 +634,28 @@
      "contexte": "b) - Les vins rouges sont issus des cépages suivants : - Cépages principaux : cabernet-sauvignon N, cabernet franc N, carmenère N, cot N (ou malbec), merlot N, petit verdot N - Et des variétés arinarn",
      "couleurs": [
       "rouge"
+     ],
+     "sous_convention": [
+      {
+       "nom": "arinarnoa",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "castets",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "marselan",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "touriga nacional",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      }
      ],
      "principaux": [
       {
@@ -656,26 +680,6 @@
       },
       {
        "nom": "petit verdot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "arinarnoa",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "castets",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "marselan",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "touriga nacional",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "vidoc",
        "couleur_baie": "N"
       }
      ]

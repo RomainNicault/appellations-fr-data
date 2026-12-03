@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -135,7 +135,8 @@
        "nom": "pinot noir",
        "couleur_baie": "N"
       }
-     ]
+     ],
+     "couleurs_melees": true
     },
     {
      "contexte": "b) - Les vins à appellation d'origine contrôlée « Alsace grand cru Altenberg de Bergheim » sont issus : - soit d'un seul des cépages suivants : gewurztraminer Rs, pinot gris G, riesling B, - soit d’un",

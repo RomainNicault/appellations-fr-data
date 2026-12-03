@@ -11,7 +11,7 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -179,7 +179,8 @@
        "nom": "susceptibles de bénéficier de la mauzac",
        "couleur_baie": "B"
       }
-     ]
+     ],
+     "couleurs_melees": true
     }
    ],
    "brut": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS, TYPE DE PRODUIT, CEPAGES MENTIONS COMPLEMENTAIRES - cépage principal : merlot N ; - cépages complémentaires : cot N, grenache N, Vins rouges syrah N ; - cépages accessoires : cabernet franc N, cabernet- sauvignon N Vins blancs tranquilles chardonnay B, chenin B, mauzac B Vins mousseux susceptibles de bénéficier de la - cépage principal : mauzac B ; mention « blanquette de Limoux » - cépages accessoires : chardonnay B, chenin B Vins mousseux susceptibles de bénéficier de la mauzac B mention « méthode ancestrale »"

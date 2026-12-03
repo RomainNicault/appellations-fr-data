@@ -10,7 +10,7 @@
   "id_appellation": "608",
   "appellation": "Malepère"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -123,15 +123,13 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS ENCÉPAGEMENT - cépage principal : merlot N ; - cépages complémentaires : cabernet franc N, cot N ; Vins rouges - cépages ac",
-     "couleurs": [],
+     "contexte": "- cépage principal : merlot N ; - cépages complémentaires : cabernet franc N, cot N ;   - cépages accessoires : cabernet-sauvignon N, cinsaut N, grenache N, lledoner pelut N",
+     "couleurs": [
+      "rouge"
+     ],
      "principaux": [
       {
        "nom": "merlot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "cabernet franc",
        "couleur_baie": "N"
       }
      ],
@@ -142,22 +140,6 @@
       },
       {
        "nom": "cot",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "cabernet-sauvignon",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "cinsaut",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "grenache",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "merlot",
        "couleur_baie": "N"
       }
      ],
@@ -176,6 +158,40 @@
       },
       {
        "nom": "lledoner pelut",
+       "couleur_baie": "N"
+      }
+     ]
+    },
+    {
+     "contexte": "- cépage principal : cabernet franc N ;   - cépages complémentaires : cabernet-sauvignon N, cinsaut N, cot N, grenache N, merlot N",
+     "couleurs": [
+      "rose"
+     ],
+     "principaux": [
+      {
+       "nom": "cabernet franc",
+       "couleur_baie": "N"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "cabernet-sauvignon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cinsaut",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "cot",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "grenache",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "merlot",
        "couleur_baie": "N"
       }
      ]

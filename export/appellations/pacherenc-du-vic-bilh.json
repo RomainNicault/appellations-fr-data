@@ -10,7 +10,7 @@
   "id_appellation": "49",
   "appellation": "Pacherenc du Vic-Bilh"
  },
- "date_export": "2026-12-01T15:35:12+00:00",
+ "date_export": "2026-12-03T17:50:50+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,7 +160,8 @@
        "nom": "sauvignon",
        "couleur_baie": "B"
       }
-     ]
+     ],
+     "couleurs_melees": true
     }
    ],
    "brut": "1°- Encépagement Les vins sont issus des cépages suivants : APPELLATION D’ORIGINE PROTÉGÉE, ENCÉPAGEMENT MENTION - cépage principal : petit manseng B ; AOC « Pacherenc du Vic-Bilh » - cépages accessoires : arrufiac B, courbu B, gros manseng B, petit courbu B, sauvignon B. - cépages principaux : petit courbu B, petit AOC « Pacherenc du Vic-Bilh » suivie de la manseng B, gros manseng B ; mention « sec » - cépages accessoires : arrufiac B, courbu B, sauvignon B."

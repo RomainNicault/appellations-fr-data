@@ -89,6 +89,59 @@ class JustesseTest(unittest.TestCase):
         liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')
         self.assertEqual([c['nom'] for c in liste], ['aligoté', 'chenin', 'arinarnoa', 'sémillon', 'brun argenté'])
 
+    def test_tableau_couleur_des_vins_lu_par_ligne(self):
+        """Cassis : étiquettes de couleur intercalées dans les listes par pdftotext."""
+        txt = ("1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS CEPAGES - cépages principaux : clairette B, "
+               "marsanne B ; - cépages accessoires : bourboulenc B (dénommé Vins blancs localement « doucillon blanc »), pascal B. "
+               "- cépages principaux: cinsaut N, grenache N ; - cépages accessoires: barbaroux Rs, Vins rosés clairette B, terret noir N. "
+               "- cépages principaux: cinsaut N, grenache N ; Vins rouges - cépages accessoires: barbaroux Rs, carignan N et terret noir N. "
+               "2°- Règles de proportion à l'exploitation - cépages principaux : cinsaut N.")
+        blocs = {b['couleurs'][0]: b for b in champs.encepagement(txt)}
+        self.assertEqual(sorted(blocs), ['blanc', 'rose', 'rouge'])
+        self.assertEqual([c['nom'] for c in blocs['blanc']['accessoires']], ['bourboulenc', 'pascal'])
+        self.assertEqual([c['nom'] for c in blocs['rose']['accessoires']], ['barbaroux', 'clairette', 'terret noir'])
+        self.assertEqual([c['nom'] for c in blocs['rouge']['accessoires']], ['barbaroux', 'carignan', 'terret noir'])
+
+    def test_cepage_sous_convention_dans_une_liste(self):
+        """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
+        txt = ("1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, terret noir N. "
+               "et marselan N (sous réserve de la signature entre l'INAO, l'ODG et l'opérateur habilité concerné, d'une convention "
+               "conforme à la convention cadre approuvée par le comité national compétent)")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut', 'terret noir'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
+
+    def test_convention_ne_prend_que_le_cepage_qui_la_precede(self):
+        txt = "1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N et marselan N (sous réserve de la signature d'une convention)"
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
+
+    def test_convention_majuscule_et_phrase_non_franchie(self):
+        txt = "1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, Marselan N (sous réserve de la signature d'une convention)"
+        self.assertEqual([c['nom'] for c in champs.encepagement(txt)[0]['sous_convention']], ['marselan'])
+        txt = ("1°- Encépagement Les vins blancs sont issus des cépages suivants : - cépages accessoires : les variétés chardonnay B, "
+               "pinot blanc B. La variété voltis B est admise sous réserve de la signature d'une convention")
+        bloc = champs.encepagement(txt)[0]
+        self.assertIn('chardonnay', [c['nom'] for c in bloc['accessoires']])
+        self.assertNotIn('chardonnay', [c['nom'] for c in bloc.get('sous_convention', [])])
+
+    def test_convention_dernier_nom_sans_code(self):
+        """Bordeaux blanc : « et les variétés floréal B, sauvignac B et souvignier gris sous réserve … convention »."""
+        txt = ("1°- Encépagement Les vins blancs sont issus des cépages suivants : - cépages principaux : sémillon B ; "
+               "- et les variétés floréal B, sauvignac B et souvignier gris sous réserve de la signature d'une convention cadre.")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['principaux']], ['sémillon'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['floréal', 'sauvignac'])
+
+    def test_varietes_sous_convention_sans_deux_points(self):
+        """Château-Chalon : « du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve … convention »."""
+        txt = ("1°- Encépagement Les vins sont issus du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve "
+               "de la signature entre l'INAO, l'ODG et les opérateurs habilités concernés d'une convention conforme à la convention cadre.")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['principaux']], ['savagnin'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['enfariné', 'gringet'])
+
     def test_elevage_echeance_datee_et_sous_durees(self):
         v = champs.regles('CHAPITRE Ier Les vins font l’objet d’un élevage au moins jusqu’au 31 mars de l’année qui suit celle de la récolte. CHAPITRE II')['valeurs']
         self.assertNotIn('elevage_min_mois', v)

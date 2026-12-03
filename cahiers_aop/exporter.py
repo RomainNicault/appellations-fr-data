@@ -59,7 +59,7 @@ def resume(ch):
         return dict(champs_segment='', couleurs='', n_communes='', n_cepages='', n_rendements='', n_butoirs='')
     enc = (ch.get('encepagement') or {}).get('valeurs') or []
     rd = (ch.get('rendements') or {}).get('valeurs') or {}
-    noms = {c['nom'] for b in enc for k, v in b.items() if k not in ('contexte', 'couleurs') for c in v}
+    noms = {c['nom'] for b in enc for k, v in b.items() if isinstance(v, list) and k != 'couleurs' for c in v}
     return dict(champs_segment=ch.get('segment', ''), couleurs='|'.join(((ch.get('couleurs_types') or {}).get('valeurs') or {}).get('couleurs', [])),
                 n_communes=((ch.get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes', 0), n_cepages=len(noms),
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
