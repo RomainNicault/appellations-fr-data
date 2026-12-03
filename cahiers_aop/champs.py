@@ -159,8 +159,9 @@ def cepages_liste(s):
 
 
 NOM_CEPAGE = r"(?<![\wà-ÿœ’'])(?!(?:N|B|G|Rs|Rg)\b)[a-zà-ÿœA-ZÀ-Ÿ](?:[\wà-ÿœ’'\-]|\s(?!(?:N|B|G|Rs|Rg)\b)){1,38}?"
-# Liste stricte « nom code, nom code et nom code » (alias entre parenthèses admis), sans point ni phrase.
-LISTE_STRICTE = r"(?:" + NOM_CEPAGE + r"\s+" + COUL + r"\b(?:\s*\([^)]{0,60}\))?\s*(?:,|\bet\b)?\s*)+"
+# Liste stricte « nom code, nom code et nom code » (alias entre parenthèses admis ; dernier nom sans code toléré,
+# « et souvignier gris sous réserve »), sans point ni phrase.
+LISTE_STRICTE = r"(?:" + NOM_CEPAGE + r"\s+" + COUL + r"\b(?:\s*\([^)]{0,60}\))?\s*(?:,|\bet\b)?\s*)+" + r"(?:" + NOM_CEPAGE + r"\s*,?\s*)?"
 VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?(?i:vari[ée]t[ée]s?)\b(?:[^:]{0,80}:\s*(.+?)|\s+(" + LISTE_STRICTE + r"))(?i:sous\s+r[ée]serve)[\s\S]{0,400}?(?i:convention)(?:\s+cadre[^.;]*)?")
 # « et marselan N (sous réserve de … convention …) » : cépage seul admis sous convention, dans une liste ordinaire.
 CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?(" + NOM_CEPAGE + r"\s+" + COUL + r")\s*\(\s*(?i:sous\s+r[ée]serve)[^)]{0,400}?(?i:convention)[^)]*\)")

@@ -126,6 +126,14 @@ class JustesseTest(unittest.TestCase):
         self.assertIn('chardonnay', [c['nom'] for c in bloc['accessoires']])
         self.assertNotIn('chardonnay', [c['nom'] for c in bloc.get('sous_convention', [])])
 
+    def test_convention_dernier_nom_sans_code(self):
+        """Bordeaux blanc : « et les variétés floréal B, sauvignac B et souvignier gris sous réserve … convention »."""
+        txt = ("1°- Encépagement Les vins blancs sont issus des cépages suivants : - cépages principaux : sémillon B ; "
+               "- et les variétés floréal B, sauvignac B et souvignier gris sous réserve de la signature d'une convention cadre.")
+        bloc = champs.encepagement(txt)[0]
+        self.assertEqual([c['nom'] for c in bloc['principaux']], ['sémillon'])
+        self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['floréal', 'sauvignac'])
+
     def test_varietes_sous_convention_sans_deux_points(self):
         """Château-Chalon : « du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve … convention »."""
         txt = ("1°- Encépagement Les vins sont issus du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve "
