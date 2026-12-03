@@ -12,7 +12,7 @@
   "id_appellation": "14",
   "appellation": "Bordeaux"
  },
- "date_export": "2026-12-03T17:41:16+00:00",
+ "date_export": "2026-12-03T17:46:51+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -589,24 +589,6 @@
      "couleurs": [
       "blanc"
      ],
-     "sous_convention": [
-      {
-       "nom": "alvarinho",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "liliorila",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sauvignac",
-       "couleur_baie": "B"
-      }
-     ],
      "principaux": [
       {
        "nom": "sémillon",
@@ -636,6 +618,18 @@
       },
       {
        "nom": "ugni blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
        "couleur_baie": "B"
       }
      ]

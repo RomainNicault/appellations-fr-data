@@ -131,7 +131,7 @@ TYPE_DE = {'sec': 'sec', 'secs': 'sec', 'demi_sec': 'demi_sec', 'demi_secs': 'de
 JETON = re.compile(r'(?P<couleur>\b(?:blancs?|rouges?|roses?|gris)\b)|(?P<type>\b(?:' + '|'.join(sorted(TYPE_DE, key=len, reverse=True)) + r')\b)|(?P<vin>\bvins?\b)|(?P<lien>\b(?:et|ou)\b)')
 
 
-PREFIXE_NOM = re.compile(r'^(?:et|ou|les|le|la|des|du|de|seuls?|vari[ée]t[ée]s?|vari[ée]t[ée]s?\s+d.int[ée]r[êe]t)\s+', re.I)
+PREFIXE_NOM = re.compile(r'^(?:et|ou|les|le|la|des|du|de|seuls?|suivant(?:e|s|es)?|vari[ée]t[ée]s?|vari[ée]t[ée]s?\s+d.int[ée]r[êe]t)\s+', re.I)
 ENTETE_VINS = re.compile(r'^vins?\s+(?:(?:tranquilles?|blancs?|rouges?|ros[ée]s?|gris|mousseux|p[ée]tillants?|et|ou)\s+)+', re.I)
 
 
@@ -158,9 +158,12 @@ def cepages_liste(s):
     return [dict(nom=a, couleur_baie=b) for a, b in out]
 
 
-VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?vari[ée]t[ée]s?\b(?:[^:]{0,80}:\s*(.+?)|\s+((?:(?!c[ée]page)[^:;]){1,200}?))sous\s+r[ée]serve[\s\S]{0,400}?convention(?:\s+cadre[^.;]*)?", re.I)
+NOM_CEPAGE = r"(?<![\wà-ÿœ’'])(?!(?:N|B|G|Rs|Rg)\b)[a-zà-ÿœA-ZÀ-Ÿ](?:[\wà-ÿœ’'\-]|\s(?!(?:N|B|G|Rs|Rg)\b)){1,38}?"
+# Liste stricte « nom code, nom code et nom code » (alias entre parenthèses admis), sans point ni phrase.
+LISTE_STRICTE = r"(?:" + NOM_CEPAGE + r"\s+" + COUL + r"\b(?:\s*\([^)]{0,60}\))?\s*(?:,|\bet\b)?\s*)+"
+VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?(?i:vari[ée]t[ée]s?)\b(?:[^:]{0,80}:\s*(.+?)|\s+(" + LISTE_STRICTE + r"))(?i:sous\s+r[ée]serve)[\s\S]{0,400}?(?i:convention)(?:\s+cadre[^.;]*)?")
 # « et marselan N (sous réserve de … convention …) » : cépage seul admis sous convention, dans une liste ordinaire.
-CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?([a-zà-ÿœ](?:[\wà-ÿœ’'\-]|\s(?!(?:N|B|G|Rs|Rg)\b)){1,38}?\s+" + COUL + r")\s*\(\s*(?i:sous\s+r[ée]serve)[^)]{0,400}?(?i:convention)[^)]*\)")
+CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?(" + NOM_CEPAGE + r"\s+" + COUL + r")\s*\(\s*(?i:sous\s+r[ée]serve)[^)]{0,400}?(?i:convention)[^)]*\)")
 LIGNE_TABLEAU = re.compile(r'(?:-\s*)?c[ée]pages?\s+principa(?:l|ux)\b', re.I)
 ETIQUETTE_COULEUR = re.compile(r"\bvins?\s+((?:(?:rouges?|ros[ée]s?|blancs?|gris)(?:\s*,\s*|\s+(?:et|ou)\s+)?)+)", re.I)
 

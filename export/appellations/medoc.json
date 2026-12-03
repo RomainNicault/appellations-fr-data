@@ -10,7 +10,7 @@
   "id_appellation": "53",
   "appellation": "Médoc"
  },
- "date_export": "2026-12-03T17:41:16+00:00",
+ "date_export": "2026-12-03T17:46:51+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -138,24 +138,6 @@
      "couleurs": [
       "blanc"
      ],
-     "sous_convention": [
-      {
-       "nom": "alvarinho",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "liliorila",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sauvignac",
-       "couleur_baie": "B"
-      }
-     ],
      "cepages": [
       {
        "nom": "muscadelle",
@@ -171,6 +153,22 @@
       },
       {
        "nom": "sémillon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "alvarinho",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "floréal",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "liliorila",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignac",
        "couleur_baie": "B"
       }
      ]

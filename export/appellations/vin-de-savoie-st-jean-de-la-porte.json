@@ -10,7 +10,7 @@
   "id_appellation": "235",
   "appellation": "Vin de Savoie ou Savoie"
  },
- "date_export": "2026-12-03T17:41:16+00:00",
+ "date_export": "2026-12-03T17:46:51+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -158,7 +158,7 @@
      "couleurs": [],
      "sous_convention": [
       {
-       "nom": "suivantes corbeau",
+       "nom": "corbeau",
        "couleur_baie": "N"
       },
       {
@@ -174,7 +174,7 @@
        "couleur_baie": "G"
       },
       {
-       "nom": "suivantes bia",
+       "nom": "bia",
        "couleur_baie": "B"
       },
       {
@@ -188,14 +188,6 @@
       {
        "nom": "qualité rosés corbeau",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "suivantes mondeuse grise",
-       "couleur_baie": "G"
-      },
-      {
-       "nom": "marie",
-       "couleur_baie": "B"
       }
      ],
      "principaux": [
@@ -290,6 +282,10 @@
      ],
      "accessoires": [
       {
+       "nom": "bia",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "aligoté",
        "couleur_baie": "B"
       },
@@ -318,8 +314,8 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "suivantes bia",
-       "couleur_baie": "B"
+       "nom": "mondeuse grise",
+       "couleur_baie": "G"
       },
       {
        "nom": "petite sainte-marie",
@@ -336,10 +332,6 @@
       {
        "nom": "précoce",
        "couleur_baie": "Rs"
-      },
-      {
-       "nom": "mondeuse grise",
-       "couleur_baie": "G"
       },
       {
        "nom": "cabernet franc",
@@ -359,6 +351,10 @@
       },
       {
        "nom": "roussette d’ayze",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marie",
        "couleur_baie": "B"
       }
      ],

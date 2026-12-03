@@ -117,6 +117,15 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual([c['nom'] for c in bloc['accessoires']], ['cinsaut'])
         self.assertEqual([c['nom'] for c in bloc['sous_convention']], ['marselan'])
 
+    def test_convention_majuscule_et_phrase_non_franchie(self):
+        txt = "1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, Marselan N (sous réserve de la signature d'une convention)"
+        self.assertEqual([c['nom'] for c in champs.encepagement(txt)[0]['sous_convention']], ['marselan'])
+        txt = ("1°- Encépagement Les vins blancs sont issus des cépages suivants : - cépages accessoires : les variétés chardonnay B, "
+               "pinot blanc B. La variété voltis B est admise sous réserve de la signature d'une convention")
+        bloc = champs.encepagement(txt)[0]
+        self.assertIn('chardonnay', [c['nom'] for c in bloc['accessoires']])
+        self.assertNotIn('chardonnay', [c['nom'] for c in bloc.get('sous_convention', [])])
+
     def test_varietes_sous_convention_sans_deux_points(self):
         """Château-Chalon : « du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve … convention »."""
         txt = ("1°- Encépagement Les vins sont issus du cépage principal savagnin B et des variétés enfariné N, gringet B, sous réserve "
