@@ -97,7 +97,7 @@ def cepages_couleur(champs, couleur, au_cahier=True):
 COLONNES_DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'douanes_campagnes', 'douanes_perimetre')
 COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 'aire_source')
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
-            'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cepages', 'cepages_roles', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
+            'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cahier_portee', 'cahier_mere_nom', 'cepages', 'cepages_roles', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
             'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes',
@@ -234,6 +234,35 @@ def omettre_portee_mere(ligne):
     return ligne
 
 
+def titulaires_siqo(fiches):
+    """Appellations porteuses des mesures Douanes de leur identifiant SIQO.
+
+    Plusieurs appellations peuvent partager un identifiant SIQO (dénominations de Côtes de Provence, de Bourgogne...) :
+    seule celle dont le nom est celui du SIQO ou l'un de ses alias (« Vin de Savoie ou Savoie ») garde les mesures, qui
+    couvrent l'appellation et toutes ses dénominations ; un groupe sans titulaire unique fait échouer l'export.
+    Identifiant non partagé : l'appellation reste titulaire.
+    """
+    from collections import defaultdict
+    from cahiers_aop.champs import n
+    groupes = defaultdict(list)
+    for slug, fiche in fiches.items():
+        s = fiche.get('siqo') or {}
+        if s.get('id_appellation'):
+            groupes[s['id_appellation']].append((slug, n(fiche.get('nom') or ''), n(s.get('appellation') or '')))
+    titulaires = set()
+    for membres in groupes.values():
+        if len(membres) == 1:
+            titulaires.add(membres[0][0])
+            continue
+        nom_siqo = membres[0][2]
+        alias = set(nom_siqo.split(' ou ')) | {nom_siqo}
+        retenus = {slug for slug, nom, siqo in membres if nom in alias}
+        if len(retenus) != 1:
+            raise ValueError(f"identifiant SIQO partagé sans titulaire unique : {sorted(s for s, _, _ in membres)} -> {sorted(retenus)}")
+        titulaires |= retenus
+    return titulaires
+
+
 def construire_lignes(export=EXPORT):
     identite = lire_json('appellations.json')
     faits, dates, regions, siqo = lire_faits(), None, lire_json('regions.json'), lire_json('siqo_viticole.json')
@@ -244,10 +273,14 @@ def construire_lignes(export=EXPORT):
     siqo_codes, produits = lire_json('siqo_codes.json'), lire_json('douanes_produits.json')
     lectures = lectures_modele()
     lignes = []
+    fiches = {}
+    for appellation in identite:
+        f = Path(export) / 'appellations' / f"{appellation['slug']}.json"
+        fiches[appellation['slug']] = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+    titulaires = titulaires_siqo(fiches)
     for appellation in sorted(identite, key=lambda j: j['slug']):
         ident, slug = appellation['appellation_id'], appellation['slug']
-        f = Path(export) / 'appellations' / f'{slug}.json'
-        fiche = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
+        fiche = fiches[slug]
         champs, cahier = fiche.get('champs'), fiche.get('cahier') or {}
         app_siqo = siqo.get((fiche.get('siqo') or {}).get('id_appellation'), {})
         rf = faits.get(ident) if slug not in exclues['toute_mesure'] else None
@@ -280,7 +313,7 @@ def construire_lignes(export=EXPORT):
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
                                                           ('douanes', bool(volumes.get(c)))) if ok],
                        'rendement': 'couleur' if rend['rendement'] is not None else 'absent_ou_ambigu'}
-            dm = mesures_douanes(id_siqo, c, siqo_codes, produits)
+            dm = mesures_douanes(id_siqo, c, siqo_codes, produits) if slug in titulaires else None
             camp = (rf or {}).get(f'campagnes_{c}') or (rf or {}).get('campagnes') or ''
             lignes.append({
                 'appellation_id': ident, 'couleur': c, 'slug': slug, 'nom': fiche.get('nom') or appellation['nom'],
@@ -288,6 +321,8 @@ def construire_lignes(export=EXPORT):
                 'delegation_inao': app_siqo.get('delegation'), 'produits_siqo': app_siqo.get('couleurs', {}).get(c, 0),
                 'cahier_statut': fiche.get('statut'), 'cahier_date_acte': (cahier.get('acte') or {}).get('date') or cahier.get('date_bo'),
                 'cahier_pdf_url': cahier.get('pdf_url'), 'couleur_au_cahier': int(c in couleurs_cahier),
+                'cahier_portee': (champs or {}).get('portee'),
+                'cahier_mere_nom': cahier.get('recherche') if (champs or {}).get('portee') == 'appellation_mere' else None,
                 'cepages': json.dumps(cepages_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
                 'cepages_roles': json.dumps(cepages_roles_couleur(champs, c, c in couleurs_cahier or not couleurs_cahier), ensure_ascii=False) if champs else None,
                 'rendement_hl_ha': rend['rendement'], 'rendement_butoir_hl_ha': rend['rendement_butoir'],
