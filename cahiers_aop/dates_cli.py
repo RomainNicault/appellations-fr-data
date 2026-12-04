@@ -22,7 +22,10 @@ def texte_pdf(chemin):
 
 def nom_en_tete(chemin, nom):
     """Contrôle hors ligne d'une pièce sans contrôle dans les passes : nom en tête, pas de procédure d'opposition."""
-    resultat = subprocess.run(['pdftotext', '-l', '3', '-enc', 'UTF-8', str(chemin), '-'], capture_output=True, timeout=60)
+    try:
+        resultat = subprocess.run(['pdftotext', '-l', '3', '-enc', 'UTF-8', str(chemin), '-'], capture_output=True, timeout=60)
+    except (OSError, subprocess.TimeoutExpired):
+        return False  # contrôle impossible : pièce écartée, jamais acceptée par défaut
     texte = resultat.stdout.decode('utf-8', errors='replace')
     tete = BOA.n(texte[:4000])
     return any(f' {t} ' in f' {tete} ' for t in BOA.names_of(nom)) and 'procedure nationale d opposition' not in tete
