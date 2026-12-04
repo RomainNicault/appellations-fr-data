@@ -11,6 +11,7 @@ from pathlib import Path
 
 from cahiers_aop import BO_DIR, CACHE, EXPORT, JOINTURES, ROOT, donnee
 from cahiers_aop import champs as CHM
+from cahiers_aop.bo import pno_en_tete
 
 BOT = BO_DIR
 JOINT = JOINTURES
@@ -128,6 +129,8 @@ def main():
             cahier['pdf'] = info
             champs = None
             if info:
+                if cahier['methode'] == 'passe1_objet_bo':
+                    cahier['pno_en_tete_pdf'] = pno_en_tete(tx, (cahier.get('acte') or {}).get('date'))
                 lay_src = ROOT / (hb[slug].get('fichier_texte') or cahier['fichier']) if cahier['methode'] == 'source_hors_bo' else cache_path(cahier['pdf_url'])
                 lay = corrige(subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(lay_src), '-'],
                                              capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'),

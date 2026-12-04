@@ -1,7 +1,7 @@
 """Cas témoins de l'extraction des règles de production : extrait de cahier, valeurs attendues."""
 import unittest
 
-from cahiers_aop import champs
+from cahiers_aop import bo, champs
 
 CAHIER = """CHAPITRE Ier
 I. - Nom de l'appellation
@@ -72,6 +72,14 @@ class RegleTest(unittest.TestCase):
 
 class JustesseTest(unittest.TestCase):
     """Défauts relevés à la relecture du 01/12/2026 (30 cahiers) : un cas témoin par cause."""
+
+    def test_pno_et_entete_residuelle_apres_homologation(self):
+        homologation = 'Cahier des charges « Beaumes de Venise »\nHomologué par arrêté du 5 février 2021\nCHAPITRE Ier\n'
+        pno = 'Procédure nationale d’opposition suite à l’avis du Comité national\n'
+        self.assertFalse(bo.pno_en_tete(homologation + '\f' + pno, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(pno + homologation, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(homologation + pno, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(homologation + '\f' + pno, '2026-02-05'))
 
     def test_communes_sans_aire_de_proximite(self):
         # Moselle : 18 communes ; les 7 de l'aire de proximité immédiate ne comptent pas.
