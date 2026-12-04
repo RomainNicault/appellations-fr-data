@@ -25,13 +25,29 @@ class DatesTest(unittest.TestCase):
         self.assertEqual(trouve, {'temoin': {'cdc': [{'url': prefixe + u4 + '/telechargement', 'name_ok': True}]}})
         self.assertEqual(absents, [('temoin', prefixe + u3 + '/telechargement')])
         self.assertEqual(ecartes, [('temoin', prefixe + u2 + '/telechargement')])
-        # Recueil de cahiers : nom lu par la passe 2 dans le titre d'une page, appariement positif.
-        recueil = {'slug': 'temoin', 'retenu': {'url': prefixe + u2, 'noms': 'temoin', 'page': 248}}
-        with TemporaryDirectory() as tmp:
+        # Recueil de cahiers (passe 2) : la page indiquée est relue, nom exact exigé dans le titre.
+        from types import SimpleNamespace
+        from unittest import mock
+        titres = {248: 'Cahier des charges de l’appellation d’origine contrôlée « CAHORS »\nhomologué par le décret',
+                  70: 'Cahier des charges de l’appellation d’origine contrôlée « CORTON-CHARLEMAGNE »\nhomologué'}
+
+        def run(cmd, **kw):
+            return SimpleNamespace(returncode=0, stdout=titres[int(cmd[cmd.index('-f') + 1])].encode())
+
+        cas = [({'slug': 'cahors', 'nom': 'Cahors', 'retenu': {'url': prefixe + u2, 'noms': 'cahors', 'page': 248}}, True),
+               ({'slug': 'corton', 'nom': 'Corton', 'retenu': {'url': prefixe + u2, 'noms': 'corton', 'page': 70}}, False)]
+        for recueil, admis in cas:
+            with self.subTest(slug=recueil['slug']), TemporaryDirectory() as tmp, \
+                    mock.patch.object(dates_cli.subprocess, 'run', run):
+                (Path(tmp) / f'{u2}.bin').write_bytes(b'%PDF-')
+                trouve, _, ecartes = dates_cli.registre_bo([], [recueil], Path(tmp))
+            self.assertEqual(bool(trouve), admis)
+            self.assertEqual(bool(ecartes), not admis)
+        # pdftotext absent : pièce écartée.
+        with TemporaryDirectory() as tmp, mock.patch.object(dates_cli.subprocess, 'run', side_effect=FileNotFoundError):
             (Path(tmp) / f'{u2}.bin').write_bytes(b'%PDF-')
-            trouve, _, ecartes = dates_cli.registre_bo([], [recueil], Path(tmp))
-        self.assertEqual(trouve, {'temoin': {'cdc': [{'url': prefixe + u2 + '/telechargement', 'name_ok': True}]}})
-        self.assertEqual(ecartes, [])
+            trouve, _, ecartes = dates_cli.registre_bo([], [cas[0][0]], Path(tmp))
+        self.assertEqual((trouve, len(ecartes)), ({}, 1))
 
     def test_dates_approximatives_laissees_au_complement(self):
         self.assertLessEqual({'irancy', 'pernand-vergelesses', 'santenay'}, dates_cli.approximatives())

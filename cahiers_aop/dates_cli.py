@@ -31,13 +31,29 @@ def nom_en_tete(chemin, nom):
     return any(f' {t} ' in f' {tete} ' for t in BOA.names_of(nom)) and 'procedure nationale d opposition' not in tete
 
 
+def page_titree(chemin, page, nom):
+    """Recueil de cahiers (passe 2) : la page indiquée doit porter le titre du cahier de l'appellation, nom exact
+    (« Corton-Charlemagne » n'apparie pas Corton), sans procédure d'opposition. Contrôle impossible : refus."""
+    try:
+        resultat = subprocess.run(['pdftotext', '-f', str(int(page)), '-l', str(int(page)), '-enc', 'UTF-8', str(chemin), '-'],
+                                  capture_output=True, timeout=60)
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return False
+    if resultat.returncode:
+        return False
+    tete = resultat.stdout.decode('utf-8', errors='replace')[:1500]
+    titre = re.search(r'cahier\s+des\s+charges\s+de\s+l.appellation\s+d.origine\s+(?:contr[ôo]l[ée]e|prot[ée]g[ée]e)\s*'
+                      r'[«“"]\s*([^»”"]+?)\s*[»”"]', tete, re.I)
+    return bool(titre) and BOA.n(titre[1]) in BOA.names_of(nom) and 'procedure nationale d opposition' not in BOA.n(tete)
+
+
 def registre_bo(passe1, passe2, dossier):
     """Sélectionne les pièces des passes BO disponibles dans le dossier hors ligne.
 
     Une pièce n'est retenue que sur un appariement positif : contrôle de la passe (nom en tête, sans procédure
     d'opposition) ou, à défaut, le même contrôle refait sur le PDF. Retourne le registre, les pièces absentes et
     les pièces écartées faute d'appariement."""
-    registre, absents, ecartes, vus = {}, [], [], set()
+    registre, absents, ecartes, vus, rejetes = {}, [], [], set(), set()
     for lignes, champ in ((passe1, 'suivants'), (passe2, 'autres')):
         for r in lignes:
             retenu = r.get('retenu')
@@ -45,18 +61,14 @@ def registre_bo(passe1, passe2, dossier):
                 if not isinstance(doc, dict) or not doc.get('url'):
                     continue
                 controle = doc.get('controle_pdf') or (r.get('controle_pdf') if doc is retenu else None)
-                if controle is None and doc.get('noms') and doc.get('page'):
-                    # Passe 2 : nom lu dans le titre d'une page du recueil (cahiers groupés), appariement positif.
-                    controle = {'nom_en_tete': True}
                 if controle is not None and (controle.get('pno_en_tete') or controle.get('nom_en_tete') is not True):
                     continue
                 url = doc['url'].rstrip('/') + '/telechargement'
                 if not (m := BO.fullmatch(url)):
                     raise ValueError(f'URL BO Agri invalide : {url!r}')
                 cle = r['slug'], m[1]
-                if cle in vus:
+                if cle in vus or (*cle, doc.get('page')) in rejetes:
                     continue
-                vus.add(cle)
                 chemin = dossier / f'{m[1]}.bin'
                 if not chemin.is_file():
                     absents.append((r['slug'], url))
@@ -65,10 +77,18 @@ def registre_bo(passe1, passe2, dossier):
                     if f.read(5) != b'%PDF-':
                         absents.append((r['slug'], url))
                         continue
-                nom = doc.get('cible') or r.get('cible')
-                if controle is None and not (nom and nom_en_tete(chemin, nom)):
+                # Nom de l'appellation, pas la cible de recherche (préfixe hérité de la passe 2).
+                nom = r.get('nom') or doc.get('cible') or r.get('cible')
+                if controle is None and doc.get('page'):
+                    # Recueil : la page indiquée est relue, avant la déduplication par document.
+                    ok = bool(nom) and page_titree(chemin, doc['page'], nom)
+                else:
+                    ok = controle is not None or (bool(nom) and nom_en_tete(chemin, nom))
+                if not ok:
+                    rejetes.add((*cle, doc.get('page')))
                     ecartes.append((r['slug'], url))
                     continue
+                vus.add(cle)
                 registre.setdefault(r['slug'], {'cdc': []})['cdc'].append({'url': url, 'name_ok': True})
     return registre, absents, ecartes
 
