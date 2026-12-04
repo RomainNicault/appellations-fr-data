@@ -178,6 +178,18 @@ def lignes_tableau(b):
     if not re.search(r'couleur\s+des\s+vins', b, re.I):
         return []
     debuts = [m.start() for m in LIGNE_TABLEAU.finditer(b)]
+    entete = re.search(r'couleur\s+des\s+vins\s+(?:enc[ée]pagement|c[ée]pages)', b, re.I)
+    if len(debuts) == 1 and entete and entete.end() < debuts[0]:
+        # La cellule « Vins rouges » peut suivre le premier rôle, entre principal et accessoires.
+        debut = debuts[0]
+        avant, apres = b[entete.end():debut], b[debut:]
+        blancs = list(ETIQUETTE_COULEUR.finditer(avant))
+        suite = list(ETIQUETTE_COULEUR.finditer(apres))
+        if (len(blancs) == 1 and len(suite) == 2 and couleurs(blancs[0][1])['couleurs'] == ['blanc']
+                and couleurs(suite[0][1])['couleurs'] == ['rouge'] and couleurs(suite[1][1])['couleurs'] == ['rose']):
+            return [(['blanc'], avant[blancs[0].end():]),
+                    (['rouge'], apres[:suite[0].start()] + ' ' + apres[suite[0].end():suite[1].start()]),
+                    (['rose'], apres[suite[1].end():])]
     if len(debuts) < 2:
         return []
     out = []

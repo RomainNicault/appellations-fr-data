@@ -102,6 +102,16 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual([c['nom'] for c in blocs['rose']['accessoires']], ['barbaroux', 'clairette', 'terret noir'])
         self.assertEqual([c['nom'] for c in blocs['rouge']['accessoires']], ['barbaroux', 'carignan', 'terret noir'])
 
+    def test_tableau_encepagement_avec_listes_sans_role(self):
+        txt = ('1°- Encépagement Les vins sont issus des cépages suivants : COULEUR DES VINS ENCEPAGEMENT '
+               'Vins blancs Sauvignon B, sauvignon gris G. - Cépage principal : cabernet franc N. '
+               'Vins rouges - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N. '
+               'Vins rosés Cabernet franc N, gamay N, pinot noir N.')
+        blocs = {b['couleurs'][0]: b for b in champs.encepagement(txt)}
+        self.assertEqual([c['nom'] for c in blocs['blanc']['cepages']], ['sauvignon', 'sauvignon gris'])
+        self.assertEqual([c['nom'] for c in blocs['rouge']['principaux']], ['cabernet franc'])
+        self.assertEqual([c['nom'] for c in blocs['rose']['cepages']], ['cabernet franc', 'gamay', 'pinot noir'])
+
     def test_cepage_sous_convention_dans_une_liste(self):
         """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
         txt = ("1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, terret noir N. "
