@@ -17,6 +17,15 @@ CHAPITRE II
 
 
 class RegleTest(unittest.TestCase):
+    def test_section_types_sans_titre_couleur(self):
+        for rubrique, attendu in [
+            ('II – Types de produit\nL’appellation est réservée aux vins mousseux blancs ou rosés.', {'blanc': ['mousseux'], 'rose': ['mousseux']}),
+            ('III – Types de produit\nLes appellations sont réservées aux vins blancs et rouges tranquilles.', {'blanc': ['tranquille'], 'rouge': ['tranquille']}),
+        ]:
+            with self.subTest(rubrique=rubrique):
+                donnees = champs.extraire('CHAPITRE Ier\nI - Nom de l’appellation\nTémoin\n' + rubrique + '\nIV – Aires géographiques\n', ['Témoin'])
+                self.assertEqual(donnees.get('couleurs_types', {}).get('valeurs', {}).get('types_par_couleur'), attendu)
+
     def test_pommard(self):
         v = champs.regles(CAHIER)['valeurs']
         self.assertEqual(v['densite_min_pieds_ha'], 9000)
@@ -101,6 +110,24 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual([c['nom'] for c in blocs['blanc']['accessoires']], ['bourboulenc', 'pascal'])
         self.assertEqual([c['nom'] for c in blocs['rose']['accessoires']], ['barbaroux', 'clairette', 'terret noir'])
         self.assertEqual([c['nom'] for c in blocs['rouge']['accessoires']], ['barbaroux', 'carignan', 'terret noir'])
+
+    def test_tableau_encepagement_avec_listes_sans_role(self):
+        txt = ('1°- Encépagement\nLes vins sont issus des cépages suivants :\nCOULEUR DES VINS                    ENCEPAGEMENT\n\n'
+               ' Vins blancs                         Sauvignon B, sauvignon gris G.\n\n'
+               '                                     - Cépage principal : cabernet franc N.\n'
+               ' Vins rouges                         - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N.\n\n'
+               ' Vins rosés                          Cabernet franc N, gamay N, pinot noir N.')
+        blocs = {b['couleurs'][0]: b for b in champs.encepagement(txt)}
+        self.assertEqual([c['nom'] for c in blocs['blanc']['cepages']], ['sauvignon', 'sauvignon gris'])
+        self.assertEqual([c['nom'] for c in blocs['rouge']['principaux']], ['cabernet franc'])
+        self.assertEqual([c['nom'] for c in blocs['rose']['cepages']], ['cabernet franc', 'gamay', 'pinot noir'])
+        ambigu = champs.plat(txt).replace('- Cépage principal : cabernet franc N.', '- Cépage principal : sauvignon B.')
+        for bloc in champs.encepagement(ambigu):
+            self.assertFalse(bloc['couleurs'] == ['rouge'] and bloc.get('principaux'), bloc)
+
+        from cahiers_aop import table
+        rec = {'encepagement': {'valeurs': champs.encepagement(txt.replace('Sauvignon B, sauvignon gris G.', 'Sauvignon B.'))}}
+        self.assertEqual(table.cepages_roles_couleur(rec, 'blanc'), [{'nom': 'sauvignon', 'couleur_baie': 'B', 'role': None}])
 
     def test_cepage_sous_convention_dans_une_liste(self):
         """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
