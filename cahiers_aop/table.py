@@ -48,7 +48,10 @@ def rendements_couleur(champs, couleur):
     out = {}
     for cle in ('rendement', 'rendement_butoir'):
         vals = rd.get(cle) or []
-        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if len(vals) == 1 else [])
+        # Ligne unique : vaut pour toutes les couleurs ; pour une dénomination (lignes propres, libellés courts), seulement
+        # si elle n'en nomme aucune (Cabrières : « (Vins rouges) » ; Beaujolais-Villages : « / Vins blancs »).
+        unique = len(vals) == 1 and ((champs or {}).get('portee') != 'appellation_mere' or couleur_de(vals[0]['libelle']) is None)
+        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if unique else [])
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd
 
@@ -209,6 +212,8 @@ def appliquer_corrections(lignes, corrections):
                 q = json.loads(ligne['qualite'])
                 q.setdefault('origine_correction', [])
                 q['origine_correction'] = sorted(set(q['origine_correction']) | {c['champ']})
+                if c['champ'] == 'rendement_hl_ha':
+                    q['rendement'] = 'correction'
                 ligne['qualite'] = json.dumps(q, ensure_ascii=False)
         if not trouve:
             raise ValueError(f"correction sans ligne cible : {c['slug']} {c['couleur']}")

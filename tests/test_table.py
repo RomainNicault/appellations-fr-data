@@ -106,6 +106,33 @@ class PorteeMereTest(unittest.TestCase):
                 self.assertEqual(detail, valeurs if attendu else {})
                 self.assertEqual(champs['rendements']['brut'], brut)
 
+    def test_rendements_propres_a_la_denomination_gardes(self):
+        from cahiers_aop import exporter
+        valeurs = {'rendement': [
+            {'libelle': 'APPELLATION D’ORIGINE CONTRÔLÉE, / Vins blancs', 'hl_ha': 71.0},
+            {'libelle': 'Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins blancs', 'hl_ha': 68.0},
+            {'libelle': 'Dénomination géographique complémentaire « Chignin-Bergeron»', 'hl_ha': 67.0}],
+            'rendement_butoir': [{'libelle': 'Dénomination géographique complémentaire «Chignin-Bergeron»', 'hl_ha': 72.0}]}
+        cas = [('Vin de Savoie Chignin-Bergeron', (67.0, 72.0)), ('Vin de Savoie Chignin', (68.0, None))]
+        for nom, (rend, butoir) in cas:
+            with self.subTest(nom=nom):
+                champs = {'rendements': {'brut': 'x', 'valeurs': valeurs}}
+                exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Vin de Savoie'}, nom)
+                r, _ = table.rendements_couleur(champs, 'blanc')
+                self.assertEqual((r['rendement'], r['rendement_butoir']), (rend, butoir))
+        # Ligne unique d'une couleur nommée : pas reportée sur les autres couleurs d'une dénomination.
+        blancs = {'rendement': [{'libelle': 'AOC « Beaujolais » suivie de la mention « Villages » / Vins blancs', 'hl_ha': 66.0}]}
+        champs = {'rendements': {'brut': 'x', 'valeurs': blancs}}
+        exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Beaujolais'}, 'Beaujolais-Villages')
+        self.assertEqual(table.rendements_couleur(champs, 'blanc')[0]['rendement'], 66.0)
+        self.assertIsNone(table.rendements_couleur(champs, 'rouge')[0]['rendement'])
+        # Lignes de tableau fusionnées (Coteaux du Layon Chaume) : aucune valeur attribuée.
+        fusion = {'rendement': [{'libelle': '« Coteaux du Layon » « Coteaux du Layon » suivie de la mention « premier cru » '
+                                            'complétée de la dénomination géographique complémentaire « Chaume »', 'hl_ha': 35.0}]}
+        champs = {'rendements': {'brut': 'x', 'valeurs': fusion}}
+        exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Coteaux du Layon'}, 'Coteaux du Layon Chaume')
+        self.assertEqual(champs['rendements']['valeurs'], {})
+
     def test_denomination_sans_champs_de_la_mere(self):
         ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',
                  'qualite': '{}'}

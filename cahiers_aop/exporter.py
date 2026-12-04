@@ -72,7 +72,28 @@ def appliquer_portee(champs, cahier, nom):
     champs.update(portee='appellation_mere', avertissement=(
         f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {nom} »."))
     if 'rendements' in champs:
-        champs['rendements'] = dict(champs['rendements'], valeurs={})
+        valeurs = (champs['rendements'] or {}).get('valeurs') or {}
+        champs['rendements'] = dict(champs['rendements'], valeurs=lignes_de_la_denomination(valeurs, nom, cahier['recherche']))
+
+
+def lignes_de_la_denomination(valeurs, nom, mere):
+    """Lignes de rendement qui citent la dénomination entre guillemets (« Chignin-Bergeron », ou un groupe
+    « Chautagne », « Chignin », « Jongieux ») ; les lignes de la mère et des autres dénominations sont écartées.
+    Un libellé qui cite deux fois le même nom vient de lignes de tableau fusionnées : écarté faute de preuve."""
+    cible = {CHM.n(nom)}
+    for alias in re.split(r'\s+ou\s+', mere):  # « Vin de Savoie ou Savoie »
+        if CHM.n(nom).startswith(CHM.n(alias) + ' '):
+            cible.add(CHM.n(nom)[len(CHM.n(alias)) + 1:])
+    out = {}
+    for cle, lignes in valeurs.items():
+        garde = []
+        for v in lignes:
+            cites = [CHM.n(q) for q in re.findall(r'[«“"]\s*([^»”"]+?)\s*[»”"]', v['libelle'])]
+            if len(cites) == len(set(cites)) and cible & set(cites):
+                garde.append(v)
+        if garde:
+            out[cle] = garde
+    return out
 
 
 def motif_manquant(slug, p2):
