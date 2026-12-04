@@ -105,6 +105,40 @@ def resume(ch):
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
 
 
+def appliquer_portee(champs, cahier, nom):
+    if cahier.get('via') != 'mere':
+        champs['portee'] = 'appellation'
+        return
+    champs.update(portee='appellation_mere', avertissement=(
+        f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {nom} »."))
+    if 'rendements' in champs:
+        valeurs = (champs['rendements'] or {}).get('valeurs') or {}
+        champs['rendements'] = dict(champs['rendements'], lignes_propres=True,
+                                    valeurs=lignes_de_la_denomination(valeurs, nom, cahier['recherche']))
+
+
+def lignes_de_la_denomination(valeurs, nom, mere):
+    """Lignes de rendement qui citent la dénomination entre guillemets (« Chignin-Bergeron », ou un groupe
+    « Chautagne », « Chignin », « Jongieux ») ; les lignes de la mère et des autres dénominations sont écartées.
+    Un libellé qui cite deux fois le même nom vient de lignes de tableau fusionnées, et un libellé d'exclusion
+    (« à l'exception des dénominations … « Tonnerre » ») ne vaut pas pour les noms cités : écartés faute de preuve."""
+    cible = {CHM.n(nom)}
+    for alias in re.split(r'\s+ou\s+', mere):  # « Vin de Savoie ou Savoie »
+        if CHM.n(nom).startswith(CHM.n(alias) + ' '):
+            cible.add(CHM.n(nom)[len(CHM.n(alias)) + 1:])
+    out = {}
+    for cle, lignes in valeurs.items():
+        garde = []
+        for v in lignes:
+            cites = [CHM.n(q) for q in re.findall(r'[«“"]\s*([^»”"]+?)\s*[»”"]', v['libelle'])]
+            exclusion = re.search(r'\b(?:exception|sauf|autres?\s+que|hors)\b', v['libelle'], re.I)
+            if len(cites) == len(set(cites)) and cible & set(cites) and not exclusion:
+                garde.append(v)
+        if garde:
+            out[cle] = garde
+    return out
+
+
 # Embarqué dans le paquet (données) : le cycle lance l'exporteur installé, sans la racine du dépôt.
 CORRECTIONS_EXTRACTION = Path(__file__).resolve().parent / 'data' / 'corrections_extraction.csv'
 CHAMPS_CORRIGEABLES = {'aire_geographique'}
@@ -232,12 +266,7 @@ def main():
                 docs_corriges.add(cahier['pdf_url'])
                 for anc in non_appliquees:
                     print(f'correction d’extraction non appliquée ({slug}) : {anc!r} absent ou répété dans la section')
-                if cahier.get('via') == 'mere':
-                    # Dénomination complémentaire : les champs décrivent le cahier de l'appellation mère entier.
-                    champs.update(portee='appellation_mere', avertissement=(
-                        f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {j['nom']} »."))
-                else:
-                    champs['portee'] = 'appellation'
+                appliquer_portee(champs, cahier, j['nom'])
             rec.update(statut='trouve', motif=None, cahier=cahier, champs=champs)
             if not info:
                 rec.update(statut='a_verifier', motif_code='pdf_inexploitable',

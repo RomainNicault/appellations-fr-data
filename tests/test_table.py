@@ -92,6 +92,87 @@ class CepagesTest(unittest.TestCase):
 
 
 class PorteeMereTest(unittest.TestCase):
+    def test_rendements_non_attribues_a_une_denomination(self):
+        from cahiers_aop import exporter
+
+        brut = 'AOC Languedoc (Vins blancs) 60'
+        valeurs = {'rendement': [{'libelle': 'AOC Languedoc (Vins blancs)', 'hl_ha': 60.0}]}
+        for via, attendu in [('mere', None), ('nom', 60.0)]:
+            with self.subTest(via=via):
+                champs = {'rendements': {'brut': brut, 'valeurs': valeurs}}
+                exporter.appliquer_portee(champs, {'via': via, 'recherche': 'Languedoc'}, 'Saint-Christol')
+                rend, detail = table.rendements_couleur(champs, 'blanc')
+                self.assertEqual(rend['rendement'], attendu)
+                self.assertEqual(detail, valeurs if attendu else {})
+                self.assertEqual(champs['rendements']['brut'], brut)
+
+    def test_rendements_propres_a_la_denomination_gardes(self):
+        from cahiers_aop import exporter
+        valeurs = {'rendement': [
+            {'libelle': 'APPELLATION D’ORIGINE CONTRÔLÉE, / Vins blancs', 'hl_ha': 71.0},
+            {'libelle': 'Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins blancs', 'hl_ha': 68.0},
+            {'libelle': 'Dénomination géographique complémentaire « Chignin-Bergeron»', 'hl_ha': 67.0}],
+            'rendement_butoir': [{'libelle': 'Dénomination géographique complémentaire «Chignin-Bergeron»', 'hl_ha': 72.0}]}
+        # Chignin-Bergeron : ligne propre sans couleur, gardée au détail, sans colonne chiffrée (couleurs de la mère).
+        cas = [('Vin de Savoie Chignin-Bergeron', (None, None), [67.0]), ('Vin de Savoie Chignin', (68.0, None), [68.0])]
+        for nom, (rend, butoir), detail in cas:
+            with self.subTest(nom=nom):
+                champs = {'rendements': {'brut': 'x', 'valeurs': valeurs}}
+                exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Vin de Savoie'}, nom)
+                for couleur in ('blanc', 'rouge', 'rose'):
+                    r, rd = table.rendements_couleur(champs, couleur)
+                    attendu = (rend, butoir) if couleur == 'blanc' else (None, None)
+                    self.assertEqual((r['rendement'], r['rendement_butoir']), attendu)
+                    self.assertEqual([x['hl_ha'] for x in rd['rendement']], detail)
+        # Ligne unique d'une couleur nommée : pas reportée sur les autres couleurs d'une dénomination.
+        blancs = {'rendement': [{'libelle': 'AOC « Beaujolais » suivie de la mention « Villages » / Vins blancs', 'hl_ha': 66.0}]}
+        champs = {'rendements': {'brut': 'x', 'valeurs': blancs}}
+        exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Beaujolais'}, 'Beaujolais-Villages')
+        self.assertEqual(table.rendements_couleur(champs, 'blanc')[0]['rendement'], 66.0)
+        self.assertIsNone(table.rendements_couleur(champs, 'rouge')[0]['rendement'])
+        # Lignes de tableau fusionnées (Coteaux du Layon Chaume) : aucune valeur attribuée.
+        fusion = {'rendement': [{'libelle': '« Coteaux du Layon » « Coteaux du Layon » suivie de la mention « premier cru » '
+                                            'complétée de la dénomination géographique complémentaire « Chaume »', 'hl_ha': 35.0}]}
+        champs = {'rendements': {'brut': 'x', 'valeurs': fusion}}
+        exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Coteaux du Layon'}, 'Coteaux du Layon Chaume')
+        self.assertEqual(champs['rendements']['valeurs'], {})
+
+    def test_entete_d_exclusion_sur_deux_lignes_et_alinea_apres_tableau(self):
+        """Bourgogne, VIII 1° : « à l'exception des / dénominations … « Tonnerre » » reste un en-tête d'exclusion ;
+        l'alinéa b) qui suit le tableau ne se colle pas à la dernière ligne."""
+        from cahiers_aop import champs, exporter
+        section = '\n'.join([
+            'a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à :',
+            '                                             AOC « Bourgogne »',
+            '  Vins blancs                                                                    68',
+            '  Vins rouges et rosés                                                 60',
+            '   AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des',
+            '     dénominations géographiques complémentaires « Hautes Côtes de Beaune », « Hautes Côtes de',
+            '                                     Nuits » et « Tonnerre »',
+            '  Vins blancs                                                                    66',
+            '  Vins rouges et rosés                                                           58',
+            '    Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de',
+            '                                            Nuits »',
+            '  Vins blancs                                                                    66',
+            '  Vins rouges et rosés                                                           60',
+            '                          Dénomination géographique complémentaire « Tonnerre »',
+            '  Vins blancs                                                                    63',
+            '',
+            'b) - Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble',
+            'délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques',
+            'complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), affecté de 0,90.'])
+        lignes = [dict(libelle=x['libelle'], hl_ha=x['rendement']) for x in champs.table(section)]
+        self.assertTrue(any('exception' in x['libelle'] and 'Tonnerre' in x['libelle'] for x in lignes))
+        self.assertFalse(any('vignes dites' in x['libelle'] for x in lignes))
+        attendu = {'Bourgogne Tonnerre': {'blanc': 63.0, 'rouge': None},
+                   'Bourgogne Hautes Côtes de Beaune': {'blanc': 66.0, 'rouge': 60.0}}
+        for nom, valeurs in attendu.items():
+            champs_ = {'rendements': {'brut': 'x', 'valeurs': {'rendement': lignes}}}
+            exporter.appliquer_portee(champs_, {'via': 'mere', 'recherche': 'Bourgogne'}, nom)
+            for couleur, valeur in valeurs.items():
+                with self.subTest(nom=nom, couleur=couleur):
+                    self.assertEqual(table.rendements_couleur(champs_, couleur)[0]['rendement'], valeur)
+
     def test_denomination_sans_champs_de_la_mere(self):
         ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',
                  'qualite': '{}'}

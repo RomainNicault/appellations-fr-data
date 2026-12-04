@@ -48,7 +48,11 @@ def rendements_couleur(champs, couleur):
     out = {}
     for cle in ('rendement', 'rendement_butoir'):
         vals = rd.get(cle) or []
-        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if len(vals) == 1 else [])
+        # Ligne unique : vaut pour toutes les couleurs d'une appellation propre. Lignes propres à une dénomination
+        # (`lignes_propres`, posé par l'exporteur) : les couleurs du tableau sont celles de la mère (Chignin-Bergeron
+        # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements`.
+        unique = len(vals) == 1 and not ((champs or {}).get('rendements') or {}).get('lignes_propres')
+        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if unique else [])
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd
 
@@ -209,6 +213,8 @@ def appliquer_corrections(lignes, corrections):
                 q = json.loads(ligne['qualite'])
                 q.setdefault('origine_correction', [])
                 q['origine_correction'] = sorted(set(q['origine_correction']) | {c['champ']})
+                if c['champ'] == 'rendement_hl_ha':
+                    q['rendement'] = 'correction'
                 ligne['qualite'] = json.dumps(q, ensure_ascii=False)
         if not trouve:
             raise ValueError(f"correction sans ligne cible : {c['slug']} {c['couleur']}")
