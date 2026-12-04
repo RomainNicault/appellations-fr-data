@@ -12,4 +12,4 @@ Une ligne de `extraction.csv` corrige une erreur de saisie du cahier (virgule ab
 
 Colonnes : `slug`, `champ` (`aire_geographique` seul), `ancien` (texte du cahier), `nouveau`, `preuve_url` (texte officiel), `preuve_extrait` (passage copié du texte officiel, contenant `ancien`), `date`.
 
-Règles : la preuve est obligatoire et l'extrait doit contenir le texte remplacé, sinon l'export échoue ; une correction dont le texte a disparu du cahier est signalée à l'export.
+Règles : tous les champs sont obligatoires et l'extrait doit contenir le texte remplacé ; seule l'insertion de virgules ou de points-virgules entre des mots existants est admise ; sinon l'export échoue. La correction vaut pour le document cité (`preuve_url`), dénominations qui lisent ce cahier comprises ; elle n'est appliquée que si `ancien` figure exactement une fois dans l'aire, hors sous-zones. Une correction non appliquée ou dont le document n'est plus lu est signalée à l'export.

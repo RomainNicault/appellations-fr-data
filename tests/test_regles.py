@@ -130,21 +130,35 @@ class JustesseTest(unittest.TestCase):
             with self.subTest(slug=slug):
                 texte = '1°- Aire géographique Communes suivantes : ' + liste
                 self.assertEqual(len(champs.aires(texte)['communes']), len(attendues) - 1)
-                corr = exporter.corrections_pour(registre, slug, '')['aire_geographique']
+                url = next(c['preuve_url'] for c in registre if c['slug'] == slug)
+                corr = exporter.corrections_pour(registre, url)['aire_geographique']
                 self.assertEqual(champs.aires(texte, corr)['communes'], attendues)
-        # Dénomination qui lit le cahier de sa mère : même document, même correction.
-        url = next(c['preuve_url'] for c in registre if c['slug'] == 'cotes-de-provence')
-        self.assertIn('aire_geographique', exporter.corrections_pour(registre, 'cotes-de-provence-la-londe', url))
-        self.assertEqual(exporter.corrections_pour(registre, 'bandol', 'https://autre'), {})
+        # Correction liée au document cité, pas au slug : un autre PDF ne la reçoit pas.
+        self.assertEqual(exporter.corrections_pour(registre, 'https://autre'), {})
+        # Texte absent, répété ou hors de l'aire (sous-zone) : non appliquée et signalée.
+        corr = [('Fleurville Fley', 'Fleurville, Fley')]
+        for texte in ('1°- Aire géographique Communes suivantes : Étrigny, Fontaines',
+                      '1°- Aire géographique Communes suivantes : Fleurville Fley, Fleurville Fley',
+                      '1°- Aire géographique Communes suivantes : Étrigny, Fontaines. b) - Pour la dénomination '
+                      'géographique complémentaire « X » : Fleurville Fley, Lugny'):
+            with self.subTest(texte=texte):
+                signal = []
+                champs.aires(texte, corr, signal)
+                self.assertEqual(signal, ['Fleurville Fley'])
 
     def test_registre_extraction_exige_une_preuve_contenant_le_texte(self):
         import tempfile
         from pathlib import Path
         from cahiers_aop import exporter
         entete = 'slug,champ,ancien,nouveau,preuve_url,preuve_extrait,date\n'
-        for ligne in ('x,aire_geographique,A B,"A, B",https://bo.example/x,"C, D",2026-12-04\n',
-                      'x,aire_geographique,A B,"A, B",,"A B",2026-12-04\n',
-                      'x,cepages,A B,"A, B",https://bo.example/x,"A B",2026-12-04\n'):
+        for ligne in ('x,aire_geographique,Arbo Arro,"Arbo, Arro",https://bo.example/x,"C, D",2026-12-04\n',
+                      'x,aire_geographique,Arbo Arro,"Arbo, Arro",,"Arbo Arro",2026-12-04\n',
+                      'x,cepages,Arbo Arro,"Arbo, Arro",https://bo.example/x,"Arbo Arro",2026-12-04\n',
+                      'x,aire_geographique,,X,https://bo.example/x,,2026-12-04\n',
+                      'x,aire_geographique, ,X,https://bo.example/x, ,2026-12-04\n',
+                      'x,aire_geographique,"Arbori, Arro",ArboriArro,https://bo.example/x,"Arbori, Arro",2026-12-04\n',
+                      'x,aire_geographique,Arbo Arro,"Arbo, Arros",https://bo.example/x,"Arbo Arro",2026-12-04\n',
+                      'x,aire_geographique,A B,"A, B",https://bo.example/x,"A B",2026-12-04\n'):
             with self.subTest(ligne=ligne), tempfile.TemporaryDirectory() as d:
                 chemin = Path(d) / 'extraction.csv'
                 chemin.write_text(entete + ligne)

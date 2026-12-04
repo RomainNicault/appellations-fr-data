@@ -245,14 +245,13 @@ def encepagement(txt):
     return out
 
 
-def aires(txt, corrections=()):
+def aires(txt, corrections=(), non_appliquees=None):
     """Aire géographique (IV 1°). `corrections` : paires (ancien, nouveau) du registre corrections/extraction.csv,
-    appliquées au texte lu, jamais au brut publié (erreur de saisie du cahier, preuve citée au registre)."""
+    appliquées au texte de l'aire seule (hors sous-zones), jamais au brut publié, et seulement si `ancien` y figure
+    exactement une fois ; sinon `ancien` est ajouté à `non_appliquees`."""
     s1 = sous(txt, 1) or txt
     # Recoller les coupures de ligne (« Corcoué- sur-Logne ») ; « (partie) » marque une commune partielle.
     p = re.sub(r'(\w)- (\w)', r'\1-\2', plat(s1))
-    for ancien, nouveau in corrections:
-        p = p.replace(ancien, nouveau)
     # Aire parcellaire et aire de proximité immédiate : hors de l'aire géographique comptée (Moselle : 7 communes de proximité).
     fin = re.search(r'(?:^|\s)(?:\d\s*[°.]\s*[-–]?\s*)?Aire\s+(?:de\s+proximit[ée]|parcellaire)', p)
     if fin:
@@ -261,6 +260,11 @@ def aires(txt, corrections=()):
     fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?(?:\s+compl[ée]mentaires?|\s+[«“"])|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
     if fin and fin.start() > 0:
         p = p[:fin.start()]
+    for ancien, nouveau in corrections:
+        if p.count(ancien) == 1:
+            p = p.replace(ancien, nouveau)
+        elif non_appliquees is not None:
+            non_appliquees.append(ancien)
     # Aire définie par renvoi à la loi (Champagne : « territoires délimités par l'article 17 de la loi du 6 mai 1919 ») :
     # les communes citées ensuite sont des exceptions, pas l'aire ; nombre inconnu dans le cahier.
     renvoi = re.search(r'territoires?\s+d[ée]limit[ée]s?\s+par\s+l.article\s+\d+\s+de\s+la\s+loi', p, re.I)
@@ -425,7 +429,7 @@ def mentions(seg):
 PIED_DE_PAGE = re.compile(r'\n[ \t]*\d{1,3}[ \t]*\n(?=[ \t\n]*\f)')
 
 
-def extraire(tx_layout, noms, corrections=None):
+def extraire(tx_layout, noms, corrections=None, non_appliquees=None):
     """`corrections` : {champ: [(ancien, nouveau), …]} du registre corrections/extraction.csv pour ce cahier."""
     corrections = corrections or {}
     # Numéro de page seul avant un saut de page : sinon lu comme une colonne de tableau (butoir de Touraine à 15 hl/ha).
@@ -437,8 +441,10 @@ def extraire(tx_layout, noms, corrections=None):
     out = dict(segment=mode, sections_trouvees=sorted(s))
     if 'couleur' in s:
         out['couleurs_types'] = dict(valeurs=couleurs(s['couleur']), brut=plat(s['couleur'])[:3000])
+    if 'aires' not in s and non_appliquees is not None:
+        non_appliquees.extend(a for a, _ in corrections.get('aire_geographique', ()))
     if 'aires' in s:
-        out['aire_geographique'] = dict(valeurs=aires(s['aires'], corrections.get('aire_geographique', ())), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
+        out['aire_geographique'] = dict(valeurs=aires(s['aires'], corrections.get('aire_geographique', ()), non_appliquees), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
     if 'encepagement' in s:
         out['encepagement'] = dict(valeurs=encepagement(s['encepagement']), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
     if 'rendements' in s:
