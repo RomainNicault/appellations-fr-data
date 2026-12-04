@@ -51,7 +51,7 @@ def sections(seg):
     for i, m in enumerate(hits):
         fin = hits[i + 1].start() if i + 1 < len(hits) else len(ch1)
         titre = n(m[2])
-        key = ('couleur' if titre.startswith('couleur') else 'aires' if titre.startswith('aire') else
+        key = ('couleur' if titre.startswith(('couleur', 'types de produit', 'type de produit')) else 'aires' if titre.startswith('aire') else
                'encepagement' if titre.startswith('encepagement') else 'rendements' if titre.startswith('rendement') else None)
         if key and key not in out:
             out[key] = ch1[m.end():fin]

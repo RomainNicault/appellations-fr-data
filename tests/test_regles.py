@@ -17,6 +17,15 @@ CHAPITRE II
 
 
 class RegleTest(unittest.TestCase):
+    def test_section_types_sans_titre_couleur(self):
+        for rubrique, attendu in [
+            ('II – Types de produit\nL’appellation est réservée aux vins mousseux blancs ou rosés.', {'blanc': ['mousseux'], 'rose': ['mousseux']}),
+            ('III – Types de produit\nLes appellations sont réservées aux vins blancs et rouges tranquilles.', {'blanc': ['tranquille'], 'rouge': ['tranquille']}),
+        ]:
+            with self.subTest(rubrique=rubrique):
+                donnees = champs.extraire('CHAPITRE Ier\nI - Nom de l’appellation\nTémoin\n' + rubrique + '\nIV – Aires géographiques\n', ['Témoin'])
+                self.assertEqual(donnees.get('couleurs_types', {}).get('valeurs', {}).get('types_par_couleur'), attendu)
+
     def test_pommard(self):
         v = champs.regles(CAHIER)['valeurs']
         self.assertEqual(v['densite_min_pieds_ha'], 9000)
