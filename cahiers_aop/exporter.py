@@ -105,6 +105,47 @@ def resume(ch):
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
 
 
+# Embarqué dans le paquet (données) : le cycle lance l'exporteur installé, sans la racine du dépôt.
+CORRECTIONS_EXTRACTION = Path(__file__).resolve().parent / 'data' / 'corrections_extraction.csv'
+CHAMPS_CORRIGEABLES = {'aire_geographique'}
+
+
+def insertion_de_separateurs(ancien, nouveau):
+    """Seule correction admise : insérer des virgules ou points-virgules entre des mots existants, sans fusion,
+    retrait de séparateur ni autre changement (« Fleurville Fley » → « Fleurville, Fley »)."""
+    if re.search(r'[,;]', ancien) or not re.search(r'[,;]', nouveau):
+        return False
+    return (nouveau.replace(',', ' ').replace(';', ' ').split() == ancien.split()
+            and re.fullmatch(r'[^,;\s]+(?:[,;]?\s+[^,;\s]+)*', nouveau) is not None)
+
+
+def lire_corrections_extraction(chemin=CORRECTIONS_EXTRACTION):
+    """Lignes du registre : champs obligatoires non vides, extrait cité contenant le texte remplacé,
+    insertion de séparateurs seule. Toute ligne invalide fait échouer l'export."""
+    with open(chemin, newline='') as f:  # absent : erreur, jamais un registre vide silencieux
+        lignes = list(csv.DictReader(f))
+    for i, c in enumerate(lignes, 2):
+        if any(not (c.get(k) or '').strip() for k in ('slug', 'champ', 'ancien', 'nouveau', 'preuve_url', 'preuve_extrait', 'date')):
+            raise ValueError(f'{chemin}:{i} : champ obligatoire vide')
+        if c['champ'] not in CHAMPS_CORRIGEABLES:
+            raise ValueError(f'{chemin}:{i} : champ non corrigeable {c["champ"]!r}')
+        if not c['preuve_url'].startswith('https://') or c['ancien'] not in c['preuve_extrait']:
+            raise ValueError(f'{chemin}:{i} : preuve absente ou extrait sans le texte remplacé')
+        if len(c['ancien'].strip()) < 5 or not insertion_de_separateurs(c['ancien'], c['nouveau']):
+            raise ValueError(f'{chemin}:{i} : seule l’insertion de virgules ou points-virgules entre mots est admise')
+    return lignes
+
+
+def corrections_pour(registre, pdf_url):
+    """{champ: [(ancien, nouveau), …]} du document cité (`preuve_url`) : la dénomination qui lit le cahier de sa
+    mère reçoit la même correction ; un cahier republié ailleurs ne la reçoit plus (signalé à l'export)."""
+    out = {}
+    for c in registre:
+        if c['preuve_url'] == pdf_url:
+            out.setdefault(c['champ'], []).append((c['ancien'], c['nouveau']))
+    return out
+
+
 def motif_manquant(slug, p2):
     if slug in HORS_AOP:
         return 'hors_aop', 'Produit hors AOP viticole (cidre, poiré, pommeau ou IGP) : pas de cahier AOP au BO.'
@@ -130,6 +171,7 @@ def main():
     p1 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe1.jsonl'))}
     p2 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe2.jsonl'))} if (BOT / 'passe2.jsonl').exists() else {}
     hb = sources_hors_bo()
+    corr_ext, docs_corriges = lire_corrections_extraction(), set()
     rows = []
     for slug in sorted(ident):
         j, r1, r2 = ident[slug], p1[slug], p2.get(slug)
@@ -185,7 +227,11 @@ def main():
                 lay = corrige(subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(lay_src), '-'],
                                              capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'),
                               copie.get('corrections_ocr') if ocr else None)
-                champs = CHM.extraire(lay, [j['nom'], cahier['recherche']])
+                corr, non_appliquees = corrections_pour(corr_ext, cahier['pdf_url']), []
+                champs = CHM.extraire(lay, [j['nom'], cahier['recherche']], corr, non_appliquees)
+                docs_corriges.add(cahier['pdf_url'])
+                for anc in non_appliquees:
+                    print(f'correction d’extraction non appliquée ({slug}) : {anc!r} absent ou répété dans la section')
                 if cahier.get('via') == 'mere':
                     # Dénomination complémentaire : les champs décrivent le cahier de l'appellation mère entier.
                     champs.update(portee='appellation_mere', avertissement=(
@@ -210,6 +256,9 @@ def main():
                          date_source=(c.get('acte') or {}).get('date_source', ''), methode=c.get('methode', ''),
                          via=c.get('via', ''), bo_uuid=c.get('bo_uuid', ''), pdf_sha256=(c.get('pdf') or {}).get('sha256', ''),
                          pdf_url=c.get('pdf_url', ''), **resume(rec.get('champs'))))
+    for c in corr_ext:
+        if c['preuve_url'] not in docs_corriges:
+            print(f"correction d’extraction sans document lu ({c['slug']}) : {c['preuve_url']}")
     with open(part / 'index.csv', 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)
