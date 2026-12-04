@@ -10,36 +10,31 @@
   "id_appellation": "308",
   "appellation": "Muscat de Beaumes-de-Venise"
  },
- "date_export": "2026-12-03T18:37:02+00:00",
+ "date_export": "2026-12-04T13:17:20+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Muscat de Beaumes de Venise",
   "via": "nom",
-  "bo_uuid": "0e5fc2bb-dd75-432d-acc8-26ee8927d62a",
-  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0e5fc2bb-dd75-432d-acc8-26ee8927d62a",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0e5fc2bb-dd75-432d-acc8-26ee8927d62a/telechargement",
+  "bo_uuid": "9ec491aa-ec7b-4698-9ea8-3e62e2bcd78e",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9ec491aa-ec7b-4698-9ea8-3e62e2bcd78e",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9ec491aa-ec7b-4698-9ea8-3e62e2bcd78e/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": "2021-03-11",
-  "objet": "Cahier des charges modifié de l'AOC \"Muscat de Beaumes-de-Venise\" homologué par arrêté du 11 mars 2021, publié au JORF du 14 mars 2021",
+  "date_bo": "2026-11-27",
+  "objet": "Cahier des charges « Muscat de Beaumes de Venise » homologué par arrêté du 27 novembre 2026, publiés au JORF du 1er décembre 2026.",
   "groupe": false,
   "acte": {
-   "date": "2021-03-11",
+   "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
-   "legifrance": [
-    {
-     "titre": "Arrêté du 11 mars 2021 homologuant le cahier des charges de l'appellation d'origine contrôlée « Muscat de Beaumes de Venise »",
-     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043247053"
-    }
-   ]
+   "legifrance": []
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,
   "pdf": {
-   "sha256": "efdc1b6397b7de1862ba18ceb894b3058b5aacf669c7bf228872dd6229b2d8d9",
-   "taille_octets": 644375,
-   "pages": 12
+   "sha256": "cab4ab5b37cde3fbfb8b1c4c89b0bdadf22ce41781d17b525920424a18d184fa",
+   "taille_octets": 350421,
+   "pages": 11
   }
  },
  "champs": {
@@ -86,33 +81,33 @@
     ],
     "n_communes": 2
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l'élaboration des vins sont assurées sur le territoire des communes suivantes du département de Vaucluse : Aubignan et Beaumes-de-Venise."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l'élaboration des vins sont assurées sur le territoire des communes suivantes du département de Vaucluse sur la base du code officiel géographique de l’année 2026 : Aubignan et Beaumes-de-Venise. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
   },
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "a) - Les vins sont issus des cépages suivants : muscat à petits grains B, muscat à petits grains Rg.",
+     "contexte": "a) - Les vins sont issus des cépages suivants : muscat à petits grains blancs B, muscat à petits grains rouges Rg.",
      "couleurs": [],
      "cepages": [
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains blancs",
        "couleur_baie": "B"
       },
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains rouges",
        "couleur_baie": "Rg"
       }
      ]
     }
    ],
-   "brut": "a) - Les vins sont issus des cépages suivants : muscat à petits grains B, muscat à petits grains Rg. b) - La complantation de muscat à petits grains B et muscat à petits grains Rg est autorisée au sein d’une même parcelle. Publié au BO du MAA le 18 mars 2021"
+   "brut": "a) - Les vins sont issus des cépages suivants : muscat à petits grains blancs B, muscat à petits grains rouges Rg. b) - La complantation de muscat à petits grains blancs B et muscat à petits grains rouges Rg est autorisée au sein d’une même parcelle."
   },
   "rendements": {
    "valeurs": {
     "rendement": [],
     "rendement_butoir": []
    },
-   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres de moût par hectare. 2°- Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres de moût par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Publié au BO du MAA le 18 mars 2021 Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 30 hectolitres de moût par hectare. 2°- Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres de moût par hectare. Publié au BO Agri du MAASA le 3 décembre 2026 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -135,13 +130,13 @@
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 4000 pieds à l'hectare. Ces vignes ne peuvent présenter un écartement entre les rangs supérieur à 2,50 mètres. - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacements",
-    "vendange_manuelle": "Dispositions particulières de récolte - Les vins sont issus de raisins récoltés manuellement ; - Le tri de la vendange est obligatoire, soit sur la parcelle, soit sur la table de tri. c) - Dispositions particulières de transport de la vendange Le contenu des bennes est limité à 3000 kilogrammes. 2°- Maturité du raisin Les vins sont obtenus à partir d",
+    "vendange_manuelle": "la parcelle soit au chai. Par le passé, les conditions de récolte imposaient la vendange manuelle et un poids maximal des bennes de transport de la vendange à 3000 kilogrammes. De nos jours, les récents progrès scientifiques et technologiques constatés sur les outils de mécanisation permettent non seulement de récolter mécaniquement la vendange avec les m",
     "modes_taille": "Règles de taille - Les vignes sont taillées en taille courte, avec un maximum de 2 yeux francs par courson et 12 yeux francs maximum par pied ; - La période d'établissement du cordon de Royat est limitée à 5 ans. Au cours de cette période, la taille en Guyot simple ou double est autorisée, avec un maximum de 8 yeux francs par pied après ébourgeonnage; - Le rajeunissement d'une parcelle de vigne taillée en cordon de Royat ne peut dépasser 10 % des pieds existants par an. c) - Règles de palissage et hauteur de fe",
     "yeux_max_par_pied": "e. ; b) - Règles de taille - Les vignes sont taillées en taille courte, avec un maximum de 2 yeux francs par courson et 12 yeux francs maximum par pied ; - La période d'établissement du cordon de Royat est limitée à 5 ans. Au cours de cette période, la taille en Guyot simple ou double est autorisée, avec un maximum de 8 yeux francs par pied après ébourgeo",
-    "irrigation": "le moyenne à la parcelle est fixée à 6000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 4500 kilogrammes par hectare. e) - Seuils de manquants Le pourcentage de pied",
+    "irrigation": "le moyenne à la parcelle est fixée à 6000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de Publié au BO Agri du MAASA le 3 décembre 2026 la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 4500 kilogrammes par hectare. e",
     "enrichissement": "susceptible de modifier la couleur des vins est interdite ; - Toute opération d'enrichissement, est interdite ; - Le mutage et les compléments de mutage, sont autorisés dans les conditions visées au 2° ci-après ; - Tout traitement thermique de la vendange faisant intervenir une température supérieure à 40°C est interdit. d) - Matériel interdit L'emploi de pressoirs",
     "degre_total_max_pct": "tiques suivantes : Titre alcoométrique volumique acquis Supérieur ou égal à 15% Titre alcoométrique volumique total Supérieur ou égal à 21,5% Teneur en sucres fermentescibles (glucose et Supérieure ou égale à 100 fructose) (grammes par litre) c) - Pratiques œnologiques et traitements physiques - L'addition de tout produit susceptible de modifier la couleur des vins est interdite ; - Toute opération",
-    "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage. Les vins se déclinent essentiellement en vin blanc, plus confidentiellement en vin rosé et vin rouge. Le cépage muscat à petits grains Rg représente 5% de l’encépagement et se rencontre souvent dans des parcelles, en mélange avec le cépage muscat à petits grains B et leur récolte, obligatoirement manuelle, peut être ainsi séparée. Les vins blancs (95% de la production) prése"
+    "degre_acquis_min_pct": "titre alcoométrique volumique acquis minimum de 15 % après mutage. Les vins se déclinent essentiellement en vin blanc, plus confidentiellement en vin rosé et vin rouge. Les vins blancs présentent une puissance et une complexité aromatique qui se retrouve aussi bien au nez qu’en bouche. La robe est de couleur jaune, allant du jaune pâle au doré. Les arômes floraux tels que la fleur d’oranger et la rose s’allient aux notes fruitées de pêche e"
    }
   },
   "mentions": {

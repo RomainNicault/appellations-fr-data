@@ -1,8 +1,7 @@
 slug,gi,piece,date_document_unique,date_acte,champ,table,document_unique,accord
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,densite_min_pieds_ha,4000,4000,1
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,degre_naturel_min_pct,9.5,10.5,0
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,densite_min_pieds_ha,4000,4000,1
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,rendement_butoir_hl_ha,[56.0],[56.0],1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,densite_min_pieds_ha,4000,4000,1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,degre_naturel_min_pct,11.0,11.0,1
@@ -87,9 +86,9 @@ chiroubles,EUGI00000002822,66824,2021-08-11,2024-02-20,rendement_butoir_hl_ha,[6
 chiroubles,EUGI00000002822,66824,2021-08-11,2024-02-20,densite_min_pieds_ha,6000,6000,1
 chiroubles,EUGI00000002822,66824,2021-08-11,2024-02-20,degre_naturel_min_pct,10.5,10.5,1
 chiroubles,EUGI00000002822,66824,2021-08-11,2024-02-20,cepages_principaux_absents_de_la_table,[],[],1
-clairette-de-die,EUGI00000000222,38092,,2024-12-09,rendement_butoir_hl_ha,[70.0],[70.0],1
-clairette-de-die,EUGI00000000222,38092,,2024-12-09,degre_naturel_min_pct,9.0,9.0,1
-clairette-de-die,EUGI00000000222,38092,,2024-12-09,cepages_principaux_absents_de_la_table,[],"[""muscat a petits grains blancs"", ""muscat a petits grains rouges""]",0
+clairette-de-die,EUGI00000000222,38092,,2026-11-27,rendement_butoir_hl_ha,[70.0],[70.0],1
+clairette-de-die,EUGI00000000222,38092,,2026-11-27,degre_naturel_min_pct,9.0,9.0,1
+clairette-de-die,EUGI00000000222,38092,,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1
 corbieres,EUGI00000001241,56280,2020-03-06,2019-12-06,rendement_butoir_hl_ha,[60.0],"[58.0, 60.0]",1
 corbieres,EUGI00000001241,56280,2020-03-06,2019-12-06,densite_min_pieds_ha,4000,4000,1
 corbieres,EUGI00000001241,56280,2020-03-06,2019-12-06,degre_naturel_min_pct,11.5,12.0,0
@@ -171,8 +170,8 @@ cotes-de-provence-ste-victoire,EUGI00000000323,55886,2020-02-25,2026-04-27,rende
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,rendement_butoir_hl_ha,"[66.0, 70.0, 72.0]","[66.0, 70.0, 72.0]",1
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,densite_min_pieds_ha,4000,4000,1
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,cepages_principaux_absents_de_la_table,[],[],1
-cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2024-12-10,rendement_butoir_hl_ha,[60.0],[60.0],1
-cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2024-12-10,cepages_principaux_absents_de_la_table,[],[],1
+cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2026-11-27,rendement_butoir_hl_ha,[60.0],[60.0],1
+cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1
 cotes-du-rhone-villages,EUGI00000000182,64206,2021-01-20,2024-11-21,degre_naturel_min_pct,12.0,12.0,1
 cotes-du-rhone-villages,EUGI00000000182,64206,2021-01-20,2024-11-21,cepages_principaux_absents_de_la_table,[],"[""pour le cepage viognier""]",0
 cour-cheverny,EUGI00000001282,54931,2019-12-10,2026-10-27,densite_min_pieds_ha,4500,4500,1

@@ -10,36 +10,31 @@
   "id_appellation": "275",
   "appellation": "Côtes du Rhône"
  },
- "date_export": "2026-12-03T18:37:02+00:00",
+ "date_export": "2026-12-04T13:17:20+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Côtes du Rhône",
   "via": "nom",
-  "bo_uuid": "0a35319f-f582-456a-bc41-dad3dd4ceb28",
-  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0a35319f-f582-456a-bc41-dad3dd4ceb28",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0a35319f-f582-456a-bc41-dad3dd4ceb28/telechargement",
+  "bo_uuid": "2b3c1d61-4ea1-402b-896b-048876002f81",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2b3c1d61-4ea1-402b-896b-048876002f81",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-2b3c1d61-4ea1-402b-896b-048876002f81/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": "2024-12-10",
-  "objet": "Cahier des charges modifié de l’appellation d’origine contrôlée « Côtes du Rhône », homologué par l’arrêté du 10 décembre 2024 (AGRT2428433A)",
+  "date_bo": "2026-11-27",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Côtes du Rhône » homologué par l’arrêté du 27 novembre 2026, publié au JORF le 29 novembre 2026",
   "groupe": false,
   "acte": {
-   "date": "2024-12-10",
+   "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
-   "legifrance": [
-    {
-     "titre": "Arrêté du 10 décembre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Côtes du Rhône »",
-     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050767911?init=true&page=1&query=agrt2428433a&searchField=ALL&tab_selection=all"
-    }
-   ]
+   "legifrance": []
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,
   "pdf": {
-   "sha256": "d8dc6fb05c090055527588e3ea9368ebc56a73cc00c8ddcbc26ea65f063a3af6",
-   "taille_octets": 362922,
-   "pages": 18
+   "sha256": "38001c9022dae372047bf3721d4f809e7e409af70928d2822b02a923503a0aa9",
+   "taille_octets": 365199,
+   "pages": 17
   }
  },
  "champs": {
@@ -80,6 +75,7 @@
      "Ardèche",
      "Drôme",
      "Gard",
+     "Isère",
      "Loire",
      "Rhône",
      "Vaucluse"
@@ -94,6 +90,7 @@
      "Châteaubourg",
      "Cornas",
      "Félines",
+     "Flaviac",
      "Glun",
      "Guilherand-Granges",
      "Lemps",
@@ -172,7 +169,7 @@
      "Pouzilhac",
      "Pujaut",
      "Remoulins",
-     "Rochefort-du-Gard",
+     "Publié au BO Agri du MAASA le 3 décembre 2026 Rochefort-du-Gard",
      "Roquemaure",
      "La Roque-sur-Cèze",
      "Sabran",
@@ -181,7 +178,7 @@
      "Saint-Etienne-des-Sorts",
      "Saint-Géniès-de-Comolas",
      "Saint-Gervais",
-     "Saint-Hilaire-Publié au Bo agri du MASAF le 19 décembre 2024 d’Ozilhan",
+     "Saint-Hilaire-d’Ozilhan",
      "Saint-Julien-de-Peyrolas",
      "Saint-Laurent-de-Carnols",
      "Saint-Laurent-des-Arbres",
@@ -200,6 +197,9 @@
      "Valliguières",
      "Vénéjan",
      "Villeneuve-lès-Avignon",
+     "Chasse-sur-Rhône",
+     "Seyssuel",
+     "Vienne",
      "Chavanay",
      "Malleval",
      "Saint-Michel-sur-Rhône",
@@ -258,14 +258,14 @@
      "Violès",
      "Visan"
     ],
-    "n_communes": 172
+    "n_communes": 176
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2022 : - Département de l’Ardèche : Andance, Ardoix, Arras-sur-Rhône, Bourg-Saint-Andéol, Champagne, Charnas, Châteaubourg, Cornas, Félines, Glun, Guilherand-Granges, Lemps, Limony, Mauves, Ozon, Peyraud, Saint-Désirat, Saint-Etienne-de-Valoux, Saint-Jean-de-Muzols, Saint-Julien-en-Saint-Alban, Saint-Just-d’Ardèche, Saint-Marcel-d’Ardèche, Saint-Martin-d’Ardèche, Saint-Péray, Sarras, Sécheras, Serrières, Talencieux, Toulaud, Tournon-sur-Rhône, Vion ; - Département de la Drôme : Beaumont-Monteux, Bouchet, Chanos-Curson, Crozes-Hermitage, Erôme, Gervans, Larnage, Livron-sur-Drôme, Mercurol-Veaunes pour le seul territoire de la commune déléguée Mercurol, Mérindol-les-Oliviers, Mirabel-aux-Baronnies, Mollans-sur-Ouvèze, Montbrison- sur-Lez, Nyons, Le Pègue, Piégon, Pont-de-l’Isère, La Roche-de-Glun, Rochegude, Rousset-les- Vignes, Saint-Maurice-sur-Eygues, Saint-Pantaléon-les-Vignes, Serves-sur-Rhône, Suze-la-Rousse, Tain-l’Hermitage, Taulignan, Tulette, Venterol, Vinsobres ; - Département du Gard : Aiguèze, Aramon, Bagnols-sur-Cèze, Carsan, Castillon-du-Gard, Cavillargues, Chusclan, Codolet, Comps, Connaux, Cornillon, Domazan, Estézargues, Fournès, Gaujac, Laudun-l’Ardoise, Laval-Saint-Roman, Lirac, Montfaucon, Montfrin, Orsan, Le Pin, Pont- Saint-Esprit, Pougnadoresse (section A du cadastre mis à jour pour l’année 1934), Pouzilhac, Pujaut, Remoulins, Rochefort-du-Gard, Roquemaure, La Roque-sur-Cèze, Sabran, Saint-Alexandre, Saint- André-d’Olérargues, Saint-Etienne-des-Sorts, Saint-Géniès-de-Comolas, Saint-Gervais, Saint-Hilaire- Publié au Bo agri du MASAF le 19 décembre 2024 d’Ozilhan, Saint-Julien-de-Peyrolas, Saint-Laurent-de-Carnols, Saint-Laurent-des-Arbres, Saint- Marcel-de-Careiret, Saint-Michel-d’Euzet, Saint-Nazaire, Saint-Paul-les-Fonts, Saint-Paulet-de- Caisson, Saint-Pons-la-Calm, Saint-Victor-la-Coste, Sauveterre, Saze, Tavel, Théziers, Tresques, Valliguières, Vénéjan, Villeneuve-lès-Avignon ; - Département de la Loire : Chavanay, Malleval, Saint-Michel-sur-Rhône, Saint-Pierre-de-Bœuf, Vérin ; - Département du Rhône : Ampuis, Condrieu, Saint-Cyr-sur-le-Rhône, Tupin-et-Semons ; - Département du Vaucluse : Avignon, Beaumes-de-Venise, Bédarrides, Bollène, Buisson, Cairanne, Camaret-sur-Aigues, Caumont-sur-Durance, Châteauneuf-de-Gadagne, Châteauneuf-du-Pape, Courthézon, Faucon, Gigondas, Grillon, Jonquerettes, Jonquières, Lafare, Lagarde-Paréol, Mondragon, Morières-lès-Avignon, Mornas, Orange, Piolenc, Puyméras, Rasteau, Richerenches, Roaix, La Roque-Alric, Sablet, Sainte-Cécile-les-Vignes, Saint-Marcellin-lès-Vaison, Saint-Romain- en-Viennois, Saint-Roman-de-Malegarde, Saint-Saturnin-lès-Avignon, Sarrians, Séguret, Sérignan-du- Comtat, Sorgues, Suzette, Travaillan, Uchaux, Vacqueyras, Vaison-la-Romaine, Valréas, Vedène, Villedieu, Violès, Visan."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes composant l’aire géographique telle qu’approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent du 27 novembre 2025 sur la base du code officiel géographique de l’année 2025 : - Département de l’Ardèche : Andance, Ardoix, Arras-sur-Rhône, Bourg-Saint-Andéol, Champagne, Charnas, Châteaubourg, Cornas, Félines, Flaviac, Glun, Guilherand-Granges, Lemps, Limony, Mauves, Ozon, Peyraud, Saint-Désirat, Saint-Etienne-de-Valoux, Saint-Jean-de-Muzols, Saint-Julien-en-Saint- Alban, Saint-Just-d’Ardèche, Saint-Marcel-d’Ardèche, Saint-Martin-d’Ardèche, Saint-Péray, Sarras, Sécheras, Serrières, Talencieux, Toulaud, Tournon-sur-Rhône, Vion ; - Département de la Drôme : Beaumont-Monteux, Bouchet, Chanos-Curson, Crozes-Hermitage, Erôme, Gervans, Larnage, Livron-sur-Drôme, Mercurol-Veaunes pour le seul territoire de la commune déléguée Mercurol, Mérindol-les-Oliviers, Mirabel-aux-Baronnies, Mollans-sur-Ouvèze, Montbrison-sur-Lez, Nyons, Le Pègue, Piégon, Pont-de-l’Isère, La Roche-de-Glun, Rochegude, Rousset-les-Vignes, Saint- Maurice-sur-Eygues, Saint-Pantaléon-les-Vignes, Serves-sur-Rhône, Suze-la-Rousse, Tain- l’Hermitage, Taulignan, Tulette, Venterol, Vinsobres ; - Département du Gard : Aiguèze, Aramon, Bagnols-sur-Cèze, Carsan, Castillon-du-Gard, Cavillargues, Chusclan, Codolet, Comps, Connaux, Cornillon, Domazan, Estézargues, Fournès, Gaujac, Laudun- l’Ardoise, Laval-Saint-Roman, Lirac, Montfaucon, Montfrin, Orsan, Le Pin, Pont-Saint-Esprit, Pougnadoresse (section A du cadastre mis à jour pour l’année 1934), Pouzilhac, Pujaut, Remoulins, Publié au BO Agri du MAASA le 3 décembre 2026 Rochefort-du-Gard, Roquemaure, La Roque-sur-Cèze, Sabran, Saint-Alexandre, Saint-André- d’Olérargues, Saint-Etienne-des-Sorts, Saint-Géniès-de-Comolas, Saint-Gervais, Saint-Hilaire- d’Ozilhan, Saint-Julien-de-Peyrolas, Saint-Laurent-de-Carnols, Saint-Laurent-des-Arbres, Saint- Marcel-de-Careiret, Saint-Michel-d’Euzet, Saint-Nazaire, Saint-Paul-les-Fonts, Saint-Paulet-de- Caisson, Saint-Pons-la-Calm, Saint-Victor-la-Coste, Sauveterre, Saze, Tavel, Théziers, Tresques, Valliguières, Vénéjan, Villeneuve-lès-Avignon ; - Département de l’Isère : Chasse-sur-Rhône, Seyssuel, Vienne - Département de la Loire : Chavanay, Malleval, Saint-Michel-sur-Rhône, Saint-Pierre-de-Bœuf, Vérin ; - Département du Rhône : Ampuis, Condrieu, Saint-Cyr-sur-le-Rhône, Tupin-et-Semons ; - Département du Vaucluse : Avignon, Beaumes-de-Venise, Bédarrides, Bollène, Buisson, Cairanne, Camaret-sur-Aigues, Caumont-sur-Durance, Châteauneuf-de-Gadagne, Châteauneuf-du-Pape, Courthézon, Faucon, Gigondas, Grillon, Jonquerettes, Jonquières, Lafare, Lagarde-Paréol, Mondragon, Morières-lès-Avignon, Mornas, Orange, Piolenc, Puyméras, Rasteau, Richerenches, Roaix, La Roque- Alric, Sablet, Sainte-Cécile-les-Vignes, Saint-Marcellin-lès-Vaison, Saint-Romain-en-Viennois, Saint- Roman-de-Malegarde, Saint-Saturnin-lès-Avignon, Sarrians, Séguret, Sérignan-du-Comtat, Sorgues, Suzette, Travaillan, Uchaux, Vacqueyras, Vaison-la-Romaine, Valréas, Vedène, Villedieu, Violès, Visan. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
   },
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ; - cépages accessoires : Clairette rose",
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B; - cépages accessoires : Clairette rose ",
      "couleurs": [
       "blanc"
      ],
@@ -276,10 +276,6 @@
       },
       {
        "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "rolle",
        "couleur_baie": "B"
       }
      ],
@@ -325,6 +321,10 @@
       {
        "nom": "ugni blanc",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "vermentino",
+       "couleur_baie": "B"
       }
      ]
     },
@@ -341,10 +341,6 @@
       },
       {
        "nom": "floréal",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "rolle",
        "couleur_baie": "B"
       },
       {
@@ -444,27 +440,17 @@
        "couleur_baie": "B"
       },
       {
+       "nom": "vermentino",
+       "couleur_baie": "B"
+      },
+      {
        "nom": "viognier",
        "couleur_baie": "B"
       }
      ]
-    },
-    {
-     "contexte": "c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814 ; - pour le cépage syrah N : les c",
-     "couleurs": [],
-     "cepages": [
-      {
-       "nom": "grenache",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "syrah",
-       "couleur_baie": "N"
-      }
-     ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ; - cépages accessoires : Clairette rose Rs, grenache gris G, piquepoul blanc B, ugni blanc B. - variétés « d’intérêt à fin d’adaptation » : Carignan blanc B, Floréal B, Rolle B sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent du 2 juin 2021. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principaux : grenache N ; mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), caladoc N, carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, couston N, grenache blanc B, grenache gris G, marsanne B, marselan N, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, viognier B. - variétés « d’intérêt à fin d’adaptation » : Carignan blanc B, Floréal B, Rolle B, Vidoc N sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent du 2 juin 2021. c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814 ; - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B; - cépages accessoires : Clairette rose Rs, grenache gris G, piquepoul blanc B, ugni blanc B, Vermentino B. - variétés « d’intérêt à fin d’adaptation » : Carignan blanc B, Floréal B, sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent du 2 juin 2021. b) - Les vins rouges et rosés sont issus des cépages suivants : - cépage principaux : grenache N ; mourvèdre N, syrah N ; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), caladoc N, carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, couston N, grenache blanc B, grenache gris G, marsanne B, marselan N, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, Vermentino B, viognier B. - variétés « d’intérêt à fin d’adaptation » : Carignan blanc B, Floréal B, Vidoc N sous réserve de la signature entre l’INAO, l’ODG, l’opérateur producteur de raisins et l’opérateur-vinificateur d’une convention conforme à la convention cadre approuvée par le comité national compétent du 2 juin 2021."
   },
   "rendements": {
    "valeurs": {
@@ -481,7 +467,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 51 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 70 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 51 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le Publié au BO Agri du MAASA le 3 décembre 2026 surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
@@ -495,6 +481,7 @@
      "guyot double",
      "cordon de royat",
      "gobelet",
+     "eventail",
      "taille courte",
      "cordon"
     ],
@@ -505,17 +492,18 @@
    },
    "brut": {
     "ecartement_rangs_max_m": "te du vignoble 1°- Modes de conduite a) - Densité de plantation. - L’écartement entre les rangs est inférieur ou égale à 2,50 mètres ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés ; cette superficie est obtenue en multipliant les distances d’inter-rang et d’espacement entre les pieds sur un même rang ; - L’écartement entre les pieds sur un même rang est compri",
-    "degre_naturel_min_pct": "volumique naturel minimum de : - 11 %, pour les exploitations situées au sud du parallèle de Montélimar (Drôme) ; - 10,5%, pour les exploitations situées au nord du parallèle de Montélimar (Drôme). VIII. – Rendements - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 51 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Perte d",
-    "modes_taille": "Règles de taille Publié au Bo agri du MASAF le 19 décembre 2024 DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte, (conduite en gobelet ou en cordon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour le cépage viognier B, est autorisée. DISPOSITION PARTICULIERE Le cépage viognier B peut ê",
-    "yeux_max_par_pied": "rdon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour le cépage viognier B, est autorisée. DISPOSITION PARTICULIERE Le cépage viognier B peut êtr",
+    "degre_naturel_min_pct": "volumique naturel minimum de : - 11 %, pour les exploitations situées au sud du parallèle de Montélimar (Drôme) ; - 10,5%, pour les exploitations situées au nord du parallèle de Montélimar (Drôme). VIII. – Rendements - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 51 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. 3°- Entrée",
+    "modes_taille": "Règles de taille DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte, (conduite en gobelet, en éventail ou en cordon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour les cépages Floréal B, Syrah N et Viognier B, est autorisée. DISPOSITION PARTICULIERE Les cépages Floréal B, Syrah N et Vio",
+    "yeux_max_par_pied": "rdon de Royat), avec un maximum de 6 coursons par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 2 ans. Durant cette période, la taille Guyot simple ou double, telle que définie ci-dessous pour les cépages Floréal B, Syrah N et Viognier B, est autorisée. DISPOSITION PARTICULIERE Les c",
     "irrigation": "le moyenne à la parcelle est fixée à 9500 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 6500 kilogrammes par hectare. e) - Seuil de manquants Le pourcentage de pied",
     "enrichissement": "ratiques œnologiques et traitements physiques. - Les techniques soustractives d’enrichissement (TSE) sont autorisées pour les vins rouges, dans la limite d’un taux de concentration de 10 % ; - Pour l’élaboration des vins rosés, l’utilisation de charbons à usage œnologique est autorisée chez le vinificateur, exclusivement sur les moûts issus de presse e",
-    "degre_total_max_pct": "r la récolte considérée ; - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5 %. e) - Matériel utilisé pour l’élaboration des vins. Le matériel utilisé pour l’élaboration des vins ne doit pas affecter le potentiel qualitatif. Ce matériel pour l’élaboration des vins peut faire l’objet d’une classification des opérateurs selon les modalité"
+    "degre_total_max_pct": "MAASA le 3 décembre 2026 - Les vins ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 14,5 %. e) - Capacité de cuverie. Tout opérateur dispose d’une capacité globale de cuverie supérieure ou égale au produit du rendement moyen de l’exploitation de la récolte précédente par la surface en production vinifiée au chai. f) - Entretien du chai et du matéri"
    }
   },
   "mentions": {
    "valeurs": [
-    "primeur"
+    "primeur",
+    "vin_de_paille"
    ]
   },
   "portee": "appellation"

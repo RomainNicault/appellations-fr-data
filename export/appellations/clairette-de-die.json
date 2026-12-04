@@ -10,36 +10,31 @@
   "id_appellation": "269",
   "appellation": "Clairette de Die"
  },
- "date_export": "2026-12-03T18:37:02+00:00",
+ "date_export": "2026-12-04T13:17:20+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Clairette de Die",
   "via": "nom",
-  "bo_uuid": "7f9e9f9e-4937-4450-b20b-6c828b8c802c",
-  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7f9e9f9e-4937-4450-b20b-6c828b8c802c",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-7f9e9f9e-4937-4450-b20b-6c828b8c802c/telechargement",
+  "bo_uuid": "9b7ec6d2-b069-4901-9d2a-e0c3a9cd226b",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9b7ec6d2-b069-4901-9d2a-e0c3a9cd226b",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-9b7ec6d2-b069-4901-9d2a-e0c3a9cd226b/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": "2024-12-09",
-  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Clairette de Die », homologué par arrêté du 9 décembre 2024 (AGRT2431580A)",
+  "date_bo": "2026-11-27",
+  "objet": "Cahier des charges de l’appellation d’origine contrôlée « Clairette de Die » homologué par arrêté du 27 novembre 2026, publié au JORF du 29 novembre 2026",
   "groupe": false,
   "acte": {
-   "date": "2024-12-09",
+   "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
-   "legifrance": [
-    {
-     "titre": "Arrêté du 9 décembre 2024 homologuant le cahier des charges de l'appellation d'origine contrôlée « Clairette de Die »",
-     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000050764047?init=true&page=1&query=+AGRT2431580A&searchField=ALL&tab_selection=all"
-    }
-   ]
+   "legifrance": []
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,
   "pdf": {
-   "sha256": "d685260706a26d7ab0cbc20a9d88fba99cc474bea74818a8f67a0801ff46994f",
-   "taille_octets": 323717,
-   "pages": 13
+   "sha256": "6c03a17e335f426712d965d0b01fd87fb2ae650aa4de7a4bd2cf5c369f4355cc",
+   "taille_octets": 418884,
+   "pages": 14
   }
  },
  "champs": {
@@ -53,7 +48,8 @@
   "couleurs_types": {
    "valeurs": {
     "couleurs": [
-     "blanc"
+     "blanc",
+     "rose"
     ],
     "types": [
      "mousseux"
@@ -61,10 +57,13 @@
     "types_par_couleur": {
      "blanc": [
       "mousseux"
+     ],
+     "rose": [
+      "mousseux"
      ]
     }
    },
-   "brut": "L’appellation d’origine contrôlée « Clairette de Die » complétée ou non de la mention « méthode ancestrale » est réservée aux vins mousseux blancs."
+   "brut": "L’appellation d’origine contrôlée « Clairette de Die » est réservée aux vins blancs et rosés mousseux de qualité et aux vins blancs et rosés mousseux de qualité de type aromatique."
   },
   "aire_geographique": {
    "valeurs": {
@@ -100,27 +99,32 @@
      "Sainte-Croix",
      "Solaure en Diois",
      "Suze",
-     "Vercheny",
-     "Véronne"
+     "Vercheny"
     ],
-    "n_communes": 30
+    "n_communes": 29
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes du département de la Drôme selon le Code Officiel Géographique 2023 : Aouste-sur-Sye, Aubenasson, Aurel, Barsac, Barnave, Beaufort-sur-Gervanne, Châtillon-en-Diois (pour la partie correspondant au territoire des communes déléguées de Châtillon-en- Diois et Treschenu-Creyers, au 1er janvier 2019), Die, Espenel, Laval-d’Aix, Luc-en-Diois, Menglon, Mirabel-et-Blacons, Montclar-sur-Gervanne, Montlaur-en-Diois, Montmaur-en-Diois, Piégros-la- Clastre, Ponet-et-Saint-Auban, Pontaix, Poyols, Recoubeau-Jansac, Saillans, Saint-Benoît-en-Diois, Saint-Roman, Saint-Sauveur-en-Diois, Sainte-Croix, Solaure en Diois, Suze, Vercheny, Véronne."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins sont assurés sur le territoire des communes suivantes du département de la Drôme selon le Code Officiel Géographique 2025 : Aouste-sur-Sye, Aubenasson, Aurel, Barsac, Barnave, Beaufort-sur-Gervanne, Châtillon-en-Diois (pour la partie correspondant au territoire des communes déléguées de Châtillon-en- Diois et Treschenu-Creyers, au 1er janvier 2019), Die, Espenel, Laval-d’Aix, Luc-en-Diois, Menglon, Mirabel-et-Blacons, Montclar-sur-Gervanne, Montlaur-en-Diois, Montmaur-en-Diois, Piégros-la- Clastre, Ponet-et-Saint-Auban, Pontaix, Poyols, Recoubeau- Jansac, Saillans, Saint-Benoît-en-Diois, Saint-Roman, Saint-Sauveur-en-Diois, Sainte-Croix, Solaure en Diois, Suze, Vercheny."
   },
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "a) - Les vins susceptibles de bénéficier de la mention « méthode ancestrale » sont issus des cépages suivants : - cépage principal : muscat à petits grains B, - cépages accessoires : muscat à petits g",
-     "couleurs": [],
+     "contexte": "a) - Les vins susceptibles de bénéficier de la mention « méthode ancestrale » ont une teneur en sucres supérieure ou égale à 25 grammes par litre : Les vins blancs sont issus des cépages : - cépage pr",
+     "couleurs": [
+      "blanc"
+     ],
      "principaux": [
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains blancs",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains rouges",
+       "couleur_baie": "Rg"
       }
      ],
      "accessoires": [
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains rouges",
        "couleur_baie": "Rg"
       },
       {
@@ -128,45 +132,68 @@
        "couleur_baie": "B"
       },
       {
-       "nom": "clairette",
+       "nom": "clairette rose",
        "couleur_baie": "Rs"
-      }
-     ]
-    },
-    {
-     "contexte": "b) - Les autres vins, élaborés par seconde fermentation en bouteille, sont issus du seul cépage clairette B.",
-     "couleurs": [],
-     "cepages": [
+      },
       {
-       "nom": "clairette",
+       "nom": "clairette blanche",
        "couleur_baie": "B"
       }
      ]
     },
     {
-     "contexte": "c) - Du fait des mutations présentes dans le vignoble, la coexistence de pieds des cépages suivants est Publié au BO agri du MASAF le 19 décembre 2024 autorisée au sein d’une même parcelle : - le cépa",
+     "contexte": "b) Les vins ne pouvant pas bénéficier de la mention méthode ancestrale : Les vins rosés ayant une teneur en sucres supérieure ou égale à 25 grammes par litre - cépage principal : muscat à petits grain",
      "couleurs": [],
-     "cepages": [
+     "principaux": [
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains blancs",
        "couleur_baie": "B"
       },
       {
-       "nom": "muscat à petits grains",
+       "nom": "muscat à petits grains rouges",
+       "couleur_baie": "Rg"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "clairette blanche",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette rose",
+       "couleur_baie": "Rs"
+      },
+      {
+       "nom": "syrah",
+       "couleur_baie": "N"
+      }
+     ],
+     "couleurs_melees": true
+    },
+    {
+     "contexte": "c) Du fait des mutations présentes dans le vignoble, la coexistence de pieds des cépages suivants est autorisée au sein d’une même parcelle : • le cépage muscat à petits grains blanc B avec le cépage ",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "muscat à petits grains blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "muscat à petits grains rouge",
        "couleur_baie": "Rg"
       },
       {
-       "nom": "clairette",
+       "nom": "clairette blanche",
        "couleur_baie": "B"
       },
       {
-       "nom": "clairette",
+       "nom": "clairette rose",
        "couleur_baie": "Rs"
       }
      ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins susceptibles de bénéficier de la mention « méthode ancestrale » sont issus des cépages suivants : - cépage principal : muscat à petits grains B, - cépages accessoires : muscat à petits grains Rg, clairette B, clairette Rs, b) - Les autres vins, élaborés par seconde fermentation en bouteille, sont issus du seul cépage clairette B. c) - Du fait des mutations présentes dans le vignoble, la coexistence de pieds des cépages suivants est Publié au BO agri du MASAF le 19 décembre 2024 autorisée au sein d’une même parcelle : - le cépage muscat à petits grains B avec le cépage muscat à petits grains Rg. - le cépage clairette B avec le cépage clairette Rs."
+   "brut": "1°- Encépagement a) - Les vins susceptibles de bénéficier de la mention « méthode ancestrale » ont une teneur en sucres supérieure ou égale à 25 grammes par litre : Les vins blancs sont issus des cépages : - cépage principal : muscat à petits grains blancs B - cépages accessoires : muscat à petits grains rouges Rg, clairette B, clairette rose Rs Les vins rosés sont issus des cépages : - cépage principal : muscat à petits grains blancs B, muscat à petits grains rouges Rg - cépages accessoires : clairette blanche B, clairette rose Rs b) Les vins ne pouvant pas bénéficier de la mention méthode ancestrale : Les vins rosés ayant une teneur en sucres supérieure ou égale à 25 grammes par litre - cépage principal : muscat à petits grains blancs B, muscat à petits grains rouges Rg - cépages accessoires : clairette blanche B, clairette rose Rs, Syrah N, Les vins blancs ayant un taux de sucre inférieur ou égale à 15 grammes par litre : Ils sont élaborés par seconde fermentation en bouteille et sont issus des seuls cépages clairette blanche B et clairette rose Rs c) Du fait des mutations présentes dans le vignoble, la coexistence de pieds des cépages suivants est autorisée au sein d’une même parcelle : • le cépage muscat à petits grains blanc B avec le cépage muscat à petits grains rouge Rg. • le cépage clairette blanche B avec le cépage clairette rose Rs."
   },
   "rendements": {
    "valeurs": {
@@ -183,7 +210,7 @@
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. Pour les parcelles dont l’écartement entre les rangs ou bien la surface par pied n’est pas en conformité, visées au paragraphe VI-1.a, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée pour la récolte considérée, affecté du coefficient de 0,90, si ce rendement est supérieur ou égal à 60 hectolitres par hectare. En dessous de ce seuil, le volume concerné sera établi à 54 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; -des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO agri du MASAF le 19 décembre 2024"
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. Pour les parcelles dont l’écartement entre les rangs ou bien la surface par pied n’est pas en conformité, visées au paragraphe VI-1.a, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera établi sur la base du rendement autorisé pour l’appellation d’origine contrôlée pour la récolte considérée, affecté du coefficient de 0,90, si ce rendement est supérieur ou égal à 60 hectolitres par hectare. En dessous de ce seuil, le volume concerné sera établi à 54 hectolitres par hectare. Publié au BO Agri du MAASA le 3 décembre 2026 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; -des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de la quelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause.-"
   },
   "regles": {
    "valeurs": {
@@ -192,30 +219,20 @@
      "min": 9.0,
      "max": 9.0
     },
-    "modes_taille": [
-     "cordon de royat",
-     "gobelet",
-     "taille courte",
-     "cordon"
-    ],
     "yeux_max_par_pied": 12,
     "irrigation": "autorisee",
     "enrichissement": "encadre",
     "degre_total_max_pct": 12.5,
-    "sucres_max_g_l": {
-     "min": 15.0,
-     "max": 15.0
-    }
+    "elevage_min_mois": 9
    },
    "brut": {
     "ecartement_rangs_max_m": "’interrang et d’espacement entre les pieds. Les vignes présentent un écartement entre les rangs inférieur ou égal à 2,5 mètres. L’écartement entre les pieds sur un même rang ne peut être inférieur à 0,80 mètre et supérieur à 1,50 mètre. 2- Les parcelles de vigne en place à la date du 31 juillet 2009 et présentant un écartement entre les rangs supérieur à 2,50 mètres ou bien une",
     "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de 9 %. VIII. - Rendements. - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 60 hectolitres par hectare. Pour les parcelles dont l’écartement entre les rangs ou bien la surface par pied n’est pas en conformité, visées au paragraphe VI-1.a, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera établi sur la base du rendement aut",
-    "modes_taille": "Règles de taille. Les vignes sont taillées soit en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage établie à 0,30 mètre au moins au-dessus du sol et la limite supérieure de rognage établie à 0,20 mètre au moins au-",
-    "yeux_max_par_pied": "t en taille Guyot, soit en taille courte (conduite en cordon de Royat), avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage éta",
+    "yeux_max_par_pied": "AASA le 3 décembre 2026 b) - Règles de taille. Les vignes sont taillées avec un maximum de 12 yeux francs par pied. c) - Règles de palissage et de hauteur de feuillage. La hauteur de feuillage palissé doit être au minimum égale à 0,5 fois l’écartement entre les rangs, la hauteur de feuillage palissé étant mesurée entre la limite inférieure du feuillage éta",
     "irrigation": "le moyenne à la parcelle est fixée à 13000 kilogrammes par hectare. - Lorsque l’irrigation est autorisée conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 9000 kilogrammes par hectare. - Pour les parcelles dont l’écartement entre le",
-    "enrichissement": "iques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) -",
-    "degre_total_max_pct": "Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bénéficier de la mention « méthode ancestrale » ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) - Capacité de la cuverie de vinification. Tout opérateur dispos",
-    "sucres_max_g_l": "sucres fermentescibles, inférieure ou égale à 15 grammes par litre, après adjonction de la liqueur d'expédition. c) - Pratiques œnologiques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins susceptibles de bé"
+    "enrichissement": "iques et traitements physiques Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins présentant une teneur en sucres supérieure ou égale à 25 grammes par litre ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en boute",
+    "degre_total_max_pct": "Les vins conditionnés ne dépassent pas, en cas d’enrichissement du moût : - le titre alcoométrique volumique total de 12,5 % pour les vins présentant une teneur en sucres supérieure ou égale à 25 grammes par litre ; -le titre alcoométrique volumique acquis de 13,5 % pour les vins élaborés par seconde fermentation en bouteille. d) - Capacité de la cuverie de vinification Tout opérat",
+    "elevage_min_mois": "intégration de la sucrosité, le temps d’élevage des vins sur lattes doit être supérieur à 9 mois Les vins brut disposant d’une teneur en sucre inférieure ou égale à 15 grammes par litre ont besoin d’un élevage sur lattes supérieur à 9 mois afin de permettre à la bulle de s’affiner, de limiter le"
    }
   },
   "mentions": {
