@@ -113,7 +113,8 @@ def appliquer_portee(champs, cahier, nom):
         f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {nom} »."))
     if 'rendements' in champs:
         valeurs = (champs['rendements'] or {}).get('valeurs') or {}
-        champs['rendements'] = dict(champs['rendements'], valeurs=lignes_de_la_denomination(valeurs, nom, cahier['recherche']))
+        champs['rendements'] = dict(champs['rendements'], lignes_propres=True,
+                                    valeurs=lignes_de_la_denomination(valeurs, nom, cahier['recherche']))
 
 
 def lignes_de_la_denomination(valeurs, nom, mere):

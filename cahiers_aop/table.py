@@ -48,9 +48,10 @@ def rendements_couleur(champs, couleur):
     out = {}
     for cle in ('rendement', 'rendement_butoir'):
         vals = rd.get(cle) or []
-        # Ligne unique : vaut pour toutes les couleurs ; pour une dénomination (lignes propres, libellés courts), seulement
-        # si elle n'en nomme aucune (Cabrières : « (Vins rouges) » ; Beaujolais-Villages : « / Vins blancs »).
-        unique = len(vals) == 1 and ((champs or {}).get('portee') != 'appellation_mere' or couleur_de(vals[0]['libelle']) is None)
+        # Ligne unique : vaut pour toutes les couleurs d'une appellation propre. Lignes propres à une dénomination
+        # (`lignes_propres`, posé par l'exporteur) : les couleurs du tableau sont celles de la mère (Chignin-Bergeron
+        # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements`.
+        unique = len(vals) == 1 and not ((champs or {}).get('rendements') or {}).get('lignes_propres')
         choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if unique else [])
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd

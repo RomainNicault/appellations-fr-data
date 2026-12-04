@@ -113,13 +113,17 @@ class PorteeMereTest(unittest.TestCase):
             {'libelle': 'Dénominations géographiques complémentaires « Chautagne », « Chignin », « Jongieux » / Vins blancs', 'hl_ha': 68.0},
             {'libelle': 'Dénomination géographique complémentaire « Chignin-Bergeron»', 'hl_ha': 67.0}],
             'rendement_butoir': [{'libelle': 'Dénomination géographique complémentaire «Chignin-Bergeron»', 'hl_ha': 72.0}]}
-        cas = [('Vin de Savoie Chignin-Bergeron', (67.0, 72.0)), ('Vin de Savoie Chignin', (68.0, None))]
-        for nom, (rend, butoir) in cas:
+        # Chignin-Bergeron : ligne propre sans couleur, gardée au détail, sans colonne chiffrée (couleurs de la mère).
+        cas = [('Vin de Savoie Chignin-Bergeron', (None, None), [67.0]), ('Vin de Savoie Chignin', (68.0, None), [68.0])]
+        for nom, (rend, butoir), detail in cas:
             with self.subTest(nom=nom):
                 champs = {'rendements': {'brut': 'x', 'valeurs': valeurs}}
                 exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Vin de Savoie'}, nom)
-                r, _ = table.rendements_couleur(champs, 'blanc')
-                self.assertEqual((r['rendement'], r['rendement_butoir']), (rend, butoir))
+                for couleur in ('blanc', 'rouge', 'rose'):
+                    r, rd = table.rendements_couleur(champs, couleur)
+                    attendu = (rend, butoir) if couleur == 'blanc' else (None, None)
+                    self.assertEqual((r['rendement'], r['rendement_butoir']), attendu)
+                    self.assertEqual([x['hl_ha'] for x in rd['rendement']], detail)
         # Ligne unique d'une couleur nommée : pas reportée sur les autres couleurs d'une dénomination.
         blancs = {'rendement': [{'libelle': 'AOC « Beaujolais » suivie de la mention « Villages » / Vins blancs', 'hl_ha': 66.0}]}
         champs = {'rendements': {'brut': 'x', 'valeurs': blancs}}
