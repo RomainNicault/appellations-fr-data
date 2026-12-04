@@ -105,7 +105,8 @@ def resume(ch):
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
 
 
-CORRECTIONS_EXTRACTION = Path(__file__).resolve().parent.parent / 'corrections' / 'extraction.csv'
+# Embarqué dans le paquet (données) : le cycle lance l'exporteur installé, sans la racine du dépôt.
+CORRECTIONS_EXTRACTION = Path(__file__).resolve().parent / 'data' / 'corrections_extraction.csv'
 CHAMPS_CORRIGEABLES = {'aire_geographique'}
 
 
@@ -121,9 +122,7 @@ def insertion_de_separateurs(ancien, nouveau):
 def lire_corrections_extraction(chemin=CORRECTIONS_EXTRACTION):
     """Lignes du registre : champs obligatoires non vides, extrait cité contenant le texte remplacé,
     insertion de séparateurs seule. Toute ligne invalide fait échouer l'export."""
-    if not Path(chemin).exists():
-        return []
-    with open(chemin, newline='') as f:
+    with open(chemin, newline='') as f:  # absent : erreur, jamais un registre vide silencieux
         lignes = list(csv.DictReader(f))
     for i, c in enumerate(lignes, 2):
         if any(not (c.get(k) or '').strip() for k in ('slug', 'champ', 'ancien', 'nouveau', 'preuve_url', 'preuve_extrait', 'date')):

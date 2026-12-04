@@ -192,7 +192,7 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
 
     def test_aire_liste_avec_virgule_manquante_dans_le_cahier(self):
-        """Erreur de saisie du cahier : corrigée par le registre corrections/extraction.csv, jamais par une règle."""
+        """Erreur de saisie du cahier : corrigée par le registre cahiers_aop/data/corrections_extraction.csv, jamais par une règle."""
         from cahiers_aop import exporter
         registre = exporter.lire_corrections_extraction()
         cas = [
@@ -219,6 +219,14 @@ class JustesseTest(unittest.TestCase):
                 signal = []
                 champs.aires(texte, corr, signal)
                 self.assertEqual(signal, ['Fleurville Fley'])
+
+    def test_registre_extraction_embarque_dans_le_paquet(self):
+        """Le cycle lance l'exporteur installé : le registre doit voyager avec les données du paquet."""
+        from cahiers_aop import DATA, exporter
+        self.assertEqual(exporter.CORRECTIONS_EXTRACTION.parent, DATA)
+        self.assertTrue(exporter.lire_corrections_extraction())
+        with self.assertRaises(OSError):
+            exporter.lire_corrections_extraction(DATA / 'absent.csv')
 
     def test_registre_extraction_exige_une_preuve_contenant_le_texte(self):
         import tempfile

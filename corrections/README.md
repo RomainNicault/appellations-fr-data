@@ -8,7 +8,7 @@ Règles : la preuve est obligatoire ; seuls les champs listés dans `cahiers_aop
 
 ## Corrections d'extraction
 
-Une ligne de `extraction.csv` corrige une erreur de saisie du cahier (virgule absente entre deux communes, par exemple) dans le texte lu par l'extracteur, avant le découpage du champ. Le texte `brut` publié reste celui du cahier ; la liste et le compte extraits restent cohérents entre eux.
+Une ligne de `cahiers_aop/data/corrections_extraction.csv` (embarqué dans le paquet, lu par l'exporteur installé) corrige une erreur de saisie du cahier (virgule absente entre deux communes, par exemple) dans le texte lu par l'extracteur, avant le découpage du champ. Le texte `brut` publié reste celui du cahier ; la liste et le compte extraits restent cohérents entre eux.
 
 Colonnes : `slug`, `champ` (`aire_geographique` seul), `ancien` (texte du cahier), `nouveau`, `preuve_url` (texte officiel), `preuve_extrait` (passage copié du texte officiel, contenant `ancien`), `date`.
 

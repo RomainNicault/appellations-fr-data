@@ -278,7 +278,7 @@ def encepagement(txt):
 
 
 def aires(txt, corrections=(), non_appliquees=None):
-    """Aire géographique (IV 1°). `corrections` : paires (ancien, nouveau) du registre corrections/extraction.csv,
+    """Aire géographique (IV 1°). `corrections` : paires (ancien, nouveau) du registre cahiers_aop/data/corrections_extraction.csv,
     appliquées au texte de l'aire seule (hors sous-zones), jamais au brut publié, et seulement si `ancien` y figure
     exactement une fois ; sinon `ancien` est ajouté à `non_appliquees`."""
     s1 = sous(txt, 1) or txt
@@ -462,7 +462,7 @@ PIED_DE_PAGE = re.compile(r'\n[ \t]*\d{1,3}[ \t]*\n(?=[ \t\n]*\f)')
 
 
 def extraire(tx_layout, noms, corrections=None, non_appliquees=None):
-    """`corrections` : {champ: [(ancien, nouveau), …]} du registre corrections/extraction.csv pour ce cahier."""
+    """`corrections` : {champ: [(ancien, nouveau), …]} du registre cahiers_aop/data/corrections_extraction.csv pour ce cahier."""
     corrections = corrections or {}
     # Numéro de page seul avant un saut de page : sinon lu comme une colonne de tableau (butoir de Touraine à 15 hl/ha).
     tx_layout = PIED_DE_PAGE.sub('\n', tx_layout)
