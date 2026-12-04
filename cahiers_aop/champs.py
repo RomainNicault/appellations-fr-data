@@ -178,18 +178,6 @@ def lignes_tableau(b):
     if not re.search(r'couleur\s+des\s+vins', b, re.I):
         return []
     debuts = [m.start() for m in LIGNE_TABLEAU.finditer(b)]
-    entete = re.search(r'couleur\s+des\s+vins\s+(?:enc[ée]pagement|c[ée]pages)', b, re.I)
-    if len(debuts) == 1 and entete and entete.end() < debuts[0]:
-        # La cellule « Vins rouges » peut suivre le premier rôle, entre principal et accessoires.
-        debut = debuts[0]
-        avant, apres = b[entete.end():debut], b[debut:]
-        blancs = list(ETIQUETTE_COULEUR.finditer(avant))
-        suite = list(ETIQUETTE_COULEUR.finditer(apres))
-        if (len(blancs) == 1 and len(suite) == 2 and couleurs(blancs[0][1])['couleurs'] == ['blanc']
-                and couleurs(suite[0][1])['couleurs'] == ['rouge'] and couleurs(suite[1][1])['couleurs'] == ['rose']):
-            return [(['blanc'], avant[blancs[0].end():]),
-                    (['rouge'], apres[:suite[0].start()] + ' ' + apres[suite[0].end():suite[1].start()]),
-                    (['rose'], apres[suite[1].end():])]
     if len(debuts) < 2:
         return []
     out = []
@@ -202,6 +190,36 @@ def lignes_tableau(b):
         if not teintes:
             return []
         out.append((teintes, ligne[:etiquettes[0].start()] + ' ' + ligne[etiquettes[0].end():]))
+    return out
+
+
+def tableau_cellules(txt):
+    """Lit des cellules séparées par des lignes vides, sans deviner après aplatissement."""
+    entete = re.search(r'^ *COULEUR DES VINS {3,}(?:ENC[ÉE]PAGEMENT|C[ÉE]PAGES) *$', txt, re.I | re.M)
+    if not entete:
+        return []
+    lignes = txt[entete.end():].strip('\n').split('\n')
+    blocs = re.split(r'\n[ \t]*\n', '\n'.join(lignes).rstrip())
+    if len(blocs) != 3:
+        return []
+    out = []
+    for bloc in blocs:
+        etiquettes = list(re.finditer(r'^ *(Vins? (?:blancs?|rouges?|ros[ée]s?)) {3,}(\S.*)$', bloc, re.M | re.I))
+        if len(etiquettes) != 1:
+            return []
+        etiquette = etiquettes[0]
+        colonne = etiquette.start(2) - etiquette.start()
+        autres = (bloc[:etiquette.start()] + bloc[etiquette.end():]).splitlines()
+        if any(l.strip() and not l.startswith(' ' * colonne) for l in autres):
+            return []
+        contenu = plat(bloc[:etiquette.start()] + etiquette[2] + bloc[etiquette.end():])
+        roles = roles_cepages(contenu)
+        if not roles:
+            return []
+        out.append(dict(contexte=contenu[:200], couleurs=couleurs(etiquette[1])['couleurs'],
+                        sans_role_explicite='cepages' in roles, **roles))
+    if sorted(b['couleurs'] for b in out) != [['blanc'], ['rose'], ['rouge']]:
+        return []
     return out
 
 
@@ -229,6 +247,8 @@ def roles_cepages(b):
 
 def encepagement(txt):
     s1 = sous(txt, 1) or txt
+    if cellules := tableau_cellules(s1):
+        return cellules
     p = plat(s1)
     blocs = re.split(r'\s(?=[a-h]\)\s*[-–]?\s)', p)
     out = []
