@@ -104,6 +104,16 @@ def lignes_classeur(path):
         yield numero, str(code).rstrip(), str(nom), _valeur(ha, path, code), _valeur(hl, path, code)
 
 
+def _json_lignes(document):
+    """JSON valide, une ligne Douanes par ligne de texte : diff lisible d'une republication."""
+    blocs = []
+    for annee, campagne in document['campagnes'].items():
+        lignes = ',\n'.join('    ' + json.dumps(ligne, ensure_ascii=False) for ligne in campagne['lignes'])
+        blocs.append(f'  {json.dumps(annee)}: {{"url": {json.dumps(campagne["url"])}, '
+                     f'"sha256": {json.dumps(campagne["sha256"])}, "lignes": [\n{lignes}\n  ]}}')
+    return f'{{"source": {json.dumps(document["source"])}, "campagnes": {{\n' + ',\n'.join(blocs) + '\n}}\n'
+
+
 def extraire(cache):
     """Télécharge les classeurs absents du cache, vérifie leur empreinte, écrit data/douanes_lignes.json."""
     cache = Path(cache)
@@ -119,7 +129,7 @@ def extraire(cache):
             raise ValueError(f'{path}: empreinte différente de la référence ; classeur republié, vérifier avant de remplacer')
         document['campagnes'][str(annee)] = {'url': url, 'sha256': empreinte,
                                              'lignes': [list(ligne) for ligne in lignes_classeur(path)]}
-    LIGNES.write_text(json.dumps(document, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
+    LIGNES.write_text(_json_lignes(document), encoding='utf-8')
     return {annee: len(c['lignes']) for annee, c in document['campagnes'].items()}
 
 
