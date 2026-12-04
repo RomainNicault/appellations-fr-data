@@ -11,6 +11,10 @@ license = { text = "Licence Ouverte 2.0 (Etalab)" }
 requires-python = ">=3.10"
 dependencies = ["lxml"]
 
+[project.optional-dependencies]
+# Lecture des classeurs Douanes (python -m cahiers_aop.mesures extraire) seulement.
+extraction = ["xlrd", "openpyxl"]
+
 [project.scripts]
 cahiers-aop = "cahiers_aop.cli:main"
 

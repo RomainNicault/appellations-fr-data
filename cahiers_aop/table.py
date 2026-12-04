@@ -87,7 +87,7 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
                     r = role if role == 'sous_convention' or not melees else None
                     out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=r, couleur_baie=c.get('couleur_baie'))
     ordinaires = [c for c in out.values() if c['role'] != 'sous_convention']
-    if not melees and len(ordinaires) == 1 and ordinaires[0]['role'] is None:
+    if not melees and not any(b.get('sans_role_explicite') for b in retenus) and len(ordinaires) == 1 and ordinaires[0]['role'] is None:
         ordinaires[0]['role'] = 'unique'
     return sorted(out.values(), key=lambda c: (c['nom'], c['couleur_baie'] or ''))
 

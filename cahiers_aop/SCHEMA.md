@@ -14,7 +14,7 @@ Source unique : Bulletin officiel du ministère de l'Agriculture (BO Agri). PDF 
 | `motif_code`, `motif` | Pour `a_verifier` : `pno_en_tete`, `pdf_inexploitable`. Pour `manquant` : `hors_aop`, `mention`, `passe2_non_executee`, `passe2_sans_titre`. |
 | `cahier.methode` | `passe1_objet_bo` (OBJET de la liste BO nommant l'appellation) `passe2_titre_pdf` (titre ou chapitre I du PDF) ou `source_hors_bo` (copie tierce déclarée dans `data/hors-bo.jsonl`, avec `source` et `fichier` ; texte éventuellement issu d'un OCR). |
 | `cahier.recherche`, `cahier.via` | Terme cherché ; `nom` ou `mere` (appellation mère d'une dénomination complémentaire). |
-| `cahier.bo_uuid`, `page_url`, `pdf_url` | Document BO retenu. |
+| `cahier.bo_uuid`, `page_url`, `pdf_url` | Acte retenu et URL du PDF effectivement lu. Si le téléchargement BO est inexploitable, le registre peut fournir une copie PDF : même identifiant BO, même date d’homologation, titre concordant et empreinte vérifiée. `page_url` conserve alors la fiche BO ; `pdf_url` pointe vers la copie. |
 | `cahier.type_bo`, `date_bo`, `objet`, `groupe` | Type BO (« Cahier des charges », parfois « Avis »), date BO, OBJET, cahier groupé. |
 | `cahier.acte` | `date` (homologation), `date_source` (`legifrance_ou_objet`, `titre_pdf` ou `date_bo` par défaut ; `date` peut être nul, l'index prend alors la date BO), liens `legifrance`. |
 | `cahier.nom_en_tete_pdf`, `pno_en_tete_pdf` | Contrôles du PDF : nom en tête ; mention de procédure nationale d'opposition. |
