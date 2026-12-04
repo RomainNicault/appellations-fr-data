@@ -317,8 +317,9 @@ def _f(x):
 # « Dénomination » commence une entrée seulement avec sa majuscule : « dénominations … » en minuscule continue
 # l'en-tête précédent (Bourgogne : « … à l'exception des / dénominations géographiques complémentaires … »).
 DEBUT = re.compile(r'^(?:Vins?\b|AOC\b|AOP\b|Mention\b|(?-i:D)[ée]nomination|Appellation|Les vins|Mo[ûu]ts|Pour les vins)', re.I)
-# Alinéa qui suit le tableau (« b) - Pour les vignes présentant… ») : fin du tableau, jusqu'au tableau suivant.
-APRES_TABLEAU = re.compile(r'^\s*[b-z]\)\s*[-–]\s*(?:Pour|Le|La|Les|Dans|En|Sur)\b')
+# Alinéa en début de ligne après le tableau (« b) - Pour les vignes présentant… ») : fin du tableau, jusqu’au
+# tableau suivant ; un alinéa indenté dans une cellule (Savoie : « c) - En l’absence… ») n’y met pas fin.
+APRES_TABLEAU = re.compile(r'^\s{0,2}[b-z]\)\s*[-–]\s*(?:Pour|Le|La|Les|Dans|En|Sur)\b')
 
 
 def table(s):
