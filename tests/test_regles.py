@@ -118,13 +118,46 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
 
     def test_aire_liste_avec_virgule_manquante_dans_le_cahier(self):
+        """Erreur de saisie du cahier : corrigée par le registre corrections/extraction.csv, jamais par une règle."""
+        from cahiers_aop import exporter
+        registre = exporter.lire_corrections_extraction()
         cas = [
-            ('Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet', ['Rousset', 'Saint-Antonin-sur-Bayon', 'Simiane-Collongue', 'Le Tholonet']),
-            ('Étrigny, Fleurville Fley, Fontaines', ['Étrigny', 'Fleurville', 'Fley', 'Fontaines']),
+            ('cotes-de-provence', 'Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet',
+             ['Rousset', 'Saint-Antonin-sur-Bayon', 'Simiane-Collongue', 'Le Tholonet']),
+            ('cremant-de-bourgogne', 'Étrigny, Fleurville Fley, Fontaines', ['Étrigny', 'Fleurville', 'Fley', 'Fontaines']),
         ]
-        for liste, attendues in cas:
-            with self.subTest(liste=liste):
-                self.assertEqual(champs.aires('1°- Aire géographique Communes suivantes : ' + liste)['communes'], attendues)
+        for slug, liste, attendues in cas:
+            with self.subTest(slug=slug):
+                texte = '1°- Aire géographique Communes suivantes : ' + liste
+                self.assertEqual(len(champs.aires(texte)['communes']), len(attendues) - 1)
+                corr = exporter.corrections_pour(registre, slug, '')['aire_geographique']
+                self.assertEqual(champs.aires(texte, corr)['communes'], attendues)
+        # Dénomination qui lit le cahier de sa mère : même document, même correction.
+        url = next(c['preuve_url'] for c in registre if c['slug'] == 'cotes-de-provence')
+        self.assertIn('aire_geographique', exporter.corrections_pour(registre, 'cotes-de-provence-la-londe', url))
+        self.assertEqual(exporter.corrections_pour(registre, 'bandol', 'https://autre'), {})
+
+    def test_registre_extraction_exige_une_preuve_contenant_le_texte(self):
+        import tempfile
+        from pathlib import Path
+        from cahiers_aop import exporter
+        entete = 'slug,champ,ancien,nouveau,preuve_url,preuve_extrait,date\n'
+        for ligne in ('x,aire_geographique,A B,"A, B",https://bo.example/x,"C, D",2026-12-04\n',
+                      'x,aire_geographique,A B,"A, B",,"A B",2026-12-04\n',
+                      'x,cepages,A B,"A, B",https://bo.example/x,"A B",2026-12-04\n'):
+            with self.subTest(ligne=ligne), tempfile.TemporaryDirectory() as d:
+                chemin = Path(d) / 'extraction.csv'
+                chemin.write_text(entete + ligne)
+                with self.assertRaises(ValueError):
+                    exporter.lire_corrections_extraction(chemin)
+
+    def test_aire_entete_et_pied_de_page_intercales(self):
+        texte = ('1°- Aire géographique Département de la Corse-du-Sud : Arbellara, Arbori, '
+                 'AOC « Vin de Corse » ou « Corse » Arro, Bastelicaccia, Calcatoggio, '
+                 'Publié au BO-AGRI le 12 décembre 2019 Casaglione, Casalabriva, '
+                 'Publié au BO AGRI du 25/01/24 Cauro.')
+        self.assertEqual(champs.aires(texte)['communes'],
+                         ['Arbellara', 'Arbori', 'Arro', 'Bastelicaccia', 'Calcatoggio', 'Casaglione', 'Casalabriva', 'Cauro'])
 
     def test_cepages_prefixes_empiles(self):
         liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')

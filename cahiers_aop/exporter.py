@@ -65,6 +65,34 @@ def resume(ch):
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
 
 
+CORRECTIONS_EXTRACTION = Path(__file__).resolve().parent.parent / 'corrections' / 'extraction.csv'
+CHAMPS_CORRIGEABLES = {'aire_geographique'}
+
+
+def lire_corrections_extraction(chemin=CORRECTIONS_EXTRACTION):
+    """Lignes du registre ; preuve obligatoire, l'extrait cité contient le texte remplacé."""
+    if not Path(chemin).exists():
+        return []
+    with open(chemin, newline='') as f:
+        lignes = list(csv.DictReader(f))
+    for i, c in enumerate(lignes, 2):
+        if c['champ'] not in CHAMPS_CORRIGEABLES:
+            raise ValueError(f'{chemin}:{i} : champ non corrigeable {c["champ"]!r}')
+        if not c['preuve_url'].startswith('https://') or c['ancien'] not in c['preuve_extrait'] or not c['nouveau']:
+            raise ValueError(f'{chemin}:{i} : preuve absente ou extrait sans le texte remplacé')
+    return lignes
+
+
+def corrections_pour(registre, slug, pdf_url):
+    """{champ: [(ancien, nouveau), …]} du cahier lu : ligne de l'appellation, ou du même document
+    (dénominations qui lisent le cahier de leur appellation mère)."""
+    out = {}
+    for c in registre:
+        if c['slug'] == slug or c['preuve_url'] == pdf_url:
+            out.setdefault(c['champ'], []).append((c['ancien'], c['nouveau']))
+    return out
+
+
 def motif_manquant(slug, p2):
     if slug in HORS_AOP:
         return 'hors_aop', 'Produit hors AOP viticole (cidre, poiré, pommeau ou IGP) : pas de cahier AOP au BO.'
@@ -91,6 +119,7 @@ def main():
     p2 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe2.jsonl'))} if (BOT / 'passe2.jsonl').exists() else {}
     hb_path = donnee('hors-bo.jsonl')
     hb = {r['slug']: r for r in map(json.loads, hb_path.read_text().splitlines()) if (ROOT / r['fichier']).exists()} if hb_path.exists() else {}
+    corr_ext = lire_corrections_extraction()
     rows = []
     for slug in sorted(ident):
         j, r1, r2 = ident[slug], p1[slug], p2.get(slug)
@@ -132,7 +161,11 @@ def main():
                 lay = corrige(subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(lay_src), '-'],
                                              capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'),
                               hb[slug].get('corrections_ocr') if cahier['methode'] == 'source_hors_bo' else None)
-                champs = CHM.extraire(lay, [j['nom'], cahier['recherche']])
+                corr = corrections_pour(corr_ext, slug, cahier['pdf_url'])
+                for anc, _ in (x for v in corr.values() for x in v):
+                    if anc not in CHM.plat(lay):
+                        print(f'correction d’extraction inutile ({slug}) : {anc!r} absent du cahier')
+                champs = CHM.extraire(lay, [j['nom'], cahier['recherche']], corr)
                 if cahier.get('via') == 'mere':
                     # Dénomination complémentaire : les champs décrivent le cahier de l'appellation mère entier.
                     champs.update(portee='appellation_mere', avertissement=(

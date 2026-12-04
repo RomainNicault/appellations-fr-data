@@ -245,10 +245,14 @@ def encepagement(txt):
     return out
 
 
-def aires(txt):
+def aires(txt, corrections=()):
+    """Aire géographique (IV 1°). `corrections` : paires (ancien, nouveau) du registre corrections/extraction.csv,
+    appliquées au texte lu, jamais au brut publié (erreur de saisie du cahier, preuve citée au registre)."""
     s1 = sous(txt, 1) or txt
     # Recoller les coupures de ligne (« Corcoué- sur-Logne ») ; « (partie) » marque une commune partielle.
     p = re.sub(r'(\w)- (\w)', r'\1-\2', plat(s1))
+    for ancien, nouveau in corrections:
+        p = p.replace(ancien, nouveau)
     # Aire parcellaire et aire de proximité immédiate : hors de l'aire géographique comptée (Moselle : 7 communes de proximité).
     fin = re.search(r'(?:^|\s)(?:\d\s*[°.]\s*[-–]?\s*)?Aire\s+(?:de\s+proximit[ée]|parcellaire)', p)
     if fin:
@@ -264,11 +268,11 @@ def aires(txt):
     # « Kaysersberg Vignoble pour le seul territoire des communes déléguées de Kientzheim et de Sigolsheim » : la commune seule.
     p = re.sub(r"\s+pour\s+(?:le\s+seul|la\s+seule|la\s+partie|une\s+partie)\b[^.;:,]*", '', p)
     p = re.sub(r"\s*\ben\s+partie\b(?=\s*[,;.]|\s+et\s|$)", '', p)
-    # Deux virgules absentes des textes homologués : Côtes de Provence, IV 1° a), et Crémant de Bourgogne, IV 1° a).
-    p = p.replace('Saint-Antonin-sur-Bayon Simiane-Collongue', 'Saint-Antonin-sur-Bayon, Simiane-Collongue')
-    p = p.replace('Fleurville Fley', 'Fleurville, Fley')
-    # Pied de page du BO intercalé dans une liste (« Publié au BO Agri du MAASA le 11 décembre 2025 Le Pallet »).
-    p = re.sub(r"(?:\d+\s*/\s*\d+\s+)?Publi[ée]\s+au\s+BO(?:[-\s]+agri)?\s+du\s+[A-Z]+\s+(?:le|du)\s+(?:\d{1,2}(?:er)?\s+\w+\s+\d{4}|\d{1,2}/\d{1,2}/\d{2,4})\s*", '', p, flags=re.I)
+    # Pied de page du BO intercalé dans une liste : « Publié au BO Agri du MAASA le 11 décembre 2025 Le Pallet »,
+    # « Publié au BO-AGRI le 12 décembre 2019 Casaglione », « Publié au BO AGRI du 25/01/24 Villedieu ».
+    p = re.sub(r"(?:\d+\s*/\s*\d+\s+)?Publi[ée]\s+au\s+BO(?:[-\s]+agri)?(?:\s+du\s+[A-Z]{3,6})?\s+(?:le|du)\s+(?:\d{1,2}(?:er)?\s+\w+\s+\d{4}|\d{1,2}/\d{1,2}/\d{2,4})\s*", '', p, flags=re.I)
+    # En-tête de page intercalé dans une liste (Vin de Corse : « Arbori, AOC « Vin de Corse » ou « Corse » Arro, »).
+    p = re.sub(r"\bAOC\s+«[^»]{1,60}»(?:\s+ou\s+«[^»]{1,60}»)*\s+(?=[A-ZÉÈÎÂ][\w’'\- ]{0,60}?(?:\s*[,;.]|\s+et\s))", '', p)
     deps = re.findall(r'(?i:d[ée]partements?)\s+(?:de\s+la\s+|de\s+l.|du\s+|des\s+|de\s+)([A-ZÉÈ][\w’\'\-]+(?:[ -](?:et-|de-|du-|sur-)?[A-ZÉÈ][\w’\'\-]+)*)', p)
     if renvoi:
         return dict(departements=sorted(set(deps)), communes=[], n_communes=None, renvoi=renvoi[0])
@@ -421,7 +425,9 @@ def mentions(seg):
 PIED_DE_PAGE = re.compile(r'\n[ \t]*\d{1,3}[ \t]*\n(?=[ \t\n]*\f)')
 
 
-def extraire(tx_layout, noms):
+def extraire(tx_layout, noms, corrections=None):
+    """`corrections` : {champ: [(ancien, nouveau), …]} du registre corrections/extraction.csv pour ce cahier."""
+    corrections = corrections or {}
     # Numéro de page seul avant un saut de page : sinon lu comme une colonne de tableau (butoir de Touraine à 15 hl/ha).
     tx_layout = PIED_DE_PAGE.sub('\n', tx_layout)
     seg, mode = segment(tx_layout, noms)
@@ -432,7 +438,7 @@ def extraire(tx_layout, noms):
     if 'couleur' in s:
         out['couleurs_types'] = dict(valeurs=couleurs(s['couleur']), brut=plat(s['couleur'])[:3000])
     if 'aires' in s:
-        out['aire_geographique'] = dict(valeurs=aires(s['aires']), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
+        out['aire_geographique'] = dict(valeurs=aires(s['aires'], corrections.get('aire_geographique', ())), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
     if 'encepagement' in s:
         out['encepagement'] = dict(valeurs=encepagement(s['encepagement']), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
     if 'rendements' in s:
