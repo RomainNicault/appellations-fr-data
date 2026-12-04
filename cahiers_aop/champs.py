@@ -51,7 +51,7 @@ def sections(seg):
     for i, m in enumerate(hits):
         fin = hits[i + 1].start() if i + 1 < len(hits) else len(ch1)
         titre = n(m[2])
-        key = ('couleur' if titre.startswith('couleur') else 'aires' if titre.startswith('aire') else
+        key = ('couleur' if titre.startswith(('couleur', 'types de produit', 'type de produit')) else 'aires' if titre.startswith('aire') else
                'encepagement' if titre.startswith('encepagement') else 'rendements' if titre.startswith('rendement') else None)
         if key and key not in out:
             out[key] = ch1[m.end():fin]
@@ -193,6 +193,36 @@ def lignes_tableau(b):
     return out
 
 
+def tableau_cellules(txt):
+    """Lit des cellules séparées par des lignes vides, sans deviner après aplatissement."""
+    entete = re.search(r'^ *COULEUR DES VINS {3,}(?:ENC[ÉE]PAGEMENT|C[ÉE]PAGES) *$', txt, re.I | re.M)
+    if not entete:
+        return []
+    lignes = txt[entete.end():].strip('\n').split('\n')
+    blocs = re.split(r'\n[ \t]*\n', '\n'.join(lignes).rstrip())
+    if len(blocs) != 3:
+        return []
+    out = []
+    for bloc in blocs:
+        etiquettes = list(re.finditer(r'^ *(Vins? (?:blancs?|rouges?|ros[ée]s?)) {3,}(\S.*)$', bloc, re.M | re.I))
+        if len(etiquettes) != 1:
+            return []
+        etiquette = etiquettes[0]
+        colonne = etiquette.start(2) - etiquette.start()
+        autres = (bloc[:etiquette.start()] + bloc[etiquette.end():]).splitlines()
+        if any(l.strip() and not l.startswith(' ' * colonne) for l in autres):
+            return []
+        contenu = plat(bloc[:etiquette.start()] + etiquette[2] + bloc[etiquette.end():])
+        roles = roles_cepages(contenu)
+        if not roles:
+            return []
+        out.append(dict(contexte=contenu[:200], couleurs=couleurs(etiquette[1])['couleurs'],
+                        sans_role_explicite='cepages' in roles, **roles))
+    if sorted(b['couleurs'] for b in out) != [['blanc'], ['rose'], ['rouge']]:
+        return []
+    return out
+
+
 def roles_cepages(b):
     """Cépages d'un bloc par rôle ; les variétés admises sous convention forment le rôle `sous_convention`."""
     roles, conv = {}, []
@@ -217,6 +247,8 @@ def roles_cepages(b):
 
 def encepagement(txt):
     s1 = sous(txt, 1) or txt
+    if cellules := tableau_cellules(s1):
+        return cellules
     p = plat(s1)
     blocs = re.split(r'\s(?=[a-h]\)\s*[-–]?\s)', p)
     out = []

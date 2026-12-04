@@ -19,10 +19,11 @@ last = [0.0]
 FRAIS = [False]
 
 
-def get(url):
+def get(url, force=False):
+    """Réponse en cache, sauf rafraîchissement (pages de recherche) ou `force` ; un échec forcé garde le cache."""
     CACHE.mkdir(parents=True, exist_ok=True)
     p = CACHE / hashlib.sha256(url.encode()).hexdigest()[:24]
-    if p.exists() and not (FRAIS[0] and not url.endswith('/telechargement')):
+    if p.exists() and not force and not (FRAIS[0] and not url.endswith('/telechargement')):
         return p.read_bytes()
     time.sleep(max(0, 3 - (time.monotonic() - last[0])))
     last[0] = time.monotonic()
@@ -31,7 +32,7 @@ def get(url):
                         '-A', 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36',
                         '-H', 'Accept: */*', '-H', 'Accept-Language: fr-FR,fr;q=0.9', url], capture_output=True)
     if r.returncode != 0:
-        return None
+        return p.read_bytes() if force and p.exists() else None
     p.write_bytes(r.stdout)
     return r.stdout
 
@@ -120,12 +121,33 @@ def pick(nom, items):
     return cands
 
 
+def pno_en_tete(texte, date_acte):
+    """Garde le signal PNO sauf si le titre a déjà donné la même homologation avant le chapitre Ier."""
+    tete = texte[:4000]
+    motif = 'procedure nationale d opposition'
+    if motif not in n(tete):
+        return False
+    page_un = tete.split('\f', 1)[0]
+    if motif in n(page_un):
+        return True
+    chapitres = re.split(r'\bchapitre\s+(?:i\s*er|1\s*er|premier)\b', page_un, maxsplit=1, flags=re.I)
+    if len(chapitres) != 2:
+        return True
+    ouverture = chapitres[0]
+    homologation = re.search(r'\bhomologu[ée]e?\s+par\s+(?:l[’\']\s*)?(?:arr[êe]t[ée]|d[ée]cret)\b[^\n\f]{0,100}', ouverture, re.I)
+    return not (homologation and date_acte and date_fr(homologation[0]) == date_acte)
+
+
 def check_pdf(c, nom):
     b = get(c['url'] + '/telechargement')
+    if b and not b.startswith(b'%PDF-') and FRAIS[0]:
+        # Document officiel non PDF (Word des deux Pouilly) : retesté à chaque rafraîchissement, pour que le PDF
+        # officiel republié à la même adresse reprenne la priorité sur la copie de repli (hors-bo.jsonl, repli_bo).
+        b = get(c['url'] + '/telechargement', force=True)
     if not b or not b.startswith(b'%PDF-'):
         return dict(pdf=False)
     tx = subprocess.run(['pdftotext', '-l', '3', '-enc', 'UTF-8', '-', '-'], input=b, capture_output=True, timeout=30).stdout.decode('utf-8', 'replace')
     head = n(tx[:4000])
     return dict(pdf=True, sha256=hashlib.sha256(b).hexdigest(), taille=len(b),
                 nom_en_tete=any(t in head for t in names_of(nom)),
-                pno_en_tete='procedure nationale d opposition' in head)
+                pno_en_tete=pno_en_tete(tx, c.get('act_date')))

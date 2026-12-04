@@ -9,6 +9,7 @@ Les fichiers de `export/` sont **générés**. Ne les modifiez pas à la main : 
 | Vous voulez corriger | Où |
 |---|---|
 | une règle d'extraction (communes, cépages, rendements, densité, degré, taille...) | `cahiers_aop/champs.py` |
+| une mesure Douanes (surface, volumes par couleur) ou son rattachement | `cahiers_aop/mesures.py`, codes `douanes` de `cahiers_aop/data/appellations.json` |
 | le choix du cahier retenu pour une appellation | `cahiers_aop/bo.py`, `passe1.py`, `passe2.py` |
 | une source hors Bulletin officiel (copie tierce d'un cahier introuvable) | `cahiers_aop/data/hors-bo.jsonl` |
 | la liste ou l'identité des appellations | `cahiers_aop/data/appellations.json` |

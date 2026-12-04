@@ -1,7 +1,7 @@
 """Cas témoins de l'extraction des règles de production : extrait de cahier, valeurs attendues."""
 import unittest
 
-from cahiers_aop import champs
+from cahiers_aop import bo, champs
 
 CAHIER = """CHAPITRE Ier
 I. - Nom de l'appellation
@@ -17,6 +17,15 @@ CHAPITRE II
 
 
 class RegleTest(unittest.TestCase):
+    def test_section_types_sans_titre_couleur(self):
+        for rubrique, attendu in [
+            ('II – Types de produit\nL’appellation est réservée aux vins mousseux blancs ou rosés.', {'blanc': ['mousseux'], 'rose': ['mousseux']}),
+            ('III – Types de produit\nLes appellations sont réservées aux vins blancs et rouges tranquilles.', {'blanc': ['tranquille'], 'rouge': ['tranquille']}),
+        ]:
+            with self.subTest(rubrique=rubrique):
+                donnees = champs.extraire('CHAPITRE Ier\nI - Nom de l’appellation\nTémoin\n' + rubrique + '\nIV – Aires géographiques\n', ['Témoin'])
+                self.assertEqual(donnees.get('couleurs_types', {}).get('valeurs', {}).get('types_par_couleur'), attendu)
+
     def test_pommard(self):
         v = champs.regles(CAHIER)['valeurs']
         self.assertEqual(v['densite_min_pieds_ha'], 9000)
@@ -72,6 +81,71 @@ class RegleTest(unittest.TestCase):
 
 class JustesseTest(unittest.TestCase):
     """Défauts relevés à la relecture du 01/12/2026 (30 cahiers) : un cas témoin par cause."""
+
+    def test_copie_du_meme_acte_si_le_document_bo_est_illisible(self):
+        from cahiers_aop import exporter
+
+        document = {'via': 'nom', 'bo_uuid': 'cahier', 'recherche': 'Pouilly-Loché',
+                    'acte': {'date': '2024-11-18', 'date_source': 'legifrance_ou_objet'}}
+        copie = {'bo_uuid': 'cahier', 'date': '2024-11-18', 'sha256': 'empreinte'}
+        texte = ('Cahier des charges de l’appellation d’origine protégée « POUILLY-LOCHÉ » '
+                 'homologué par l’arrêté du 18 novembre 2024.')
+        info = {'sha256': 'empreinte'}
+        self.assertTrue(exporter.admettre_copie_bo(document, copie, None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, {'sha256': 'original'}, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, dict(copie, date='2011-12-06'), None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, dict(copie, bo_uuid='autre'), None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, {'sha256': 'autre'}, texte))
+        self.assertFalse(exporter.admettre_copie_bo(dict(document, via='mere'), copie, None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('LOCHÉ', 'VINZELLES')))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('2024', '2023')))
+        # Nom cité dans le corps sous le titre d'un autre cahier : refusé.
+        autre = ('Cahier des charges de l’appellation d’origine protégée « POUILLY-FUISSÉ » homologué par l’arrêté '
+                 'du 18 novembre 2024. Communes voisines de Pouilly-Loché.')
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, autre))
+
+    def test_document_bo_non_pdf_reteste_au_rafraichissement(self):
+        """Le Word officiel en cache ne fige pas la copie de repli : un PDF republié à la même URL reprend la priorité."""
+        import tempfile
+        from pathlib import Path
+        from types import SimpleNamespace
+        from unittest import mock
+        url = 'https://info.agriculture.gouv.fr/boagri/document_administratif-x'
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(bo, 'CACHE', Path(d)), \
+                mock.patch.object(bo.time, 'sleep'), mock.patch.object(bo, 'FRAIS', [True]):
+            cache = Path(d) / bo.hashlib.sha256((url + '/telechargement').encode()).hexdigest()[:24]
+            cache.write_bytes(b'PK\x03\x04 word')
+            appels = []
+
+            def run(cmd, **kw):
+                appels.append(cmd[0])
+                if cmd[0] == 'curl':
+                    return SimpleNamespace(returncode=0, stdout=b'%PDF-1.4 officiel')
+                return SimpleNamespace(returncode=0, stdout='Cahier des charges « Pouilly-Loché »'.encode())
+
+            with mock.patch.object(bo.subprocess, 'run', run):
+                r = bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')
+            self.assertEqual(appels.count('curl'), 1)
+            self.assertTrue(r['pdf'])
+            self.assertTrue(cache.read_bytes().startswith(b'%PDF-'))
+            # Échec du nouvel essai : le cache est conservé, sans PDF inventé.
+            cache.write_bytes(b'PK\x03\x04 word')
+            with mock.patch.object(bo.subprocess, 'run', lambda cmd, **kw: SimpleNamespace(returncode=22, stdout=b'')):
+                self.assertFalse(bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')['pdf'])
+            self.assertEqual(cache.read_bytes(), b'PK\x03\x04 word')
+            # Sans rafraîchissement, aucun appel réseau.
+            with mock.patch.object(bo, 'FRAIS', [False]), mock.patch.object(bo.subprocess, 'run', run):
+                appels.clear()
+                bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')
+            self.assertEqual(appels, [])
+
+    def test_pno_et_entete_residuelle_apres_homologation(self):
+        homologation = 'Cahier des charges « Beaumes de Venise »\nHomologué par arrêté du 5 février 2021\nCHAPITRE Ier\n'
+        pno = 'Procédure nationale d’opposition suite à l’avis du Comité national\n'
+        self.assertFalse(bo.pno_en_tete(homologation + '\f' + pno, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(pno + homologation, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(homologation + pno, '2021-02-05'))
+        self.assertTrue(bo.pno_en_tete(homologation + '\f' + pno, '2026-02-05'))
 
     def test_communes_sans_aire_de_proximite(self):
         # Moselle : 18 communes ; les 7 de l'aire de proximité immédiate ne comptent pas.
@@ -189,6 +263,24 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual([c['nom'] for c in blocs['blanc']['accessoires']], ['bourboulenc', 'pascal'])
         self.assertEqual([c['nom'] for c in blocs['rose']['accessoires']], ['barbaroux', 'clairette', 'terret noir'])
         self.assertEqual([c['nom'] for c in blocs['rouge']['accessoires']], ['barbaroux', 'carignan', 'terret noir'])
+
+    def test_tableau_encepagement_avec_listes_sans_role(self):
+        txt = ('1°- Encépagement\nLes vins sont issus des cépages suivants :\nCOULEUR DES VINS                    ENCEPAGEMENT\n\n'
+               ' Vins blancs                         Sauvignon B, sauvignon gris G.\n\n'
+               '                                     - Cépage principal : cabernet franc N.\n'
+               ' Vins rouges                         - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N.\n\n'
+               ' Vins rosés                          Cabernet franc N, gamay N, pinot noir N.')
+        blocs = {b['couleurs'][0]: b for b in champs.encepagement(txt)}
+        self.assertEqual([c['nom'] for c in blocs['blanc']['cepages']], ['sauvignon', 'sauvignon gris'])
+        self.assertEqual([c['nom'] for c in blocs['rouge']['principaux']], ['cabernet franc'])
+        self.assertEqual([c['nom'] for c in blocs['rose']['cepages']], ['cabernet franc', 'gamay', 'pinot noir'])
+        ambigu = champs.plat(txt).replace('- Cépage principal : cabernet franc N.', '- Cépage principal : sauvignon B.')
+        for bloc in champs.encepagement(ambigu):
+            self.assertFalse(bloc['couleurs'] == ['rouge'] and bloc.get('principaux'), bloc)
+
+        from cahiers_aop import table
+        rec = {'encepagement': {'valeurs': champs.encepagement(txt.replace('Sauvignon B, sauvignon gris G.', 'Sauvignon B.'))}}
+        self.assertEqual(table.cepages_roles_couleur(rec, 'blanc'), [{'nom': 'sauvignon', 'couleur_baie': 'B', 'role': None}])
 
     def test_cepage_sous_convention_dans_une_liste(self):
         """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
