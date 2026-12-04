@@ -159,6 +159,102 @@ class JustesseTest(unittest.TestCase):
         txt = "1°- Aire géographique Le territoire des communes suivantes : - Département de la Haute-Garonne : Bellesserre, le Burgaud, Lagraulet-Saint-Nicolas ; - Département de Tarn-et-Garonne : Beaupuy, Belbèse."
         self.assertEqual(champs.aires(txt)['n_communes'], 5)
 
+    def test_aire_communes_et_non_territoires_ou_sous_zones(self):
+        cas = [
+            ('Bellet', 'Les vins sont élaborés sur une partie du territoire de la commune de Nice dans le département des Alpes-Maritimes, au sein des lieudits suivants : « Candau », « Crémat ».', ['Nice']),
+            ('Saint-Georges-Saint-Émilion', 'Les vins sont élaborés sur la partie du territoire de la commune de Montagne, dans le département de la Gironde, constituée par les sections cadastrales 410A1, 410A2.', ['Montagne']),
+            ('Graves', 'Les vins sont élaborés sur le territoire des communes suivantes : Arbanats, Virelade, et sur une partie du territoire de la commune de Coimères correspondant à la section A du cadastre.', ['Arbanats', 'Virelade', 'Coimères']),
+            ('Crémant de Bourgogne', 'a) - Les raisins sont récoltés dans les communes suivantes : - Département de la Côte-d’Or : Arcenant, Beaune. b) - Autres communes pour la vinification : - Département de la Côte-d’Or : Châtillon-sur-Seine. c) - Pour l’application des conditions de production particulières telles que définies aux rubriques VI et VIII, les communes suivantes constituent les Hautes Côtes : - Département de Côte d’Or : Arcenant, Beaune.', ['Arcenant', 'Beaune', 'Châtillon-sur-Seine']),
+        ]
+        for nom, texte, attendues in cas:
+            with self.subTest(nom=nom):
+                v = champs.aires('1°- Aire géographique ' + texte)
+                self.assertCountEqual(v['communes'], attendues)
+                self.assertEqual(v['n_communes'], len(attendues))
+
+    def test_aire_renvoi_et_homonymes(self):
+        renvoi = '1°- Aire géographique Les vins sont produits dans les territoires délimités par l’article 17 de la loi du 6 mai 1919. Exceptions : Corfélix, Corrobert.'
+        self.assertIsNone(champs.aires(renvoi)['n_communes'])
+        texte = ('1°- Aire géographique - Département de l’Aude : Aigues-Vives, Laure-Minervois. '
+                 '- Département de l’Hérault : Aigues-Vives, Minerve ; - Communes retenues en partie : Minerve. '
+                 'b) - Pour la dénomination géographique complémentaire « Témoin », communes suivantes : Hors-Liste, Hors-Aire.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Aigues-Vives', 'Laure-Minervois', 'Aigues-Vives', 'Minerve'])
+
+    def test_aire_denomination_sans_mot_complementaire(self):
+        texte = ('1°- Aire géographique a) - Dans le département de la Gironde tel que reconnu par décret : '
+                 'Escoussans, Gornac, Targon. b) - Pour la dénomination géographique « Haut-Benauge », '
+                 'territoire du département de la Gironde sur la base du code géographique : Escoussans, Gornac, Loupiac.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
+
+    def test_aire_meme_departement_avec_precisions_distinctes(self):
+        texte = ('1°- Aire géographique - Département de la Gironde tel que reconnu par décret : Escoussans, Gornac. '
+                 '- Département de la Gironde sur la base du code géographique : Escoussans, Targon.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
+
+    def test_aire_liste_avec_virgule_manquante_dans_le_cahier(self):
+        """Erreur de saisie du cahier : corrigée par le registre cahiers_aop/data/corrections_extraction.csv, jamais par une règle."""
+        from cahiers_aop import exporter
+        registre = exporter.lire_corrections_extraction()
+        cas = [
+            ('cotes-de-provence', 'Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet',
+             ['Rousset', 'Saint-Antonin-sur-Bayon', 'Simiane-Collongue', 'Le Tholonet']),
+            ('cremant-de-bourgogne', 'Étrigny, Fleurville Fley, Fontaines', ['Étrigny', 'Fleurville', 'Fley', 'Fontaines']),
+        ]
+        for slug, liste, attendues in cas:
+            with self.subTest(slug=slug):
+                texte = '1°- Aire géographique Communes suivantes : ' + liste
+                self.assertEqual(len(champs.aires(texte)['communes']), len(attendues) - 1)
+                url = next(c['preuve_url'] for c in registre if c['slug'] == slug)
+                corr = exporter.corrections_pour(registre, url)['aire_geographique']
+                self.assertEqual(champs.aires(texte, corr)['communes'], attendues)
+        # Correction liée au document cité, pas au slug : un autre PDF ne la reçoit pas.
+        self.assertEqual(exporter.corrections_pour(registre, 'https://autre'), {})
+        # Texte absent, répété ou hors de l'aire (sous-zone) : non appliquée et signalée.
+        corr = [('Fleurville Fley', 'Fleurville, Fley')]
+        for texte in ('1°- Aire géographique Communes suivantes : Étrigny, Fontaines',
+                      '1°- Aire géographique Communes suivantes : Fleurville Fley, Fleurville Fley',
+                      '1°- Aire géographique Communes suivantes : Étrigny, Fontaines. b) - Pour la dénomination '
+                      'géographique complémentaire « X » : Fleurville Fley, Lugny'):
+            with self.subTest(texte=texte):
+                signal = []
+                champs.aires(texte, corr, signal)
+                self.assertEqual(signal, ['Fleurville Fley'])
+
+    def test_registre_extraction_embarque_dans_le_paquet(self):
+        """Le cycle lance l'exporteur installé : le registre doit voyager avec les données du paquet."""
+        from cahiers_aop import DATA, exporter
+        self.assertEqual(exporter.CORRECTIONS_EXTRACTION.parent, DATA)
+        self.assertTrue(exporter.lire_corrections_extraction())
+        with self.assertRaises(OSError):
+            exporter.lire_corrections_extraction(DATA / 'absent.csv')
+
+    def test_registre_extraction_exige_une_preuve_contenant_le_texte(self):
+        import tempfile
+        from pathlib import Path
+        from cahiers_aop import exporter
+        entete = 'slug,champ,ancien,nouveau,preuve_url,preuve_extrait,date\n'
+        for ligne in ('x,aire_geographique,Arbo Arro,"Arbo, Arro",https://bo.example/x,"C, D",2026-12-04\n',
+                      'x,aire_geographique,Arbo Arro,"Arbo, Arro",,"Arbo Arro",2026-12-04\n',
+                      'x,cepages,Arbo Arro,"Arbo, Arro",https://bo.example/x,"Arbo Arro",2026-12-04\n',
+                      'x,aire_geographique,,X,https://bo.example/x,,2026-12-04\n',
+                      'x,aire_geographique, ,X,https://bo.example/x, ,2026-12-04\n',
+                      'x,aire_geographique,"Arbori, Arro",ArboriArro,https://bo.example/x,"Arbori, Arro",2026-12-04\n',
+                      'x,aire_geographique,Arbo Arro,"Arbo, Arros",https://bo.example/x,"Arbo Arro",2026-12-04\n',
+                      'x,aire_geographique,A B,"A, B",https://bo.example/x,"A B",2026-12-04\n'):
+            with self.subTest(ligne=ligne), tempfile.TemporaryDirectory() as d:
+                chemin = Path(d) / 'extraction.csv'
+                chemin.write_text(entete + ligne)
+                with self.assertRaises(ValueError):
+                    exporter.lire_corrections_extraction(chemin)
+
+    def test_aire_entete_et_pied_de_page_intercales(self):
+        texte = ('1°- Aire géographique Département de la Corse-du-Sud : Arbellara, Arbori, '
+                 'AOC « Vin de Corse » ou « Corse » Arro, Bastelicaccia, Calcatoggio, '
+                 'Publié au BO-AGRI le 12 décembre 2019 Casaglione, Casalabriva, '
+                 'Publié au BO AGRI du 25/01/24 Cauro.')
+        self.assertEqual(champs.aires(texte)['communes'],
+                         ['Arbellara', 'Arbori', 'Arro', 'Bastelicaccia', 'Calcatoggio', 'Casaglione', 'Casalabriva', 'Cauro'])
+
     def test_cepages_prefixes_empiles(self):
         liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')
         self.assertEqual([c['nom'] for c in liste], ['aligoté', 'chenin', 'arinarnoa', 'sémillon', 'brun argenté'])
