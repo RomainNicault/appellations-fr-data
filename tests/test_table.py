@@ -93,13 +93,18 @@ class CepagesTest(unittest.TestCase):
 
 class PorteeMereTest(unittest.TestCase):
     def test_rendements_non_attribues_a_une_denomination(self):
-        ligne = {'_portee': 'appellation_mere', 'qualite': '{"rendement":"couleur"}',
-                 'rendement_hl_ha': 60.0, 'rendement_butoir_hl_ha': 70.0,
-                 'rendements': '{"rendement":[{"libelle":"AOC Languedoc (Vins blancs)","hl_ha":60.0}]}' }
-        out = table.omettre_portee_mere(ligne)
-        for champ in ('rendements', 'rendement_hl_ha', 'rendement_butoir_hl_ha'):
-            self.assertIsNone(out[champ])
-        self.assertEqual(__import__('json').loads(out['qualite'])['rendement'], 'absent_ou_ambigu')
+        from cahiers_aop import exporter
+
+        brut = 'AOC Languedoc (Vins blancs) 60'
+        valeurs = {'rendement': [{'libelle': 'AOC Languedoc (Vins blancs)', 'hl_ha': 60.0}]}
+        for via, attendu in [('mere', None), ('nom', 60.0)]:
+            with self.subTest(via=via):
+                champs = {'rendements': {'brut': brut, 'valeurs': valeurs}}
+                exporter.appliquer_portee(champs, {'via': via, 'recherche': 'Languedoc'}, 'Saint-Christol')
+                rend, detail = table.rendements_couleur(champs, 'blanc')
+                self.assertEqual(rend['rendement'], attendu)
+                self.assertEqual(detail, valeurs if attendu else {})
+                self.assertEqual(champs['rendements']['brut'], brut)
 
     def test_denomination_sans_champs_de_la_mere(self):
         ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',

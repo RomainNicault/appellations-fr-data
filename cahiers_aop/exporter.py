@@ -65,6 +65,16 @@ def resume(ch):
                 n_rendements=len(rd.get('rendement', [])), n_butoirs=len(rd.get('rendement_butoir', [])))
 
 
+def appliquer_portee(champs, cahier, nom):
+    if cahier.get('via') != 'mere':
+        champs['portee'] = 'appellation'
+        return
+    champs.update(portee='appellation_mere', avertissement=(
+        f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {nom} »."))
+    if 'rendements' in champs:
+        champs['rendements'] = dict(champs['rendements'], valeurs={})
+
+
 def motif_manquant(slug, p2):
     if slug in HORS_AOP:
         return 'hors_aop', 'Produit hors AOP viticole (cidre, poiré, pommeau ou IGP) : pas de cahier AOP au BO.'
@@ -133,12 +143,7 @@ def main():
                                              capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'),
                               hb[slug].get('corrections_ocr') if cahier['methode'] == 'source_hors_bo' else None)
                 champs = CHM.extraire(lay, [j['nom'], cahier['recherche']])
-                if cahier.get('via') == 'mere':
-                    # Dénomination complémentaire : les champs décrivent le cahier de l'appellation mère entier.
-                    champs.update(portee='appellation_mere', avertissement=(
-                        f"Champs du cahier de l'appellation mère « {cahier['recherche']} », non restreints à la dénomination « {j['nom']} »."))
-                else:
-                    champs['portee'] = 'appellation'
+                appliquer_portee(champs, cahier, j['nom'])
             rec.update(statut='trouve', motif=None, cahier=cahier, champs=champs)
             if not info:
                 rec.update(statut='a_verifier', motif_code='pdf_inexploitable',
