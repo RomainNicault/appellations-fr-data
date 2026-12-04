@@ -79,7 +79,8 @@ def appliquer_portee(champs, cahier, nom):
 def lignes_de_la_denomination(valeurs, nom, mere):
     """Lignes de rendement qui citent la dénomination entre guillemets (« Chignin-Bergeron », ou un groupe
     « Chautagne », « Chignin », « Jongieux ») ; les lignes de la mère et des autres dénominations sont écartées.
-    Un libellé qui cite deux fois le même nom vient de lignes de tableau fusionnées : écarté faute de preuve."""
+    Un libellé qui cite deux fois le même nom vient de lignes de tableau fusionnées, et un libellé d'exclusion
+    (« à l'exception des dénominations … « Tonnerre » ») ne vaut pas pour les noms cités : écartés faute de preuve."""
     cible = {CHM.n(nom)}
     for alias in re.split(r'\s+ou\s+', mere):  # « Vin de Savoie ou Savoie »
         if CHM.n(nom).startswith(CHM.n(alias) + ' '):
@@ -89,7 +90,8 @@ def lignes_de_la_denomination(valeurs, nom, mere):
         garde = []
         for v in lignes:
             cites = [CHM.n(q) for q in re.findall(r'[«“"]\s*([^»”"]+?)\s*[»”"]', v['libelle'])]
-            if len(cites) == len(set(cites)) and cible & set(cites):
+            exclusion = re.search(r'\b(?:exception|sauf|autres?\s+que|hors)\b', v['libelle'], re.I)
+            if len(cites) == len(set(cites)) and cible & set(cites) and not exclusion:
                 garde.append(v)
         if garde:
             out[cle] = garde

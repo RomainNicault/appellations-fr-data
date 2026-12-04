@@ -282,18 +282,26 @@ def _f(x):
     return float(x.replace(',', '.')) if x else None
 
 
-DEBUT = re.compile(r'^(?:Vins?\b|AOC\b|AOP\b|Mention\b|D[ée]nomination|Appellation|Les vins|Mo[ûu]ts|Pour les vins)', re.I)
+# « Dénomination » commence une entrée seulement avec sa majuscule : « dénominations … » en minuscule continue
+# l'en-tête précédent (Bourgogne : « … à l'exception des / dénominations géographiques complémentaires … »).
+DEBUT = re.compile(r'^(?:Vins?\b|AOC\b|AOP\b|Mention\b|(?-i:D)[ée]nomination|Appellation|Les vins|Mo[ûu]ts|Pour les vins)', re.I)
+# Alinéa qui suit le tableau (« b) - Pour les vignes présentant… ») : fin du tableau, jusqu'au tableau suivant.
+APRES_TABLEAU = re.compile(r'^\s*[b-z]\)\s*[-–]\s*(?:Pour|Le|La|Les|Dans|En|Sur)\b')
 
 
 def table(s):
     """Tableau en entrées : un libellé commence par Vins/AOC/Mention… ; les lignes suivantes
     complètent le libellé ; un ou deux nombres en fin de ligne (rendement, puis butoir) rejoignent l'entrée."""
-    out, cur, ctx = [], None, ''
+    out, cur, ctx, hors = [], None, '', False
     for l in s.splitlines():
         if re.search(r'COULEUR|RENDEMENT|hectolitres par hectare\)|^\s*MENTION\s*$|Publié au BO|^\s*\d+/\d+\s*$', l):
             continue
         if re.search(r'fix[ée]s?\s*[àa]?\s*:\s*$|^\s*\d\s*°', l):
-            cur = None
+            cur, hors = None, False
+            continue
+        if APRES_TABLEAU.match(l):
+            cur, hors = None, True
+        if hors:
             continue
         m = re.match(r'^(.*?)(?:\s{3,}|^\s*)' + NUM + r'(?:\s{3,}' + NUM + r')?\s*$', l)
         texte = (m[1] if m else l).strip()

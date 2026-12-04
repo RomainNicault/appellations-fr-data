@@ -133,6 +133,42 @@ class PorteeMereTest(unittest.TestCase):
         exporter.appliquer_portee(champs, {'via': 'mere', 'recherche': 'Coteaux du Layon'}, 'Coteaux du Layon Chaume')
         self.assertEqual(champs['rendements']['valeurs'], {})
 
+    def test_entete_d_exclusion_sur_deux_lignes_et_alinea_apres_tableau(self):
+        """Bourgogne, VIII 1° : « à l'exception des / dénominations … « Tonnerre » » reste un en-tête d'exclusion ;
+        l'alinéa b) qui suit le tableau ne se colle pas à la dernière ligne."""
+        from cahiers_aop import champs, exporter
+        section = '\n'.join([
+            'a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à :',
+            '                                             AOC « Bourgogne »',
+            '  Vins blancs                                                                    68',
+            '  Vins rouges et rosés                                                 60',
+            '   AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des',
+            '     dénominations géographiques complémentaires « Hautes Côtes de Beaune », « Hautes Côtes de',
+            '                                     Nuits » et « Tonnerre »',
+            '  Vins blancs                                                                    66',
+            '  Vins rouges et rosés                                                           58',
+            '    Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de',
+            '                                            Nuits »',
+            '  Vins blancs                                                                    66',
+            '  Vins rouges et rosés                                                           60',
+            '                          Dénomination géographique complémentaire « Tonnerre »',
+            '  Vins blancs                                                                    63',
+            '',
+            'b) - Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble',
+            'délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques',
+            'complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), affecté de 0,90.'])
+        lignes = [dict(libelle=x['libelle'], hl_ha=x['rendement']) for x in champs.table(section)]
+        self.assertTrue(any('exception' in x['libelle'] and 'Tonnerre' in x['libelle'] for x in lignes))
+        self.assertFalse(any('vignes dites' in x['libelle'] for x in lignes))
+        attendu = {'Bourgogne Tonnerre': {'blanc': 63.0, 'rouge': None},
+                   'Bourgogne Hautes Côtes de Beaune': {'blanc': 66.0, 'rouge': 60.0}}
+        for nom, valeurs in attendu.items():
+            champs_ = {'rendements': {'brut': 'x', 'valeurs': {'rendement': lignes}}}
+            exporter.appliquer_portee(champs_, {'via': 'mere', 'recherche': 'Bourgogne'}, nom)
+            for couleur, valeur in valeurs.items():
+                with self.subTest(nom=nom, couleur=couleur):
+                    self.assertEqual(table.rendements_couleur(champs_, couleur)[0]['rendement'], valeur)
+
     def test_denomination_sans_champs_de_la_mere(self):
         ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',
                  'qualite': '{}'}
