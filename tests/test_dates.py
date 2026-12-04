@@ -11,15 +11,32 @@ class DatesTest(unittest.TestCase):
         prefixe = 'https://info.agriculture.gouv.fr/boagri/document_administratif-'
         u1 = '1' * 8 + '-1111-1111-1111-' + '1' * 12
         u2, u3 = u1.replace('1', '2'), u1.replace('1', '3')
+        u4 = u1.replace('1', '4')
         r1 = {'slug': 'temoin', 'retenu': {'url': prefixe + u1}, 'controle_pdf': {'pno_en_tete': True}}
-        r2 = {'slug': 'temoin', 'retenu': {'url': prefixe + u2}, 'autres': [{'url': prefixe + u3}, {'url': prefixe + u2}]}
+        r2 = {'slug': 'temoin', 'cible': 'Témoin', 'retenu': {'url': prefixe + u2},
+              'autres': [{'url': prefixe + u3}, {'url': prefixe + u2},
+                         {'url': prefixe + u4, 'controle_pdf': {'nom_en_tete': True, 'pno_en_tete': False}}]}
         with TemporaryDirectory() as tmp:
             racine = Path(tmp)
-            (racine / f'{u1}.bin').write_bytes(b'%PDF-')
-            (racine / f'{u2}.bin').write_bytes(b'%PDF-')
-            trouve, absents = dates_cli.registre_bo([r1], [r2], racine)
-        self.assertEqual(trouve, {'temoin': {'cdc': [{'url': prefixe + u2 + '/telechargement', 'name_ok': True}]}})
+            for u in (u1, u2, u4):
+                (racine / f'{u}.bin').write_bytes(b'%PDF-')
+            trouve, absents, ecartes = dates_cli.registre_bo([r1], [r2], racine)
+        # Sans contrôle dans la passe, une pièce n'est retenue que si le PDF porte le nom en tête : ici, PDF vide.
+        self.assertEqual(trouve, {'temoin': {'cdc': [{'url': prefixe + u4 + '/telechargement', 'name_ok': True}]}})
         self.assertEqual(absents, [('temoin', prefixe + u3 + '/telechargement')])
+        self.assertEqual(ecartes, [('temoin', prefixe + u2 + '/telechargement')])
+        # Recueil de cahiers : nom lu par la passe 2 dans le titre d'une page, appariement positif.
+        recueil = {'slug': 'temoin', 'retenu': {'url': prefixe + u2, 'noms': 'temoin', 'page': 248}}
+        with TemporaryDirectory() as tmp:
+            (Path(tmp) / f'{u2}.bin').write_bytes(b'%PDF-')
+            trouve, _, ecartes = dates_cli.registre_bo([], [recueil], Path(tmp))
+        self.assertEqual(trouve, {'temoin': {'cdc': [{'url': prefixe + u2 + '/telechargement', 'name_ok': True}]}})
+        self.assertEqual(ecartes, [])
+
+    def test_dates_approximatives_laissees_au_complement(self):
+        self.assertLessEqual({'irancy', 'pernand-vergelesses', 'santenay'}, dates_cli.approximatives())
+        apps = [{'slug': 'irancy', 'nom': 'Irancy', 'appellation_id': 'a', 'eambrosia': []}]
+        self.assertEqual(list(dates_cli.regenerer(apps, Path('/inexistant'), {})), [])
 
     def test_date_preuve_attribuee_et_concordante(self):
         texte = ('Peuvent prétendre à l’appellation d’origine contrôlée « Beaune », '

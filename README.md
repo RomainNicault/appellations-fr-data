@@ -62,7 +62,7 @@ python -m cahiers_aop.dates_cli --sources sources \
   --sortie dates-rejouees.csv
 ```
 
-La commande signale les pièces BO absentes ou non PDF. Elle écrit un nouveau CSV et ne modifie ni les sources ni les dates publiées. Avant d'adopter une date, vérifier les écarts de preuve et les marqueurs de date approximative.
+La commande signale les pièces BO absentes ou non PDF, et écarte une pièce sans appariement positif (contrôle de la passe, nom lu par la passe 2 dans le titre d’une page, ou nom en tête du PDF). Les dates approximatives du complément absentes de la référence principale ne sont pas régénérées : le complément garde leur marqueur. Elle écrit un nouveau CSV et ne modifie ni les sources ni les dates publiées. Avant d'adopter une date, vérifier les écarts de preuve et les marqueurs de date approximative.
 
 ## Limites à connaître
 
