@@ -254,7 +254,7 @@ def aires(txt):
     if fin:
         p = p[:fin.start()]
     # Aires des dénominations complémentaires (Côtes de Provence b) à g)) : hors de l'aire de l'appellation.
-    fin = re.search(r'(?:\s[b-z]\)\s*[-–]?\s*|\s)Pour\s+(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?\s+compl[ée]mentaires?', p)
+    fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?\s+compl[ée]mentaires?|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
     if fin and fin.start() > 0:
         p = p[:fin.start()]
     # Aire définie par renvoi à la loi (Champagne : « territoires délimités par l'article 17 de la loi du 6 mai 1919 ») :
@@ -263,19 +263,19 @@ def aires(txt):
     p = re.sub(r'\s*\([^)]*\)', '', p)  # « (partie) », « (pour le seul territoire des communes déléguées…) »
     # « Kaysersberg Vignoble pour le seul territoire des communes déléguées de Kientzheim et de Sigolsheim » : la commune seule.
     p = re.sub(r"\s+pour\s+(?:le\s+seul|la\s+seule|la\s+partie|une\s+partie)\b[^.;:,]*", '', p)
-    # « la partie de la commune de Pugnac correspondant au territoire de Lafosse… », « sur une partie du territoire de la
-    # commune de Galgon pour les parcelles… », « Vivès en partie » : la commune, comptée comme l'INAO (en partie).
-    p = re.sub(r"(?:sur\s+une|la)\s+partie\s+(?:du\s+territoire\s+)?de\s+la\s+commune\s+d(?:e\s+|['’])([A-ZÉÈÎÂ][\w’'\-]+)[^,;.:]*",
-               r'\1', p)
     p = re.sub(r"\s*\ben\s+partie\b(?=\s*[,;.]|\s+et\s|$)", '', p)
+    # Deux virgules absentes des textes homologués : Côtes de Provence, IV 1° a), et Crémant de Bourgogne, IV 1° a).
+    p = p.replace('Saint-Antonin-sur-Bayon Simiane-Collongue', 'Saint-Antonin-sur-Bayon, Simiane-Collongue')
+    p = p.replace('Fleurville Fley', 'Fleurville, Fley')
     # Pied de page du BO intercalé dans une liste (« Publié au BO Agri du MAASA le 11 décembre 2025 Le Pallet »).
-    p = re.sub(r"(?:\d+/\d+\s+)?Publi[ée]\s+au\s+BO\s+agri\s+du\s+MA+SA\s+le\s+\d{1,2}(?:er)?\s+\w+\s+\d{4}\s*", '', p, flags=re.I)
+    p = re.sub(r"(?:\d+\s*/\s*\d+\s+)?Publi[ée]\s+au\s+BO(?:[-\s]+agri)?\s+du\s+[A-Z]+\s+(?:le|du)\s+(?:\d{1,2}(?:er)?\s+\w+\s+\d{4}|\d{1,2}/\d{1,2}/\d{2,4})\s*", '', p, flags=re.I)
     deps = re.findall(r'(?i:d[ée]partements?)\s+(?:de\s+la\s+|de\s+l.|du\s+|des\s+|de\s+)([A-ZÉÈ][\w’\'\-]+(?:[ -](?:et-|de-|du-|sur-)?[A-ZÉÈ][\w’\'\-]+)*)', p)
     if renvoi:
         return dict(departements=sorted(set(deps)), communes=[], n_communes=None, renvoi=renvoi[0])
     communes = []
-    NOM = r"([A-ZÉÈÎÂ][\w’'\-]+(?:[ -][A-ZÉÈ][\w’'\-]+)*)"
-    DEP = re.compile(r"d[ée]partement\s+(?:de\s+la\s+|de\s+l.|du\s+|des\s+|de\s+)([A-ZÉÈ][\w’'\-]+)", re.I)
+    NOM = r"([A-ZÉÈÎÂ][\w’'\-]+(?:(?: (?:d[’']|de |des |du |sur |sous )?)[A-ZÉÈÎÂ][\w’'\-]+)*)"
+    PARTIE = r"(?:sur\s+)?(?:une|la)\s+partie\s+(?:du\s+territoire\s+)?de\s+la\s+commune\s+d(?:e\s+|['’])"
+    DEP = re.compile(r"d[ée]partement\s+(?:de\s+la\s+|de\s+l[’']|du\s+|des\s+|de\s+|d[’'])([^():,;]+)\s*$", re.I)
 
     def ajouter(nom, dep=''):
         # Homonymes de départements différents (Aigues-Vives, Aude et Hérault) : deux communes, seulement si chaque
@@ -288,10 +288,13 @@ def aires(txt):
     vus = {}
     seule = re.search(r"territoire de la (?:seule )?commune (?:d(?:e la |e l['’]|e |u |’|'))" + NOM, p)
     if seule:
-        ajouter(seule[1])
+        ajouter(seule[1].strip())
     # « communes de X dans le département … et de Y dans le département … »
     for m in re.finditer(r"(?:\bcommunes? d(?:e |’|')|\bet d(?:e |’|'))" + NOM + r"(?= dans le d[ée]partement)", p):
         ajouter(m[1])
+    # Une commune partielle peut être citée seule ou au sein d’une liste.
+    partielles = [m[1] for m in re.finditer(PARTIE + NOM, p)]
+    p = re.sub(PARTIE + NOM + r'[^,;.:]*', r'\1', p)
     FIN_LISTE = r'\s*[-–]\s*(?:D(?:[ée]partement|ans\s+le\s+d[ée]partement)\b|Communes?\s+retenues?\b)'
     for m in re.finditer(r':\s*([^:]+?)(?=' + FIN_LISTE + r'|\.\s|\.$|$)', p):
         frag = m[1]
@@ -300,12 +303,18 @@ def aires(txt):
         noms = [x.strip(' ;.') for x in re.split(r',|;|\s+et\s+', frag) if x.strip(' ;.')]
         noms = [re.sub(r'^(?:les?|la|l[’\'])\s*(?=[A-ZÉÈÎÂ])', '', x) for x in noms]  # « le Burgaud » (article minuscule)
         mini = 1 if re.search(r'commune suivante|d[ée]partement|retenues?\s+en\s+(?:partie|totalit|entier)', avant, re.I) else 2
-        nom_ok = lambda x: re.match(r"^[A-ZÉÈÎÂ][\w’'\- ]{1,60}$", x)
+        def nom_ok(x):
+            return re.fullmatch(r"[A-ZÉÈÎÂ][\w’'\- ]{1,60}", x)
+
         if len(noms) >= mini and all(nom_ok(x) for x in noms[:3]):
             # Une suite de description (« son prolongement jusqu'au chemin… ») n'est pas une commune.
-            tete = [n(d[1]) for d in DEP.finditer(avant[-80:])]
+            tete = DEP.search(avant.rsplit(':', 1)[-1].rsplit(' - ', 1)[-1])
+            dep = re.sub(r"[^a-z0-9]", '', n(tete[1].strip())) if tete else ''
             for x in filter(nom_ok, noms):
-                ajouter(x, tete[-1] if tete else '')
+                ajouter(x, dep)
+    for nom in partielles:
+        if nom not in vus:
+            ajouter(nom)
     return dict(departements=sorted(set(deps)), communes=communes, n_communes=len(communes))
 
 

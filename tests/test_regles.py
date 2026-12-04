@@ -85,6 +85,36 @@ class JustesseTest(unittest.TestCase):
         txt = "1°- Aire géographique Le territoire des communes suivantes : - Département de la Haute-Garonne : Bellesserre, le Burgaud, Lagraulet-Saint-Nicolas ; - Département de Tarn-et-Garonne : Beaupuy, Belbèse."
         self.assertEqual(champs.aires(txt)['n_communes'], 5)
 
+    def test_aire_communes_et_non_territoires_ou_sous_zones(self):
+        cas = [
+            ('Bellet', 'Les vins sont élaborés sur une partie du territoire de la commune de Nice dans le département des Alpes-Maritimes, au sein des lieudits suivants : « Candau », « Crémat ».', ['Nice']),
+            ('Saint-Georges-Saint-Émilion', 'Les vins sont élaborés sur la partie du territoire de la commune de Montagne, dans le département de la Gironde, constituée par les sections cadastrales 410A1, 410A2.', ['Montagne']),
+            ('Graves', 'Les vins sont élaborés sur le territoire des communes suivantes : Arbanats, Virelade, et sur une partie du territoire de la commune de Coimères correspondant à la section A du cadastre.', ['Arbanats', 'Virelade', 'Coimères']),
+            ('Crémant de Bourgogne', 'a) - Les raisins sont récoltés dans les communes suivantes : - Département de la Côte-d’Or : Arcenant, Beaune. b) - Autres communes pour la vinification : - Département de la Côte-d’Or : Châtillon-sur-Seine. c) - Pour l’application des conditions de production particulières telles que définies aux rubriques VI et VIII, les communes suivantes constituent les Hautes Côtes : - Département de Côte d’Or : Arcenant, Beaune.', ['Arcenant', 'Beaune', 'Châtillon-sur-Seine']),
+        ]
+        for nom, texte, attendues in cas:
+            with self.subTest(nom=nom):
+                v = champs.aires('1°- Aire géographique ' + texte)
+                self.assertCountEqual(v['communes'], attendues)
+                self.assertEqual(v['n_communes'], len(attendues))
+
+    def test_aire_renvoi_et_homonymes(self):
+        renvoi = '1°- Aire géographique Les vins sont produits dans les territoires délimités par l’article 17 de la loi du 6 mai 1919. Exceptions : Corfélix, Corrobert.'
+        self.assertIsNone(champs.aires(renvoi)['n_communes'])
+        texte = ('1°- Aire géographique - Département de l’Aude : Aigues-Vives, Laure-Minervois. '
+                 '- Département de l’Hérault : Aigues-Vives, Minerve ; - Communes retenues en partie : Minerve. '
+                 'b) - Pour la dénomination géographique complémentaire « Témoin », communes suivantes : Hors-Liste, Hors-Aire.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Aigues-Vives', 'Laure-Minervois', 'Aigues-Vives', 'Minerve'])
+
+    def test_aire_liste_avec_virgule_manquante_dans_le_cahier(self):
+        cas = [
+            ('Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet', ['Rousset', 'Saint-Antonin-sur-Bayon', 'Simiane-Collongue', 'Le Tholonet']),
+            ('Étrigny, Fleurville Fley, Fontaines', ['Étrigny', 'Fleurville', 'Fley', 'Fontaines']),
+        ]
+        for liste, attendues in cas:
+            with self.subTest(liste=liste):
+                self.assertEqual(champs.aires('1°- Aire géographique Communes suivantes : ' + liste)['communes'], attendues)
+
     def test_cepages_prefixes_empiles(self):
         liste = champs.cepages_liste('et les variétés aligoté B, chenin B, des variétés arinarnoa N et Vins rouges et rosés sémillon B, brun argenté N (localement dénommé camarèse N)')
         self.assertEqual([c['nom'] for c in liste], ['aligoté', 'chenin', 'arinarnoa', 'sémillon', 'brun argenté'])
