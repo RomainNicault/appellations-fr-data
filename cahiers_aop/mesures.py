@@ -254,6 +254,13 @@ def mesures(campagnes, apps):
 
 def regenerer(sortie=REFERENCE, audit=None):
     """Recalcule les colonnes de mesure ; dates reprises de la référence ; écrit la table et, sur demande, l'audit."""
+    if audit is not None:
+        # Refus avant toute écriture : l'audit ne remplace jamais la référence, la sortie ni un fichier existant.
+        cible = Path(audit)
+        if cible.resolve() in {REFERENCE.resolve(), Path(sortie).resolve()}:
+            raise ValueError(f"audit {audit} : désigne la référence ou la sortie")
+        if cible.exists() or cible.is_symlink():
+            raise ValueError(f"audit {audit} : fichier déjà présent")
     apps = json.loads((DATA / 'appellations.json').read_text(encoding='utf-8'))
     document = json.loads(LIGNES.read_text(encoding='utf-8'))
     campagnes = {int(a): [tuple(ligne) for ligne in c['lignes']] for a, c in document['campagnes'].items()}
@@ -271,7 +278,7 @@ def regenerer(sortie=REFERENCE, audit=None):
     writer.writerows(lignes)
     Path(sortie).write_text(contenu.getvalue(), encoding='utf-8', newline='')
     if audit is not None:
-        with Path(audit).open('w', encoding='utf-8', newline='') as fichier:
+        with Path(audit).open('x', encoding='utf-8', newline='') as fichier:
             csv.writer(fichier, lineterminator='\n').writerows([AUDIT, *decisions])
     return {'lignes': len(lignes), 'avec_mesures': sum(1 for m in par_app.values() if m)}
 
@@ -284,7 +291,10 @@ def main(argv=None):
     regen.add_argument('--sortie', default=str(REFERENCE))
     regen.add_argument('--audit')
     a = ap.parse_args(argv)
-    resultat = extraire(a.cache) if a.commande == 'extraire' else regenerer(a.sortie, a.audit)
+    try:
+        resultat = extraire(a.cache) if a.commande == 'extraire' else regenerer(a.sortie, a.audit)
+    except ValueError as e:
+        ap.error(str(e))
     json.dump(resultat, sys.stdout, ensure_ascii=False)
     print()
 

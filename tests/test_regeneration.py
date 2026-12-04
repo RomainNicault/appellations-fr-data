@@ -36,6 +36,32 @@ class RegenerationTest(unittest.TestCase):
             self.assertEqual(sortie.read_bytes(), reference.read_bytes(),
                              'faits_appellations.csv ne correspond pas aux lignes Douanes : « python -m cahiers_aop.mesures regenerer »')
 
+    def test_audit_ne_remplace_ni_reference_ni_sortie(self):
+        from unittest import mock
+        from cahiers_aop import mesures
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            reference = tmp / 'reference.csv'
+            shutil.copy(DEPOT / 'cahiers_aop/data/faits_appellations.csv', reference)
+            avant = reference.read_bytes()
+            sortie = tmp / 'sortie.csv'
+            (tmp / 'lien-ref.csv').symlink_to(reference)
+            (tmp / 'lien-sortie.csv').symlink_to(sortie)
+            (tmp / 'existant.csv').write_text('garde')
+            with mock.patch.object(mesures, 'REFERENCE', reference):
+                for audit in (reference, sortie, tmp / 'x' / '..' / 'sortie.csv', tmp / 'lien-ref.csv',
+                              tmp / 'lien-sortie.csv', tmp / 'existant.csv'):
+                    with self.subTest(audit=audit):
+                        (tmp / 'x').mkdir(exist_ok=True)
+                        with self.assertRaises(ValueError):
+                            mesures.regenerer(sortie, audit)
+                        self.assertEqual(reference.read_bytes(), avant)
+                        self.assertFalse(sortie.exists())
+                        self.assertEqual((tmp / 'existant.csv').read_text(), 'garde')
+                mesures.regenerer(sortie, tmp / 'audit.csv')
+            self.assertEqual(sortie.read_bytes(), avant)
+            self.assertTrue((tmp / 'audit.csv').read_text().startswith(','.join(mesures.AUDIT)))
+
 
 if __name__ == '__main__':
     unittest.main()
