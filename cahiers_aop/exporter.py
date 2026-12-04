@@ -69,7 +69,8 @@ def admettre_copie_bo(cahier, copie, info_bo, info_copie, texte):
                 and acte.get('date_source') in ('legifrance_ou_objet', 'titre_pdf')
                 and acte.get('date') and acte['date'] == copie.get('date')
                 and cahier.get('bo_uuid') and cahier['bo_uuid'] == copie.get('bo_uuid')
-                and nom and f' {nom} ' in f' {tete} '
+                # Le nom doit figurer dans le titre du cahier, pas seulement dans son corps.
+                and nom and re.search(rf'\bcahier des charges de l appellation d origine (?:controlee|protegee) {re.escape(nom)}\b', tete)
                 and homologation and date_fr(homologation[0]) == acte['date']
                 and not pno_en_tete(texte, acte['date'])
                 and copie.get('sha256') and info_copie and copie['sha256'] == info_copie['sha256'])

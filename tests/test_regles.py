@@ -79,7 +79,8 @@ class JustesseTest(unittest.TestCase):
         document = {'via': 'nom', 'bo_uuid': 'cahier', 'recherche': 'Pouilly-Loché',
                     'acte': {'date': '2024-11-18', 'date_source': 'legifrance_ou_objet'}}
         copie = {'bo_uuid': 'cahier', 'date': '2024-11-18', 'sha256': 'empreinte'}
-        texte = 'Cahier des charges « Pouilly-Loché » homologué par arrêté du 18 novembre 2024.'
+        texte = ('Cahier des charges de l’appellation d’origine protégée « POUILLY-LOCHÉ » '
+                 'homologué par l’arrêté du 18 novembre 2024.')
         info = {'sha256': 'empreinte'}
         self.assertTrue(exporter.admettre_copie_bo(document, copie, None, info, texte))
         self.assertFalse(exporter.admettre_copie_bo(document, copie, {'sha256': 'original'}, info, texte))
@@ -87,8 +88,47 @@ class JustesseTest(unittest.TestCase):
         self.assertFalse(exporter.admettre_copie_bo(document, dict(copie, bo_uuid='autre'), None, info, texte))
         self.assertFalse(exporter.admettre_copie_bo(document, copie, None, {'sha256': 'autre'}, texte))
         self.assertFalse(exporter.admettre_copie_bo(dict(document, via='mere'), copie, None, info, texte))
-        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('Loché', 'Vinzelles')))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('LOCHÉ', 'VINZELLES')))
         self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('2024', '2023')))
+        # Nom cité dans le corps sous le titre d'un autre cahier : refusé.
+        autre = ('Cahier des charges de l’appellation d’origine protégée « POUILLY-FUISSÉ » homologué par l’arrêté '
+                 'du 18 novembre 2024. Communes voisines de Pouilly-Loché.')
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, autre))
+
+    def test_document_bo_non_pdf_reteste_au_rafraichissement(self):
+        """Le Word officiel en cache ne fige pas la copie de repli : un PDF republié à la même URL reprend la priorité."""
+        import tempfile
+        from pathlib import Path
+        from types import SimpleNamespace
+        from unittest import mock
+        url = 'https://info.agriculture.gouv.fr/boagri/document_administratif-x'
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(bo, 'CACHE', Path(d)), \
+                mock.patch.object(bo.time, 'sleep'), mock.patch.object(bo, 'FRAIS', [True]):
+            cache = Path(d) / bo.hashlib.sha256((url + '/telechargement').encode()).hexdigest()[:24]
+            cache.write_bytes(b'PK\x03\x04 word')
+            appels = []
+
+            def run(cmd, **kw):
+                appels.append(cmd[0])
+                if cmd[0] == 'curl':
+                    return SimpleNamespace(returncode=0, stdout=b'%PDF-1.4 officiel')
+                return SimpleNamespace(returncode=0, stdout='Cahier des charges « Pouilly-Loché »'.encode())
+
+            with mock.patch.object(bo.subprocess, 'run', run):
+                r = bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')
+            self.assertEqual(appels.count('curl'), 1)
+            self.assertTrue(r['pdf'])
+            self.assertTrue(cache.read_bytes().startswith(b'%PDF-'))
+            # Échec du nouvel essai : le cache est conservé, sans PDF inventé.
+            cache.write_bytes(b'PK\x03\x04 word')
+            with mock.patch.object(bo.subprocess, 'run', lambda cmd, **kw: SimpleNamespace(returncode=22, stdout=b'')):
+                self.assertFalse(bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')['pdf'])
+            self.assertEqual(cache.read_bytes(), b'PK\x03\x04 word')
+            # Sans rafraîchissement, aucun appel réseau.
+            with mock.patch.object(bo, 'FRAIS', [False]), mock.patch.object(bo.subprocess, 'run', run):
+                appels.clear()
+                bo.check_pdf({'url': url, 'act_date': None}, 'Pouilly-Loché')
+            self.assertEqual(appels, [])
 
     def test_pno_et_entete_residuelle_apres_homologation(self):
         homologation = 'Cahier des charges « Beaumes de Venise »\nHomologué par arrêté du 5 février 2021\nCHAPITRE Ier\n'
