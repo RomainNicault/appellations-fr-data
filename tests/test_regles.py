@@ -106,6 +106,17 @@ class JustesseTest(unittest.TestCase):
                  'b) - Pour la dénomination géographique complémentaire « Témoin », communes suivantes : Hors-Liste, Hors-Aire.')
         self.assertEqual(champs.aires(texte)['communes'], ['Aigues-Vives', 'Laure-Minervois', 'Aigues-Vives', 'Minerve'])
 
+    def test_aire_denomination_sans_mot_complementaire(self):
+        texte = ('1°- Aire géographique a) - Dans le département de la Gironde tel que reconnu par décret : '
+                 'Escoussans, Gornac, Targon. b) - Pour la dénomination géographique « Haut-Benauge », '
+                 'territoire du département de la Gironde sur la base du code géographique : Escoussans, Gornac, Loupiac.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
+
+    def test_aire_meme_departement_avec_precisions_distinctes(self):
+        texte = ('1°- Aire géographique - Département de la Gironde tel que reconnu par décret : Escoussans, Gornac. '
+                 '- Département de la Gironde sur la base du code géographique : Escoussans, Targon.')
+        self.assertEqual(champs.aires(texte)['communes'], ['Escoussans', 'Gornac', 'Targon'])
+
     def test_aire_liste_avec_virgule_manquante_dans_le_cahier(self):
         cas = [
             ('Rousset, Saint-Antonin-sur-Bayon Simiane-Collongue, Le Tholonet', ['Rousset', 'Saint-Antonin-sur-Bayon', 'Simiane-Collongue', 'Le Tholonet']),

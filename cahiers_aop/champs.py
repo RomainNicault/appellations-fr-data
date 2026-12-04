@@ -254,7 +254,7 @@ def aires(txt):
     if fin:
         p = p[:fin.start()]
     # Aires des dénominations complémentaires (Côtes de Provence b) à g)) : hors de l'aire de l'appellation.
-    fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?\s+compl[ée]mentaires?|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
+    fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?(?:\s+compl[ée]mentaires?|\s+[«“"])|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
     if fin and fin.start() > 0:
         p = p[:fin.start()]
     # Aire définie par renvoi à la loi (Champagne : « territoires délimités par l'article 17 de la loi du 6 mai 1919 ») :
@@ -309,7 +309,7 @@ def aires(txt):
         if len(noms) >= mini and all(nom_ok(x) for x in noms[:3]):
             # Une suite de description (« son prolongement jusqu'au chemin… ») n'est pas une commune.
             tete = DEP.search(avant.rsplit(':', 1)[-1].rsplit(' - ', 1)[-1])
-            dep = re.sub(r"[^a-z0-9]", '', n(tete[1].strip())) if tete else ''
+            dep = re.sub(r"[^a-z0-9]", '', n(re.split(r'\s+(?:tel(?:le)?\s+que|sur\s+la\s+base)\b', tete[1], maxsplit=1, flags=re.I)[0])) if tete else ''
             for x in filter(nom_ok, noms):
                 ajouter(x, dep)
     for nom in partielles:
