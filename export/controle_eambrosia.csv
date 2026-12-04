@@ -1,7 +1,8 @@
 slug,gi,piece,date_document_unique,date_acte,champ,table,document_unique,accord
-anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
-anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,densite_min_pieds_ha,4000,4000,1
-anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
+anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
+anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,densite_min_pieds_ha,4000,4000,1
+anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,degre_naturel_min_pct,9.5,10.5,0
+anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,rendement_butoir_hl_ha,[56.0],[56.0],1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,densite_min_pieds_ha,4000,4000,1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,degre_naturel_min_pct,11.0,11.0,1
