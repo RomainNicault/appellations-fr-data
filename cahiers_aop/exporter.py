@@ -11,7 +11,7 @@ from pathlib import Path
 
 from cahiers_aop import BO_DIR, CACHE, EXPORT, JOINTURES, ROOT, donnee
 from cahiers_aop import champs as CHM
-from cahiers_aop.bo import pno_en_tete
+from cahiers_aop.bo import date_fr, pno_en_tete
 
 BOT = BO_DIR
 JOINT = JOINTURES
@@ -32,7 +32,10 @@ def pdf_info(page_url):
     b = p.read_bytes()
     if not b.startswith(b'%PDF-'):
         return None, None
-    tx = subprocess.run(['pdftotext', '-enc', 'UTF-8', str(p), '-'], capture_output=True, timeout=120).stdout.decode('utf-8', 'replace')
+    r = subprocess.run(['pdftotext', '-enc', 'UTF-8', str(p), '-'], capture_output=True, timeout=120)
+    if r.returncode:
+        return None, None
+    tx = r.stdout.decode('utf-8', 'replace')
     pages = tx.count('\f') + (0 if tx.endswith('\f') else 1)
     return dict(sha256=hashlib.sha256(b).hexdigest(), taille_octets=len(b), pages=pages), tx
 
@@ -43,11 +46,46 @@ def corrige(tx, corrections):
     return tx
 
 
-def pdf_info_fichier(rel, rel_texte, corrections=None):
+def pdf_info_fichier(rel, rel_texte, corrections=None, sha256=None):
     b = (ROOT / rel).read_bytes()
-    tx = corrige(subprocess.run(['pdftotext', '-enc', 'UTF-8', str(ROOT / (rel_texte or rel)), '-'], capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'), corrections)
+    empreinte = hashlib.sha256(b).hexdigest()
+    if not b.startswith(b'%PDF-') or (sha256 and empreinte != sha256):
+        return None, None
+    r = subprocess.run(['pdftotext', '-enc', 'UTF-8', str(ROOT / (rel_texte or rel)), '-'], capture_output=True, timeout=120, check=False)
+    if r.returncode:
+        return None, None
+    tx = corrige(r.stdout.decode('utf-8', 'replace'), corrections)
     pages = tx.count('\f') + (0 if tx.endswith('\f') else 1)
-    return {'sha256': hashlib.sha256(b).hexdigest(), 'taille_octets': len(b), 'pages': pages}, tx
+    return {'sha256': empreinte, 'taille_octets': len(b), 'pages': pages}, tx
+
+
+def admettre_copie_bo(cahier, copie, info_bo, info_copie, texte):
+    acte = cahier.get('acte') or {}
+    premiere_page = (texte or '').split('\f', 1)[0][:2000]
+    tete = CHM.n(premiere_page)
+    homologation = re.search(r'\bhomologu[ée]e?\s+par\b.{0,120}', ' '.join(premiere_page.split()), re.I)
+    nom = CHM.n(cahier.get('recherche') or '')
+    return bool(not info_bo and cahier.get('via') == 'nom' and not cahier.get('pno_en_tete_pdf')
+                and acte.get('date_source') in ('legifrance_ou_objet', 'titre_pdf')
+                and acte.get('date') and acte['date'] == copie.get('date')
+                and cahier.get('bo_uuid') and cahier['bo_uuid'] == copie.get('bo_uuid')
+                and nom and f' {nom} ' in f' {tete} '
+                and homologation and date_fr(homologation[0]) == acte['date']
+                and not pno_en_tete(texte, acte['date'])
+                and copie.get('sha256') and info_copie and copie['sha256'] == info_copie['sha256'])
+
+
+def sources_hors_bo():
+    local = donnee('hors-bo.jsonl')
+    maitre = Path(__file__).with_name('data') / 'hors-bo.jsonl'
+    sources = {}
+    for fichier in dict.fromkeys((maitre, local)):
+        if fichier.exists():
+            for ligne in fichier.read_text(encoding='utf-8').splitlines():
+                r = json.loads(ligne)
+                if fichier == local or r.get('repli_bo'):
+                    sources[r['slug']] = r
+    return {slug: r for slug, r in sources.items() if (ROOT / r['fichier']).is_file()}
 
 
 def uuid_of(url):
@@ -90,8 +128,7 @@ def main():
     siqo = json.loads(donnee('jointure.json').read_text())
     p1 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe1.jsonl'))}
     p2 = {r['slug']: r for r in map(json.loads, open(BOT / 'passe2.jsonl'))} if (BOT / 'passe2.jsonl').exists() else {}
-    hb_path = donnee('hors-bo.jsonl')
-    hb = {r['slug']: r for r in map(json.loads, hb_path.read_text().splitlines()) if (ROOT / r['fichier']).exists()} if hb_path.exists() else {}
+    hb = sources_hors_bo()
     rows = []
     for slug in sorted(ident):
         j, r1, r2 = ident[slug], p1[slug], p2.get(slug)
@@ -117,7 +154,7 @@ def main():
                           acte=dict(date=b['date'] or None, date_source='titre_pdf' if b['date'] else 'date_bo', legifrance=[]),
                           titre_pdf=dict(page=b['page'], noms=b['noms'], ancre=b.get('ancre', 'titre')),
                           nom_en_tete_pdf=True, pno_en_tete_pdf=None)
-        elif slug in hb:
+        elif slug in hb and not hb[slug].get('repli_bo'):
             b = hb[slug]
             cahier = {'methode': 'source_hors_bo', 'recherche': j['nom'], 'via': 'nom', 'bo_uuid': None, 'page_url': b['url'],
                       'pdf_url': b['url'], 'type_bo': None, 'date_bo': None, 'objet': b['objet'], 'groupe': None,
@@ -125,16 +162,28 @@ def main():
                       'acte': {'date': b['date'], 'date_source': 'titre_pdf', 'legifrance': []},
                       'nom_en_tete_pdf': True, 'pno_en_tete_pdf': None}
         if cahier:
-            info, tx = pdf_info_fichier(cahier['fichier'], hb[slug].get('fichier_texte'), hb[slug].get('corrections_ocr')) if cahier['methode'] == 'source_hors_bo' else pdf_info(cahier['page_url'])
+            copie = hb.get(slug, {})
+            hors_bo = cahier['methode'] == 'source_hors_bo'
+            if hors_bo:
+                info, tx = pdf_info_fichier(cahier['fichier'], copie.get('fichier_texte'), copie.get('corrections_ocr'))
+            else:
+                info, tx = pdf_info(cahier['page_url'])
+                if not info and copie.get('repli_bo') and copie.get('sha256'):
+                    info_copie, tx_copie = pdf_info_fichier(copie['fichier'], None, sha256=copie['sha256'])
+                    if admettre_copie_bo(cahier, copie, info, info_copie, tx_copie):
+                        cahier.update(methode='source_hors_bo', source=copie['source'], fichier=copie['fichier'],
+                                      pdf_url=copie['url'], nom_en_tete_pdf=True, pno_en_tete_pdf=False)
+                        info, tx, hors_bo = info_copie, tx_copie, True
             cahier['pdf'] = info
             champs = None
             if info:
                 if cahier['methode'] == 'passe1_objet_bo':
                     cahier['pno_en_tete_pdf'] = pno_en_tete(tx, (cahier.get('acte') or {}).get('date'))
-                lay_src = ROOT / (hb[slug].get('fichier_texte') or cahier['fichier']) if cahier['methode'] == 'source_hors_bo' else cache_path(cahier['pdf_url'])
+                ocr = hors_bo and not copie.get('repli_bo')
+                lay_src = ROOT / ((copie.get('fichier_texte') if ocr else None) or cahier['fichier']) if hors_bo else cache_path(cahier['pdf_url'])
                 lay = corrige(subprocess.run(['pdftotext', '-layout', '-enc', 'UTF-8', str(lay_src), '-'],
                                              capture_output=True, timeout=120, check=False).stdout.decode('utf-8', 'replace'),
-                              hb[slug].get('corrections_ocr') if cahier['methode'] == 'source_hors_bo' else None)
+                              copie.get('corrections_ocr') if ocr else None)
                 champs = CHM.extraire(lay, [j['nom'], cahier['recherche']])
                 if cahier.get('via') == 'mere':
                     # Dénomination complémentaire : les champs décrivent le cahier de l'appellation mère entier.

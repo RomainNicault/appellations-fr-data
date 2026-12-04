@@ -73,6 +73,23 @@ class RegleTest(unittest.TestCase):
 class JustesseTest(unittest.TestCase):
     """Défauts relevés à la relecture du 01/12/2026 (30 cahiers) : un cas témoin par cause."""
 
+    def test_copie_du_meme_acte_si_le_document_bo_est_illisible(self):
+        from cahiers_aop import exporter
+
+        document = {'via': 'nom', 'bo_uuid': 'cahier', 'recherche': 'Pouilly-Loché',
+                    'acte': {'date': '2024-11-18', 'date_source': 'legifrance_ou_objet'}}
+        copie = {'bo_uuid': 'cahier', 'date': '2024-11-18', 'sha256': 'empreinte'}
+        texte = 'Cahier des charges « Pouilly-Loché » homologué par arrêté du 18 novembre 2024.'
+        info = {'sha256': 'empreinte'}
+        self.assertTrue(exporter.admettre_copie_bo(document, copie, None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, {'sha256': 'original'}, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, dict(copie, date='2011-12-06'), None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, dict(copie, bo_uuid='autre'), None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, {'sha256': 'autre'}, texte))
+        self.assertFalse(exporter.admettre_copie_bo(dict(document, via='mere'), copie, None, info, texte))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('Loché', 'Vinzelles')))
+        self.assertFalse(exporter.admettre_copie_bo(document, copie, None, info, texte.replace('2024', '2023')))
+
     def test_pno_et_entete_residuelle_apres_homologation(self):
         homologation = 'Cahier des charges « Beaumes de Venise »\nHomologué par arrêté du 5 février 2021\nCHAPITRE Ier\n'
         pno = 'Procédure nationale d’opposition suite à l’avis du Comité national\n'
