@@ -218,7 +218,8 @@ def appliquer_corrections(lignes, corrections):
 # Champs que l'extraction lit dans le cahier de l'appellation mère entier : faux pour une dénomination complémentaire (relecture du 01/12/2026 :
 # degrés 18 faux sur 29, communes 26 sur 29, élevage 12 sur 15, cépages et types 9 faux). Non publiés tant qu'aucune lecture propre à la dénomination n'existe.
 CHAMPS_MERE_OMIS = ('cepages', 'cepages_roles', 'types', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct',
-                    'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles')
+                    'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles',
+                    'rendement_hl_ha', 'rendement_butoir_hl_ha', 'rendements')
 
 
 def omettre_portee_mere(ligne):
@@ -230,6 +231,8 @@ def omettre_portee_mere(ligne):
         ligne[c] = None
     q = json.loads(ligne['qualite'])
     q['omis_portee_mere'] = omis
+    if 'rendement' in q:
+        q['rendement'] = 'absent_ou_ambigu'
     ligne['qualite'] = json.dumps(q, ensure_ascii=False)
     return ligne
 

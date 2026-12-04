@@ -92,6 +92,15 @@ class CepagesTest(unittest.TestCase):
 
 
 class PorteeMereTest(unittest.TestCase):
+    def test_rendements_non_attribues_a_une_denomination(self):
+        ligne = {'_portee': 'appellation_mere', 'qualite': '{"rendement":"couleur"}',
+                 'rendement_hl_ha': 60.0, 'rendement_butoir_hl_ha': 70.0,
+                 'rendements': '{"rendement":[{"libelle":"AOC Languedoc (Vins blancs)","hl_ha":60.0}]}' }
+        out = table.omettre_portee_mere(ligne)
+        for champ in ('rendements', 'rendement_hl_ha', 'rendement_butoir_hl_ha'):
+            self.assertIsNone(out[champ])
+        self.assertEqual(__import__('json').loads(out['qualite'])['rendement'], 'absent_ou_ambigu')
+
     def test_denomination_sans_champs_de_la_mere(self):
         ligne = {'_portee': 'appellation_mere', 'cepages': '["syrah"]', 'n_communes': 530, 'degre_naturel_min_pct': 9.0, 'irrigation': 'interdite',
                  'qualite': '{}'}
