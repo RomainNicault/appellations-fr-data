@@ -52,6 +52,18 @@ cahiers-aop regenerer    # ensuite : rebuild hors réseau depuis le cache, rappo
 
 `regenerer` refuse un export qui perd plus de 3 cahiers trouvés et garde l'ancien. `CAHIERS_SOCKS=hôte:port` fait passer les requêtes par un proxy SOCKS si le BO bloque votre réseau. Le dépôt ne contient pas les PDF : ils sont téléchargés dans `CAHIERS_ROOT/bo/cache-pdf/`.
 
+### Rejouer les dates de reconnaissance hors ligne
+
+Préparer les pièces publiques dans un répertoire de sources. Nommer les PDF eAmbrosia `eamb-<identifiant>.pdf` et les téléchargements BO Agri `bo-agri/<uuid>.bin`. Fournir les fichiers `passe1.jsonl` et `passe2.jsonl` de la collecte dont sont issues les pièces.
+
+```bash
+python -m cahiers_aop.dates_cli --sources sources \
+  --passes donnees/bo/passe1.jsonl donnees/bo/passe2.jsonl \
+  --sortie dates-rejouees.csv
+```
+
+La commande signale les pièces BO absentes ou non PDF, et écarte une pièce sans appariement positif (contrôle de la passe, nom lu par la passe 2 dans le titre d’une page, ou nom en tête du PDF). Les dates approximatives du complément absentes de la référence principale ne sont pas régénérées : le complément garde leur marqueur. Elle écrit un nouveau CSV et ne modifie ni les sources ni les dates publiées. Avant d'adopter une date, vérifier les écarts de preuve et les marqueurs de date approximative.
+
 ## Limites à connaître
 
 - Source : le Bulletin officiel, sauf Pierrevert (copie tierce du texte officiel, `methode: source_hors_bo`). Le PDF officiel prime toujours.
