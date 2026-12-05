@@ -8,6 +8,7 @@ from cahiers_aop.cli import reporter
 
 ANJOU_2026 = dict(url='u-2026', act_date='2026-04-27', date_bo='2026-04-27')
 ANJOU_2024 = dict(url='u-2024', act_date='2024-01-12', date_bo='2024-01-12')
+PDF_LU = dict(pdf=True, sha256='x', taille=1, nom_en_tete=True, pno_en_tete=False)
 
 
 def ecrire(chemin, lignes):
@@ -28,10 +29,24 @@ class ReporterTest(unittest.TestCase):
             return reportes, lire(n)
 
     def test_acte_plus_ancien_reporte(self):
-        reportes, lignes = self.rejouer([dict(slug='anjou', retenu=ANJOU_2026)], [dict(slug='anjou', retenu=ANJOU_2024)])
+        precedent = dict(slug='anjou', retenu=ANJOU_2026, controle_pdf=PDF_LU)
+        reportes, lignes = self.rejouer([precedent], [dict(slug='anjou', retenu=ANJOU_2024, controle_pdf=PDF_LU)])
         self.assertEqual(reportes, ['anjou'])
         self.assertEqual(lignes[0]['retenu']['url'], 'u-2026')
         self.assertTrue(lignes[0]['reporte'])
+
+    def test_precedent_inexploitable_ne_bloque_pas_un_acte_plus_ancien(self):
+        for controle in (dict(pdf=False), dict(PDF_LU, pno_en_tete=True), None):
+            with self.subTest(controle=controle):
+                precedent = dict(slug='anjou', retenu=ANJOU_2026, controle_pdf=controle)
+                reportes, lignes = self.rejouer([precedent], [dict(slug='anjou', retenu=ANJOU_2024, controle_pdf=PDF_LU)])
+                self.assertEqual(reportes, [])
+                self.assertEqual(lignes[0]['retenu']['url'], 'u-2024')
+
+    def test_precedent_inexploitable_reporte_si_rien_retrouve(self):
+        precedent = dict(slug='anjou', retenu=ANJOU_2026, controle_pdf=dict(pdf=False))
+        reportes, _ = self.rejouer([precedent], [dict(slug='anjou', retenu=None)])
+        self.assertEqual(reportes, ['anjou'])
 
     def test_acte_plus_recent_retenu(self):
         reportes, lignes = self.rejouer([dict(slug='anjou', retenu=ANJOU_2024)], [dict(slug='anjou', retenu=ANJOU_2026)])

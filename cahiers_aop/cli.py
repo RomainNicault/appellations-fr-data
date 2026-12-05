@@ -78,10 +78,22 @@ def plus_ancien(retenu, precedent):
     return cle(retenu) < cle(precedent)
 
 
+def exploitable(rec):
+    """Vrai si le résultat précédent a donné un cahier lisible : en passe 1, PDF lu sans bandeau de procédure nationale
+    d'opposition ; en passe 2, le retenu vient du texte du PDF lui-même. Seul un tel résultat est protégé contre un
+    acte plus ancien : un candidat inexploitable ne doit pas bloquer le retour d'un cahier valide."""
+    if 'controle_pdf' not in rec:
+        return True
+    c = rec.get('controle_pdf') or {}
+    return bool(c.get('pdf')) and not c.get('pno_en_tete')
+
+
 def reporter(nouveau, precedent):
     """Reporte les résultats précédents quand la collecte n'a rien retrouvé, ou n'a retrouvé qu'un acte plus ancien
     que celui déjà retenu : le classement du BO varie (Anjou 2026 absent d'une recherche sur deux), un cahier déjà
-    retenu n'est ni perdu ni remplacé par une version antérieure."""
+    retenu n'est ni perdu ni remplacé par une version antérieure. La protection contre l'acte plus ancien ne vaut que
+    pour un résultat exploitable (voir `exploitable`) ; un mauvais choix exploitable se lève en retirant sa ligne de
+    `bo/passe1.jsonl` ou `bo/passe2.jsonl` avant la collecte suivante."""
     if not precedent.exists():
         return []
     def lire(f):
@@ -91,7 +103,7 @@ def reporter(nouveau, precedent):
     lignes, reportes = [], []
     for r in lire(nouveau):
         a = anciens.get(r['slug'])
-        if a and a.get('retenu') and (not r.get('retenu') or plus_ancien(r['retenu'], a['retenu'])):
+        if a and a.get('retenu') and (not r.get('retenu') or (exploitable(a) and plus_ancien(r['retenu'], a['retenu']))):
             r = dict(a, reporte=True)
             reportes.append(r['slug'])
         lignes.append(r)
