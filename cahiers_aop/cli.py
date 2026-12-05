@@ -69,8 +69,19 @@ def retenus(chemin):
         return sum(1 for ligne in f if json.loads(ligne).get('retenu'))
 
 
+def plus_ancien(retenu, precedent):
+    """Vrai si `retenu` classe strictement avant `precedent` selon les clés de tri des passes : date d'acte
+    (`act_date` en passe 1, `date` en passe 2), sinon date BO ; puis date BO."""
+    def cle(c):
+        acte = c.get('act_date') or c.get('date')
+        return (acte or c.get('date_bo') or '', c.get('date_bo') or '')
+    return cle(retenu) < cle(precedent)
+
+
 def reporter(nouveau, precedent):
-    """Reporte les résultats précédents des appellations dont la collecte n'a rien retrouvé : le classement du BO varie, un cahier déjà retenu n'est pas perdu."""
+    """Reporte les résultats précédents quand la collecte n'a rien retrouvé, ou n'a retrouvé qu'un acte plus ancien
+    que celui déjà retenu : le classement du BO varie (Anjou 2026 absent d'une recherche sur deux), un cahier déjà
+    retenu n'est ni perdu ni remplacé par une version antérieure."""
     if not precedent.exists():
         return []
     def lire(f):
@@ -80,7 +91,7 @@ def reporter(nouveau, precedent):
     lignes, reportes = [], []
     for r in lire(nouveau):
         a = anciens.get(r['slug'])
-        if a and a.get('retenu') and not r.get('retenu'):
+        if a and a.get('retenu') and (not r.get('retenu') or plus_ancien(r['retenu'], a['retenu'])):
             r = dict(a, reporte=True)
             reportes.append(r['slug'])
         lignes.append(r)
