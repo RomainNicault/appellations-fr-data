@@ -10,7 +10,7 @@
   "id_appellation": "1020",
   "appellation": "Tursan"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -211,7 +211,7 @@
       "hl_ha": 55.0
      },
      {
-      "libelle": "Vins blancs, vins rosés b) - Pour les parcelles de vigne plantées en terrasses avant la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 4 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 4 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. c) - Pour les parcelles de vigne plantées en terrasses après la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle.",
+      "libelle": "Vins blancs, vins rosés",
       "hl_ha": 60.0
      }
     ],
@@ -221,7 +221,7 @@
       "hl_ha": 63.0
      },
      {
-      "libelle": "Vins blancs, vins rosés b) - Pour les parcelles de vigne plantées en terrasses avant la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 4 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 4 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. c) - Pour les parcelles de vigne plantées en terrasses après la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle.",
+      "libelle": "Vins blancs, vins rosés",
       "hl_ha": 68.0
      }
     ]

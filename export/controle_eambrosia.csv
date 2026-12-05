@@ -1,8 +1,7 @@
 slug,gi,piece,date_document_unique,date_acte,champ,table,document_unique,accord
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,densite_min_pieds_ha,4000,4000,1
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,degre_naturel_min_pct,9.5,10.5,0
-anjou,EUGI00000001082,55767,2020-03-18,2024-01-12,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,rendement_butoir_hl_ha,[60.0],"[65.0, 72.0, 76.0]",0
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,densite_min_pieds_ha,4000,4000,1
+anjou,EUGI00000001082,55767,2020-03-18,2026-04-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,rendement_butoir_hl_ha,[56.0],[56.0],1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,densite_min_pieds_ha,4000,4000,1
 anjou-brissac,EUGI00000000961,55794,2020-02-11,2025-12-05,degre_naturel_min_pct,11.0,11.0,1
@@ -38,8 +37,6 @@ bordeaux,EUGI00000001602,66425,2021-07-05,2026-05-13,rendement_butoir_hl_ha,"[68
 bordeaux,EUGI00000001602,66425,2021-07-05,2026-05-13,densite_min_pieds_ha,4000,3300,0
 bordeaux,EUGI00000001602,66425,2021-07-05,2026-05-13,degre_naturel_min_pct,10.0,10.0,1
 bordeaux,EUGI00000001602,66425,2021-07-05,2026-05-13,cepages_principaux_absents_de_la_table,[],[],1
-bordeaux-clairet,EUGI00000001602,66425,2021-07-05,2026-05-13,rendement_butoir_hl_ha,"[68.0, 72.0, 77.0]","[64.0, 68.0, 72.0, 77.0]",1
-bordeaux-rose,EUGI00000001602,66425,2021-07-05,2026-05-13,rendement_butoir_hl_ha,"[68.0, 72.0, 77.0]","[64.0, 68.0, 72.0, 77.0]",1
 bordeaux-superieur,EUGI00000001605,66422,2021-07-05,2026-06-04,rendement_butoir_hl_ha,"[60.0, 66.0]","[50.0, 55.0, 60.0, 66.0]",1
 bordeaux-superieur,EUGI00000001605,66422,2021-07-05,2026-06-04,densite_min_pieds_ha,4500,3300,0
 bordeaux-superieur,EUGI00000001605,66422,2021-07-05,2026-06-04,cepages_principaux_absents_de_la_table,[],[],1
@@ -62,7 +59,7 @@ cabernet-d-anjou,EUGI00000001101,55773,2020-02-07,2026-04-27,rendement_butoir_hl
 cabernet-d-anjou,EUGI00000001101,55773,2020-02-07,2026-04-27,densite_min_pieds_ha,4000,4000,1
 cabernet-d-anjou,EUGI00000001101,55773,2020-02-07,2026-04-27,degre_naturel_min_pct,10.5,10.5,1
 cabernet-d-anjou,EUGI00000001101,55773,2020-02-07,2026-04-27,cepages_principaux_absents_de_la_table,[],[],1
-cabrieres,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[70.0],"[60.0, 70.0]",1
+cabrieres,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[50.0],"[60.0, 70.0]",0
 cadillac,EUGI00000001606,47799,,2025-12-29,rendement_butoir_hl_ha,[40.0],[40.0],1
 cadillac,EUGI00000001606,47799,,2025-12-29,densite_min_pieds_ha,4500,4500,1
 cadillac,EUGI00000001606,47799,,2025-12-29,cepages_principaux_absents_de_la_table,[],[],1
@@ -134,7 +131,6 @@ coteaux-du-layon,EUGI00000002525,55738,2020-03-04,2025-12-05,rendement_butoir_hl
 coteaux-du-layon,EUGI00000002525,55738,2020-03-04,2025-12-05,densite_min_pieds_ha,4000,4000,1
 coteaux-du-layon,EUGI00000002525,55738,2020-03-04,2025-12-05,degre_naturel_min_pct,14.0,14.0,1
 coteaux-du-layon,EUGI00000002525,55738,2020-03-04,2025-12-05,cepages_principaux_absents_de_la_table,[],[],1
-coteaux-du-layon-chaume,EUGI00000002525,55738,2020-03-04,2025-12-05,rendement_butoir_hl_ha,[30.0],"[30.0, 35.0, 40.0]",1
 coteaux-varois-en-provence,EUGI00000000142,44010,,2026-06-08,rendement_butoir_hl_ha,[60.0],[60.0],1
 coteaux-varois-en-provence,EUGI00000000142,44010,,2026-06-08,degre_naturel_min_pct,11.0,11.0,1
 coteaux-varois-en-provence,EUGI00000000142,44010,,2026-06-08,cepages_principaux_absents_de_la_table,[],[],1
@@ -163,11 +159,6 @@ cotes-de-montravel,EUGI00000001021,40701,2018-11-08,2014-06-26,cepages_principau
 cotes-de-provence,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
 cotes-de-provence,EUGI00000000323,55886,2020-02-25,2026-04-27,degre_naturel_min_pct,11.0,11.0,1
 cotes-de-provence,EUGI00000000323,55886,2020-02-25,2026-04-27,cepages_principaux_absents_de_la_table,[],[],1
-cotes-de-provence-frejus,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
-cotes-de-provence-la-londe,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
-cotes-de-provence-notre-dame-des-anges,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
-cotes-de-provence-pierrefeu,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
-cotes-de-provence-ste-victoire,EUGI00000000323,55886,2020-02-25,2026-04-27,rendement_butoir_hl_ha,[66.0],[66.0],1
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,rendement_butoir_hl_ha,"[66.0, 70.0, 72.0]","[66.0, 70.0, 72.0]",1
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,densite_min_pieds_ha,4000,4000,1
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,cepages_principaux_absents_de_la_table,[],[],1
@@ -211,7 +202,6 @@ gaillac,EUGI00000002802,56267,2020-04-07,2025-09-05,rendement_butoir_hl_ha,[66.0
 gaillac,EUGI00000002802,56267,2020-04-07,2025-09-05,densite_min_pieds_ha,4000,4000,1
 gaillac,EUGI00000002802,56267,2020-04-07,2025-09-05,degre_naturel_min_pct,9.0,9.0,1
 gaillac,EUGI00000002802,56267,2020-04-07,2025-09-05,cepages_principaux_absents_de_la_table,[],"[""len de l el""]",0
-gaillac-vendanges-tardives,EUGI00000002802,56267,2020-04-07,2025-09-05,rendement_butoir_hl_ha,[66.0],"[25.0, 54.0, 66.0, 72.0]",1
 gigondas,EUGI00000000183,64607,2021-03-12,2024-12-10,rendement_butoir_hl_ha,[40.0],[40.0],1
 gigondas,EUGI00000000183,64607,2021-03-12,2024-12-10,degre_naturel_min_pct,12.0,12.5,0
 gigondas,EUGI00000000183,64607,2021-03-12,2024-12-10,cepages_principaux_absents_de_la_table,[],[],1
@@ -235,7 +225,7 @@ haut-montravel,EUGI00000001041,37024,2018-02-16,2014-06-26,cepages_principaux_ab
 haut-poitou,EUGI00000001001,38332,,2026-02-03,rendement_butoir_hl_ha,"[66.0, 72.0]","[66.0, 72.0]",1
 haut-poitou,EUGI00000001001,38332,,2026-02-03,densite_min_pieds_ha,4000,4200,0
 haut-poitou,EUGI00000001001,38332,,2026-02-03,degre_naturel_min_pct,10.5,10.5,1
-haut-poitou,EUGI00000001001,38332,,2026-02-03,cepages_principaux_absents_de_la_table,[],"[""sauvignon"", ""sauvignon gris""]",0
+haut-poitou,EUGI00000001001,38332,,2026-02-03,cepages_principaux_absents_de_la_table,[],[],1
 irouleguy,EUGI00000001642,32264,,2024-02-27,densite_min_pieds_ha,4000,4000,1
 irouleguy,EUGI00000001642,32264,,2024-02-27,cepages_principaux_absents_de_la_table,[],[],1
 julienas,EUGI00000002841,66827,2021-08-13,2024-02-20,rendement_butoir_hl_ha,[61.0],[61.0],1
@@ -348,7 +338,6 @@ pessac-leognan,EUGI00000000282,66413,2021-07-16,2026-11-03,rendement_butoir_hl_h
 pessac-leognan,EUGI00000000282,66413,2021-07-16,2026-11-03,densite_min_pieds_ha,5500,6500,0
 pessac-leognan,EUGI00000000282,66413,2021-07-16,2026-11-03,degre_naturel_min_pct,11.0,11.0,1
 pessac-leognan,EUGI00000000282,66413,2021-07-16,2026-11-03,cepages_principaux_absents_de_la_table,[],[],1
-pezenas,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[70.0],"[60.0, 70.0]",1
 pomerol,EUGI00000001963,68906,2021-12-27,2021-10-12,rendement_butoir_hl_ha,[60.0],[60.0],1
 pomerol,EUGI00000001963,68906,2021-12-27,2021-10-12,densite_min_pieds_ha,5500,5500,1
 pomerol,EUGI00000001963,68906,2021-12-27,2021-10-12,degre_naturel_min_pct,11.0,11.0,1
@@ -385,9 +374,7 @@ rosette,EUGI00000001161,40951,,2017-04-24,rendement_butoir_hl_ha,[60.0],[60.0],1
 rosette,EUGI00000001161,40951,,2017-04-24,densite_min_pieds_ha,4000,4000,1
 rosette,EUGI00000001161,40951,,2017-04-24,degre_naturel_min_pct,12.0,12.0,1
 rosette,EUGI00000001161,40951,,2017-04-24,cepages_principaux_absents_de_la_table,[],[],1
-saint-christol,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[70.0],"[60.0, 70.0]",1
-saint-drezery,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[70.0],"[60.0, 70.0]",1
-saint-saturnin,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[70.0],"[60.0, 70.0]",1
+saint-saturnin,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,"[50.0, 55.0]","[60.0, 70.0]",0
 sainte-foy-bordeaux,EUGI00000002011,32246,,2014-12-01,densite_min_pieds_ha,4500,4500,1
 sainte-foy-bordeaux,EUGI00000002011,32246,,2014-12-01,cepages_principaux_absents_de_la_table,[],"[""savagnin blanc""]",0
 saumur-champigny,EUGI00000001005,55816,2020-02-20,2025-12-05,rendement_butoir_hl_ha,[69.0],[69.0],1
@@ -436,6 +423,11 @@ tavel,EUGI00000000201,40733,,2017-04-24,cepages_principaux_absents_de_la_table,[
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,densite_min_pieds_ha,4500,4500,1
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,degre_naturel_min_pct,9.5,10.0,0
 touraine,EUGI00000002781,66434,2021-07-19,2026-10-27,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
+touraine-amboise,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[60.0],"[66.0, 72.0, 78.0]",0
+touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[66.0],"[66.0, 72.0, 78.0]",1
+touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,"[60.0, 66.0]","[66.0, 72.0, 78.0]",0
+touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,"[67.0, 70.0]","[66.0, 72.0, 78.0]",0
+touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[66.0],"[66.0, 72.0, 78.0]",1
 tursan,EUGI00000001614,37252,,2016-11-10,rendement_butoir_hl_ha,"[63.0, 68.0]","[63.0, 68.0]",1
 tursan,EUGI00000001614,37252,,2016-11-10,densite_min_pieds_ha,4000,4000,1
 tursan,EUGI00000001614,37252,,2016-11-10,degre_naturel_min_pct,11.0,11.0,1
@@ -443,7 +435,7 @@ tursan,EUGI00000001614,37252,,2016-11-10,cepages_principaux_absents_de_la_table,
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,densite_min_pieds_ha,4000,4000,1
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,degre_naturel_min_pct,11.0,11.0,1
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,cepages_principaux_absents_de_la_table,[],[],1
-vinsobres,EUGI00000000203,56384,2020-03-23,2026-06-08,rendement_butoir_hl_ha,[42.0],[42.0],1
+vinsobres,EUGI00000000203,56384,2020-03-23,2026-06-08,rendement_butoir_hl_ha,"[42.0, 44.0]",[42.0],0
 vinsobres,EUGI00000000203,56384,2020-03-23,2026-06-08,cepages_principaux_absents_de_la_table,[],[],1
 vouvray,EUGI00000001546,64518,2021-03-15,2023-11-29,densite_min_pieds_ha,6000,6000,1
 vouvray,EUGI00000001546,64518,2021-03-15,2023-11-29,degre_naturel_min_pct,9.5,11.0,0

@@ -10,7 +10,7 @@
   "id_appellation": "819",
   "appellation": "Cairanne"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -46,9 +46,30 @@
   "segment": "unique",
   "sections_trouvees": [
    "aires",
+   "couleur",
    "encepagement",
    "rendements"
   ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine contrôlée « Cairanne » est réservée aux vins tranquilles rouges et blancs."
+  },
   "aire_geographique": {
    "valeurs": {
     "departements": [

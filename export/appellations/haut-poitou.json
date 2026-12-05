@@ -10,7 +10,7 @@
   "id_appellation": "1018",
   "appellation": "Haut-Poitou"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -113,8 +113,28 @@
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "Les vins sont issus des cépages suivants : Publié au BO Agri du MAASA le 12 février 2026 COULEUR DES VINS ENCEPAGEMENT Vins blancs Sauvignon B, sauvignon gris G. - Cépage principal : cabernet franc N.",
-     "couleurs": [],
+     "contexte": "Sauvignon B, sauvignon gris G.",
+     "couleurs": [
+      "blanc"
+     ],
+     "sans_role_explicite": true,
+     "cepages": [
+      {
+       "nom": "sauvignon",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sauvignon gris",
+       "couleur_baie": "G"
+      }
+     ]
+    },
+    {
+     "contexte": "- Cépage principal : cabernet franc N. - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N.",
+     "couleurs": [
+      "rouge"
+     ],
+     "sans_role_explicite": false,
      "principaux": [
       {
        "nom": "cabernet franc",
@@ -141,13 +161,29 @@
       {
        "nom": "pinot noir",
        "couleur_baie": "N"
-      },
+      }
+     ]
+    },
+    {
+     "contexte": "Cabernet franc N, gamay N, pinot noir N.",
+     "couleurs": [
+      "rose"
+     ],
+     "sans_role_explicite": true,
+     "cepages": [
       {
        "nom": "cabernet franc",
        "couleur_baie": "N"
+      },
+      {
+       "nom": "gamay",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "pinot noir",
+       "couleur_baie": "N"
       }
-     ],
-     "couleurs_melees": true
+     ]
     }
    ],
    "brut": "Les vins sont issus des cépages suivants : Publié au BO Agri du MAASA le 12 février 2026 COULEUR DES VINS ENCEPAGEMENT Vins blancs Sauvignon B, sauvignon gris G. - Cépage principal : cabernet franc N. Vins rouges - Cépages accessoires : gamay N, gamay de Bouze N, gamay de Chaudenay N, merlot N, pinot noir N. Vins rosés Cabernet franc N, gamay N, pinot noir N."

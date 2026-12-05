@@ -10,7 +10,7 @@
   "id_appellation": "34",
   "appellation": "Gaillac"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -328,42 +328,19 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "Vins blancs tranquilles et mousseux",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "Vins blancs tranquilles et vins mousseux susceptibles de bénéficier de la mention « doux »",
-      "hl_ha": 45.0
-     },
-     {
       "libelle": "Vins susceptibles de bénéficier de la mention « vendanges tardives »",
       "hl_ha": 25.0
-     },
-     {
-      "libelle": "Vins rouges et rosés",
-      "hl_ha": 55.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "Vins blancs tranquilles et mousseux",
-      "hl_ha": 72.0
-     },
-     {
-      "libelle": "Vins blancs tranquilles et mousseux susceptibles de bénéficier de la mention « doux »",
-      "hl_ha": 54.0
-     },
-     {
       "libelle": "Vins susceptibles de bénéficier de la mention « vendanges tardives »",
       "hl_ha": 25.0
-     },
-     {
-      "libelle": "Vins rouges et rosés",
-      "hl_ha": 66.0
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE VIN, RENDEMENT MENTION (hectolitres par hectare) Vins blancs tranquilles et mousseux 60 Vins blancs tranquilles et vins mousseux susceptibles de bénéficier de la mention « 45 doux » Publié au BO Agri du MASA le 11 septembre 2025 COULEUR DES VINS, TYPE DE VIN, RENDEMENT MENTION (hectolitres par hectare) Vins susceptibles de bénéficier de la mention 25 « vendanges tardives » Vins rouges et rosés 55 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE VIN, RENDEMENT BUTOIR MENTION (hectolitres par hectare) Vins blancs tranquilles et mousseux 72 Vins blancs tranquilles et mousseux susceptibles de bénéficier de la mention « 54 doux » Vins susceptibles de bénéficier de la mention 25 « vendanges tardives » Vins rouges et rosés 66 3°- Entrée en production des jeunes vignes a) - Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. b) - Le bénéfice de la mention « vendanges tardives » ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 6ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 5ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MASA le 11 septembre 2025"
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE VIN, RENDEMENT MENTION (hectolitres par hectare) Vins blancs tranquilles et mousseux 60 Vins blancs tranquilles et vins mousseux susceptibles de bénéficier de la mention « 45 doux » Publié au BO Agri du MASA le 11 septembre 2025 COULEUR DES VINS, TYPE DE VIN, RENDEMENT MENTION (hectolitres par hectare) Vins susceptibles de bénéficier de la mention 25 « vendanges tardives » Vins rouges et rosés 55 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE VIN, RENDEMENT BUTOIR MENTION (hectolitres par hectare) Vins blancs tranquilles et mousseux 72 Vins blancs tranquilles et mousseux susceptibles de bénéficier de la mention « 54 doux » Vins susceptibles de bénéficier de la mention 25 « vendanges tardives » Vins rouges et rosés 66 3°- Entrée en production des jeunes vignes a) - Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. b) - Le bénéfice de la mention « vendanges tardives » ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 6ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 5ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MASA le 11 septembre 2025",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

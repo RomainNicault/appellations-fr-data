@@ -10,7 +10,7 @@
   "id_appellation": "33",
   "appellation": "Fronsac"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -79,7 +79,6 @@
      "Saint-Aignan",
      "Saint-Germain-de-la-Rivière",
      "Saint-Michel-de-Fronsac",
-     "sur une partie du territoire de la commune de Galgon pour les parcelles cadastrées BM 42",
      "BM 67",
      "BM 68",
      "BN 24",
@@ -95,7 +94,7 @@
      "BN 81",
      "BN 87"
     ],
-    "n_communes": 22
+    "n_communes": 21
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 20 février 2024 : Fronsac, La Rivière, Saillans, Saint-Aignan, Saint-Germain-de-la-Rivière, Saint-Michel-de-Fronsac et sur une partie du territoire de la commune de Galgon pour les parcelles cadastrées BM 42, BM 67, BM 68, BN 24, BN 25, BN 26, BN 27, BN 28, BN 29, BN 30, BN 31, BN 32, BN 33, BN 81 et BN 87."
   },

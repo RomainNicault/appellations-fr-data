@@ -10,7 +10,7 @@
   "id_appellation": "674",
   "appellation": "Bugey"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -251,67 +251,15 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "AOC « Bugey » / Vins blancs",
-      "hl_ha": 67.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rouges issus du cépage gamay N",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rouges issus des cépages mondeuse N ou pinot noir N",
-      "hl_ha": 58.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rosés",
-      "hl_ha": 65.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins mousseux de qualité ou pétillants blancs et rosés",
-      "hl_ha": 75.0
-     },
-     {
       "libelle": "Dénomination géographique complémentaire « Manicle » / Vins blancs",
       "hl_ha": 63.0
      },
      {
       "libelle": "Dénomination géographique complémentaire « Manicle » / Vins rouges",
       "hl_ha": 53.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins rouges",
-      "hl_ha": 53.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins mousseux de qualité ou pétillants blancs",
-      "hl_ha": 75.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Cerdon » / Vins mousseux de qualité rosés de type aromatique",
-      "hl_ha": 75.0
      }
     ],
     "rendement_butoir": [
-     {
-      "libelle": "AOC « Bugey » / Vins blancs",
-      "hl_ha": 74.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rouges issus du cépage gamay N",
-      "hl_ha": 68.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rouges issus des cépages mondeuse N ou pinot noir N",
-      "hl_ha": 66.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins rosés",
-      "hl_ha": 72.0
-     },
-     {
-      "libelle": "AOC « Bugey » / Vins mousseux de qualité ou pétillants blancs et rosés",
-      "hl_ha": 78.0
-     },
      {
       "libelle": "Dénomination géographique complémentaire « Manicle » / Vins blancs",
       "hl_ha": 69.0
@@ -319,22 +267,11 @@
      {
       "libelle": "Dénomination géographique complémentaire « Manicle » / Vins rouges",
       "hl_ha": 61.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins rouges",
-      "hl_ha": 61.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Montagnieu » / Vins mousseux de qualité ou pétillants blancs",
-      "hl_ha": 78.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Cerdon » / Vins mousseux de qualité rosés de type aromatique",
-      "hl_ha": 78.0
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 67 Vins rouges issus du cépage gamay N 60 Vins rouges issus des cépages mondeuse N ou 58 pinot noir N Vins rosés 65 Vins mousseux de qualité ou pétillants blancs et 75 rosés Publié au BO du MASA le 11 septembre 2025 Dénomination géographique complémentaire « Manicle » Vins blancs 63 Vins rouges 53 Dénomination géographique complémentaire « Montagnieu » Vins rouges 53 Vins mousseux de qualité ou pétillants blancs 75 Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type 75 aromatique 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT BUTOIR COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 74 Vins rouges issus du cépage gamay N 68 Vins rouges issus des cépages mondeuse N ou 66 pinot noir N Vins rosés 72 Vins mousseux de qualité ou pétillants blancs et 78 rosés Dénomination géographique complémentaire « Manicle » Vins blancs 69 Vins rouges 61 Dénomination géographique complémentaire « Montagnieu » Vins rouges 61 Vins mousseux de qualité ou pétillants blancs 78 Dénomination géographique complémentaire « Cerdon » Publié au BO du MASA le 11 septembre 2025 Vins mousseux de qualité rosés de type 78 aromatique 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 67 Vins rouges issus du cépage gamay N 60 Vins rouges issus des cépages mondeuse N ou 58 pinot noir N Vins rosés 65 Vins mousseux de qualité ou pétillants blancs et 75 rosés Publié au BO du MASA le 11 septembre 2025 Dénomination géographique complémentaire « Manicle » Vins blancs 63 Vins rouges 53 Dénomination géographique complémentaire « Montagnieu » Vins rouges 53 Vins mousseux de qualité ou pétillants blancs 75 Dénomination géographique complémentaire « Cerdon » Vins mousseux de qualité rosés de type 75 aromatique 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLEE, DÉNOMINATIONS GÉOGRAPHIQUES RENDEMENT BUTOIR COMPLEMENTAIRES, CEPAGES, COULEUR (hectolitres par hectare) ET TYPE DES VINS AOC « Bugey » Vins blancs 74 Vins rouges issus du cépage gamay N 68 Vins rouges issus des cépages mondeuse N ou 66 pinot noir N Vins rosés 72 Vins mousseux de qualité ou pétillants blancs et 78 rosés Dénomination géographique complémentaire « Manicle » Vins blancs 69 Vins rouges 61 Dénomination géographique complémentaire « Montagnieu » Vins rouges 61 Vins mousseux de qualité ou pétillants blancs 78 Dénomination géographique complémentaire « Cerdon » Publié au BO du MASA le 11 septembre 2025 Vins mousseux de qualité rosés de type 78 aromatique 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause.",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

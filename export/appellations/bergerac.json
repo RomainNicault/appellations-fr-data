@@ -10,7 +10,7 @@
   "id_appellation": "10",
   "appellation": "Bergerac"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -164,9 +164,11 @@
      "Thénac",
      "Vélines",
      "Verdon",
-     "Villefranche-de-Lonchat"
+     "Villefranche-de-Lonchat",
+     "Beaumontois en Périgord",
+     "Eyraud-Crempse-Maurens"
     ],
-    "n_communes": 85
+    "n_communes": 87
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins sont assurées sur le territoire des communes suivantes du département de la Dordogne (sur la base du code officiel géographique en date du 26 février 2020) : Communes retenues en entier : Baneuil, Bergerac, Boisse, Bonneville-et-Saint-Avit-de-Fumadières, Bouniagues, Campsegret, Carsac-de- Gurson, Colombier, Conne-de-Labarde, Cours-de-Pile, Creysse, Cunèges, Eymet, Faurilles, (Le) Fleix, Fonroque, (La) Force, Fougueyrolles, Fraisse, Gageac-et-Rouillac, Gardonne, Ginestet, Issigeac, Lalinde, Lamonzie-Saint-Martin, Lamothe-Montravel, Lanquais, (Les) Lèches, Lembras, Lunas, Mescoules, Minzac, Monbazillac, Monestier, Monfaucon, Monmadalès, Monmarvès, Monsaguel, Montazeau, Montcaret, Montpeyroux, Mouleydier, Moulin-Neuf, Nastringues, Naussannes, Plaisance, Pomport, Port- Sainte-Foy-et-Ponchapt, Prigonrieux, Queyssac, Rampieux, Razac-de-Saussignac, Razac-d'Eymet, Ribagnac, Rouffignac-de-Sigoulès, Sadillac, Saint-Agne, Saint-Antoine-de-Breuilh, Saint-Aubin-de- Cadelech, Saint-Aubin-de-Lanquais, Saint-Capraise-d'Eymet, Saint-Cernin-de-Labarde, Saint-Germain-et- Mons, Saint-Géry, Saint-Julien-Innocence-Eulalie, Saint-Laurent-des-Vignes, Saint-Léon-d'Issigeac, Saint-Martin-de-Gurson, Saint-Méard-de-Gurçon, Saint-Michel-de-Montaigne, Saint-Nexans, Saint- Perdoux, Saint-Pierre-d'Eyraud, Saint-Rémy, Saint-Sauveur, Saint-Seurin-de-Prats, Saint-Vivien, Saussignac, Serres-et-Montguyard, Sigoulès-et-Flaugeac, Singleyrac, Thénac, Vélines, Verdon, Villefranche-de-Lonchat. Communes retenues en partie : Beaumontois en Périgord pour le seul territoire de l’ancienne commune de Nojals-et-Clotte devenue commune déléguée au sein de Beaumontois en Périgord au 1er janvier 2016, Eyraud-Crempse-Maurens pour le seul territoire de l’ancienne commune de Maurens devenue commune déléguée au sein de Eyraud- Crempse-Maurens au 1er janvier 2019."
   },

@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -41,9 +41,30 @@
   "segment": "unique",
   "sections_trouvees": [
    "aires",
+   "couleur",
    "encepagement",
    "rendements"
   ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "Les appellations d’origine contrôlées visées par le présent cahier des charges à l’exception des appellations d’origine contrôlées « Alsace grand cru Hengst », « Alsace grand cru Kirchberg de Barr » et « Alsace grand cru Vorbourg » sont réservées aux vins blancs tranquilles. Les appellations d’origine contrôlées « Alsace grand cru Hengst », « Alsace grand cru Kirchberg de Barr » et « Alsace grand cru Vorbourg » sont réservées aux vins blancs et rouges tranquilles."
+  },
   "aire_geographique": {
    "valeurs": {
     "departements": [
@@ -82,6 +103,7 @@
      "Wintzenheim",
      "Wuenheim",
      "Zellenberg",
+     "Kaysersberg Vignoble",
      "Andlau",
      "Barr",
      "Bergbieten",
@@ -97,7 +119,7 @@
      "Scharrachbergheim-Irmstett",
      "Wolxheim"
     ],
-    "n_communes": 45
+    "n_communes": 46
    },
    "brut": "1°- Aire géographique L’aire géographique est telle qu’approuvée par l’Institut national de l’origine et de la qualité lors des séances du comité national compétent des 1er et 2 juin 1983, 6 et 7 novembre 1991, 8 et 9 mars 2006. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2025. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO. La récolte des raisins, la vinification, l'élaboration et l'élevage des vins sont assurés sur le territoire des communes suivantes : - Département du Haut-Rhin : Communes retenues en entier : Ammerschwihr, Beblenheim, Bennwihr, Bergheim, Bergholtz, Eguisheim, Gueberschwihr, Guebwiller, Hattstatt, Hunawihr, Ingersheim, Katzenthal, Mittelwihr, Niedermorschwihr, Orschwihr, Pfaffenheim, Ribeauvillé, Riquewihr, Rodern, Rouffach, Saint-Hippolyte, Soultzmatt, Thann, Turckheim, Vieux-Thann, Voegtlinshoffen, Westhalten, Wettolsheim, Wintzenheim, Wuenheim, Zellenberg. Commune retenue en partie : Kaysersberg Vignoble pour le seul territoire des communes déléguées de Kientzheim et de Sigolsheim. - Département du Bas-Rhin : Andlau, Barr, Bergbieten, Blienschwiller, Dahlenheim, Dambach-la-Ville, Eichhoffen, Kintzheim, Marlenheim, Mittelbergheim, Molsheim, Nothalten, Scharrachbergheim-Irmstett, Wolxheim. Un document cartographique définissant les limites de l’aire géographique est déposé en mairie pour la commune retenue en partie."
   },

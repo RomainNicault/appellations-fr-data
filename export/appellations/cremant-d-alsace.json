@@ -11,7 +11,7 @@
   "id_appellation": "2",
   "appellation": "Crémant d'Alsace"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -47,9 +47,30 @@
   "segment": "unique",
   "sections_trouvees": [
    "aires",
+   "couleur",
    "encepagement",
    "rendements"
   ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rose"
+    ],
+    "types": [
+     "mousseux"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "mousseux"
+     ],
+     "rose": [
+      "mousseux"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine contrôlée « Crémant d'Alsace » est réservée aux vins mousseux blancs ou rosés."
+  },
   "aire_geographique": {
    "valeurs": {
     "departements": [

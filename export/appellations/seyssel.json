@@ -10,7 +10,7 @@
   "id_appellation": "232",
   "appellation": "Seyssel"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -76,9 +76,10 @@
     ],
     "communes": [
      "Corbonod",
+     "Seyssel",
      "Seyssel"
     ],
-    "n_communes": 2
+    "n_communes": 3
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification et l'élaboration des vins tranquilles, la récolte des raisins, la vinification, l'élaboration, l'élevage et le conditionnement des vins mousseux de qualité ont lieu sur le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2025 : - Département de l'Ain : Corbonod et Seyssel ; - Département de la Haute-Savoie : Seyssel. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
   },

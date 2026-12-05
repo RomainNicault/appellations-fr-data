@@ -11,7 +11,7 @@
   "id_appellation": "251",
   "appellation": "Limoux"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -189,34 +189,19 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "Vins rouges",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "Vins blancs tranquilles",
-      "hl_ha": 50.0
-     },
-     {
       "libelle": "mention « blanquette de Limoux » et vins mousseux susceptibles de bénéficier de la",
       "hl_ha": 60.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "Vins rouges",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "Vins blancs tranquilles",
-      "hl_ha": 60.0
-     },
-     {
       "libelle": "mention « blanquette de Limoux » et vins susceptibles de bénéficier de la mention « méthode ancestrale »",
       "hl_ha": 70.0
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 50 Vins blancs tranquilles 50 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 60 mousseux susceptibles de bénéficier de la mention « méthode ancestrale » 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT BUTOIR MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 60 Vins blancs tranquilles 60 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 70 susceptibles de bénéficier de la mention « méthode ancestrale » 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale » sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l'élaboration des vins mousseux susceptibles de bénéficier des mentions « blanquette de Limoux » et « méthode ancestrale » sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 50 Vins blancs tranquilles 50 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 60 mousseux susceptibles de bénéficier de la mention « méthode ancestrale » 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : COULEUR DES VINS, TYPE DE PRODUIT, RENDEMENT BUTOIR MENTIONS COMPLEMENTAIRES (hectolitres par hectare) Vins rouges 60 Vins blancs tranquilles 60 Vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » et vins 70 susceptibles de bénéficier de la mention « méthode ancestrale » 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins mousseux susceptibles de bénéficier de la mention « blanquette de Limoux » ou de la mention « méthode ancestrale » sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l'élaboration des vins mousseux susceptibles de bénéficier des mentions « blanquette de Limoux » et « méthode ancestrale » sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre ; - Le taux de rebêches visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée.",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

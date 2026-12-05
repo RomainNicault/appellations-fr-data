@@ -10,7 +10,7 @@
   "id_appellation": "146",
   "appellation": "Chablis"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -113,26 +113,19 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "AOC « Chablis »",
-      "hl_ha": 60.0
-     },
-     {
       "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
       "hl_ha": 58.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "AOC « Chablis »",
-      "hl_ha": 75.0
-     },
-     {
       "libelle": "Vins susceptibles de bénéficier de la mention « premier cru »",
       "hl_ha": 73.0
      }
     ]
    },
-   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Chablis » 60 75 Vins susceptibles de bénéficier de la mention « premier cru » 58 73 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Publié au BO du MASA du jeudi 18 septembre 2025"
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOC « Chablis » 60 75 Vins susceptibles de bénéficier de la mention « premier cru » 58 73 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Publié au BO du MASA du jeudi 18 septembre 2025",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

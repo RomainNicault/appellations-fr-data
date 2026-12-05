@@ -10,7 +10,7 @@
   "id_appellation": "32",
   "appellation": "Entre-deux-Mers"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -279,29 +279,9 @@
    "brut": "1°- Encépagement Vins blancs : Les vins sont issus des cépages suivants : - cépages principaux : muscadelle B, sémillon B, sauvignon B, sauvignon gris G ; - cépages accessoires : colombard B et ugni blanc B. Vins rouges : Les vins sont issus des cépages suivants : - Cépages principaux : cabernet sauvignon N, cabernet franc N, cot N (ou malbec), merlot N, petit verdot N. - Cépage accessoire : carmenère N."
   },
   "rendements": {
-   "valeurs": {
-    "rendement": [
-     {
-      "libelle": "général (énoncé en texte)",
-      "hl_ha": 65.0
-     },
-     {
-      "libelle": "général (énoncé en texte)",
-      "hl_ha": 55.0
-     }
-    ],
-    "rendement_butoir": [
-     {
-      "libelle": "général (énoncé en texte)",
-      "hl_ha": 75.0
-     },
-     {
-      "libelle": "général (énoncé en texte)",
-      "hl_ha": 65.0
-     }
-    ]
-   },
-   "brut": "1°- Rendement Vin blanc : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. Vin rouge : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Vin blanc : Publié au BO Agri du MAASA le 10 septembre 2026 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. Vin rouge : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "valeurs": {},
+   "brut": "1°- Rendement Vin blanc : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. Vin rouge : Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Vin blanc : Publié au BO Agri du MAASA le 10 septembre 2026 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 75 hectolitres par hectare. Vin rouge : Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : -des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause.",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

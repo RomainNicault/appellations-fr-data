@@ -10,7 +10,7 @@
   "id_appellation": "741",
   "appellation": "Saint-Mont"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -125,10 +125,9 @@
      "Averon-Bergelle",
      "Dému",
      "Marciac",
-     "Seailles L’Institut national de l’origine",
-     "de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire de production ainsi approuvées"
+     "Seailles L’Institut national de l’origine"
     ],
-    "n_communes": 49
+    "n_communes": 48
    },
    "brut": "1°- Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés dans l’aire géographique dont le périmètre, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire ou partie de territoire des communes suivantes sur la base du code officiel géographique de l’année 2024 : a) - Communes dont le territoire, dans sa totalité, appartient à l’aire géographique : Aignan, Arblade-le- Bas, Armous et Cau, Aurensan, Beaumarchès, Bernède, Bouzon-Gellenave, Castelnavet, Caumont, Corneillan, Couloumé-Mondebat, Courties, Fusterouau, Gazax et Baccarisse, Ju-Belloc, Labarthète, Ladevèze-Ville, Ladevèze-Rivière, Lannux, Lasserrade, Lelin-Lapujolle, Louslitges, Loussous-Débat, Lupiac, Margouët-Meymes, Maulichères, Peyrusse-Grande, Peyrusse-Vieille, Plaisance, Pouydraguin, Projan, Riscle (ancienne commune de Riscle), Sabazan, Saint-Aunix-Lengros, Saint-Mont, Saint-Pierre- d’Aubézies, Sarragachies, Tasque, Termes-d’Armagnac, Tieste-Uragnoux, Tourdun, Verlus. b) - Communes dont le territoire appartient, pour partie, à l’aire géographique : Averon-Bergelle, Dému, Marciac, Seailles L’Institut national de l’origine et de la qualité dépose auprès des mairies des communes retenues en partie les documents graphiques établissant les limites de l’aire de production ainsi approuvées."
   },
@@ -283,7 +282,7 @@
       "hl_ha": 60.0
      },
      {
-      "libelle": "Vins blancs b) -Pour les vignes plantées en terrasses avant l’homologation (sortie du décret le 4 novembre), le volume pouvant bénéficier de l’appellation d’origine protégée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 4 mètres (N × 4) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 4 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle ; -Pour les vignes plantées en terrasses après l’homologation du présent cahier des charges (sortie du décret le 4 novembre), le volume pouvant bénéficier de l’appellation d’origine protégée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés et le rendement de l’appellation d’origine protégée La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle.",
+      "libelle": "Vins blancs",
       "hl_ha": 60.0
      }
     ],
@@ -297,7 +296,7 @@
       "hl_ha": 68.0
      },
      {
-      "libelle": "Vins blancs b) -Pour les vignes plantées en terrasses avant l’homologation (sortie du décret le 4 novembre), le volume pouvant bénéficier de l’appellation d’origine protégée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 4 mètres (N × 4) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 4 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle ; -Pour les vignes plantées en terrasses après l’homologation du présent cahier des charges (sortie du décret le 4 novembre), le volume pouvant bénéficier de l’appellation d’origine protégée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés et le rendement de l’appellation d’origine protégée La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle.",
+      "libelle": "Vins blancs",
       "hl_ha": 69.0
      }
     ]

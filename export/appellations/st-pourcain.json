@@ -10,7 +10,7 @@
   "id_appellation": "677",
   "appellation": "Saint-Pourçain"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -46,9 +46,34 @@
   "segment": "unique",
   "sections_trouvees": [
    "aires",
+   "couleur",
    "encepagement",
    "rendements"
   ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc",
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine contrôlée « Saint-Pourçain » est réservée aux vins tranquilles blancs, rouges et rosés."
+  },
   "aire_geographique": {
    "valeurs": {
     "departements": [

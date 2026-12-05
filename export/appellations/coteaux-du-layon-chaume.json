@@ -10,7 +10,7 @@
   "id_appellation": "88",
   "appellation": "Coteaux du Layon"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -106,21 +106,9 @@
    "brut": "Les vins sont issus du cépage chenin B."
   },
   "rendements": {
-   "valeurs": {
-    "rendement": [
-     {
-      "libelle": "« Coteaux du Layon » « Coteaux du Layon » suivie du nom de la commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »",
-      "hl_ha": 35.0
-     }
-    ],
-    "rendement_butoir": [
-     {
-      "libelle": "« Coteaux du Layon » « Coteaux du Layon » suivie du nom de la commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »",
-      "hl_ha": 30.0
-     }
-    ]
-   },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT MENTION (hectolitres par hectare) « Coteaux du Layon » 35 « Coteaux du Layon » suivie du nom de la 30 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 25 géographique complémentaire « Chaume » 2°- Rendement butoir Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR MENTION (hectolitres par hectare) « Coteaux du Layon » 40 « Coteaux du Layon » suivie du nom de la 35 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 30 géographique complémentaire « Chaume » 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulières Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Coteaux du Layon », suivie ou non du nom de la commune de provenance des raisins, et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre : - 60 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » affectée d’un coefficient k égal à 1,72 ; - 50 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » suivie du nom de la commune de provenance des raisins affectée d’un coefficient k égal à 1,67. Cette disposition ne s’applique pas aux vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume »."
+   "valeurs": {},
+   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT MENTION (hectolitres par hectare) « Coteaux du Layon » 35 « Coteaux du Layon » suivie du nom de la 30 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 25 géographique complémentaire « Chaume » 2°- Rendement butoir Publié au BO Agri du MAASA le 25 décembre 2025 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR MENTION (hectolitres par hectare) « Coteaux du Layon » 40 « Coteaux du Layon » suivie du nom de la 35 commune de provenance des raisins « Coteaux du Layon » suivie de la mention « premier cru » complétée de la dénomination 30 géographique complémentaire « Chaume » 3°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d'origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. 4°- Dispositions particulières Il ne peut être revendiqué, pour les vins produits sur une même superficie déterminée de vignes en production, que les appellations d’origine contrôlées « Coteaux du Layon », suivie ou non du nom de la commune de provenance des raisins, et « Anjou ». Dans ce cas, la quantité déclarée par hectare dans l’appellation d’origine contrôlée « Anjou » n’est pas supérieure à la différence entre : - 60 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » affectée d’un coefficient k égal à 1,72 ; - 50 hectolitres et la quantité déclarée en appellation d’origine contrôlée « Coteaux du Layon » suivie du nom de la commune de provenance des raisins affectée d’un coefficient k égal à 1,67. Cette disposition ne s’applique pas aux vins susceptibles de bénéficier de la mention « premier cru » complétée de la dénomination géographique complémentaire « Chaume ».",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

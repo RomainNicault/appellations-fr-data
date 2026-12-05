@@ -5,7 +5,7 @@
  "appellation_id": "appellation:fbdccfc4fd92cd7787948b159d873a2afc33de2be236ed087a44d4a345eb08d2",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -162,29 +162,9 @@
    "brut": "1°- Encépagement a) – Les vins sont issus des cépages suivants : VINS DOUX NATURELS - cépage principal : grenache N ; - cépages complémentaires : grenache blanc B, Vins doux naturels susceptibles de bénéficier de grenache gris G ; la mention « grenat » ou « tuilé » - cépages accessoires : carignan N, macabeu B et syrah N. - cépages principaux : grenache blanc B, grenache gris G, macabeu B et tourbat B (dénommé localement malvoisie du Vins doux naturels susceptibles de bénéficier de Roussillon); la mention « ambré » ou « blanc » - cépages accessoires : muscat à petits grains B et muscat d'Alexandrie B (dénommé localement muscat romain). VINS TRANQUILLES - cépage principal : grenache N ; - cépages complémentaires : carignan N, mourvèdre N, syrah N ; - cépage accessoire : lledoner pelut N. 2/18 b) - Les parcelles destinées à être plantées en muscat à petits grains B et muscat d'Alexandrie B doivent répondre aux critères techniques définis respectivement pour chacun de ces cépages et approuvés par le comité national compétent de l'Institut national de l'origine et de la qualité."
   },
   "rendements": {
-   "valeurs": {
-    "rendement": [
-     {
-      "libelle": "les vins doux naturels ",
-      "hl_ha": 30.0
-     },
-     {
-      "libelle": "les vins tranquilles",
-      "hl_ha": 40.0
-     }
-    ],
-    "rendement_butoir": [
-     {
-      "libelle": "les vins doux naturels ",
-      "hl_ha": 40.0
-     },
-     {
-      "libelle": "les vins tranquilles",
-      "hl_ha": 40.0
-     }
-    ]
-   },
-   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 30 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 2° - Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie 5/18 déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2 ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause."
+   "valeurs": {},
+   "brut": "1°- Rendement Le rendement visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 30 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 2° - Rendement butoir Le rendement butoir visé à l'article D. 645-7 du code rural et de la pêche maritime est fixé à : - 40 hectolitres de moût à l’hectare pour les vins doux naturels ; - 40 hectolitres par hectare pour les vins tranquilles. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins doux naturels sont obtenus dans la limite d’un rendement à l’hectare de 40 hectolitres de moût. Ce rendement correspond à la production totale de tous les produits obtenus sur la superficie 5/18 déclarée en vin doux naturel sur la déclaration de récolte. Tout dépassement de ce rendement fait perdre le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 2 ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause.",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {

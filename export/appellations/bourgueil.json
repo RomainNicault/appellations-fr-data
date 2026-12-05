@@ -10,7 +10,7 @@
   "id_appellation": "81",
   "appellation": "Bourgueil"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -46,9 +46,30 @@
   "segment": "unique",
   "sections_trouvees": [
    "aires",
+   "couleur",
    "encepagement",
    "rendements"
   ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "rouge",
+     "rose"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "rose": [
+      "tranquille"
+     ],
+     "rouge": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine contrôlée « Bourgueil » est réservée aux vins tranquilles rouges et rosés."
+  },
   "aire_geographique": {
    "valeurs": {
     "departements": [],
@@ -57,12 +78,11 @@
      "Bourgueil",
      "La Chapelle-sur-Loire",
      "Chouzé-sur-Loire",
-     "Coteaux-Sur-Loire pour le seul territoire des communes déléguées de Saint-Patrice",
-     "Ingrandes-de-Touraine",
+     "Coteaux-Sur-Loire",
      "Restigné",
      "Saint-Nicolas-de-Bourgueil"
     ],
-    "n_communes": 8
+    "n_communes": 7
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification et l’élaboration des vins, ont lieu dans l’aire géographique approuvée par l’Institut national de l’origine et de la qualité lors de la séance du comité national compétent à la date du 16 décembre 2010. Le périmètre de cette aire, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes du département d’Indre- et- Loire (liste établie sur la base du code officiel géographique de l’année 2023) : Benais, Bourgueil, La Chapelle-sur-Loire, Chouzé-sur-Loire, Coteaux-Sur-Loire pour le seul territoire des communes déléguées de Saint-Patrice et Ingrandes-de-Touraine, Restigné, Saint-Nicolas-de- Bourgueil."
   },

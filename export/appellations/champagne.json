@@ -10,7 +10,7 @@
   "id_appellation": "5",
   "appellation": "Champagne"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -76,18 +76,9 @@
      "Aube",
      "Marne"
     ],
-    "communes": [
-     "Corfélix",
-     "Corrobert",
-     "Le Thoult-Trosnay",
-     "Verdon",
-     "Reuves",
-     "Broussy-le-Petit",
-     "aucune parcelle n’a été retenue conformément à la décision du comité national compétent de l’Institut national de l’origine",
-     "de la qualité en séance des 5",
-     "6 septembre 2001"
-    ],
-    "n_communes": 9
+    "communes": [],
+    "n_communes": null,
+    "renvoi": "territoires délimités par l’article 17 de la loi"
    },
    "brut": "La récolte des raisins, la vinification, l’élaboration des vins, incluant l’élevage et le conditionnement sont assurés sur les territoires délimités par l’article 17 de la loi du 6 mai 1919, sous réserve des dispositions suivantes : ― dans l’arrondissement de Vitry-le-François (département de la Marne), l’aire parcellaire délimitée est celle approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité 1/28 Publié au BO agri du MASA le 7 août 2025 lors de la séance la séance des 7 et 8 novembre 1990 et dont les plans sont déposés dans les mairies des communes concernées ; ― dans les communes suivantes du département de l’Aube : Arsonval, Cunfin, Dolancourt, Jaucourt, l’aire parcellaire délimitée est celle approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité lors des séances des 23 juin 1994, 8 septembre 1994 et 19 mai 1995 et dont les plans sont déposés dans les mairies des communes concernées ; ― dans les communes suivantes du département de l’Aube : Brienne-le-Château, Epagne, Précy- Saint-Martin et Saint-Léger-sous-Brienne et dans les communes suivantes du département de la Marne : Esclavolle-Lurey, Potangis, Saint-Quentin-le-Verger et Villiers-aux-Corneilles, aucune parcelle n’a été retenue conformément aux décisions du comité national compétent de l’Institut national de l’origine et de la qualité en séance des 23 et 24 juin 1994,7 et 8 septembre 1994,18 et 19 mai 1995 et 6 et 7 septembre 1995 ; ― dans les communes suivantes du département de l’Aube : Marcilly-le-Hayer et La Villeneuve-au- Châtelot, aucune parcelle n’a été retenue conformément à la décision du comité national compétent de l’Institut national de l’origine et de la qualité en séance du 10 septembre 1997 ; ― dans la commune du département de la Marne de Fontaine-sur-Ay, l’aire parcellaire délimitée est celle approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité en séance des 9 et 10 septembre 1999 et dont les plans sont déposés dans la mairie de la commune concernée ; ― dans les communes suivantes du département de la Marne : Corfélix, Corrobert, Le Thoult- Trosnay, Verdon, Reuves et Broussy-le-Petit, aucune parcelle n’a été retenue conformément à la décision du comité national compétent de l’Institut national de l’origine et de la qualité en séance des 5 et 6 septembre 2001."
   },

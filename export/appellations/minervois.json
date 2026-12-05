@@ -10,7 +10,7 @@
   "id_appellation": "262",
   "appellation": "Minervois"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -128,6 +128,7 @@
      "Villeneuve-Minervois",
      "Agel",
      "Aigne",
+     "Aigues-Vives",
      "Azillanet",
      "Beaufort",
      "Cassagnoles",
@@ -142,7 +143,7 @@
      "Saint-Jean-de-Minervois",
      "Siran"
     ],
-    "n_communes": 60
+    "n_communes": 61
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification, et l’élaboration des vins, sont assurés sur le territoire des communes suivantes : - Département de l’Aude : Aigues-Vives, Argeliers, Argens-Minervois, Azille, Badens, Bagnoles, Bize-Minervois, Blomac, Bouilhonnac, Cabrespine, Castelnau-d’Aude, Caunes-Minervois, Ginestas, Homps, Laure-Minervois, Limousis, Mailhac, Malves-en-Minervois, Marseillette, Mirepeisset, Paraza, Pépieux, Peyriac-Minervois, Pouzols-Minervois, Puichéric, La Redorte, Rieux-Minervois, Roquecourbe-Minervois, Roubia, Rustiques, Saint-Couat-d’Aude, Saint-Frichoux, Saint- Nazaired’Aude, Sainte-Valière, Sallèles-Cabardès, Salsigne, Tourouzelle, Trassanel, Trausse, Trèbes, Ventenac-en-Minervois, Villalier, Villarzel-Cabardès, Villegly, Villeneuve-Minervois. - Département de l’Hérault : Agel, Aigne, Aigues-Vives, Azillanet, Beaufort, Cassagnoles, La Caunette, Cesseras, Félines-Minervois, La Livinière, Minerve, Montouliers, Olonzac, Oupia, Saint-Jean-de- Minervois, Siran."
   },

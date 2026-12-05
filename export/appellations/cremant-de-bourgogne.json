@@ -10,7 +10,7 @@
   "id_appellation": "175",
   "appellation": "Crémant de Bourgogne"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -73,7 +73,6 @@
   "aire_geographique": {
    "valeurs": {
     "departements": [
-     "Côte",
      "Côte-d’Or",
      "Rhône",
      "Saône-et-Loire",
@@ -185,7 +184,7 @@
      "Cercié",
      "Chambost-Allières",
      "Chamelet",
-     "1/20 Publié au BO Agri du MAASA le 10 septembre 2026 Charentay",
+     "Charentay",
      "Charnay",
      "Châtillon",
      "Chazay-d’Azergues",
@@ -305,7 +304,8 @@
      "Épertully",
      "Étrigny",
      "Farges-lès-Mâcon",
-     "Fleurville Fley",
+     "Fleurville",
+     "Fley",
      "Fontaines",
      "Fuissé",
      "Genouilly",
@@ -373,6 +373,7 @@
      "Saint-Sernin-du-Plain",
      "Saint-Symphorien-d’Ancelles",
      "Saint-Vallerin",
+     "Saint-Vérand",
      "Saint-Ythaire",
      "La Salle",
      "Salornay-sur-Guye",
@@ -457,12 +458,9 @@
      "Prusly-sur-Ource",
      "Sainte-Marie-la-Blanche",
      "Cruzy-le-Châtel",
-     "Noyers sur Serein",
-     "Echevronne",
-     "L’Etang-Vergy",
-     "Flagey-Echézeaux"
+     "Noyers sur Serein"
     ],
-    "n_communes": 381
+    "n_communes": 380
    },
    "brut": "1°- Aire géographique L’Institut national de l’origine et de la qualité, lors des séances du comité national compétent des 16 novembre 2010 et 11 février 2021, et de la séance de la commission permanente du comité national compétent du 7 juillet 2011, a approuvé les périmètres suivants, sur la base du code officiel géographique de 2020 : a) - La récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins ont lieu dans l’aire géographique qui englobe le territoire des communes suivantes : - Département de la Côte-d’Or : Aloxe-Corton, Ancey, Arcenant, Auxey-Duresses, Baubigny, Beaune, Belan-sur-Ource, Bévy, Bissey-la-Côte, Bligny-lès-Beaune, Boncourt-le-Bois, Bouix, Bouze-lès- Beaune, Brion-sur-Ource, Brochon, Chambolle-Musigny, Charrey-sur-seine, Chassagne-Montrachet, Chaumont le-Bois, Chaux, Chenôve, Chevannes, Chorey-lès-Beaune, Collonges-lès-Bévy, Comblanchien, Corcelles-les-Monts, Corgoloin, Cormot-Vauchignon, Corpeau, Couchey, Curtil- Vergy, Daix, Dijon, Échevronne, L’Étang-Vergy, Fixin, Flagey-Echezeaux, Fussey, Gevrey Chambertin, Gilly-lès-Cîteaux, Gomméville, Griselles, Ladoix-Serrigny, Larrey, Magny-lès-Villers, Mâlain, Marcenay, Marey-lès-Fussey, Marsannay-la-Côte, Massingy, Mavilly-Mandelot, Meloisey, Messanges, Meuilley, Meursault, Molesme, Monthelie, Montliot-et-Courcelles, Morey-Saint-Denis, Mosson, Nantoux, Noiron-sur-Seine, Nolay, Nuits-Saint-Georges, Obtrée, Pernand-Vergelesses, Plombières-lès-Dijon, Poinçon-lès-Larrey, Pommard, Pothières, Premeaux-Prissey, Puligny- Montrachet, Reulle-Vergy, La Rochepot, Saint-Aubin, Saint-Romain, Santenay, Savigny-lès-Beaune, Segrois, Talant, Thoires, Vannaire, Villars-Fontaine, Villedieu, Villers-la-Faye, Villers-Patras, Vix, Volnay, Vosne-Romanée et Vougeot ; - Département du Rhône : Alix, Anse, L’Arbresle, Les Ardillats, Arnas, Bagnols, Beaujeu, Belleville- en-Beaujolais, Belmont-d’Azergues, Blacé, Le Breuil, Bully, Cercié, Chambost-Allières, Chamelet, 1/20 Publié au BO Agri du MAASA le 10 septembre 2026 Charentay, Charnay, Châtillon, Chazay-d’Azergues, Chénas, Chessy, Chiroubles, Cogny, Corcelles-en- Beaujolais, Denicé, Emeringes, Fleurie, Frontenas, Gleizé, Juliénas, Jullié, Lacenas, Lachassagne, Lancié, Lantignié, Légny, Létra, Limas, Lozanne, Lucenay, Marchampt, Marcy, Moiré, Montmelas- Saint-Sorlin, Morancé, Odenas, Le Perréon, Pommiers, Porte des Pierres Dorées, Quincié-en- Beaujolais, Régnié-Durette, Rivolet, Saint-Clément-sur-Valsonne, Saint-Cyr-le-Chatoux, Saint-Didier- sur-Beaujeu, Saint-Étienne-des-Oullières, Saint-Étienne-la-Varenne, Saint-Germain-Nuelles, Saint- Georges-de-Reneins, Saint-Jean-des-Vignes, Saint-Julien, Saint-Just-d’Avray, Saint-Lager, Saint- Romain-de-Popey, Saint-Vérand, Sainte-Paule, Salles-Arbuissonnas-en-Beaujolais, Sarcey, Ternand, Theizé, Vaux-en-Beaujolais, Val d’Oingt, Vauxrenard, Vernay, Ville-sur-Jarnioux, Villié-Morgon, et Vindry-sur-Turdine (uniquement pour la partie correspondante aux territoires des anciennes communes de Dareizé, Les Olmes, et Saint-Loup) ; - Département de Saône-et-Loire : Aluze, Ameugny, Azé, Barizey, Berzé-la-Ville, Berzé-le-Châtel, Bissey-sous-Cruchaud, Bissy-la-Mâconnaise, Bissy-sur-Fley, Bissy-sous-Uxelles, Blanot, Bonnay, Bouzeron, Boyer, Burgy, Burnand, Bussières, Buxy, Bray, Bresse-sur-Grosne, Cersot, Chagny, Chaintré, Chamilly, Champagny-sous-Uxelles, Chânes, Change, Chapaize, La Chapelle-de-Guinchay, La Chapelle-sous-Brancion, Charbonnières, Chardonnay, Charnay-lès-Mâcon, Charrecey, Chasselas, Chassey-le-Camp, Château, Cheilly-lès-Maranges, Chenôves, Chevagny-les-Chevrières, Chissey-lès- Mâcon, Clessé, Cortambert, Cortevaix, Couches, Crêches-sur-Saône, Créot, Cruzille, Culles-les- Roches, Curtil-sous-Burnand, Davayé, Dennevy, Dezize-lès-Maranges, Dracy-lès-Couches, Dracy-le- Fort, Épertully, Étrigny, Farges-lès-Mâcon, Fleurville Fley, Fontaines, Fuissé, Genouilly, Germagny, Givry, Grevilly, Hurigny, Igé, Jalogny, Jambles, Jugy, Jully-lès-Buxy, Lacrost, Laives, Laizé, Leynes, Lournand, Lugny, Mâcon, Malay, Mancey, Martailly-lès-Brancion, Mellecey, Mercurey, Milly- Lamartine, Montagny-lès-Buxy, Montbellet, Montceaux-Ragny, Moroges, Nanton, Ozenay, Paris- l’Hôpital, Péronne, Pierreclos, Plottes, Préty, Prissé, Pruzilly, Remigny, La Roche-Vineuse, Romanèche-Thorins, Rosey, Royer, Rully, Saint-Albain, Saint-Amour-Bellevue, Saint-Boil, Saint- Clément-sur-Guye, Saint-Denis-de-Vaux, Saint-Désert, Saint-Gengoux-de-Scissé, Saint-Gengoux-le- National, Saint-Gilles, Saint-Jean-de-Trézy, Saint-Jean-de-Vaux, Saint-Léger-sur-Dheune, Saint-Mard- de-Vaux, Saint-Martin-Belle-Roche, Saint-Martin-du-Tartre, Saint-Martin-sous-Montaigu, Saint- Maurice-des-Champs, Saint-Maurice-de-Satonnay, Saint-Maurice-lès-Couches, Saint-Pierre-de- Varennes, Saint-Sernin-du-Plain, Saint-Symphorien-d’Ancelles, Saint-Vallerin, Saint-Vérand, Saint- Ythaire, La Salle, Salornay-sur-Guye, Sampigny-lès-Maranges, Santilly, Sassangy, Saules, Savigny- sur-Grosne, Sennecey-le-Grand, Senozan, Sercy, Serrières, Sigy-le-Châtel, Sologny, Solutré-Pouilly, Tournus, Uchizy, Vaux-en-Pré, Vergisson, Vers, Verzé, Le Villars, La Vineuse sur Frégande (uniquement pour la partie correspondante aux territoires des anciennes communes de Donzy-le- National, Massy et La Vineuse), Vinzelles et Viré ; - Département de l’Yonne : Asquins, Augy, Auxerre, Beine, Bernouil, Béru, Bleigny-le-Carreau, Chablis, La Chapelle-Vaupelteigne, Charentenay, Chemilly-sur-Serein, Cheney, Chichée, Chitry, Collan, Coulanges-la-Vineuse, Courgis, Dannemoine, Deux Rivières, Dyé, Épineuil, Éscolives-Sainte- Camille, Fleys, Fontenay-près-Chablis, Irancy, Joigny, Junay, Jussy, Lignorelles, Ligny-le-Châtel, Maligny, Migé, Molosmes, Montholon (uniquement pour la partie correspondante aux territoires des anciennes communes de Champvallon et Volgré), Mouffy, Poilly-sur-Serein, Préhy, Quenne, Saint- Bris-le-Vineux, Saint-Cyr-les-Colons, Saint-Père, Serrigny, Tharoiseau, Tonnerre, Tronchoy, Val-de- Mercy, Venoy, Vermenton (uniquement pour la partie correspondante au territoire de l’ancienne commune de Vermenton), Vézelay, Vézinnes, Villy, Vincelottes et Viviers. b) - La vinification, l’élaboration, l’élevage et le conditionnement des vins peuvent être également assurés sur le territoire des communes suivantes : - Département de la Côte-d’Or : Châtillon-sur-Seine, Grancey-sur-Ource, Montagny-lès-Beaune, Prusly-sur-Ource et Sainte-Marie-la-Blanche. - Département de l’Yonne : Cruzy-le-Châtel et Noyers sur Serein. c) - Pour l’application des conditions de production particulières telles que définies aux rubriques VI et 2/20 Publié au BO Agri du MAASA le 10 septembre 2026 VIII, les communes et parties de communes suivantes constituent le « vignoble des Hautes Côtes » : - Département de Côte d’Or : Arcenant, Baubigny, Bévy, Bouze-lès-Beaune, Chaux, Chevannes, Collonges-lès-Bévy, Cormot-Vauchignon, Curtil-Vergy, Echevronne, L’Etang-Vergy, Fussey, Marey- lès-Fussey, Mavilly-Mandelot, Meloisey, Messanges, Meuilley, Nantoux, Nolay, Reulle-Vergy, La Rochepot, Segrois, Villars-Fontaine et Villers-la-Faye, - Département de Saône-et-Loire : Change, Créot, Epertully et Paris-l’Hôpital, et des parties de communes de : - Département de Côte d’Or : Auxey-Duresses, Beaune, Chambolle-Musigny, Flagey-Echézeaux, Magny-lès-Villers, Meursault, Monthelie, Nuits-Saint-Georges, Pernand-Vergelesses, Pommard, Premeaux-Prissey, Saint-Aubin, Saint-Romain, Savigny-lès-Beaune, Volnay et Vosne-Romanée, - Département de Saône-et-Loire : Cheilly-lès-Maranges, Dezize-lès-Maranges et Sampigny-lès- Maranges. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’INAO."
   },
@@ -513,13 +511,13 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres b) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera pour la récolte considérée : - pour les vignes présentant un écartement entre les rangs inférieur ou égal à 2,50 mètres, sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée, - pour les vignes présentant un écartement entre les rangs supérieur à 2,50 mètres sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée.",
+      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
       "hl_ha": 78.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres b) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera pour la récolte considérée : - pour les vignes présentant un écartement entre les rangs inférieur ou égal à 2,50 mètres, sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée, - pour les vignes présentant un écartement entre les rangs supérieur à 2,50 mètres sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée.",
+      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
       "hl_ha": 74.0
      }
     ]

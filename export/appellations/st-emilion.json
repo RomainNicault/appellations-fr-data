@@ -10,7 +10,7 @@
   "id_appellation": "67",
   "appellation": "Saint-Emilion"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -80,13 +80,9 @@
      "Saint-Pey-d’Armens",
      "Saint-Sulpice-de-Faleyrens",
      "Vignonet",
-     "Libourne",
-     "pour la partie de son territoire limitée au sud par le ruisseau la Capelle",
-     "son prolongement jusqu’au chemin vicinal n° 28",
-     "par ce chemin jusqu’à la Dordogne",
-     "par la voie ferrée Bordeaux-Bergerac"
+     "Libourne"
     ],
-    "n_communes": 13
+    "n_communes": 9
    },
    "brut": "1° - Aire géographique : La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de la Gironde sur la base du code officiel géographique en date du 1er janvier 2022 : Saint-Christophe-des-Bardes, Saint-Emilion, Saint-Etienne-de-Lisse, Saint- Hippolyte, Saint-Laurent-des-Combes, Saint-Pey-d’Armens, Saint-Sulpice-de-Faleyrens, Vignonet et Libourne, pour la partie de son territoire limitée au sud par le ruisseau la Capelle et son prolongement jusqu’au chemin vicinal n° 28, par ce chemin jusqu’à la Dordogne et par la voie ferrée Bordeaux-Bergerac."
   },

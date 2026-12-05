@@ -10,7 +10,7 @@
   "id_appellation": "9",
   "appellation": "Béarn"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -82,6 +82,9 @@
      "Pyrénées-Atlantiques"
     ],
     "communes": [
+     "Maumusson-Laguian",
+     "Riscle",
+     "Viella",
      "Castelnau-Rivière-Basse",
      "Hagedet",
      "Lascazères",
@@ -162,7 +165,7 @@
      "Vialer",
      "Vielleségure"
     ],
-    "n_communes": 79
+    "n_communes": 82
    },
    "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés dans l’aire géographique dont le périmètre, à la date d’approbation du présent cahier des charges par le comité national compétent, englobe le territoire des communes suivantes sur la base du code officiel géographique de l’année 2024 : - Département du Gers : Maumusson-Laguian, Riscle pour le seul territoire de l’ancienne commune de Cannet, Viella ; - Département des Hautes-Pyrénées : Castelnau-Rivière-Basse, Hagedet, Lascazères, Madiran, Saint-Lanne et Soublecause ; - Département des Pyrénées-Atlantiques : Abos, Arbus, Arricau-Bordes, Arrosès, Artiguelouve, Aubertin, Aubous, Aurions-Idernes, Aydie, Baigts-de-Béarn, Bellocq, Bérenx, Bétracq, Bosdarros, Burosse-Mendousse, Cadillon, Cardesse, Carresse, Castagnède, Castetpugon, Castillon (Canton de Lembeye), Conchez-de-Béarn, Corbères-Abères, Crouseilles, Cuqueron, Diusse, Escurès, Estialescq, Gan, Gayon, Gelos, Haut-de-Bosdarros, L’Hôpital-d’Orion, Jurançon, Lacommande, Lagor, Lahontan, Lahourcade, Laroin, Lasserre, Lasseube, Lasseubetat, Lembeye, Lespielle-Germenaud-Lannegrasse, Lucq-de-Béarn, Mascaraàs-Haron, Mazères- Lezons, Moncaup, Moncla, Monein, Monpezat, Mont-Disse, Mourenx, Narcastet, Ogenne-Camptort, Oraàs, Orthez, Parbayse, Portet, Puyoo, Ramous, Rontignon, Saint-Faust, Saint-Jean-Poudge, Salies-de-Béarn, Salles-Mongiscard, Sauvelade, Séméacq-Blachon, Tadon-Sadirac-Viellenave, Tadousse-Ussau, Uzos, Vialer, Vielleségure."
   },

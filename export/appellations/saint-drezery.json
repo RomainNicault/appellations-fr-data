@@ -10,7 +10,7 @@
   "id_appellation": "257",
   "appellation": "Languedoc"
  },
- "date_export": "2026-12-04T15:00:20+00:00",
+ "date_export": "2026-12-05T04:12:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -308,10 +308,10 @@
      "Souvignargues",
      "Vic-le-Fesq",
      "Villevieille",
-     "Publié au BO Agri du MAASA le 20 août 2026",
      "Adissan",
      "Agel",
      "Aigne",
+     "Aigues-Vives",
      "Alignan-du-Vent",
      "Aniane",
      "Arboras",
@@ -336,6 +336,7 @@
      "Cabrerolles",
      "Cabrières",
      "Campagne",
+     "Canet",
      "Cassagnoles",
      "Castelnau-le-Lez",
      "Castries",
@@ -363,6 +364,7 @@
      "Faugères",
      "Félines-Minervois",
      "Ferrières-Poussarou",
+     "Fontanès",
      "Fontès",
      "Fos",
      "Fouzilhon",
@@ -371,6 +373,7 @@
      "Garrigues",
      "Gignac",
      "Guzargues",
+     "Jonquières",
      "Juvignac",
      "Lacoste",
      "Lagamas",
@@ -490,6 +493,7 @@
      "Ansignan",
      "Arboussols",
      "Argelès-sur-Mer",
+     "Bages",
      "Baho",
      "Baixas",
      "Banyuls-dels-Aspres",
@@ -610,11 +614,9 @@
      "Florensac",
      "Mèze",
      "Pinet",
-     "Pomerols",
-     "Dénomination géographique complémentaire Gailhan",
-     "« Sommières » Nîmes"
+     "Pomerols"
     ],
-    "n_communes": 530
+    "n_communes": 532
    },
    "brut": "1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins rouges et rosés sont assurées sur le territoire des communes suivantes sur la base du code officiel géographique en date du 1er janvier 2025 : - Département de l’Aude : Aigues-Vives, Ajac, Albas, Alet-les-Bains, Alzonne, Antugnac, Aragon, Argeliers, Argens-Minervois, Armissan, Arquettes-en-Val, Azille, Badens, Bages, Bagnoles, Barbaira, Bizanet, Bize-Minervois, Blomac, Bouilhonnac, Bouriège, Boutenac, Cabrespine, Campagne-sur-Aude, Camplong-d’Aude, Canet, Capendu, Cascastel-des-Corbières, Cassaignes, Castelnau-d’Aude, Castelreng, Caunes-Minervois, Caunettes-en-Val, Caves, Cépie, Comigne, Conilhac-Corbières, Conques-sur-Orbiel, Couiza, Cournanel, Coustaussa, Coustouge, Cruscades, Cucugnan, Davejean, Dernacueillette, La Digne-d’Amont, La Digne-d’Aval, Douzens, Duilhac-sous-Pyerepertuse, Durban- Corbières, Embres-et-Castelmaure, Escales, Espéraza, Fabrezan, Felines-Termenès, Ferrals-les- Corbières, Festes-et-Saint-André, Feuilla, Fitou, Fleury, Floure, Fontcouverte, Fontiès-d’Aude, Fontjoncouse, Fournes-Cabardès, Fraisse-Cabardès, Fraissé-des-Corbières, Gaja-et-Villedieu, Gardie, Ginestas, Gruissan, Homps, Les Ilhes, Jonquières, Labastide-en-Val, Ladern-sur-Lauquet, Lagrasse, Laroque-de-Fa, Lastours, Laure-Minervois, Leucate, Lézignan-Corbières, Limousis, Limoux, Loupia, Luc-sur-Aude, Luc-sur-Orbieu, Magrie, Mailhac, Maisons, Malras, Malves-en-Minervois, Marseillette, Mayronnes, Mirepeisset, Montazels, Montbrun-des-Corbières, Montgaillard, Montirat, Montolieu, Montredon-des-Corbières, Montséret, Monze, Moussoulens, Moux, Narbonne, Névian, Port-la- Nouvelle, Ornaisons, Padern, Palairac, La Palme, Paraza, Pauligne, Paziols, Pennautier, Pépieux, Peyriac-de-Mer, Peyriac-Minervois, Peyrolles, Pezens, Pieusse, Pomas, Portel-des-Corbières, Pouzols- Minervois, Puichéric, Quintillan, La Redorte, Ribaute, Rieux-en-Val, Rieux-Minervois, Roquecourbe- Minervois, Roquefort-des-Corbières, Roquetaillade-et-Conilhac, Roubia, Rouffiac-d’Aude, Rouffiac- des-Corbières, Rustiques, Saint-André-de-Roquelongue, Saint-Couat-d’Aude, Saint-Couat-du-Razès, Sainte-Eulalie, Saint-Frichoux, Saint-Hilaire, Saint-Jean-de-Barrou, Saint-Laurent-de-la-Cabrerisse, Saint-Nazaire-d’Aude, Saint-Pierre-des-Champs, Saint-Polycarpe, Sainte-Valière, Sallèles-Cabardès, Salles-d’Aude, Salsigne, La Serpent, Serres, Serviès-en-Val, Sigean, Talairan, Taurize, Termes, Thézan- des-Corbières, Tournissan, Tourouzelle, Tourreilles, Trassanel, Trausse, Trèbes, Treilles, Tuchan, Val- de-Dagne, Val-du-Faby (pour la partie correspondant au territoire de la commune déléguée de Fa), Ventenac-Cabardès, Ventenac-en-Minervois, Vignevieille, Villalier, Villanière, Villardonnel, Villar-en- Val, Villar-Saint-Anselme, Villarzel-Cabardès, Villebazy, Villedubert, Villegailhenc, Villegly, Villelongue-d’Aude, Villemoustaussou, Villeneuve-les-Corbières, Villeneuve-Minervois, Villerouge- Termenès, Villesèque-des-Corbières, Villetritouls, Vinassan. - Département du Gard : Aspères, Aujargues, Brouzet-lès-Quissac, La Cadière-et-Cambo, Calvisson, Cannes-et-Clairan, Carnas, Combas, Conqueyrac, Corconne, Crespian, Fontanès, Gailhan, Junas, Langlade, Lecques, Liouc, Montmirat, Montpezat, Moulézan, Nages-et-Solorgues, Nîmes, Orthoux- Sérignac-Quilhan, Saint-Clément, Saint-Hippolyte-du-Fort, Saint-Mamert-du-Gard, Salinelles, Sardan, Sommières, Souvignargues, Vic-le-Fesq, Villevieille ; Publié au BO Agri du MAASA le 20 août 2026 - Département de l’Hérault : Adissan, Agel, Aigne, Aigues-Vives, Alignan-du-Vent, Aniane, Arboras, Argelliers, Aspiran, Assas, Assignan, Aumelas, Autignac, Azillanet, Babeau-Bouldoux, Bassan, Beaufort, Beaulieu, Berlou, Béziers, Boisseron, Le Bosc, Boujan-sur-Libron, Brignac, Brissac, Cabrerolles, Cabrières, Campagne, Canet, Cassagnoles, Castelnau-le-Lez, Castries, La Caunette, Causse-de-la-Selle, Causses-et-Veyran, Caussiniojouls, Caux, Cazedarnes, Cazevieille, Cazouls-lès- Béziers, Cébazan, Cessenon-sur-Orb, Cesseras, Ceyras, Claret, Clermont-l’Hérault, Combaillaux, Corneilhan, Cournonsec, Cournonterral, Creissan, Cruzy, Entre-Vignes, Faugères, Félines-Minervois, Ferrières-Poussarou, Fontanès, Fontès, Fos, Fouzilhon, Fozières, Gabian, Garrigues, Gignac, Guzargues, Jonquières, Juvignac, Lacoste, Lagamas, Laurens, Lauret, Lauroux, Lavalette, Lavérune, Liausson, Lieuran-Cabrières, La Livinière, Lodève, Lunel, Lunel-Viel, Magalas, Margon, Les Matelles, Mauguio, Mérifons, Minerve, Montagnac, Montarnaud, Montbazin, Montblanc, Montesquieu, Montouliers, Montoulieu, Montpellier, Montpeyroux, Moulès-et-Baucels, Mourèze, Murles, Murviel- lès-Béziers, Murviel-lès-Montpellier, Nébian, Neffiès, Nézignan-l’Évêque, Nissan-lez-Enserune, Nizas, Octon, Olmet-et-Villecun, Olonzac, Oupia, Paulhan, Pégairolles-de-Buèges, Pégairolles-de-l’Escalette, Péret, Pézenas, Pierrerue, Pignan, Plaissan, Poujols, Poussan, Pouzolles, Prades-le-Lez, Prades-sur- Vernazobre, Le Puech, Puéchabon, Puisserguier, Quarante, Restinclières, Roquebrun, Roquessels, Roujan, Saint-André-de-Buèges, Saint-André-de-Sangonis, Saint-Aunès, Saint-Bauzille-de-la-Sylve, Saint-Bauzille-de-Montmel, Saint-Chinian, Saint-Clément-de-Rivière, Sainte-Croix-de-Quintillargues, Saint-Drézéry, Saint-Félix-de-Lodez, Saint-Gély-du-Fesc, Saint-Geniès-des-Mourgues, Saint-Georges- d’Orques, Saint-Guiraud, Saint-Jean-de-Cuculles, Saint-Jean-de-la-Blaquière, Saint-Jean-de-Buèges, Saint-Jean-de-Fos, Saint-Jean-de-Minervois, Saint-Mathieu-de-Tréviers, Saint-Nazaire-de-Ladarez, Saint-Pargoire, Saint-Pons-de-Mauchiens, Saint-Privat, Saint-Saturnin-de-Lucian, Saint-Sériès, Saint- Thibéry, Saint-Vincent-de-Barbeyrargues, Saturargues, Sauteyrargues, Sauvian, Sérignan, Servian, Siran, Soubès, Soumont, Sussargues, Le Triadou, Usclas-du-Bosc, Vacquières, Vailhan, Vailhauquès, Valflaunès, Valmascle, Vendémian, Vendres, Vieussan, Villeneuve-lès-Maguelone, Villeneuvette, Villespassans, Villeveyrac. - Département des Pyrénées-Orientales : Amélie-les-Bains-Palalda, Ansignan, Arboussols, Argelès-sur- Mer, Bages, Baho, Baixas, Banyuls-dels-Aspres, Banyuls-sur-Mer, Bélesta, Bouleternère, Le Boulou, Brouilla, Cabestany, Caixas, Calce, Camélas, Canet-en-Roussillon, Canohès, Caramany, Cases-de-Pène, Cassagnes, Castelnou, Caudiès-de-Fenouillèdes, Cerbère, Céret, Claira, Les Cluses, Collioure, Corbère, Corbère-les-Cabanes, Corneilla-la-Rivière, Corneilla-del-Vercol, Elne, Espira-de-l’Agly, Espira-de- Conflent, Estagel, Estoher, Feilluns, Finestret, Fosse, Fourques, Ille-sur-Têt, Joch, Lansac, Laroque-des- Albères, Latour-Bas-Elne, Latour-de-France, Lesquerde, Llauro, Llupia, Marquixanes, Maureillas-las- Illas, Maury, Millas, Montalba-le-Château, Montauriol, Montescot, Montesquieu-des-Albères, Montner, Néfiach, Oms, Opoul-Périllos, Ortaffa, Palau-del-Vidre, Passa, Perpignan, Peyrestortes, Pézilla-de- Conflent, Pézilla-la-Rivière, Pia, Planèzes, Pollestres, Ponteilla, Port-Vendres, Prats-de-Sournia, Prugnanes, Rasiguères, Reynès, Rigarda, Rivesaltes, Rodès, Saint-André, Saint-Arnac, Sainte- Colombe-de-la-Commanderie, Saint-Cyprien, Saint-Estève, Saint-Féliu-d’Amont, Saint-Féliu-d’Avall, Saint-Génis-des-Fontaines, Saint-Hippolyte, Saint-Jean-Lasseille, Saint-Jean-Pla-de-Corts, Saint- Martin-de-Fenouillet, Saint-Michel-de-Llotes, Saint-Nazaire, Saint-Paul-de-Fenouillet, Saleilles, Salses-le-Château, Le Soler, Sorède, Sournia, Taillet, Tarerach, Tautavel, Terrats, Thuir, Tordères, Toulouges, Tresserre, Trévillach, Trilla, Trouillas, Villelongue-dels-Monts, Villemolaque, Villeneuve- de-la-Raho, Villeneuve-la-Rivière, Vinça, Vingrau, Vivès, Le Vivier. b) - La récolte des raisins, la vinification et l’élaboration des vins blancs sont assurées sur le territoire des communes mentionnées pour la récolte des raisins, la vinification et l’élaboration des vins rouges et rosés, ainsi que sur le territoire des communes suivantes du département de l’Hérault : Castelnau-de- Guers, Florensac, Mèze, Pinet, Pomerols. Publié au BO A"
   },
@@ -850,94 +852,19 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "AOC « Languedoc » - Vins rouges",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "AOC « Languedoc » (Vins rosés)",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "AOC « Languedoc » (Vins blancs)",
-      "hl_ha": 60.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Cabrières » (Vins rouges)",
-      "hl_ha": 42.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Cabrières » (Vins rosés)",
-      "hl_ha": 46.0
-     },
-     {
-      "libelle": "Dénominations géographiques complémentaires : - « Pézenas » ; - « Sommières ».",
-      "hl_ha": 45.0
-     },
-     {
-      "libelle": "Dénominations géographiques complémentaires : - « La Méjanelle » ; - « Quatourze » ; - « Saint-Christol ».",
-      "hl_ha": 42.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint-Saturnin » (Vins rouges)",
-      "hl_ha": 42.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint-Saturnin » (Vins rosés)",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint- Georges-d’Orques »",
-      "hl_ha": 42.0
-     },
-     {
       "libelle": "Dénomination géographique complémentaire « Saint- Drézéry »",
       "hl_ha": 40.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "AOC « Languedoc » - Vins rouges",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "AOC « Languedoc » (Vins rosés)",
-      "hl_ha": 54.0
-     },
-     {
-      "libelle": "AOC « Languedoc » (Vins blancs)",
-      "hl_ha": 70.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Cabrières » (Vins rouges)",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "Dénominations géographiques complémentaires : - « Pézenas » ; - « Sommières ».",
-      "hl_ha": 54.0
-     },
-     {
-      "libelle": "Dénominations géographiques complémentaires : - « La Méjanelle » ; - « Quatourze » ; - « Saint-Christol ».",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint-Saturnin » (Vins rouges)",
-      "hl_ha": 50.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint-Saturnin » (Vins rosés)",
-      "hl_ha": 55.0
-     },
-     {
-      "libelle": "Dénomination géographique complémentaire « Saint- Georges-d’Orques »",
-      "hl_ha": 48.0
-     },
-     {
       "libelle": "Dénomination géographique complémentaire « Saint- Drézéry »",
       "hl_ha": 45.0
      }
     ]
    },
-   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE CONTRÔLÉE, DÉNOMINATIONS RENDEMENT RENDEMENT BUTOIR GÉOGRAPHIQUES (hectolitres par hectare) (hectolitres par hectare) COMPLEMENTAIRES, COULEUR DES VINS AOC « Languedoc » - Vins 60 50 rouges Publié au BO Agri du MAASA le 20 août 2026 AOC « Languedoc » (Vins 60 54 rosés) AOC « Languedoc » (Vins 60 70 blancs) Dénomination géographique complémentaire 42 « Cabrières » (Vins rouges) 50 Dénomination géographique complémentaire 46 « Cabrières » (Vins rosés) Dénominations géographiques complémentaires : 45 54 - « Pézenas » ; - « Sommières ». Dénominations géographiques complémentaires : - « La Méjanelle » ; 42 50 - « Quatourze » ; - « Saint-Christol ». Dénomination géographique complémentaire 42 50 « Saint-Saturnin » (Vins rouges) Dénomination géographique complémentaire 50 55 « Saint-Saturnin » (Vins rosés) Dénomination géographique complémentaire « Saint- 42 48 Georges-d’Orques » Dénomination géographique complémentaire « Saint- 40 45 Drézéry » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la (Xème) année indiquée dans le tableau ci-dessous suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles des jeunes vignes qu’à partir de la (Xème moins une) année indiquée dans le tableau ci- dessous suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessous relatives aux plantations en place et au greffage en place. Publié au BO Agri du MAASA le 20 août 2026 APPELLATION D’ORIGINE CONTRÔLÉE, ENTRÉE EN PRODUCTION DES JEUNES VIGNES DÉNOMINATIONS GÉOGRAPHIQUES Vins rouges Vins rosés Vins blancs COMPLEMENTAIRES AOC « Languedoc » 2ème année 2 ème année 2 ème année Dénomination géographique 5 ème année 3 ème année - complémentaire « Cabrières » Dénomination géographique complémentaire 6 ème année « La Méjanelle » Dénomination géographique 6 ème année complémentaire « Pézenas » Dénomination géographique 4 ème année complémentaire « Quatourze » Dénomination géographique complémentaire 6 ème année « Saint-Christol » Dénomination géographique complémentaire « Saint- 8 ème année Drézéry » (Cépage carignan N) Dénomination géographique complémentaire « Saint- 5 ème année Drézéry » (Autres cépages) Dénomination géographique complémentaire 8 ème année « Saint-Georges-d’Orques » (Cépage carignan N) Dénomination géographique complémentaire 5 ème année « Saint-Georges-d’Orques » (Autres cépages) Dénomination géographique complémentaire 5ème année 3 ème année « Saint-Saturnin » Dénomination géographique 5 ème année complémentaire « Sommières » Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MAASA le 20 août 2026"
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE CONTRÔLÉE, DÉNOMINATIONS RENDEMENT RENDEMENT BUTOIR GÉOGRAPHIQUES (hectolitres par hectare) (hectolitres par hectare) COMPLEMENTAIRES, COULEUR DES VINS AOC « Languedoc » - Vins 60 50 rouges Publié au BO Agri du MAASA le 20 août 2026 AOC « Languedoc » (Vins 60 54 rosés) AOC « Languedoc » (Vins 60 70 blancs) Dénomination géographique complémentaire 42 « Cabrières » (Vins rouges) 50 Dénomination géographique complémentaire 46 « Cabrières » (Vins rosés) Dénominations géographiques complémentaires : 45 54 - « Pézenas » ; - « Sommières ». Dénominations géographiques complémentaires : - « La Méjanelle » ; 42 50 - « Quatourze » ; - « Saint-Christol ». Dénomination géographique complémentaire 42 50 « Saint-Saturnin » (Vins rouges) Dénomination géographique complémentaire 50 55 « Saint-Saturnin » (Vins rosés) Dénomination géographique complémentaire « Saint- 42 48 Georges-d’Orques » Dénomination géographique complémentaire « Saint- 40 45 Drézéry » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la (Xème) année indiquée dans le tableau ci-dessous suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles des jeunes vignes qu’à partir de la (Xème moins une) année indiquée dans le tableau ci- dessous suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessous relatives aux plantations en place et au greffage en place. Publié au BO Agri du MAASA le 20 août 2026 APPELLATION D’ORIGINE CONTRÔLÉE, ENTRÉE EN PRODUCTION DES JEUNES VIGNES DÉNOMINATIONS GÉOGRAPHIQUES Vins rouges Vins rosés Vins blancs COMPLEMENTAIRES AOC « Languedoc » 2ème année 2 ème année 2 ème année Dénomination géographique 5 ème année 3 ème année - complémentaire « Cabrières » Dénomination géographique complémentaire 6 ème année « La Méjanelle » Dénomination géographique 6 ème année complémentaire « Pézenas » Dénomination géographique 4 ème année complémentaire « Quatourze » Dénomination géographique complémentaire 6 ème année « Saint-Christol » Dénomination géographique complémentaire « Saint- 8 ème année Drézéry » (Cépage carignan N) Dénomination géographique complémentaire « Saint- 5 ème année Drézéry » (Autres cépages) Dénomination géographique complémentaire 8 ème année « Saint-Georges-d’Orques » (Cépage carignan N) Dénomination géographique complémentaire 5 ème année « Saint-Georges-d’Orques » (Autres cépages) Dénomination géographique complémentaire 5ème année 3 ème année « Saint-Saturnin » Dénomination géographique 5 ème année complémentaire « Sommières » Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MAASA le 20 août 2026",
+   "lignes_propres": true
   },
   "regles": {
    "valeurs": {
