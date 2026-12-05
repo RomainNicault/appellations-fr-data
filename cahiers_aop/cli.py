@@ -79,13 +79,15 @@ def plus_ancien(retenu, precedent):
 
 
 def exploitable(rec):
-    """Vrai si le résultat précédent a donné un cahier lisible : en passe 1, PDF lu sans bandeau de procédure nationale
-    d'opposition ; en passe 2, le retenu vient du texte du PDF lui-même. Seul un tel résultat est protégé contre un
-    acte plus ancien : un candidat inexploitable ne doit pas bloquer le retour d'un cahier valide."""
-    if 'controle_pdf' not in rec:
-        return True
-    c = rec.get('controle_pdf') or {}
-    return bool(c.get('pdf')) and not c.get('pno_en_tete')
+    """Vrai si l'export accepterait le retenu précédent : PDF en cache lisible par `exporter.pdf_info` (même contrôle
+    que l'export, code retour de pdftotext compris) et, en passe 1, sans bandeau de procédure nationale d'opposition.
+    Seul un tel résultat est protégé contre un acte plus ancien : un candidat inexploitable ne bloque pas le retour
+    d'un cahier valide."""
+    b = rec['retenu']
+    info, tx = exporter.pdf_info(b['url'])
+    if not info:
+        return False
+    return 'controle_pdf' not in rec or not bo.pno_en_tete(tx, b.get('act_date'))
 
 
 def reporter(nouveau, precedent):
@@ -103,7 +105,7 @@ def reporter(nouveau, precedent):
     lignes, reportes = [], []
     for r in lire(nouveau):
         a = anciens.get(r['slug'])
-        if a and a.get('retenu') and (not r.get('retenu') or (exploitable(a) and plus_ancien(r['retenu'], a['retenu']))):
+        if a and a.get('retenu') and (not r.get('retenu') or (plus_ancien(r['retenu'], a['retenu']) and exploitable(a))):
             r = dict(a, reporte=True)
             reportes.append(r['slug'])
         lignes.append(r)
