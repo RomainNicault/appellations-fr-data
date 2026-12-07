@@ -73,7 +73,13 @@ def couleurs(txt):
                        ('doux', r'\bdoux\b'), ('liquoreux', r'\bliquoreux\b'), ('moelleux', r'\bmoelleux\b'),
                        ('vin_jaune', r'\bvins? jaunes?\b'), ('vin_de_paille', r'\bvins? de paille\b'), ('vin_doux_naturel', r'\bvins? doux naturels?\b'))
          if re.search(p, k)]
-    return dict(couleurs=c, types=t, types_par_couleur=types_par_couleur(k))
+    tpc = types_par_couleur(k)
+    if 'vin_doux_naturel' in t:
+        # Vins doux naturels désignés par une mention de teinte (« grenat », « tuilé » : rouges ; « ambré » : blanc).
+        for mention, teinte in (('grenat', 'rouge'), ('tuile', 'rouge'), ('ambre', 'blanc')):
+            if re.search(r'\b' + mention + r'\b', k) and teinte in c and 'vin_doux_naturel' not in tpc.get(teinte, []):
+                tpc[teinte] = sorted({*tpc.get(teinte, []), 'vin_doux_naturel'})
+    return dict(couleurs=c, types=t, types_par_couleur=tpc)
 
 
 TYPES = (('sec', r'\bsecs?\b'), ('demi_sec', r'\bdemi[- ]secs?\b'), ('tranquille', r'\btranquilles?\b'), ('mousseux', r'\bmousseux\b'),
@@ -163,6 +169,9 @@ NOM_CEPAGE = r"(?<![\wà-ÿœ’'])(?!(?:N|B|G|Rs|Rg)\b)[a-zà-ÿœA-ZÀ-Ÿ](?:[
 # « et souvignier gris sous réserve »), sans point ni phrase.
 LISTE_STRICTE = r"(?:" + NOM_CEPAGE + r"\s+" + COUL + r"\b(?:\s*\([^)]{0,60}\))?\s*(?:,|\bet\b)?\s*)+" + r"(?:" + NOM_CEPAGE + r"\s*,?\s*)?"
 VARIETES_CONVENTION = re.compile(r"(?:(?:et\s+)?(?:des|la|les)\s+)?(?i:vari[ée]t[ée]s?)\b(?:[^:]{0,80}:\s*(.+?)|\s+(" + LISTE_STRICTE + r"))(?i:sous\s+r[ée]serve)[\s\S]{0,400}?(?i:convention)(?:\s+cadre[^.;]*)?")
+# « Variétés d'intérêt à fin d'adaptation sous réserve de la signature … d'une convention … : Voltis B, Opalor B » :
+# réserve énoncée avant la liste.
+VARIETES_CONVENTION_AVANT = re.compile(r"(?i:vari[ée]t[ée]s?)\b[^:.;]{0,80}?(?i:sous\s+r[ée]serve)[^:]{0,400}?(?i:convention)[^:.;]{0,160}:\s*(" + LISTE_STRICTE + r")")
 # « et marselan N (sous réserve de … convention …) » : cépage seul admis sous convention, dans une liste ordinaire.
 CEPAGE_CONVENTION = re.compile(r"(?:\bet\s+)?(" + NOM_CEPAGE + r"\s+" + COUL + r")\s*\(\s*(?i:sous\s+r[ée]serve)[^)]{0,400}?(?i:convention)[^)]*\)")
 LIGNE_TABLEAU = re.compile(r'(?:-\s*)?c[ée]pages?\s+principa(?:l|ux)\b', re.I)
@@ -229,6 +238,9 @@ def roles_cepages(b):
     for m in VARIETES_CONVENTION.finditer(b):
         conv += [x for x in cepages_liste(m[1] or m[2]) if x not in conv]
     b = VARIETES_CONVENTION.sub(' ', b)
+    for m in VARIETES_CONVENTION_AVANT.finditer(b):
+        conv += [x for x in cepages_liste(m[1]) if x not in conv]
+    b = VARIETES_CONVENTION_AVANT.sub(' ', b)
     for m in CEPAGE_CONVENTION.finditer(b):
         conv += [x for x in cepages_liste(m[1]) if x not in conv]
     b = CEPAGE_CONVENTION.sub(' ', b)
@@ -240,9 +252,16 @@ def roles_cepages(b):
         roles.setdefault(r, []).extend(x for x in cepages_liste(m[2]) if x not in roles.get(r, []))
     if not [k for k in roles if k != 'sous_convention']:
         lst = [x for x in cepages_liste(b) if x not in conv]
+        # « Les vins rosés sont issus du cépage pinot noir. » : cépage unique, sans code de couleur de baie.
+        m = CEPAGE_UNIQUE.search(b)
+        if m and not any(x['nom'] == nom_cepage(m[1]) for x in lst + conv):
+            lst.insert(0, dict(nom=nom_cepage(m[1]), couleur_baie=m[2]))
         if lst:
             roles['cepages'] = lst
     return roles
+
+
+CEPAGE_UNIQUE = re.compile(r"\bissus?\s+(?:exclusivement\s+)?du\s+c[ée]page\s+([a-zà-ÿœ][a-zà-ÿœ'’\- ]{1,30}?)(?:\s+(N|B|G|Rs|Rg))?\s*[.;]")
 
 
 def encepagement(txt):
@@ -524,7 +543,7 @@ def regles(seg):
         valeurs[cle] = valeur
         brut[cle] = _contexte(t, m)
 
-    m = re.search(r'densit[ée]\s+(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
+    m = re.search(r'densit[ée]\s+(?:de\s+plantation\s+)?(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
     if m:
         garde('densite_min_pieds_ha', m, int(re.sub(r'\s+', '', m[1])))
     m = re.search(r'entre\s+(?:les\s+)?rangs[^.;]{0,60}?(?:inf[ée]rieur(?:e)?\s+ou\s+[ée]gal(?:e)?\s+[àa]|maximum\s+de)\s*(\d[,.]\d{1,2})\s*m', k, re.I)
