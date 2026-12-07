@@ -118,22 +118,22 @@ class MesuresDouanesTest(unittest.TestCase):
         }
         lignes = {a: [('AOP', *l) if len(l) == 4 else l for l in ls] for a, ls in lignes.items()}
         campagnes = _campagnes(lignes)
-        resultat = mesures.campagnes_communes(['id-toul', 'id-moselle'], campagnes, apps, exclusions=None)
+        resultat = mesures.campagnes_communes(['id-toul', 'id-moselle'], campagnes, apps, exclues=set())
         self.assertEqual(resultat['campagnes'], ['2023-2024', '2024-2025'])
         self.assertEqual(resultat['appellations']['id-moselle'], {
             'surface_ha': 12, 'volumes': {'rouge': 80, 'rose': 120, 'blanc': 40}})
         # Seule, Côtes de Toul garde ses quatre campagnes.
-        self.assertEqual(mesures.campagnes_communes(['id-toul'], campagnes, apps, exclusions=None)['campagnes'],
+        self.assertEqual(mesures.campagnes_communes(['id-toul'], campagnes, apps, exclues=set())['campagnes'],
                          ['2021-2022', '2022-2023', '2023-2024', '2024-2025'])
         # Effervescent, couleur manquante, aucune campagne commune, inconnue : aucun résultat.
         for annee in (2023, 2024):
             lignes[annee] = [l if l[1] != '1B706S' else ('AOP', '1B706M', 'Moselle blanc', *l[3:]) for l in lignes[annee]]
-        self.assertIsNone(mesures.campagnes_communes(['id-toul', 'id-moselle'], _campagnes(lignes), apps, exclusions=None))
-        self.assertIsNone(mesures.campagnes_communes(['id-toul', 'inconnue'], campagnes, apps, exclusions=None))
-        self.assertIsNone(mesures.campagnes_communes([], campagnes, apps, exclusions=None))
+        self.assertIsNone(mesures.campagnes_communes(['id-toul', 'id-moselle'], _campagnes(lignes), apps, exclues=set()))
+        self.assertIsNone(mesures.campagnes_communes(['id-toul', 'inconnue'], campagnes, apps, exclues=set()))
+        self.assertIsNone(mesures.campagnes_communes([], campagnes, apps, exclues=set()))
         # Libellé non confirmé : périmètre incertain, aucun résultat.
         incertain = {a: ls + [('AOP', '1B052D', 'Autre blanc', 1, 1)] for a, ls in lignes.items()}
-        self.assertIsNone(mesures.campagnes_communes(['id-toul'], _campagnes(incertain), apps, exclusions=None))
+        self.assertIsNone(mesures.campagnes_communes(['id-toul'], _campagnes(incertain), apps, exclues=set()))
 
     def test_campagnes_communes_lorraine_et_exclusions(self):
         """Données publiées : Côtes de Toul et Moselle, deux campagnes communes ; appellation exclue refusée."""

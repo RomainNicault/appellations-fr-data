@@ -268,7 +268,7 @@ def _campagnes_douanes():
     return {int(a): [tuple(ligne) for ligne in c['lignes']] for a, c in document['campagnes'].items()}
 
 
-def campagnes_communes(identifiants, campagnes=None, apps=None, exclusions=EXCLUSIONS):
+def campagnes_communes(identifiants, campagnes=None, apps=None, exclues=None):
     """Moyennes non arrondies de plusieurs appellations sur leurs campagnes communes qualifiées, ou None.
 
     Sert à additionner des appellations (agrégat régional) sans double compte ni extrapolation. Une campagne
@@ -276,11 +276,13 @@ def campagnes_communes(identifiants, campagnes=None, apps=None, exclusions=EXCLU
     famille de couleur (1B blanc, 1R rouge, 1S rosé et gris), sans suffixe effervescent (M, P) ni valeur
     masquée : des sous-codes (cépages, dénominations) pourraient recouper la ligne principale. Aucun résultat
     si une appellation est inconnue, au périmètre incertain, exclue de toute mesure, ou sans campagne commune.
+    Par défaut : lignes, jointure et exclusions (`toute_mesure`, slugs) publiées dans le paquet.
     Résultat : {'campagnes': ['2023-2024', …], 'appellations': {appellation_id: {'surface_ha', 'volumes'}}}.
     """
     apps = json.loads((DATA / 'appellations.json').read_text(encoding='utf-8')) if apps is None else apps
     campagnes = _campagnes_douanes() if campagnes is None else campagnes
-    exclues = set(json.loads(Path(exclusions).read_text(encoding='utf-8'))['toute_mesure']) if exclusions else set()
+    if exclues is None:
+        exclues = set(json.loads(EXCLUSIONS.read_text(encoding='utf-8'))['toute_mesure'])
     slugs = {a['appellation_id']: a['slug'] for a in apps}
     identifiants = set(identifiants)
     if not identifiants or not identifiants <= slugs.keys() or exclues & {slugs[i] for i in identifiants}:
