@@ -13,19 +13,6 @@
   "note": "Le cahier des charges indique 1971 ; l’INAO et Wikipédia présentent une histoire différente. Décret de 1971 abrogé en 1976, annulation non établie."
  },
  {
-  "appellation_id": "appellation:1d1cad9b69ea17139b4ee6839fca1b0bfbc2b254eb3901fffa201fda8d3f76e5",
-  "slug": "aloxe-corton",
-  "nom": "Aloxe-Corton",
-  "date": "1938-03-11",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6074",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "**l’appellation** Seuls peuvent prétendre à l’appellation d’origine contrôlée « Aloxe-Corton », initialement reconnue par le décret du 11 mars 1938, les vins répondant aux dispositions particu",
-  "note": ""
- },
- {
   "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
   "slug": "alsace-grand-cru",
   "nom": "Alsace Grand Cru",
@@ -76,19 +63,6 @@
   "approximative": true,
   "citation": "Décret du 21 avril 1950 CONCERNANT L'APPELLATION CONTROLEE \"BEAUJOLAIS-VILLAGES\"",
   "note": "La reconnaissance de Beaujolais remonte à 1937 ; la dénomination Beaujolais-Villages est accordée en 1950."
- },
- {
-  "appellation_id": "appellation:bc37131943c2436e59839d03b9be4d39e230847e09190a4e0834b83f958e0c55",
-  "slug": "beaune",
-  "nom": "Beaune",
-  "date": "1936-09-11",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000021122810&categorieLien=cid",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "― Nom de l'appellation Seuls peuvent prétendre à l'appellation d'origine contrôlée \" Beaune \", initialement reconnue par le décret du 11 septembre 1936, les vins répondant aux dispositions particu",
-  "note": ""
  },
  {
   "appellation_id": "appellation:ea5ffb102f29858d9c50b98cb17a9512709c5cfe8748faff562c082e868c3968",
@@ -364,19 +338,6 @@
   "note": "Cabrières désigne ici Languedoc Cabrières, non Clairette du Languedoc Cabrières."
  },
  {
-  "appellation_id": "appellation:725ef671dc51c9bd0d01c861df2df8086a866bcd992bf44d243fc6a7063f6892",
-  "slug": "cahors",
-  "nom": "Cahors",
-  "date": "1971-04-15",
-  "nature": "decret_aoc",
-  "source": "inao",
-  "url": "https://extranet.inao.gouv.fr/fichier/ComPer-CNAOV-2017-120-Cahors.pdf",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "Reconnaissance de  l’AOC  CAHORS  15 avril  1971",
-  "note": "La même fiche indique ailleurs 15/05/1971 ; le décret original et son tableau confirment le 15 avril."
- },
- {
   "appellation_id": "appellation:cef13bcb37b292f5aa76819234b8548721f60ec46b6792381fbeb994d241539f",
   "slug": "cairanne",
   "nom": "Cairanne",
@@ -416,19 +377,6 @@
   "note": "Date de l’AOC parente, faute de date de reconnaissance propre."
  },
  {
-  "appellation_id": "appellation:77c1ef65611ecab09d3321b25dcf1dca16b564ff425f4ee5537032bb8430a3df",
-  "slug": "chassagne-montrachet",
-  "nom": "Chassagne-Montrachet",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/6898",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "llation** Seuls peuvent prétendre à l’appellation d’origine contrôlée « Chassagne-Montrachet », initialement reconnue par le décret du 31 juillet 1937, les vins répondant aux dispositions particu",
-  "note": ""
- },
- {
   "appellation_id": "appellation:35ad446b86c7a65dfe007d4dfdae54d4a5263981a7e51ac0c40755cb1807b97b",
   "slug": "chateau-chalon",
   "nom": "Château-Chalon",
@@ -455,32 +403,6 @@
   "note": "1965 : VDQS seulement ; homologation initiale AOC en 2010."
  },
  {
-  "appellation_id": "appellation:895cb25cf0b5fe5d7053f6d118423ab16a32544dea457218ca774540c5c63e01",
-  "slug": "chorey-les-beaune",
-  "nom": "Chorey-lès-Beaune",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5624",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Chorey-lès-Beaune », initialement reconnue par le décret du 31 juillet 1937",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:a7f214f409539f48e8979bd0dbe09de3c027bc6bc358f9617728712313357b37",
-  "slug": "clairette-de-bellegarde",
-  "nom": "Clairette de Bellegarde",
-  "date": "1949-06-28",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000024930621/2011-12-08",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "lation Seuls peuvent bénéficier à l'appellation d'origine contrôlée \"Clairette de Bellegarde \", initialement reconnue par le décret du 28 juin 1949, les vins répondant aux dispositions particu",
-  "note": ""
- },
- {
   "appellation_id": "appellation:ed72987848606b4e8c50b6c75577b47aa5cd98a0ef032d2b1b384d2bc47c862f",
   "slug": "clairette-de-die",
   "nom": "Clairette de Die",
@@ -491,45 +413,6 @@
   "confiance": "haute",
   "approximative": false,
   "citation": "## Article 1 Seuls peuvent bénéficier de l'appellation d'origine contrôlée « Clairette de Die » initialement reconnue par un décret du 30 décembre 1942 les vins mousseux blancs répondant aux condi",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:555a1e120a6f3738e2d72805c0aa0f4bf996cfa8e8afd0c7ac3a565cb73ad023",
-  "slug": "collioure",
-  "nom": "Collioure",
-  "date": "1971-12-03",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5647",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Collioure », initialement reconnue par le décret du 3 décembre 1971",
-  "note": "Rouge 1971, rosé 1991 et blanc 2003 : première reconnaissance retenue."
- },
- {
-  "appellation_id": "appellation:8632f03e11400067d9807ec96e3c128b1d35d0b8b7de39d89296828a95b2008b",
-  "slug": "corton",
-  "nom": "Corton",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/3166",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Corton », initialement reconnue par le décret du 31 juillet 1937",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:2a08c2938587aa4f4b1401967443dbb9d6ec3e202c68d78665e17f936021aca2",
-  "slug": "cote-de-beaune",
-  "nom": "Côte de Beaune",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/5557",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "e l’appellation Seuls peuvent prétendre à l’appellation d’origine contrôlée « Côte de Beaune », initialement reconnue par le décret du 31 juillet 1937, les vins répondant aux dispositions particu",
   "note": ""
  },
  {
@@ -582,19 +465,6 @@
   "confiance": "moyenne",
   "approximative": true,
   "citation": "le décret du 8 juin 1957 sur le coteaux-du-layon rajoute à celui de 1950 que « le nom de Chaume pourra être adjoint à celui de Coteaux du Layon »^[5]",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:26f03304a2ffb413d8810f77070a2a71f6599aafb01d584d210d1f65e726972c",
-  "slug": "coteaux-du-lyonnais",
-  "nom": "Coteaux du Lyonnais",
-  "date": "1984-05-09",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021228935",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "ppellation Seuls peuvent prétendre à l'appellation d'origine contrôlée \" Coteaux du Lyonnais \", initialement reconnue par le décret du 9 mai 1984, les vins répondant aux dispositions particu",
   "note": ""
  },
  {
@@ -728,19 +598,6 @@
   "note": "Décret créant la dénomination Sainte-Victoire ; date étayée par le texte cité."
  },
  {
-  "appellation_id": "appellation:ac301f11b4c09ce6926106aca8dec4a13e1c76e799baaaa759af66ea1c156ba2",
-  "slug": "cotes-du-forez",
-  "nom": "Côtes du Forez",
-  "date": "2000-02-23",
-  "nature": "decret_aoc",
-  "source": "eambrosia",
-  "url": "https://ec.europa.eu/geographical-indications-register/eambrosia-public-api/api/v1/attachments/2405",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Côtes du Forez », initialement reconnue par le décret du 23 février 2000",
-  "note": ""
- },
- {
   "appellation_id": "appellation:6f848b94ee90d3d59a21e093c0064eff695fbbd773ffd5837c850a027e323f67",
   "slug": "cotes-du-jura-vin-jaune",
   "nom": "Côtes du Jura Vin Jaune",
@@ -791,19 +648,6 @@
   "approximative": true,
   "citation": "« Côtes du Roussillon Villages », initialement reconnue par le décret du 28 mars 1977",
   "note": "Date de l’AOC parente faute de date attestée pour la dénomination Villages Les Aspres ; Les Aspres a auparavant relevé de Côtes du Roussillon."
- },
- {
-  "appellation_id": "appellation:cd58ffc4f84c623f96ed553c99525bf44b8dd86df78f49da9c8134a576bb69c6",
-  "slug": "cotes-du-vivarais",
-  "nom": "Côtes du Vivarais",
-  "date": "1999-09-23",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000761932",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "Décret du 23 septembre 1999 relatif à l'appellation d'origine contrôlée « Côtes du Vivarais »",
-  "note": "L’INAO confirme la reconnaissance en 1999."
  },
  {
   "appellation_id": "appellation:ebc8ceadc352eb19949a2cb75d4847ad8f2276f9c7316036548bed3e399ea784",
@@ -871,19 +715,6 @@
   "note": "Décret d’homologation de l’AOC ; antérieurement VDQS en 1965."
  },
  {
-  "appellation_id": "appellation:5cf7cbba2720352eeb74b11661681ad629c180bdf4b5cb08833dca94c20b0c78",
-  "slug": "faugeres",
-  "nom": "Faugères",
-  "date": "1982-05-05",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021214189",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "om de l'appellation Seuls peuvent bénéficier de l'appellation d'origine contrôlée « Faugères », initialement reconnue par le décret du 5 mai 1982, les vins répondant aux dispositions particu",
-  "note": ""
- },
- {
   "appellation_id": "appellation:49330fec8504dd30021137900d2f46cc5423709c1c122ec15607a1bca311834d",
   "slug": "francs-cotes-de-bordeaux",
   "nom": "Francs Côtes de Bordeaux",
@@ -947,19 +778,6 @@
   "approximative": false,
   "citation": "Décret du 11 septembre 1936 relatif à l’appellation d’origine contrôlée Gevrey-Chambertin.",
   "note": "Le cahier de l’INAO donne 1936 au paragraphe I et 1937 dans l’historique."
- },
- {
-  "appellation_id": "appellation:f105bb1337a715c79051fb7c342f93ef8b599e45148a2dcd6580fd9fddf00024",
-  "slug": "givry",
-  "nom": "Givry",
-  "date": "1946-02-08",
-  "nature": "decret_aoc",
-  "source": "inao",
-  "url": "https://www.inao.gouv.fr/produit/8559",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "### HistoriqueL’A.O.C. Givry a été reconnue par décret du 8 février 1946. Givry fut longtemps la principale commune v",
-  "note": ""
  },
  {
   "appellation_id": "appellation:7a140e8d28838ca2627bc21ee0976eb7462753ca0a17ced956c5ea8869191cca",
@@ -1066,19 +884,6 @@
   "note": "Auparavant dénomination de Languedoc ; date ici de l’AOC autonome."
  },
  {
-  "appellation_id": "appellation:47a2b9d24d77241987fd7f27adaded8b07e52d4eb506330ecd6fb0addc0a5340",
-  "slug": "languedoc",
-  "nom": "Languedoc",
-  "date": "1985-12-24",
-  "nature": "decret_aoc",
-  "source": "autre",
-  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0b8f0e08-a73c-40ac-9b15-30d4cd5191b3/telechargement",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Languedoc », initialement reconnue par le décret du 24 décembre 1985 sous le nom de « Coteaux du Languedoc »",
-  "note": "Renommée Languedoc en 2007."
- },
- {
   "appellation_id": "appellation:d1e13bc48f1093a7da43ef73496726143806ba757ce495bf6a4ed1e61cfce071",
   "slug": "limoux",
   "nom": "Limoux",
@@ -1157,32 +962,6 @@
   "note": ""
  },
  {
-  "appellation_id": "appellation:fd942c63d15284abf94343c78c77b33f5460a19937ceb292a0113a7663a74b39",
-  "slug": "maranges",
-  "nom": "Maranges",
-  "date": "1989-05-23",
-  "nature": "decret_aoc",
-  "source": "inao",
-  "url": "https://extranet.inao.gouv.fr/fichier/PNOCDC-Maranges.pdf",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Maranges », initialement reconnue par le décret 23 mai 1989",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:8edd1057f620574bb85ecdce281e243b143322671fdbef94e1650192b83b8fac",
-  "slug": "maury",
-  "nom": "Maury",
-  "date": "1936-08-06",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000664204",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "Décret du 6 août 1936 DELIMITATION DE L’AIRE DE PRODUCTION DES VINS D’APPELLATION « MAURY »",
-  "note": "Cahier des charges : initialement reconnue par le décret du 6 août 1936."
- },
- {
   "appellation_id": "appellation:fbdccfc4fd92cd7787948b159d873a2afc33de2be236ed087a44d4a345eb08d2",
   "slug": "maury-ambre",
   "nom": "Maury Ambré",
@@ -1232,19 +1011,6 @@
   "confiance": "haute",
   "approximative": false,
   "citation": "L’AOC « Montagne-Saint-Emilion » a été reconnue par le décret du 14 novembre 1936.",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:e9e592f15bd0a7d8f26892ff87015b2d1c45822d9fd02e8f2e4b63e5610d58b2",
-  "slug": "monthelie",
-  "nom": "Monthelie",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000021183029",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Monthelie », initialement reconnue par le décret du 31 juillet 1937",
   "note": ""
  },
  {
@@ -1404,19 +1170,6 @@
   "note": ""
  },
  {
-  "appellation_id": "appellation:2664bdc449aff4760811eb6ef42e0ff9b05a00beb384576640c4fb168d986a95",
-  "slug": "puligny-montrachet",
-  "nom": "Puligny-Montrachet",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021104420",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "l'appellation Seuls peuvent prétendre à l'appellation d'origine contrôlée Puligny-Montrachet , initialement reconnue par le décret du 31 juillet 1937, les vins répondant aux dispositions particu",
-  "note": ""
- },
- {
   "appellation_id": "appellation:780f69d2bc60eaac6c422c33145ac4265613fc3a58bf358bf7b26dfbb0b2bdb3",
   "slug": "rasteau",
   "nom": "Rasteau",
@@ -1479,19 +1232,6 @@
   "confiance": "haute",
   "approximative": false,
   "citation": "Article AOC Roussette du Bugey - Décret n°2009-1275 du 20 octobre 2009 (abrogé à compter du 4 décembre 2011) Décret n° 2009-1275 du 20 octobre 2009 relatif aux appellations d'origine contrôlée",
-  "note": ""
- },
- {
-  "appellation_id": "appellation:3f9525ff5bb6a04c9ee61adfd606633555895e547f9cf933ce3373201bed15dc",
-  "slug": "rully",
-  "nom": "Rully",
-  "date": "1939-06-13",
-  "nature": "decret_aoc",
-  "source": "inao",
-  "url": "https://www.inao.gouv.fr/produit/9161",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "oxéra au début du 20ème siècle. ... ### Exigences nationales et européennes #### HistoriqueL’A.O.C. Rully a été reconnue par décret du 13 juin 1939. Le vignoble de ce secteur avait été particu",
   "note": ""
  },
  {
@@ -1584,19 +1324,6 @@
   "approximative": true,
   "citation": "Décret n° 2009-1227 du 12 octobre 2009 relatif aux appellations d'origine contrôlées « Saumur » ... « Saumur » suivie de la dénomination géographique « Puy-Notre-Dame »",
   "note": "Reconnaissance votée par le comité INAO le 29 mai 2008 ; décret en 2009."
- },
- {
-  "appellation_id": "appellation:ad29c6021321473105b118c775c869ba4758c08b53e606a96f308c5554fa80d7",
-  "slug": "savigny-les-beaune",
-  "nom": "Savigny-lès-Beaune",
-  "date": "1937-07-31",
-  "nature": "decret_aoc",
-  "source": "legifrance",
-  "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000021204157/2011-12-07",
-  "confiance": "haute",
-  "approximative": false,
-  "citation": "« Savigny-lès-Beaune », initialement reconnue par le décret du 31 juillet 1937",
-  "note": "Une source secondaire indique 1936, mais les textes officiels retiennent 1937."
  },
  {
   "appellation_id": "appellation:a616a2460abd0c8bb5b5263d2c48e062cc6de5f9484d092412505c31ac84fb71",
