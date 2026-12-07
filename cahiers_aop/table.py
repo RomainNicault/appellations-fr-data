@@ -8,6 +8,7 @@ import argparse
 import csv
 import json
 import math
+import re
 import unicodedata
 from pathlib import Path
 
@@ -74,7 +75,7 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
     d'une liste sans rôle, lue sans filtre, est `unique` (« issus exclusivement du cépage chenin B ») ; un bloc filtré
     par la baie ne publie aucun rôle ordinaire (appartenance déduite, rôle non attribué par le cahier).
     """
-    blocs = ((champs or {}).get('encepagement') or {}).get('valeurs') or []
+    blocs = graphies_unifiees(((champs or {}).get('encepagement') or {}).get('valeurs') or [])
     explicites = [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])]
     retenus = explicites or [b for b in blocs if not b['couleurs']]
     melees = not explicites and (not au_cahier or any(b.get('couleurs_melees') for b in retenus))
@@ -96,6 +97,22 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
 def cepages_couleur(champs, couleur, au_cahier=True):
     """Noms des cépages de la couleur, hors variétés admises sous convention."""
     return sorted({c['nom'] for c in cepages_roles_couleur(champs, couleur, au_cahier) if c['role'] != 'sous_convention'})
+
+
+def graphies_unifiees(blocs):
+    """Une seule graphie par cépage dans les blocs d'une appellation : « sémillon » et « semillon »,
+    « cabernet-sauvignon » et « cabernet sauvignon » deviennent la graphie qui garde accents et tirets."""
+    cle = lambda nom: ' '.join(re.findall('[a-z0-9]+', norm(nom)))
+    formes = {}
+    for b in blocs:
+        for v in b.values():
+            if isinstance(v, list):
+                for c in v:
+                    if isinstance(c, dict) and 'nom' in c:
+                        formes.setdefault(cle(c['nom']), set()).add(c['nom'])
+    choix = {k: max(sorted(v), key=lambda x: sum(not ch.isascii() or ch == '-' for ch in x)) for k, v in formes.items()}
+    return [{k: ([dict(c, nom=choix[cle(c['nom'])]) if isinstance(c, dict) and 'nom' in c else c for c in v] if isinstance(v, list) else v)
+             for k, v in b.items()} for b in blocs]
 
 
 COLONNES_DOUANES = ('surface_couleur_ha', 'volume_couleur_hl', 'rendement_effectif_hl_ha', 'douanes_campagnes', 'douanes_perimetre')
@@ -167,7 +184,13 @@ def valeurs_lues(lecture, cahier):
     sha = (cahier.get('pdf') or {}).get('sha256')
     if not lecture or not sha or lecture.get('sha256') != sha:
         return {}
-    return lecture.get('valeurs') or {}
+    valeurs = dict(lecture.get('valeurs') or {})
+    if valeurs.get('elevage_min_mois'):
+        # Comme la règle (champs.regles) : ni échéance datée, ni sous-durée « dont N mois », ni durée de conservation en bouteilles
+        # ou sur lies, qui ne sont pas des durées d'élevage des vins.
+        valeurs['elevage_min_mois'] = [v for v in valeurs['elevage_min_mois']
+                                       if not re.search(r"jusqu.au\s+\d|\bdont\s+\d|sur\s+lies|conservation\s+en\s+bouteilles", v.get('citation') or '', re.I)]
+    return valeurs
 
 
 def complete(valeur, lu, cle, mini=True):
