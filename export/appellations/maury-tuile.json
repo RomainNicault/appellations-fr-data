@@ -5,7 +5,7 @@
  "appellation_id": "appellation:83c092a8aff7fd4b7aa2b80994ac689ee0bfeae7fa9905ea0b863dcf09ef2762",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-07T13:36:47+00:00",
+ "date_export": "2026-12-07T16:48:49+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -61,7 +61,8 @@
       "vin_doux_naturel"
      ],
      "rouge": [
-      "tranquille"
+      "tranquille",
+      "vin_doux_naturel"
      ]
     }
    },
