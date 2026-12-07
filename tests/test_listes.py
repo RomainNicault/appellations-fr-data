@@ -36,17 +36,19 @@ class ListesTest(unittest.TestCase):
                             "rouges et rosés.")['types_par_couleur']
         self.assertEqual(t, {'blanc': ['tranquille'], 'rose': ['tranquille'], 'rouge': ['tranquille']})
 
-    def test_densite_de_plantation_minimale(self):
-        """Alsace Grand Cru : la règle générale (4 500) précède les seuils propres aux crus (5 500)."""
-        v = champs.regles("Les vignes présentent une densité de plantation minimale de 4500 pieds à l'hectare. "
-                          "La densité minimum de plantation est de 5500 pieds par hectare.")['valeurs']
-        self.assertEqual(v['densite_min_pieds_ha'], 4500)
+    def test_densite_propre_a_une_couleur_non_generalisee(self):
+        """Alsace Grand Cru : « Pour la production de vin blanc … densité de plantation minimale de 4500 » n'est pas
+        un seuil commun aux rouges (contre-revue #12) ; ce libellé n'est pas lu comme règle d'appellation."""
+        v = champs.regles("Pour la production de vin blanc, les vignes présentent une densité de plantation minimale de "
+                          "4500 pieds à l'hectare.")['valeurs']
+        self.assertNotIn('densite_min_pieds_ha', v)
 
     def test_lectures_elevage_sans_echeance_ni_sous_duree(self):
         """Côtes du Jura : « jusqu’au 15 novembre … dont 18 mois au moins sous bois » n'est pas une durée d'élevage."""
         lecture = {'sha256': 'x', 'valeurs': {'elevage_min_mois': [
             {'valeur': 18.0, 'citation': 'élevage au moins jusqu’au 15 novembre de la 3ème année dont 18 mois au moins sous bois.'},
             {'valeur': 60.0, 'citation': 'dont 60 mois au moins sous voile'},
+            {'valeur': 9.0, 'citation': 'La durée de conservation en bouteilles sur lies est supérieure à 9 mois.'},
             {'valeur': 12.0, 'citation': 'Les vins font l’objet d’un élevage de 12 mois minimum.'}]}}
         lu = table.valeurs_lues(lecture, {'pdf': {'sha256': 'x'}})
         self.assertEqual([v['valeur'] for v in lu['elevage_min_mois']], [12.0])

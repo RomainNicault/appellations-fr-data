@@ -186,9 +186,10 @@ def valeurs_lues(lecture, cahier):
         return {}
     valeurs = dict(lecture.get('valeurs') or {})
     if valeurs.get('elevage_min_mois'):
-        # Comme la règle (champs.regles) : ni échéance datée, ni sous-durée « dont N mois », qui ne sont pas des durées d'élevage.
+        # Comme la règle (champs.regles) : ni échéance datée, ni sous-durée « dont N mois », ni durée de conservation en bouteilles
+        # ou sur lies, qui ne sont pas des durées d'élevage des vins.
         valeurs['elevage_min_mois'] = [v for v in valeurs['elevage_min_mois']
-                                       if not re.search(r"jusqu.au\s+\d|\bdont\s+\d", v.get('citation') or '', re.I)]
+                                       if not re.search(r"jusqu.au\s+\d|\bdont\s+\d|sur\s+lies|conservation\s+en\s+bouteilles", v.get('citation') or '', re.I)]
     return valeurs
 
 

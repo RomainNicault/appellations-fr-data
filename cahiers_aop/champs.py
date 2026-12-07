@@ -543,7 +543,7 @@ def regles(seg):
         valeurs[cle] = valeur
         brut[cle] = _contexte(t, m)
 
-    m = re.search(r'densit[ée]\s+(?:de\s+plantation\s+)?(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
+    m = re.search(r'densit[ée]\s+(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
     if m:
         garde('densite_min_pieds_ha', m, int(re.sub(r'\s+', '', m[1])))
     m = re.search(r'entre\s+(?:les\s+)?rangs[^.;]{0,60}?(?:inf[ée]rieur(?:e)?\s+ou\s+[ée]gal(?:e)?\s+[àa]|maximum\s+de)\s*(\d[,.]\d{1,2})\s*m', k, re.I)
