@@ -15,6 +15,10 @@ Règles : lignes AOP (code 1B, 1R, 1S + numéro), Cognac exclu ; un code se ratt
 plus précisément (code exact, préfixe étoilé, numéro) ; libellé non confirmé par le nom ou un alias = périmètre incertain,
 l'appellation n'a alors aucune mesure ; « donnée confidentialisée » masque la mesure de la campagne ; moyenne des
 campagnes publiques, arrondie au dixième. Suffixe M ou P = effervescent, compté aussi dans sa couleur.
+
+`campagnes_communes(identifiants)` donne, pour additionner plusieurs appellations (agrégat régional), leurs moyennes
+non arrondies sur les seules campagnes où chacune a exactement trois lignes tranquilles (blanc, rouge, rosé),
+sans masque ni effervescent.
 """
 import argparse
 import csv
@@ -34,6 +38,7 @@ from cahiers_aop import DATA
 
 LIGNES = DATA / 'douanes_lignes.json'
 REFERENCE = DATA / 'faits_appellations.csv'
+EXCLUSIONS = DATA / 'faits_mesures_exclues.json'
 BASE = 'https://www.douane.gouv.fr/sites/default/files/'
 CLASSEURS = {
     2021: (BASE + '2022-07/11/Superficies%20et%20volumes%20d%C3%A9clar%C3%A9s%20en%20production%202021%20OPENDATA-1_0.xls',
@@ -215,6 +220,12 @@ def _confirme(libelle, noms):
 
 def mesures(campagnes, apps):
     """Mesures par slug et audit des rattachements, depuis {année: [(numéro, code, libellé, ha, hl)]}."""
+    par_app, incertains, audit = _rattacher(campagnes, apps)
+    return {slug: _moyennes(c) for slug, c in par_app.items() if slug not in incertains}, audit
+
+
+def _rattacher(campagnes, apps):
+    """Lignes retenues par slug et campagne, appellations au périmètre incertain, audit des décisions."""
     index = _index(apps)
     noms = {a['slug']: tuple(map(_libelle, [a['nom'], *a.get('alias_douanes', [])])) for a in apps}
     exclusions = {a['slug']: set(a.get('hors_perimetre_douanes', [])) for a in apps}
@@ -249,7 +260,57 @@ def mesures(campagnes, apps):
             audit.append((slug, code, libelle, decision, annee, numero))
     audit = [(slug, code, libelle, 'perimetre_incertain' if d == 'retenu' and slug in incertains else d, a, n)
              for slug, code, libelle, d, a, n in audit]
-    return {slug: _moyennes(c) for slug, c in par_app.items() if slug not in incertains}, audit
+    return par_app, incertains, audit
+
+
+def _campagnes_douanes():
+    document = json.loads(LIGNES.read_text(encoding='utf-8'))
+    return {int(a): [tuple(ligne) for ligne in c['lignes']] for a, c in document['campagnes'].items()}
+
+
+def campagnes_communes(identifiants, campagnes=None, apps=None, exclues=None):
+    """Moyennes non arrondies de plusieurs appellations sur leurs campagnes communes qualifiées, ou None.
+
+    Sert à additionner des appellations (agrégat régional) sans double compte ni extrapolation. Une campagne
+    est qualifiée pour une appellation si ses lignes retenues sont exactement trois vins tranquilles, une par
+    famille de couleur (1B blanc, 1R rouge, 1S rosé et gris), sans suffixe effervescent (M, P) ni valeur
+    masquée : des sous-codes (cépages, dénominations) pourraient recouper la ligne principale. Aucun résultat
+    si une appellation est inconnue, au périmètre incertain, exclue de toute mesure ou de la répartition (vins
+    aptes, vins de base rattachés : leurs volumes ne mesurent pas le produit fini), ou sans campagne commune.
+    Par défaut : lignes, jointure et exclusions (`toute_mesure` et `repartition`, slugs) publiées dans le paquet.
+    Résultat : {'campagnes': ['2023-2024', …], 'appellations': {appellation_id: {'surface_ha', 'volumes'}}}.
+    """
+    apps = json.loads((DATA / 'appellations.json').read_text(encoding='utf-8')) if apps is None else apps
+    campagnes = _campagnes_douanes() if campagnes is None else campagnes
+    if exclues is None:
+        listes = json.loads(EXCLUSIONS.read_text(encoding='utf-8'))
+        exclues = set(listes['toute_mesure']) | set(listes['repartition'])
+    slugs = {a['appellation_id']: a['slug'] for a in apps}
+    identifiants = set(identifiants)
+    if not identifiants or not identifiants <= slugs.keys() or exclues & {slugs[i] for i in identifiants}:
+        return None
+    par_app, incertains, _ = _rattacher(campagnes, apps)
+    qualifiees = {}
+    for identifiant in identifiants:
+        slug = slugs[identifiant]
+        if slug in incertains:
+            return None
+        qualifiees[identifiant] = {
+            annee: lignes for annee, lignes in par_app.get(slug, {}).items()
+            if sorted(code[1] for code, _, _ in lignes) == ['B', 'R', 'S']
+            and all(code[5:6] not in ('M', 'P') and ha is not None and hl is not None for code, ha, hl in lignes)
+        }
+    communes = sorted(set.intersection(*(set(q) for q in qualifiees.values())))
+    if not communes:
+        return None
+    couleurs = {'R': 'rouge', 'S': 'rose', 'B': 'blanc'}
+    resultat = {}
+    for identifiant, par_annee in qualifiees.items():
+        volumes = {c: mean(next(hl for code, _, hl in par_annee[a] if code[1] == k) for a in communes)
+                   for k, c in couleurs.items()}
+        resultat[identifiant] = {'surface_ha': mean(sum(ha for _, ha, _ in par_annee[a]) for a in communes),
+                                 'volumes': {c: volumes[c] for c in ('rouge', 'rose', 'blanc')}}
+    return {'campagnes': [f'{a}-{a + 1}' for a in communes], 'appellations': resultat}
 
 
 def regenerer(sortie=REFERENCE, audit=None):
