@@ -275,14 +275,16 @@ def campagnes_communes(identifiants, campagnes=None, apps=None, exclues=None):
     est qualifiée pour une appellation si ses lignes retenues sont exactement trois vins tranquilles, une par
     famille de couleur (1B blanc, 1R rouge, 1S rosé et gris), sans suffixe effervescent (M, P) ni valeur
     masquée : des sous-codes (cépages, dénominations) pourraient recouper la ligne principale. Aucun résultat
-    si une appellation est inconnue, au périmètre incertain, exclue de toute mesure, ou sans campagne commune.
-    Par défaut : lignes, jointure et exclusions (`toute_mesure`, slugs) publiées dans le paquet.
+    si une appellation est inconnue, au périmètre incertain, exclue de toute mesure ou de la répartition (vins
+    aptes, vins de base rattachés : leurs volumes ne mesurent pas le produit fini), ou sans campagne commune.
+    Par défaut : lignes, jointure et exclusions (`toute_mesure` et `repartition`, slugs) publiées dans le paquet.
     Résultat : {'campagnes': ['2023-2024', …], 'appellations': {appellation_id: {'surface_ha', 'volumes'}}}.
     """
     apps = json.loads((DATA / 'appellations.json').read_text(encoding='utf-8')) if apps is None else apps
     campagnes = _campagnes_douanes() if campagnes is None else campagnes
     if exclues is None:
-        exclues = set(json.loads(EXCLUSIONS.read_text(encoding='utf-8'))['toute_mesure'])
+        listes = json.loads(EXCLUSIONS.read_text(encoding='utf-8'))
+        exclues = set(listes['toute_mesure']) | set(listes['repartition'])
     slugs = {a['appellation_id']: a['slug'] for a in apps}
     identifiants = set(identifiants)
     if not identifiants or not identifiants <= slugs.keys() or exclues & {slugs[i] for i in identifiants}:

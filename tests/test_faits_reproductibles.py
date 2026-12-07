@@ -145,8 +145,12 @@ class MesuresDouanesTest(unittest.TestCase):
         self.assertEqual(resultat['appellations'][apps['cotes-de-toul']]['surface_ha'], 75.3858)
         self.assertEqual(resultat['appellations'][apps['moselle']]['volumes'],
                          {'rouge': 544.795, 'rose': 116.45, 'blanc': 1252.46})
-        exclue = json.loads(mesures.EXCLUSIONS.read_text(encoding='utf-8'))['toute_mesure'][0]
-        self.assertIsNone(mesures.campagnes_communes([apps[exclue]]))
+        listes = json.loads(mesures.EXCLUSIONS.read_text(encoding='utf-8'))
+        self.assertIsNone(mesures.campagnes_communes([apps[listes['toute_mesure'][0]]]))
+        # Bandol : trois lignes par campagne, dont un rouge « vin apte » ; exclu de la répartition, donc de l'agrégat.
+        self.assertIn('bandol', listes['repartition'])
+        self.assertIsNone(mesures.campagnes_communes([apps['bandol']]))
+        self.assertIsNotNone(mesures.campagnes_communes([apps['bandol']], exclues=set()))
 
 
 class DatesReconnaissanceTest(unittest.TestCase):
