@@ -10,16 +10,16 @@
   "id_appellation": "218",
   "appellation": "Pouilly-Vinzelles"
  },
- "date_export": "2026-12-05T04:12:49+00:00",
- "statut": "a_verifier",
- "motif": "Un document BO est retenu mais son PDF n'a pas pu être téléchargé ou lu : aucun champ extrait.",
+ "date_export": "2026-12-07T13:36:47+00:00",
+ "statut": "trouve",
+ "motif": null,
  "cahier": {
-  "methode": "passe1_objet_bo",
+  "methode": "source_hors_bo",
   "recherche": "Pouilly-Vinzelles",
   "via": "nom",
   "bo_uuid": "5a8ac97a-e1f0-44bd-87fd-3e0602b468d2",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a8ac97a-e1f0-44bd-87fd-3e0602b468d2",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5a8ac97a-e1f0-44bd-87fd-3e0602b468d2/telechargement",
+  "pdf_url": "https://laboratoire-lemorgon.jimdoweb.com/app/download/12776176412/CDC_Pouilly_Vinzelles_cn240625.pdf?t=1795791709",
   "type_bo": "Cahier des charges",
   "date_bo": "2024-11-18",
   "objet": "Cahier des charges de l’appellation d'origine protégée « Pouilly-Vinzelles » homologué par l'arrêté du 18 novembre 2024 publié au JORF du 20 novembre 2024",
@@ -34,10 +34,112 @@
     }
    ]
   },
-  "nom_en_tete_pdf": null,
-  "pno_en_tete_pdf": null,
-  "pdf": null
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "source": "Copie PDF du cahier publié au BO Agri le 28 novembre 2024, hébergée par le Laboratoire Le Morgon ; le BO sert un fichier Word.",
+  "fichier": "sources-tierces/pouilly-vinzelles-2024-le-morgon.pdf",
+  "pdf": {
+   "sha256": "28234cd48db6a800f30c92348909b0daeeaa5e00ce3f8b253fe92cc3bb8db0c2",
+   "taille_octets": 330175,
+   "pages": 15
+  }
  },
- "champs": null,
- "motif_code": "pdf_inexploitable"
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine protégée « Pouilly-Vinzelles » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Vinzelles"
+    ],
+    "n_communes": 1
+   },
+   "brut": "l°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune de Vinzelles du département de Saône-et-Loire sur la base du code officiel géographique de l’année 2023. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité. 2°- Aire parcellaire délimitée a) Les vins sont issus exclusivement de vignes situées dans l’aire parcellaire de production telle qu’approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité lors de sa séance du 6 septembre 2018. L’Institut national de l’origine et de la qualité dépose auprès de la mairie de la commune mentionnée Publié au Bulletin Officiel du MASAF du 28 novembre 2024 au l° les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. b) Les vins susceptibles de bénéficier de la mention « premier cru » proviennent de raisins issus de parcelles situées dans l’aire parcellaire de production particulière telle qu’approuvée par le comité national compétent de l’Institut national de l’origine et de la qualité lors de la séance du 25 juin 2024. L’Institut national de l’origine et de la qualité dépose auprès de la mairie de la commune mentionnée au l° les documents graphiques établissant les limites parcellaires de l’aire de production ainsi approuvées. 3°- Aire de proximité immédiate L’aire de proximité immédiate, définie par dérogation pour la vinification, l’élaboration et l’élevage des vins est constituée par le territoire des communes suivantes, sur la base du code officiel géographique de l’année 2023 : - Département de la Côte-d’Or : Agencourt, Aloxe-Corton, Ancey, Arcenant, Argilly, Autricourt, Auxey-Duresses, Baubigny, Beaune, Belan-sur-Ource, Bévy, Bissey-la-Côte, Bligny-lès-Beaune, Boncourt-le-Bois, Bouix, Bouze-lès-Beaune, Brion-sur-Ource, Brochon, Cérilly, Chambœuf, Chambolle-Musigny, Channay, Charrey-sur-Seine, Chassagne-Montrachet, Châtillon-sur-Seine, Chaumont-le-Bois, Chaux, Chenôve, Chevannes, Chorey-lès-Beaune, Collonges-lès-Bévy, Combertault, Comblanchien, Corcelles-les-Arts, Corcelles-les-Monts, Corgoloin, Cormot-Vauchignon, Corpeau, Couchey, Curley, Curtil-Vergy, Daix, Dijon, Ebaty, Echevronne, Epernay-sous-Gevrey, Etrochey, Fixin, Flagey-Echézeaux, Flavignerot, Fleurey-sur-Ouche, Fussey, Gerland, Gevrey- Chambertin, Gilly-lès-Cîteaux, Gomméville, Grancey-sur-Ource, Griselles, Ladoix-Serrigny, Lantenay, Larrey, L’Etang-Vergy, Levernois, Magny-lès-Villers, Mâlain, Marcenay, Marey-lès-Fussey, Marsannay-la-Côte, Massingy, Mavilly-Mandelot, Meloisey, Merceuil, Messanges, Meuilley, Meursanges, Meursault, Molesme, Montagny-lès-Beaune, Monthelie, Montliot-et-Courcelles, Morey- Saint-Denis, Mosson, Nantoux, Nicey, Noiron-sur-Seine, Nolay, Nuits-Saint-Georges, Obtrée, Pernand- Vergelesses, Perrigny-lès-Dijon, Plombières-lès-Dijon, Poinçon-lès-Larrey, Pommard, Pothières, Premeaux-Prissey, Prusly-sur-Ource, Puligny-Montrachet, Quincey, Reulle-Vergy, La Rochepot, Ruffey-lès-Beaune, Saint-Aubin, Saint-Bernard, Sainte-Colombe-sur-Seine, Sainte-Marie-la-Blanche, Saint-Philibert, Saint-Romain, Santenay, Savigny-lès-Beaune, Segrois, Tailly, Talant, Thoires, Valforêt (pour la partie du territoire correspondant à l'ancienne commune-de-Clémencey), Vannaire, Velars-sur- Ouche, Vertault, Vignoles, Villars-Fontaine, Villebichot, Villedieu, Villers-la-Faye, Villers-Patras, Villy-le-Moutier, Vix, Volnay, Vosne-Romanée et Vougeot ; - Département du Rhône : Alix, Anse, Arnas, Bagnols, Beaujeu, Belleville-en-Beaujolais, Belmont d’Azergues, Blacé, Bully, Cercié, Chambost-Allières, Chamelet, Charentay, Charnay, Châtillon, Chazay-d’Azergues, Chénas, Chessy, Chiroubles, Cogny, Corcelles-en-Beaujolais, Denicé, Dracé, Emeringes, Fleurie, Frontenas, Gleizé, Juliénas, Jullié, L’Arbresle, Lacenas, Lachassagne, Lancié, Lantignié, Le Breuil, Le Perréon, Légny, Les Ardillats, Létra, Lozanne, Lucenay, Marchampt, Marcy, Moiré, Montmelas-Saint-Sorlin, Morancé, Odenas, Pommiers, Porte des Pierres Dorées, Quincié-en- Beaujolais, Régnié-Durette, Rivolet, Saint-Clément-sur-Valsonne, Saint-Cyr-le-Chatoux, Saint-Didier- sur-Beaujeu, Saint-Etienne-des-Oullières, Saint-Etienne-la-Varenne, Saint-Georges-de-Reneins, Saint- Germain-Nuelles, Saint-Jean-des-Vignes, Saint-Julien, Saint-Just-d’Avray, Saint-Lager, Sainte-Paule, Saint-Romain-de-Popey, Salles-Arbuissonnas-en-Beaujolais, Sarcey, Taponas, Ternand, Theizé, Val- d’Oingt, Vaux-en-Beaujolais, Vauxrenard, Vernay, Villefranche, Ville-sur-Jarnioux et Villié-Morgon, Vindry-sur-Turdine (pour la partie du territoire correspondant aux anciennes communes-de-Dareizé, Les Olmes, Saint-Loup) ; - Département de Saône-et-Loire : Aluze, Ameugny, Azé, Barizey, Beaumont-sur-Grosne, Berzé-la- Ville, Berzé-le-Châtel, Bissey-sous-Cruchaud, Bissy-la-Mâconnaise, Bissy-sous-Uxelles, Bissy-sur- Fley, Blanot, Bonnay-Saint-Ythaire, Bouzeron, Boyer, Bray, Bresse-sur-Grosne, Burgy, Burnand, Bussières, Buxy, Cersot, Chagny, Chaintré, Chalon-sur-Saône, Chamilly, Champagny-sous-Uxelles, Publié au Bulletin Officiel du MASAF du 28 novembre 2024 Champforgeuil, Chânes, Change, Chapaize, La Chapelle-de-Bragny, La Chapelle-de-Guinchay, La Chapelle-sous-Brancion, Charbonnières, Chardonnay, La Charmée, Charnay-lès-Mâcon, Charrecey, Chasselas, Chassey-le-Camp, Château, Châtenoy-le-Royal, Chaudenay, Cheilly-lès-Maranges, Chenôves, Chevagny-lès-Chevrières, Chissey-lès-Mâcon, Clessé, Cluny, Cormatin, Cortambert, Cortevaix, Couches, Crêches-sur-Saône, Créot, Cruzille, Culles-les-Roches, Curtil-sous-Burnand, Davayé, Demigny, Dennevy, Dezize-lès-Maranges, Donzy-le-Pertuis, Dracy-le-Fort, Dracy-lès- Couches, Epertully, Etrigny, Farges-lès-Chalon, Farges-lès-Mâcon, Flagy, Fleurville, Fley, Fontaines, Fragnes-la-Loyère (pour la partie du territoire correspondant à l'ancienne commune de La Loyère), Fuissé, Genouilly, Germagny, Givry, Granges, Grevilly, Hurigny, Igé, Jalogny, Jambles, Jugy, Jully- lès-Buxy, La Vineuse-sur-Frégande (pour-la-partie du territoire correspondant aux anciennes communes de Donzy-le-National, La Vineuse, Massy), Lacrost, Laives, Laizé, Lalheue, Leynes, Lournand, Lugny, Mâcon, Malay, Mancey, Martailly-lès-Brancion, Massilly, Mellecey, Mercurey, Messey-sur-Grosne, Milly-Lamartine, Montagny-lès-Buxy, Montbellet, Montceaux-Ragny, Moroges, Nanton, Ozenay, Paris-l’Hôpital, Péronne, Pierreclos, Plottes, Préty, Prissé, Pruzilly, Remigny, La Roche-Vineuse, Romanèche-Thorins, Rosey, Royer, Rully, Saint-Albain, Saint-Ambreuil, Saint- Amour-Bellevue, Saint-Boil, Saint-Clément-sur-Guye, Saint-Denis-de-Vaux, Saint-Désert, Saint- Gengoux-de-Scissé, Saint-Gengoux-le-National, Saint-Germain-lès-Buxy, Saint-Gervais-sur-Couches, Saint-Gilles, Saint-Jean-de-Trézy, Saint-Jean-de-Vaux, Saint-Léger-sur-Dheune, Saint-Mard-de-Vaux, Saint-Martin-Belle-Roche, Saint-Martin-du-Tartre, Saint-Martin-sous-Montaigu, Saint-Maurice-de- Satonnay, Saint-Maurice-des-Champs, Saint-Maurice-lès-Couches, Saint-Pierre-de-Varennes, Saint- Rémy, Saint-Sernin-du-Plain, Saint-Symphorien-d’Ancelles, Saint-Vallerin, Saint-Vérand, Saisy, La Salle, Salornay-sur-Guye, Sampigny-lès-Maranges, Sancé, Santilly, Sassangy, Saules, Savigny-sur- Grosne, Sennecey-le-Grand, Senozan, Sercy, Serrières, Sigy-le-Châtel, Sologny, Solutré-Pouilly, Taizé, Tournus, Uchizy, Varennes-lès-Mâcon, Vaux-en-Pré, Vergisson, Vers, Verzé, Le Villars, Viré ; - Département de l’Yonne : Aigremont, Annay-sur-Serin, Arcy-sur-Cure, Asquins, Augy, Auxerre, Avallon, Bazarnes, Beine, Bernouil, Béru, Bessy-sur-Cure, Bleigny-le-Carreau, Censy, Champlay, Champs-sur-Yonne, Chamvres, Charentenay, Châtel-Gérard, Chemilly-sur-Serein, Cheney, Chevannes, Chichée, Chitry, Collan, Coulangeron, Coulanges-la-Vineuse, Courgis, Cruzy-le-Châtel, Dannemoine, Deux-Rivières, Dyé, Epineuil, Escamps, Escolives-Sainte-Camille, Fleys, Fontenay-près-Chablis, Gy- l’Evêque, H"
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du seul cépage chardonnay B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du seul cépage chardonnay B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [],
+    "rendement_butoir": []
+   },
+   "brut": "l°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE PROTEGEE RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) AOP « Pouilly-Vinzelles » 60 70 Vins susceptibles de bénéficier de la mention « premier cru » 58 66 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 8000,
+    "ecartement_rangs_max_m": 1.4,
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.5,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    },
+    "elevage_echeance": "jusqu’au 1er février de l’année qui suit celle de la récolte Les vins font l’objet d’un éle"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble l°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. Publié au Bulletin Officiel du MASAF du 28 novembre 2024 b) - Règles de taille Les vins provie",
+    "ecartement_rangs_max_m": "densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. Publié au Bulletin Officiel du MASAF du 28 novembre 2024 b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GÉN",
+    "vendange_manuelle": "cier de la mention « premier cru » sont issus exclusivement de raisins récoltés manuellement. c) Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant son transport et lors de sa réception. 2°- Maturité du raisin La richesse en sucre des raisins et les titres alcoométriques volumiques naturels des vins ré",
+    "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : DISPOSITIONS GÉNÉRALES MODE DE TAILLE RÉGLES DE TAILLE - Les vignes sont taillées avec un maximum de Taille courte (vignes conduites en cordon de 10 yeux francs par pied ; Royat) - Chaque pied porte un maximum de 5 coursons taillés chacun à 2 yeux francs maximum. Les vignes taillées en Guyot simple ou double sont taillées avec un maximum de 10 yeux francs par pied. Chaque pied porte : - soit un seul long bois portant au",
+    "yeux_max_par_pied": "cs maximum. Les vignes taillées en Guyot simple ou double sont taillées avec un maximum de 10 yeux francs par pied. Chaque pied porte : - soit un seul long bois portant au maximum 6 yeux francs et 2 coursons taillés chacun à 2 yeux francs au maximum ; - soit un seul long bois portant au maximum 8 yeux francs et 1 courson taillé à 2 yeux francs au Taille lo",
+    "irrigation": "traitement à l’eau chaude permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin l°- Récolte a) Les vins proviennent de raisins récoltés à bonne maturité. b) Dispositions particulières de récolte Les vins susceptibles de bénéficier de la mention « premier cru » so",
+    "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie (vinification et stockage)",
+    "degre_total_max_pct": "morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. d) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume de vin vinifié pour la récolte de l’année précédente, et",
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en Publié au Bulletin Officiel du MASAF du 28 novembre 2024 H2SO4). b) - Pratiques oenologiques et"
+   }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru"
+   ]
+  },
+  "portee": "appellation"
+ }
 }

@@ -11,16 +11,16 @@
   "id_appellation": "217",
   "appellation": "Pouilly-Loché"
  },
- "date_export": "2026-12-05T04:12:49+00:00",
- "statut": "a_verifier",
- "motif": "Un document BO est retenu mais son PDF n'a pas pu être téléchargé ou lu : aucun champ extrait.",
+ "date_export": "2026-12-07T13:36:47+00:00",
+ "statut": "trouve",
+ "motif": null,
  "cahier": {
-  "methode": "passe1_objet_bo",
+  "methode": "source_hors_bo",
   "recherche": "Pouilly-Loché",
   "via": "nom",
   "bo_uuid": "e3cbcf4c-2303-4444-a37e-ec66b3910e6b",
   "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-e3cbcf4c-2303-4444-a37e-ec66b3910e6b/telechargement",
+  "pdf_url": "https://laboratoire-lemorgon.jimdoweb.com/app/download/12776176012/CDC_Pouilly_Loch%C3%A9_cn240625.pdf?t=1795791709",
   "type_bo": "Cahier des charges",
   "date_bo": "2024-11-18",
   "objet": "Cahier des charges de l’appellation d'origine protégée « Pouilly-Loché » homologué par l'arrêté du 18 novembre 2024 publié au JORF du 21 novembre 2024",
@@ -35,10 +35,130 @@
     }
    ]
   },
-  "nom_en_tete_pdf": null,
-  "pno_en_tete_pdf": null,
-  "pdf": null
+  "nom_en_tete_pdf": true,
+  "pno_en_tete_pdf": false,
+  "source": "Copie PDF du cahier publié au BO Agri le 28 novembre 2024, hébergée par le Laboratoire Le Morgon ; le BO sert un fichier Word.",
+  "fichier": "sources-tierces/pouilly-loche-2024-le-morgon.pdf",
+  "pdf": {
+   "sha256": "0fafe9e287e040b9c7355cf528a825403cf0d3e4197825632893d2fedaca31a0",
+   "taille_octets": 304402,
+   "pages": 15
+  }
  },
- "champs": null,
- "motif_code": "pdf_inexploitable"
+ "champs": {
+  "segment": "unique",
+  "sections_trouvees": [
+   "aires",
+   "couleur",
+   "encepagement",
+   "rendements"
+  ],
+  "couleurs_types": {
+   "valeurs": {
+    "couleurs": [
+     "blanc"
+    ],
+    "types": [
+     "tranquille"
+    ],
+    "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ]
+    }
+   },
+   "brut": "L’appellation d’origine protégée « Pouilly-Loché » est réservée aux vins tranquilles blancs."
+  },
+  "aire_geographique": {
+   "valeurs": {
+    "departements": [
+     "Saône-et-Loire"
+    ],
+    "communes": [
+     "Mâcon"
+    ],
+    "n_communes": 1
+   },
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire de la commune de Mâcon du département de Saône-et-Loire sur la base du code officiel géographique de l’année 2023. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
+  },
+  "encepagement": {
+   "valeurs": [
+    {
+     "contexte": "Les vins sont issus du seul cépage chardonnay B.",
+     "couleurs": [],
+     "cepages": [
+      {
+       "nom": "chardonnay",
+       "couleur_baie": "B"
+      }
+     ]
+    }
+   ],
+   "brut": "Les vins sont issus du seul cépage chardonnay B."
+  },
+  "rendements": {
+   "valeurs": {
+    "rendement": [
+     {
+      "libelle": "AOP « Pouilly-Loché »",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "AOP « Pouilly-Loché » susceptible de bénéficier de la mention « premier cru »",
+      "hl_ha": 58.0
+     }
+    ],
+    "rendement_butoir": [
+     {
+      "libelle": "AOP « Pouilly-Loché »",
+      "hl_ha": 70.0
+     },
+     {
+      "libelle": "AOP « Pouilly-Loché » susceptible de bénéficier de la mention « premier cru »",
+      "hl_ha": 66.0
+     }
+    ]
+   },
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR PROTEGEE (hectolitres par (hectolitres par hectare) hectare) AOP « Pouilly-Loché » 60 70 AOP « Pouilly-Loché » susceptible de bénéficier de 58 66 la mention « premier cru » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine protégée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "regles": {
+   "valeurs": {
+    "densite_min_pieds_ha": 8000,
+    "ecartement_rangs_max_m": 1.4,
+    "vendange_manuelle": true,
+    "modes_taille": [
+     "guyot simple",
+     "taille courte",
+     "taille longue",
+     "cordon"
+    ],
+    "yeux_max_par_pied": 10,
+    "irrigation": "interdite",
+    "enrichissement": "encadre",
+    "degre_total_max_pct": 13.5,
+    "sucres_max_g_l": {
+     "min": 3.0,
+     "max": 3.0
+    },
+    "elevage_echeance": "jusqu’au 1er février de l’année qui suit celle de la récolte Les vins font l’objet d’un éle"
+   },
+   "brut": {
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivante",
+    "ecartement_rangs_max_m": "densité minimale à la plantation de 8000 pieds par hectare, avec un écartement, entre les rangs, inférieur ou égal à 1,40 mètre et un écartement, entre les pieds sur un même rang, supérieur ou égal à 0,80 mètre. b) - Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : Publié au Bulletin Officiel du MASAF du 28 novembre 2024 DISPOSITIONS GÉN",
+    "vendange_manuelle": "bles de bénéficier de la mention « premier cru » sont issus de raisins récoltés manuellement. c) - Dispositions particulières de transport de la vendange La vendange est protégée de la pluie pendant son transport et lors de sa réception. 2°- Maturité du raisin La richesse en sucre des raisins et les titres alcoométriques volumiques naturels des vins",
+    "modes_taille": "Règles de taille Les vins proviennent des vignes taillées selon les dispositions suivantes : Publié au Bulletin Officiel du MASAF du 28 novembre 2024 DISPOSITIONS GÉNÉRALES MODE DE TAILLE RÉGLES DE TAILLE - Les vignes sont taillées avec un maximum de Taille courte (vignes conduites en cordon de 10 yeux francs par pied ; Royat) - Chaque pied porte un maximum de 5 coursons taillés chacun à 2 yeux francs maximum. Les vignes taillées en Guyot simple ou double sont taillées avec un maximum de 10 yeux francs par pied",
+    "yeux_max_par_pied": "cs maximum. Les vignes taillées en Guyot simple ou double sont taillées avec un maximum de 10 yeux francs par pied. Chaque pied porte : - soit un seul long bois portant au maximum 6 yeux francs et 2 coursons taillés chacun à 2 yeux francs au maximum ; - soit un seul long bois portant au maximum 8 yeux francs et 1 courson taillé à 2 yeux francs au Taille lo",
+    "irrigation": "traitement à l’eau chaude permettant de lutter contre la flavescence dorée. 3°- Irrigation L’irrigation est interdite. VII. - Récolte, transport et maturité du raisin 1°- Récolte a) - Les vins proviennent de raisins récoltés à bonne maturité. b) - Disposition particulière de récolte : Les vins susceptibles de bénéficier de la mention « premier cru",
+    "enrichissement": "aitements physiques - L’utilisation de morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. Publié au Bulletin Officiel du MASAF du 28 novembre 2024 d) - Capacité de cuverie Tout opérateur dispose d'un",
+    "degre_total_max_pct": "morceaux de bois est interdite ; - Après enrichissement, les vins présentent un titre alcoométrique volumique total inférieur ou égal à 13,5 %. c) - Matériel interdit Les pressoirs continus sont interdits. Publié au Bulletin Officiel du MASAF du 28 novembre 2024 d) - Capacité de cuverie Tout opérateur dispose d'une capacité globale de cuverie (vinification et stockage) équivalente au moins au volume",
+    "sucres_max_g_l": "teneur maximale en sucres fermentescibles (glucose + fructose) de : - 3 grammes par litre ; - ou 4 grammes par litre, si l’acidité totale est supérieure ou égale à 55,10 milliéquivalents par litre, soit 4,13 grammes par litre, exprimée en acide tartrique (ou 2,7 grammes par litre, exprimée en H2SO4). b) - Pratiques oenologiques et traitements physiques - L’utilisation de morceaux de boi"
+   }
+  },
+  "mentions": {
+   "valeurs": [
+    "premier_cru"
+   ]
+  },
+  "portee": "appellation"
+ }
 }
