@@ -17,6 +17,43 @@ CHAPITRE II
 
 
 class RegleTest(unittest.TestCase):
+    def test_cremant_de_loire_convention_limitee_aux_varietes_adaptation(self):
+        txt = ("1°- Encépagement\nLes vins sont issus des cépages et variétés suivants :\n"
+               "- cépages blancs : chardonnay B, chenin B, orbois B ;\n"
+               "- cépages noirs : cabernet franc N, cabernet-sauvignon N, grolleau N, grolleau gris G, "
+               "pineau d’Aunis N, pinot noir N ;\n- variétés d’intérêt à fin d’adaptation : "
+               "artaban N, gascon N, gouget N, jacquère B, sacy B, vidoc N, voltis B, sous réserve "
+               "de la signature d’une convention conforme à la convention cadre.")
+        bloc, = champs.encepagement(txt)
+        self.assertEqual({c['nom'] for c in bloc.get('cepages', [])},
+                         {'chardonnay', 'chenin', 'orbois', 'cabernet franc', 'cabernet-sauvignon',
+                          'grolleau', 'grolleau gris', 'pineau d’aunis', 'pinot noir'})
+        self.assertEqual({c['nom'] for c in bloc['sous_convention']},
+                         {'artaban', 'gascon', 'gouget', 'jacquère', 'sacy', 'vidoc', 'voltis'})
+
+    def test_alsace_grand_cru_pas_de_densite_unique(self):
+        texte = ("VI. - Conduite du vignoble\n1°- Modes de conduite\na) – Densité de plantation\n"
+                 "- Pour la production de vin blanc : Les vignes présentent une densité de plantation minimale de 4500 pieds à l'hectare.\n"
+                 "Les vignes d'Altenberg de Bergheim présentent une densité de plantation minimale de 5500 pieds à l'hectare.\n"
+                 "- Pour la production de vin rouge : Les vignes de Hengst présentent une densité de plantation minimale de 5500 pieds à l'hectare.\n"
+                 "Les vignes de Kirchberg de Barr présentent une densité de plantation minimale de 5000 pieds à l'hectare.\n"
+                 "- Quel que soit le type de vin : Les vignes ne peuvent présenter un écartement supérieur à 2 mètres.\n"
+                 "b) - Règles de taille. La taille est de type Guyot simple.\n"
+                 "X. - Lien avec la zone géographique\nLa densité minimum de plantation est de 5500 pieds par hectare.")
+        valeurs = champs.regles(texte)['valeurs']
+        self.assertNotIn('densite_min_pieds_ha', valeurs)
+        self.assertIn('guyot simple', valeurs['modes_taille'])
+
+    def test_chateau_chalon_communes_de_recolte_seulement(self):
+        texte = ("1°- Aire géographique\n"
+                 "a) - La récolte des raisins, la vinification, l’élaboration et l’élevage des vins ont lieu sur le territoire des "
+                 "communes suivantes du département du Jura, sur la base du code officiel géographique de l’année 2025 : "
+                 "Château-Chalon, Domblans (uniquement pour la partie correspondant au territoire de l’ancienne "
+                 "commune de Domblans), Menétru-le-Vignoble, Nevy-sur-Seille.\n"
+                 "b) - La vinification, l’élaboration et l’élevage des vins ont également lieu sur le territoire des communes "
+                 "suivantes du département du Jura, sur la base du code officiel géographique de l’année 2025 : Arbois, Poligny.")
+        self.assertEqual(champs.aires(texte)['communes'], ['Château-Chalon', 'Domblans', 'Menétru-le-Vignoble', 'Nevy-sur-Seille'])
+
     def test_section_types_sans_titre_couleur(self):
         for rubrique, attendu in [
             ('II – Types de produit\nL’appellation est réservée aux vins mousseux blancs ou rosés.', {'blanc': ['mousseux'], 'rose': ['mousseux']}),

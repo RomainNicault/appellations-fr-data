@@ -234,6 +234,8 @@ def tableau_cellules(txt):
 
 def roles_cepages(b):
     """Cépages d'un bloc par rôle ; les variétés admises sous convention forment le rôle `sous_convention`."""
+    # Un en-tête commun annonce la liste ordinaire et les variétés ; la réserve ne vise que la liste dédiée.
+    b = re.sub(r"\bc[ée]pages et vari[ée]t[ée]s suivant(?:s|es)\s*:", "cépages suivants :", b, flags=re.I)
     roles, conv = {}, []
     for m in VARIETES_CONVENTION.finditer(b):
         conv += [x for x in cepages_liste(m[1] or m[2]) if x not in conv]
@@ -307,6 +309,10 @@ def aires(txt, corrections=(), non_appliquees=None):
     fin = re.search(r'(?:^|\s)(?:\d\s*[°.]\s*[-–]?\s*)?Aire\s+(?:de\s+proximit[ée]|parcellaire)', p)
     if fin:
         p = p[:fin.start()]
+    # Certaines aires distinguent la récolte des opérations de chai dans le même IV 1°.
+    chai_seul = re.search(r"\s[b-z]\)\s*[-–]?\s*La vinification, l[’']élaboration et l[’']élevage des vins ont également lieu\b", p, re.I)
+    if chai_seul and re.search(r'\bla récolte des raisins\b', p[:chai_seul.start()], re.I):
+        p = p[:chai_seul.start()]
     # Aires des dénominations complémentaires (Côtes de Provence b) à g)) : hors de l'aire de l'appellation.
     fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?(?:\s+compl[ée]mentaires?|\s+[«“"])|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
     if fin and fin.start() > 0:
@@ -543,8 +549,13 @@ def regles(seg):
         valeurs[cle] = valeur
         brut[cle] = _contexte(t, m)
 
+    zone_densite = re.search(r'^\s*a\)\s*[-–]?\s*Densité de plantation\b(.*?)(?=^\s*b\)|\Z)', seg, re.I | re.M | re.S)
+    seuils = set()
+    if zone_densite and re.search(r'\bPour la production de vins?\s+(?:blancs?|rouges?|rosés?)\s*:', zone_densite[1], re.I):
+        seuils = {int(re.sub(r'\s+', '', x)) for x in re.findall(
+            r'densit[ée]\s+de plantation minimale\s+de\s+(\d[\d\s]{2,6}\d)\s*pieds', zone_densite[1], re.I)}
     m = re.search(r'densit[ée]\s+(?:minimale|minimum)[^.;]{0,120}?(\d[\d\s]{2,6}\d)\s*pieds', k, re.I)
-    if m:
+    if m and len(seuils) <= 1:
         garde('densite_min_pieds_ha', m, int(re.sub(r'\s+', '', m[1])))
     m = re.search(r'entre\s+(?:les\s+)?rangs[^.;]{0,60}?(?:inf[ée]rieur(?:e)?\s+ou\s+[ée]gal(?:e)?\s+[àa]|maximum\s+de)\s*(\d[,.]\d{1,2})\s*m', k, re.I)
     if m:
