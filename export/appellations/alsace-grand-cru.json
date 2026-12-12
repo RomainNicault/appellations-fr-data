@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-07T16:48:49+00:00",
+ "date_export": "2026-12-12T04:13:33+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -338,7 +338,6 @@
   },
   "regles": {
    "valeurs": {
-    "densite_min_pieds_ha": 5500,
     "vendange_manuelle": true,
     "modes_taille": [
      "guyot simple"
@@ -354,7 +353,6 @@
     "elevage_min_mois": 11
    },
    "brut": {
-    "densite_min_pieds_ha": "oduction plus restrictives que l’appellation d’origine contrôlée « Alsace ». La densité minimum de plantation est de 5500 pieds par hectare. Les raisins sont récoltés manuellement. Les vins bénéficiant des mentions « Vendanges tardives » et « Sélection de grains nobles » sont issus de raisins surmûris et fragiles également récoltés manuellement. Ce sont des vins qui doivent respecter",
     "vendange_manuelle": "tions d’origine des vins d’Alsace. b) – Les vins sont issus de raisins récoltés manuellement. c) - Les récipients de transport de la vendange doivent être abrités des intempéries. Un lavage après chaque vidange des récipients de vendange est obligatoire. 2° - Maturité du raisin a) – Les richesses en sucre des raisins et les titres alcoométriques volu",
     "modes_taille": "Règles de taille. Pour les vins blancs, les vignes sont taillées en taille Guyot simple ou double avec un maximum par pied de 18 yeux francs. Pour les vins rouges, les vignes sont taillées en taille Guyot simple ou double avec un maximum par pied de 14 yeux francs. c) - Règles de palissage et hauteur de feuillage. Le feuillage est palissé en espalier. La hauteur de feuillage palissé ne peut être inférieure à 0,675 fois l’écartement entre les rangs. Cette hauteur est mesurée entre le fil d’attache et la limite s",
     "yeux_max_par_pied": "vignes plantées avant le 1 er septembre 2000. Ces vignes sont conduites avec un maximum de 18 yeux francs par pied. Pour les règles de taille, les vignes continuent à bénéficier, pour leur récolte, du droit à l'appellation d'origine contrôlée jusqu'à leur arrachage et au plus tard jusqu'à la récolte 2033 incluse. Pour les règles de densité de plantation et",

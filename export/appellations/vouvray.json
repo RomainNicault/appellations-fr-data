@@ -10,36 +10,36 @@
   "id_appellation": "119",
   "appellation": "Vouvray"
  },
- "date_export": "2026-12-07T16:48:49+00:00",
+ "date_export": "2026-12-12T04:13:33+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Vouvray",
   "via": "nom",
-  "bo_uuid": "bf141eb3-e0b2-44aa-aea9-bfb05bdb761c",
-  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bf141eb3-e0b2-44aa-aea9-bfb05bdb761c",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-bf141eb3-e0b2-44aa-aea9-bfb05bdb761c/telechargement",
+  "bo_uuid": "079e3681-3257-4f26-9761-9ffbb0e3edef",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-079e3681-3257-4f26-9761-9ffbb0e3edef",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-079e3681-3257-4f26-9761-9ffbb0e3edef/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": "2023-11-29",
-  "objet": "Cahier des charges de l'AOP Vouvray, homologué par arrêté du 29 novembre 2023, publié au JORF du 6 décembre 2023",
+  "date_bo": "2026-11-27",
+  "objet": "Cahier des charges de l'appellation d'origine contrôlée « Vouvray »",
   "groupe": false,
   "acte": {
-   "date": "2023-11-29",
+   "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
    "legifrance": [
     {
-     "titre": "Arrêté du 29 novembre 2023 homologuant le cahier des charges de l'appellation d'origine contrôlée « Vouvray »",
-     "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048514415"
+     "titre": "Arrêté du 27 novembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Vouvray »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055175204?fonds=ALL&init=true&page=1&query=AGRT2625715A&searchField=ALL"
     }
    ]
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,
   "pdf": {
-   "sha256": "c31de048d51a4f7a3b177945d4800dd4acf8fef00148d051d8bcbf2ee1484635",
-   "taille_octets": 861744,
-   "pages": 14
+   "sha256": "c6d71b5fa8668b94a9b694ec277db46bb78dde480dace6ae01c0689ff323db44",
+   "taille_octets": 392704,
+   "pages": 15
   }
  },
  "champs": {
@@ -68,7 +68,7 @@
      ]
     }
    },
-   "brut": "L’appellation d’origine contrôlée « Vouvray » est réservée aux vins blancs tranquilles, mousseux et pétillants."
+   "brut": "L’appellation d’origine contrôlée « Vouvray » est réservée aux vins blancs tranquilles, mousseux de qualité et pétillants."
   },
   "aire_geographique": {
    "valeurs": {
@@ -85,7 +85,7 @@
     ],
     "n_communes": 8
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins tranquilles, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux et pétillants sont assurés sur le territoire des communes suivantes du département d’Indre-et-Loire (liste établie sur la base du code officiel géographique de l’année 2023) : Chançay, Noizay, Parçay-Meslay, Reugny, Rochecorbon, Tours, Vernou-sur-Brenne, Vouvray."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins tranquilles, la récolte des raisins, la vinification, l’élaboration, l’élevage et le conditionnement des vins mousseux de qualité et pétillants sont assurés sur le territoire des communes suivantes du département d’Indre- et-Loire (liste établie sur la base du code officiel géographique de l’année 2025) : Chançay, Noizay, Parçay-Meslay, Reugny, Rochecorbon, Tours, Vernou-sur-Brenne, Vouvray."
   },
   "encepagement": {
    "valeurs": [
@@ -126,7 +126,7 @@
       "hl_ha": 52.0
      },
      {
-      "libelle": "pour les vins mousseux ou pétillants",
+      "libelle": "pour les vins mousseux de qualité ou pétillants",
       "hl_ha": 65.0
      }
     ],
@@ -136,19 +136,19 @@
       "hl_ha": 65.0
      },
      {
-      "libelle": "pour les vins mousseux ou pétillants",
+      "libelle": "pour les vins mousseux de qualité ou pétillants",
       "hl_ha": 78.0
      }
     ]
    },
-   "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux ou pétillants, à 65 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 65 hectolitres par hectare. b) Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux ou pétillants, à 78 hectolitres par hectare. Publié au BO du MASA le 7 décembre 2023 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement Publié au BO Agri du MAASA le 10 décembre 2026 a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux de qualité ou pétillants, à 65 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 65 hectolitres par hectare. b) Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins mousseux de qualité ou pétillants, à 78 hectolitres par hectare. 3°- Entrée en production des jeunes vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 6000,
     "degre_naturel_min_pct": {
-     "min": 9.5,
-     "max": 11.0
+     "min": 10.0,
+     "max": 11.5
     },
     "modes_taille": [
      "taille courte"
@@ -164,12 +164,12 @@
    },
    "brut": {
     "densite_min_pieds_ha": "oble 1°- Modes de conduite a) - Densité de plantation Les vignes présentent une densité minimale à la plantation de 6000 pieds à l’hectare, avec un écartement entre les rangs de 1,60 mètre maximum. L’écartement entre les pieds sur un même rang est supérieur ou égal à 0,90 mètre. b) - Règles de taille - Les vignes sont taillées en taille courte à coursons, chaque bras portant un ou 2c",
-    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de : - 11 % pour les vins tranquilles ; - 9,5 % pour les vins de base destinés à la production de vins mousseux ou pétillants. VIII. - Rendements. - Entrée en production 1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour",
+    "degre_naturel_min_pct": "volumique naturel minimum Les vins présentent un titre alcoométrique volumique naturel minimum de : - 11,5% pour les vins tranquilles ; - 10% pour les vins de base destinés à la production de vins mousseux de qualité ou pétillants. VIII. - Rendements. - Entrée en production 1°- Rendement Publié au BO Agri du MAASA le 10 décembre 2026 a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins tranquilles, à 52 hectolitres par hectare. b) - Le rendement visé à l’article D. 64",
     "modes_taille": "Règles de taille - Les vignes sont taillées en taille courte à coursons, chaque bras portant un ou 2coursons à 2 yeux francs maximum. Un courson au plus par pied peut être taillé à trois yeux francs maximum. - Le nombre d’yeux francs par pied est de 10 en moyenne, avec un maximum de 13 yeux francs par pied. - Toutefois, pour les vignes âgées de moins de 10 ans, le nombre d’yeux francs par pied est de 8 au maximum. - On entend par œil franc tout œil détaché de plus de 5 millimètres de la couronne. c) - Règles de",
     "yeux_max_par_pied": "rancs maximum. - Le nombre d’yeux francs par pied est de 10 en moyenne, avec un maximum de 13 yeux francs par pied. - Toutefois, pour les vignes âgées de moins de 10 ans, le nombre d’yeux francs par pied est de 8 au maximum. - On entend par œil franc tout œil détaché de plus de 5 millimètres de la couronne. c) - Règles de palissage et de hauteur de feuilla",
-    "enrichissement": "vins mousseux ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; Publié au BO du MASA le 7 décembre 2023 - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométriq",
-    "degre_total_max_pct": "s, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; Publié au BO du MASA le 7 décembre 2023 - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométrique volumique naturel ne peut pas dépasser une limite inv",
-    "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; Vins tranquilles secs - une teneur en acidité totale, exprimée en grammes d’acide tartrique par litre, qui n’est pas inférieure de plus de 2 grammes par litre à la teneur en sucres fermentescibles (glucose + fructose). c) - Pratiques"
+    "enrichissement": "eux de qualité ou pétillants, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométrique volumique naturel ne peut pas dépasse",
+    "degre_total_max_pct": "s, après prise de mousse, ne dépassent pas, en cas d’enrichissement du moût, le titre alcoométrique volumique total de 13 % ; - Les vins tranquilles ne dépassent pas, après enrichissement, un titre alcoométrique volumique total de 15 %. Pour ces vins, l’augmentation du titre alcoométrique volumique naturel ne peut pas dépasser une limite inversement proportionnelle à la richesse e",
+    "sucres_max_g_l": "sucres résiduels issus de la milliéquivalents par litre ; fermentation - une teneur en anhydride sulfureux total inférieure ou égale à 140 milligrammes par litre Les vins présentent, après conditionnement : - une teneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 8 grammes par litre ; Vins"
    }
   },
   "mentions": {

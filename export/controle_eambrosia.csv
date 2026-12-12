@@ -18,9 +18,9 @@ bearn,EUGI00000001941,66431,2021-07-15,2025-04-14,degre_naturel_min_pct,11.0,11.
 bearn,EUGI00000001941,66431,2021-07-15,2025-04-14,cepages_principaux_absents_de_la_table,[],[],1
 beaujolais,EUGI00000002924,19535,,2026-08-05,densite_min_pieds_ha,5000,5000,1
 beaujolais,EUGI00000002924,19535,,2026-08-05,degre_naturel_min_pct,10.0,10.0,1
-beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2021-02-05,rendement_butoir_hl_ha,[42.0],[42.0],1
-beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2021-02-05,densite_min_pieds_ha,4000,4000,1
-beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2021-02-05,cepages_principaux_absents_de_la_table,[],[],1
+beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2026-11-27,rendement_butoir_hl_ha,"[42.0, 44.0]",[42.0],0
+beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2026-11-27,densite_min_pieds_ha,4000,4000,1
+beaumes-de-venise,EUGI00000000161,65737,2021-05-10,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1
 bergerac,EUGI00000001002,68175,2021-10-18,2021-08-25,rendement_butoir_hl_ha,"[68.0, 72.0, 77.0]","[68.0, 72.0, 77.0]",1
 bergerac,EUGI00000001002,68175,2021-10-18,2021-08-25,densite_min_pieds_ha,4000,3300,0
 bergerac,EUGI00000001002,68175,2021-10-18,2021-08-25,degre_naturel_min_pct,10.5,10.5,1
@@ -63,8 +63,8 @@ cabrieres,EUGI00000000621,56270,2020-03-25,2026-08-11,rendement_butoir_hl_ha,[50
 cadillac,EUGI00000001606,47799,,2025-12-29,rendement_butoir_hl_ha,[40.0],[40.0],1
 cadillac,EUGI00000001606,47799,,2025-12-29,densite_min_pieds_ha,4500,4500,1
 cadillac,EUGI00000001606,47799,,2025-12-29,cepages_principaux_absents_de_la_table,[],[],1
-champagne,EUGI00000002663,59087,2020-12-14,2025-07-31,degre_naturel_min_pct,9.0,9.0,1
-champagne,EUGI00000002663,59087,2020-12-14,2025-07-31,cepages_principaux_absents_de_la_table,[],[],1
+champagne,EUGI00000002663,59087,2020-12-14,2026-11-24,degre_naturel_min_pct,9.0,9.0,1
+champagne,EUGI00000002663,59087,2020-12-14,2026-11-24,cepages_principaux_absents_de_la_table,[],[],1
 chateaumeillant,EUGI00000001162,20965,,2011-09-10,rendement_butoir_hl_ha,[60.0],"[55.0, 60.0]",1
 chateaumeillant,EUGI00000001162,20965,,2011-09-10,densite_min_pieds_ha,6000,6000,1
 chateaumeillant,EUGI00000001162,20965,,2011-09-10,degre_naturel_min_pct,10.0,10.0,1
@@ -106,8 +106,8 @@ cote-de-brouilly,EUGI00000002763,66830,2021-08-27,2024-02-20,degre_naturel_min_p
 cote-de-brouilly,EUGI00000002763,66830,2021-08-27,2024-02-20,cepages_principaux_absents_de_la_table,[],[],1
 coteaux-bourguignons,EUGI00000000861,19631,,2024-01-12,densite_min_pieds_ha,5000,3000,0
 coteaux-bourguignons,EUGI00000000861,19631,,2024-01-12,degre_naturel_min_pct,10.0,10.0,1
-coteaux-champenois,EUGI00000002666,59084,2020-12-14,2025-07-31,degre_naturel_min_pct,9.0,9.0,1
-coteaux-champenois,EUGI00000002666,59084,2020-12-14,2025-07-31,cepages_principaux_absents_de_la_table,[],[],1
+coteaux-champenois,EUGI00000002666,59084,2020-12-14,2026-11-24,degre_naturel_min_pct,9.0,9.0,1
+coteaux-champenois,EUGI00000002666,59084,2020-12-14,2026-11-24,cepages_principaux_absents_de_la_table,[],[],1
 coteaux-d-aix-en-provence,EUGI00000000141,56286,2020-03-13,2026-06-08,rendement_butoir_hl_ha,[60.0],[60.0],1
 coteaux-d-aix-en-provence,EUGI00000000141,56286,2020-03-13,2026-06-08,degre_naturel_min_pct,11.0,11.0,1
 coteaux-d-aix-en-provence,EUGI00000000141,56286,2020-03-13,2026-06-08,cepages_principaux_absents_de_la_table,[],"[""grenache blanc""]",0
@@ -164,8 +164,7 @@ cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,densite_min_pied
 cotes-du-marmandais,EUGI00000001206,66428,2021-07-06,2025-12-29,cepages_principaux_absents_de_la_table,[],[],1
 cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2026-11-27,rendement_butoir_hl_ha,[60.0],[60.0],1
 cotes-du-rhone,EUGI00000000181,55909,2020-02-28,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1
-cotes-du-rhone-villages,EUGI00000000182,64206,2021-01-20,2024-11-21,degre_naturel_min_pct,12.0,12.0,1
-cotes-du-rhone-villages,EUGI00000000182,64206,2021-01-20,2024-11-21,cepages_principaux_absents_de_la_table,[],"[""pour le cepage viognier""]",0
+cotes-du-rhone-villages,EUGI00000000182,64206,2021-01-20,2026-11-27,cepages_principaux_absents_de_la_table,[],"[""pour le cepage viognier""]",0
 cour-cheverny,EUGI00000001282,54931,2019-12-10,2026-10-27,densite_min_pieds_ha,4500,4500,1
 cour-cheverny,EUGI00000001282,54931,2019-12-10,2026-10-27,degre_naturel_min_pct,10.5,10.5,1
 cour-cheverny,EUGI00000001282,54931,2019-12-10,2026-10-27,cepages_principaux_absents_de_la_table,[],[],1
@@ -185,6 +184,7 @@ cremant-de-limoux,EUGI00000000881,49074,,2017-10-10,cepages_principaux_absents_d
 cremant-de-loire,EUGI00000000982,55889,2020-02-21,2026-06-08,rendement_butoir_hl_ha,[80.0],[80.0],1
 cremant-de-loire,EUGI00000000982,55889,2020-02-21,2026-06-08,densite_min_pieds_ha,4000,4000,1
 cremant-de-loire,EUGI00000000982,55889,2020-02-21,2026-06-08,degre_naturel_min_pct,9.0,9.0,1
+cremant-de-loire,EUGI00000000982,55889,2020-02-21,2026-06-08,cepages_principaux_absents_de_la_table,[],"[""pineau d aunis""]",0
 cremant-du-jura,EUGI00000001501,65267,2021-04-19,2019-10-21,densite_min_pieds_ha,5000,5000,1
 cremant-du-jura,EUGI00000001501,65267,2021-04-19,2019-10-21,cepages_principaux_absents_de_la_table,[],"[""savagnin blanc""]",0
 crozes-hermitage,EUGI00000000227,64610,2021-03-12,2024-12-10,rendement_butoir_hl_ha,[50.0],[50.0],1
@@ -428,15 +428,15 @@ touraine-azay-le-rideau,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_bu
 touraine-chenonceaux,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,"[60.0, 66.0]","[66.0, 72.0, 78.0]",0
 touraine-mesland,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,"[67.0, 70.0]","[66.0, 72.0, 78.0]",0
 touraine-oisly,EUGI00000002781,66434,2021-07-19,2026-10-27,rendement_butoir_hl_ha,[66.0],"[66.0, 72.0, 78.0]",1
-tursan,EUGI00000001614,37252,,2016-11-10,rendement_butoir_hl_ha,"[63.0, 68.0]","[63.0, 68.0]",1
-tursan,EUGI00000001614,37252,,2016-11-10,densite_min_pieds_ha,4000,4000,1
-tursan,EUGI00000001614,37252,,2016-11-10,degre_naturel_min_pct,11.0,11.0,1
-tursan,EUGI00000001614,37252,,2016-11-10,cepages_principaux_absents_de_la_table,[],[],1
+tursan,EUGI00000001614,37252,,2026-11-27,rendement_butoir_hl_ha,"[63.0, 68.0]","[63.0, 68.0]",1
+tursan,EUGI00000001614,37252,,2026-11-27,densite_min_pieds_ha,4000,4000,1
+tursan,EUGI00000001614,37252,,2026-11-27,degre_naturel_min_pct,11.0,11.0,1
+tursan,EUGI00000001614,37252,,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,densite_min_pieds_ha,4000,4000,1
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,degre_naturel_min_pct,11.0,11.0,1
 vin-de-corse,EUGI00000000124,48638,,2019-12-06,cepages_principaux_absents_de_la_table,[],[],1
 vinsobres,EUGI00000000203,56384,2020-03-23,2026-06-08,rendement_butoir_hl_ha,"[42.0, 44.0]",[42.0],0
 vinsobres,EUGI00000000203,56384,2020-03-23,2026-06-08,cepages_principaux_absents_de_la_table,[],[],1
-vouvray,EUGI00000001546,64518,2021-03-15,2023-11-29,densite_min_pieds_ha,6000,6000,1
-vouvray,EUGI00000001546,64518,2021-03-15,2023-11-29,degre_naturel_min_pct,9.5,11.0,0
-vouvray,EUGI00000001546,64518,2021-03-15,2023-11-29,cepages_principaux_absents_de_la_table,[],[],1
+vouvray,EUGI00000001546,64518,2021-03-15,2026-11-27,densite_min_pieds_ha,6000,6000,1
+vouvray,EUGI00000001546,64518,2021-03-15,2026-11-27,degre_naturel_min_pct,10.0,11.0,0
+vouvray,EUGI00000001546,64518,2021-03-15,2026-11-27,cepages_principaux_absents_de_la_table,[],[],1

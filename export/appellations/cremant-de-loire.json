@@ -10,7 +10,7 @@
   "id_appellation": "91",
   "appellation": "Crémant de Loire"
  },
- "date_export": "2026-12-07T16:48:49+00:00",
+ "date_export": "2026-12-12T04:13:33+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -101,6 +101,36 @@
      "couleurs": [],
      "sous_convention": [
       {
+       "nom": "artaban",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gascon",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "gouget",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "jacquère",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "sacy",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "vidoc",
+       "couleur_baie": "N"
+      },
+      {
+       "nom": "voltis",
+       "couleur_baie": "B"
+      }
+     ],
+     "cepages": [
+      {
        "nom": "chardonnay",
        "couleur_baie": "B"
       },
@@ -135,34 +165,6 @@
       {
        "nom": "pinot noir",
        "couleur_baie": "N"
-      },
-      {
-       "nom": "artaban",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "gascon",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "gouget",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "jacquère",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "sacy",
-       "couleur_baie": "B"
-      },
-      {
-       "nom": "vidoc",
-       "couleur_baie": "N"
-      },
-      {
-       "nom": "voltis",
-       "couleur_baie": "B"
       }
      ]
     }

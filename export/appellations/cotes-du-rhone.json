@@ -10,7 +10,7 @@
   "id_appellation": "275",
   "appellation": "Côtes du Rhône"
  },
- "date_export": "2026-12-07T16:48:49+00:00",
+ "date_export": "2026-12-12T04:13:33+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -27,7 +27,12 @@
   "acte": {
    "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
-   "legifrance": []
+   "legifrance": [
+    {
+     "titre": "Arrêté du 27 novembre 2026 homologuant le cahier des charges de l'appellation d'origine contrôlée « Côtes du Rhône »",
+     "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/11/27/AGRT2625775A/jo/texte"
+    }
+   ]
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,

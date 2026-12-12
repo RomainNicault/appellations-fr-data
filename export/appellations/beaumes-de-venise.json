@@ -10,35 +10,35 @@
   "id_appellation": "1097",
   "appellation": "Beaumes de Venise"
  },
- "date_export": "2026-12-07T16:48:49+00:00",
+ "date_export": "2026-12-12T04:13:33+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
   "methode": "passe1_objet_bo",
   "recherche": "Beaumes de Venise",
   "via": "nom",
-  "bo_uuid": "75070b8a-ae04-4f4e-9d15-ee0dcb121b20",
-  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-75070b8a-ae04-4f4e-9d15-ee0dcb121b20",
-  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-75070b8a-ae04-4f4e-9d15-ee0dcb121b20/telechargement",
+  "bo_uuid": "c7cb2617-7f78-4ac7-9423-ef7b2e34ad65",
+  "page_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c7cb2617-7f78-4ac7-9423-ef7b2e34ad65",
+  "pdf_url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c7cb2617-7f78-4ac7-9423-ef7b2e34ad65/telechargement",
   "type_bo": "Cahier des charges",
-  "date_bo": "2021-02-05",
-  "objet": "Cahier des charges de l'appellation d'origine contrôlée \"Beaumes de Venise\" homologué par arrêté du 5 février 2021 et publié au JORF du 16 février 2021",
+  "date_bo": "2026-11-27",
+  "objet": "Cahier des charges de l'appellation d'origine protégée « Beaumes de Venise »",
   "groupe": false,
   "acte": {
-   "date": "2021-02-05",
+   "date": "2026-11-27",
    "date_source": "legifrance_ou_objet",
    "legifrance": [
     {
-     "titre": "Arrêté du 5 février 2021 homologuant le cahier des charges de l'appellation d'origine contrôlée « Beaumes de Venise »",
-     "url": "https://www.legifrance.gouv.fr/eli/arrete/2021/2/5/AGRT2101465A/jo/texte"
+     "titre": "Arrêté du 27 novembre 2026 homologuant le cahier des charges de l'appellation d'origine protégée « Beaumes de Venise »",
+     "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000055175230?fonds=ALL&init=true&page=1&query=AGRT2631207A&searchField=ALL"
     }
    ]
   },
   "nom_en_tete_pdf": true,
   "pno_en_tete_pdf": false,
   "pdf": {
-   "sha256": "785ae33d7b37addedc509f00fa3ccafd18148f3d8db0e2ee8ebbacb4da57c4e0",
-   "taille_octets": 629530,
+   "sha256": "dfe54a62dd6666f219a082dd267618b60bfdfc378d1d3ca69f4e21c120547f34",
+   "taille_octets": 412490,
    "pages": 12
   }
  },
@@ -53,18 +53,22 @@
   "couleurs_types": {
    "valeurs": {
     "couleurs": [
+     "blanc",
      "rouge"
     ],
     "types": [
      "tranquille"
     ],
     "types_par_couleur": {
+     "blanc": [
+      "tranquille"
+     ],
      "rouge": [
       "tranquille"
      ]
     }
    },
-   "brut": "L’appellation d’origine contrôlée « Beaumes de Venise » est réservée aux vins rouges tranquilles."
+   "brut": "L’appellation d’origine contrôlée « Beaumes de Venise » est réservée aux vins tranquilles blancs et rouges."
   },
   "aire_geographique": {
    "valeurs": {
@@ -79,13 +83,67 @@
     ],
     "n_communes": 4
    },
-   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Vaucluse : Beaumes-de-Venise, Lafare, La Roque-Alric et Suzette."
+   "brut": "1°- Aire géographique La récolte des raisins, la vinification, l’élaboration et l’élevage des vins sont assurés sur le territoire des communes suivantes du département de Vaucluse sur la base du code officiel géographique de l’année 2026 : Beaumes-de-Venise, Lafare, La Roque-Alric et Suzette. Les documents cartographiques représentant l’aire géographique sont consultables sur le site internet de l’Institut national de l’origine et de la qualité."
   },
   "encepagement": {
    "valeurs": [
     {
-     "contexte": "a) - Les vins sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localement dén",
-     "couleurs": [],
+     "contexte": "a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ; - cépage complémentaire : muscat à pet",
+     "couleurs": [
+      "blanc"
+     ],
+     "principaux": [
+      {
+       "nom": "bourboulenc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "clairette",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "grenache blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "marsanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "roussanne",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
+      }
+     ],
+     "complementaires": [
+      {
+       "nom": "muscat à petits grains rouges",
+       "couleur_baie": "Rg"
+      },
+      {
+       "nom": "muscat à petits grains blancs",
+       "couleur_baie": "B"
+      }
+     ],
+     "accessoires": [
+      {
+       "nom": "piquepoul blanc",
+       "couleur_baie": "B"
+      },
+      {
+       "nom": "ugni blanc",
+       "couleur_baie": "B"
+      }
+     ]
+    },
+    {
+     "contexte": "b) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localem",
+     "couleurs": [
+      "rouge"
+     ],
      "principaux": [
       {
        "nom": "grenache",
@@ -166,11 +224,15 @@
       {
        "nom": "ugni blanc",
        "couleur_baie": "B"
+      },
+      {
+       "nom": "viognier",
+       "couleur_baie": "B"
       }
      ]
     },
     {
-     "contexte": "b) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les cl",
+     "contexte": "c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les cl",
      "couleurs": [],
      "cepages": [
       {
@@ -184,34 +246,44 @@
      ]
     }
    ],
-   "brut": "1°- Encépagement a) - Les vins sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B, Procédure nationale d’opposition suite à l’avis du Comité national des appellations d’origine relatives aux vins et aux boissons alcoolisées, et des boissons spiritueuses du 16 juin 2020 viognier B. b) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
+   "brut": "1°- Encépagement a) - Les vins blancs sont issus des cépages suivants : - cépages principaux : bourboulenc B, clairette B, grenache blanc B, marsanne B, roussanne B, viognier B ; - cépage complémentaire : muscat à petits grains rouges Rg ou muscat à petits grains blancs B ; Publié au BO Agri du MAASA le 10 décembre 2026 - cépages accessoires : piquepoul blanc B, ugni blanc B, grenache gris. b) - Les vins rouges sont issus des cépages suivants : - cépage principal : grenache N; - cépages complémentaires : syrah N, mourvèdre N; - cépages accessoires : bourboulenc B, brun argenté N (localement dénommé camarèse ou vaccarèse), carignan N, cinsaut N, clairette B, clairette rose Rs, counoise N, grenache blanc B, grenache gris G, marsanne B, muscardin N, piquepoul blanc B, piquepoul noir N, roussanne B, terret noir N, ugni blanc B,viognier B. c) - Les plantations ne peuvent pas être réalisées avec le matériel végétal suivant : - pour le cépage grenache N : les clones 134, 137, 224, 287, 432, 514, 517, 814. - pour le cépage syrah N : les clones 73, 99, 301, 381, 382, 383."
   },
   "rendements": {
    "valeurs": {
     "rendement": [
      {
-      "libelle": "général (énoncé en texte)",
+      "libelle": "Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: / Vins rouges",
       "hl_ha": 38.0
+     },
+     {
+      "libelle": "Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: / Vins blancs",
+      "hl_ha": 40.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "général (énoncé en texte)",
+      "libelle": "Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: / Vins rouges",
       "hl_ha": 42.0
+     },
+     {
+      "libelle": "Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: / Vins blancs",
+      "hl_ha": 44.0
      }
     ]
    },
-   "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 38 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 42 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 50 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+   "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: COULEUR DES VINS RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) Vins rouges 38 42 Vins blancs 40 44 2° - Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des Publié au BO Agri du MAASA le 10 décembre 2026 cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
     "degre_naturel_min_pct": {
-     "min": 12.5,
+     "min": 12.0,
      "max": 12.5
     },
     "vendange_manuelle": true,
     "modes_taille": [
+     "guyot simple",
+     "guyot double",
      "cordon de royat",
      "gobelet",
      "taille courte",
@@ -228,12 +300,12 @@
     "elevage_echeance": "jusqu'au 15 mars de l’année suivant celle de la récolte, et définie dans le cahier des "
    },
    "brut": {
-    "densite_min_pieds_ha": "e 1°- Modes de conduite a) - Densité de plantation. - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l'hectare. - L’écartement entre les rangs ne peut être supérieur à 2,50 mètres ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacements entre les pieds",
-    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de 12,5 %. VIII. - Rendements - Entrée en production 1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 38 hectolitres par hectare 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 42 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un re",
-    "vendange_manuelle": "turité. b) - Dispositions particulières de récolte. - Les raisins sont récoltés manuellement. - Le tri de la vendange est obligatoire soit sur la parcelle, soit sur la table de tri. c) - Dispositions particulières de transport de la vendange. Le contenu des bennes de transport de la vendange est limité à 3000 kilogrammes. 2°- Maturité du raisin Procé",
-    "modes_taille": "Règles de taille. - Les vignes sont taillées en taille courte (conduite en gobelet ou cordon de Royat) avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 5 ans. Durant cette période, la taille Guyot, simple ou double, est autorisée avec un maximum de 8 yeux francs par pied après ébourgeonnage. - Le rajeunissement d'une parcelle de vigne taillée en cordon de Royat ne peut dépasser 10 % des pieds existants pa",
+    "densite_min_pieds_ha": "oble 1°- Modes de conduite a) Densité de plantation - Les vignes présentent une densité minimale à la plantation de 4000 pieds à l'hectare. - L’écartement entre les rangs ne peut être supérieur à 2,50 mètres ; - Chaque pied dispose d’une superficie maximale de 2,50 mètres carrés. Cette superficie est obtenue en multipliant les distances d’inter-rangs et d’espacements entre les pieds",
+    "degre_naturel_min_pct": "volumique naturel minimum. Les vins présentent un titre alcoométrique volumique naturel minimum de : - 12,5 % pour les vins rouges ; - 12 % pour les vins blancs. VIII. Rendements - Entrée en production 1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à: COULEUR DES VINS RENDEMENT RENDEMENT BUTOIR (hectolitres par hectare) (hectolitres par hectare) Vins rouges 38 42 Vins blancs 40 44 2° - Entrée en production des jeunes vigne",
+    "vendange_manuelle": "la parcelle soit au chai. Par le passé, les conditions de récolte imposaient la vendange manuelle et un poids maximal des bennes de transport de la vendange à 3000 kilogrammes. De nos jours, les récents progrès scientifiques et technologiques constatés sur les outils de mécanisation permettent non seulement de récolter mécaniquement la vendange avec les m",
+    "modes_taille": "Règles de taille DISPOSITIONS GENERALES - Les vignes sont taillées en taille courte (conduite en gobelet ou cordon de Royat) avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 5 ans. Durant cette période, la taille Guyot, simple ou double, est autorisée avec un maximum de 8 yeux francs par pied après ébourgeonnage. - Le rajeunissement d'une parcelle de vigne taillée en cordon de Royat ne peut dépasser 10 %",
     "yeux_max_par_pied": "sont taillées en taille courte (conduite en gobelet ou cordon de Royat) avec un maximum de 12 yeux francs par pied. Chaque courson porte un maximum de 2 yeux francs ; - La période d’établissement du cordon de Royat est limitée à 5 ans. Durant cette période, la taille Guyot, simple ou double, est autorisée avec un maximum de 8 yeux francs par pied après ébo",
-    "irrigation": "le moyenne à la parcelle est fixée à 7000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) - Seuil de manquants. Le pourcentage de pie",
+    "irrigation": "le moyenne à la parcelle est fixée à 7000 kilogrammes par hectare ; - Lorsque l’irrigation est autorisée, conformément aux dispositions de l’article D. 645-5 du code rural et de la pêche maritime, la charge maximale moyenne à la parcelle des parcelles irriguées est fixée à 5000 kilogrammes par hectare. e) Seuil de manquants. Le pourcentage de pieds",
     "enrichissement": "température supérieure à 40°C est interdit ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5 %. e) - Matériel interdit. Les pressoirs continus sont interdits. f) - Capacité globale de la cuverie. Tout opérateur dispose d'une capacité de vinification au moins équivalente au volume vinifié au cours de la",
     "degre_total_max_pct": "ure à 40°C est interdit ; - Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14,5 %. e) - Matériel interdit. Les pressoirs continus sont interdits. f) - Capacité globale de la cuverie. Tout opérateur dispose d'une capacité de vinification au moins équivalente au volume vinifié au cours de la récolte précédente, à surface égale. g) - Bon état",
     "sucres_max_g_l": "sucres fermentescibles (glucose + fructose) est inférieure ou égale à 3 grammes par litre pour les vins présentant un titre alcoométrique naturel inférieur ou égal à 14 % et à 4 grammes par litre pour les vins présentant un titre alcoométrique volumique naturel supérieur à 14 % ; - L’intensité colorante modifiée est supé"
