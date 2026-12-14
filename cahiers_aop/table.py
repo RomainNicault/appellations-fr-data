@@ -61,7 +61,7 @@ def rendements_couleur(champs, couleur):
 BAIES = {'rouge': {'N', 'Rg'}, 'rose': {'N', 'Rg', 'G', 'Rs'}, 'blanc': {'B', 'G', 'Rs'}}
 
 
-ROLES = (('principaux', 'principal'), ('accessoires', 'accessoire'), ('complementaires', 'complementaire'), ('cepages', None),
+ROLES = (('principaux', 'principal'), ('complementaires', 'complementaire'), ('accessoires', 'accessoire'), ('cepages', None),
          ('sous_convention', 'sous_convention'))
 
 
@@ -75,7 +75,8 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
     d'une liste sans rôle, lue sans filtre, est `unique` (« issus exclusivement du cépage chenin B ») ; un bloc filtré
     par la baie ne publie aucun rôle ordinaire (appartenance déduite, rôle non attribué par le cahier).
     """
-    blocs = graphies_unifiees(((champs or {}).get('encepagement') or {}).get('valeurs') or [])
+    # Lignes propres à une dénomination (tableau de Côtes de Provence) : hors de l'appellation.
+    blocs = [b for b in graphies_unifiees(((champs or {}).get('encepagement') or {}).get('valeurs') or []) if not b.get('denomination')]
     explicites = [b for b in blocs if any(couleur_de(c) == couleur for c in b['couleurs'])]
     retenus = explicites or [b for b in blocs if not b['couleurs']]
     melees = not explicites and (not au_cahier or any(b.get('couleurs_melees') for b in retenus))
@@ -87,7 +88,8 @@ def cepages_roles_couleur(champs, couleur, au_cahier=True):
                 if (filtre is None or c.get('couleur_baie') in filtre) and (c['nom'], c.get('couleur_baie')) not in out:
                     # Bloc mêlé : appartenance à la couleur déduite de la baie, rôle non attribué par le cahier.
                     r = role if role == 'sous_convention' or not melees else None
-                    out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=r, couleur_baie=c.get('couleur_baie'))
+                    out[(c['nom'], c.get('couleur_baie'))] = dict(nom=c['nom'], role=r, couleur_baie=c.get('couleur_baie'),
+                                                                  **({'condition': c['condition']} if c.get('condition') else {}))
     ordinaires = [c for c in out.values() if c['role'] != 'sous_convention']
     if not melees and not any(b.get('sans_role_explicite') for b in retenus) and len(ordinaires) == 1 and ordinaires[0]['role'] is None:
         ordinaires[0]['role'] = 'unique'

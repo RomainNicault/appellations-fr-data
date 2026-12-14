@@ -232,6 +232,126 @@ def tableau_cellules(txt):
     return out
 
 
+SECTION_AOC = re.compile(r'^\s*AOC\s+«')
+ROLE_PRINCIPAL = re.compile(r'^-?\s*c[ée]pages?\s+principa(?:l|ux)\b', re.I)
+# Mentions de teinte des vins doux naturels (Rasteau, Maury) : ambré blanc, grenat et tuilé rouges.
+TEINTES_MENTIONS = (('ambre', 'blanc'), ('grenat', 'rouge'), ('tuile', 'rouge'))
+
+
+# « Toutefois, les cépages barbaroux Rs et calitor N sont autorisés en tant que cépages accessoires pour les parcelles
+# plantées avant le 31 juillet 1994. » : cépages admis sous condition, la condition est gardée.
+CONDITION = re.compile(r"Toutefois,?\s+les\s+c[ée]pages\s+(.+?)\s+sont\s+autoris[ée]s\s+en\s+tant\s+que\s+c[ée]pages?\s+\w+\s+(pour\s+les\s+parcelles\s+[^.;]+)", re.I)
+
+
+def _teintes_etiquette(etiquette, types_par_couleur):
+    """Couleurs d'une étiquette de ligne : couleurs citées, mentions de teinte, sinon couleurs admises pour le type cité
+    (« Vins tranquilles » de Rasteau : rouges seulement, d'après le III)."""
+    k = n(etiquette)
+    teintes = couleurs(etiquette)['couleurs']
+    if re.search(r'\bdoux naturels?\b', k):
+        teintes += [t for m, t in TEINTES_MENTIONS if re.search(r'\b' + m + r'\b', k) and t not in teintes]
+    if not teintes and types_par_couleur:
+        types = [t for t, p in TYPES if re.search(p, k)]
+        teintes = [c for c, ts in types_par_couleur.items() if types and all(t in ts for t in types)]
+    return teintes
+
+
+def tableau_colonnes(txt, types_par_couleur=None):
+    """Tableau « COULEUR DES VINS | ENCÉPAGEMENT » lu en colonnes sur le texte `-layout`, avant aplatissement.
+
+    L'étiquette (colonne de gauche, éventuellement sur plusieurs lignes et centrée verticalement) et les listes de
+    cépages (colonne de droite) d'une même ligne du tableau sont réunies ; une ligne commence à une liste de cépages
+    principaux ou après une ligne vide. Les sections « AOC « … » suivie de la dénomination … « X » » (Côtes de
+    Provence) portent `denomination` ; la section de l'appellation seule n'en porte pas.
+    Renvoie [] si une ligne n'a pas exactement une étiquette à couleur connue : l'aplatissement reprend alors.
+    """
+    entete = re.search(r'^.*\b(?:ENC[ÉE]PAGEMENT|C[ÉE]PAGES)\s*$', txt, re.M)
+    if not entete or not re.search(r'COULEUR|TYPE DE PRODUIT', txt[max(0, entete.start() - 400):entete.end() + 200]):
+        return []
+    lignes, section, en_section, segments = txt[entete.end():].split('\n'), None, False, []
+    seg = None
+
+    def fermer():
+        nonlocal seg
+        if seg and seg['lignes']:
+            segments.append(seg)
+        seg = None
+
+    for l in lignes:
+        if re.match(r'^\s*\d\s*°', l) or re.match(r'^\s*[b-z]\)\s*[-–]', l):
+            break  # 2° règles de proportion, b) matériel végétal : fin du tableau
+        if re.search(r'Publi[ée] au BO', l) or (l.strip() and l.strip() == l.strip().upper() and re.search(r'[A-Z]{4}', l)):
+            continue  # pied de page, en-têtes de colonnes répétés
+        if not l.strip():
+            if seg and any(d for _, d in seg['lignes']):
+                fermer()
+            continue
+        if SECTION_AOC.match(l) or en_section:
+            fermer()
+            section = (section if en_section else '') + ' ' + l.strip()
+            en_section = section.count('«') > section.count('»')
+            continue
+        gauche, droite = '', l.strip()
+        m = re.match(r'^(\s{0,24})(\S.*?)(?:\s{3,}(\S.*))?$', l)
+        if m and len(m[1]) < 25:
+            gauche, droite = m[2].strip(), (m[3] or '').strip()
+        if droite and ROLE_PRINCIPAL.match(droite) and seg and any(d for _, d in seg['lignes']):
+            fermer()
+        if seg is None:
+            seg = dict(section=section, lignes=[])
+        seg['lignes'].append((gauche, droite))
+    fermer()
+    # Plusieurs étiquettes « Vins … » sans ligne vide ni liste de principaux entre elles (Coteaux varois, Limoux) :
+    # l'étiquette n'est pas toujours centrée ; la ligne du tableau finit à la dernière phrase close (point final)
+    # entre deux étiquettes, sinon juste avant l'étiquette suivante.
+    rangs = []
+    for sg in segments:
+        groupes = []
+        for i, (g, _) in enumerate(sg['lignes']):
+            if g and (re.match(r'^vins?\b', g, re.I) or not groupes):
+                groupes.append([i, i])
+            elif g:
+                groupes[-1][1] = i
+        debut = 0
+        for k, (a, b) in enumerate(groupes):
+            if k == len(groupes) - 1:
+                fin = len(sg['lignes']) - 1
+            else:
+                suivant = groupes[k + 1][0]
+                closes = [i for i in range(b, suivant) if sg['lignes'][i][1].endswith('.')]
+                fin = closes[-1] if closes else suivant - 1
+            part = sg['lignes'][debut:fin + 1]
+            rangs.append(dict(section=sg['section'], gauche=[g for g, _ in part if g], droite=[d for _, d in part if d]))
+            debut = fin + 1
+        if not groupes:
+            rangs.append(dict(section=sg['section'], gauche=[], droite=[d for _, d in sg['lignes'] if d]))
+    out = []
+    for r in rangs:
+        etiquette = ' '.join(r['gauche'])
+        if not re.match(r'^vins?\b', etiquette, re.I):
+            return []
+        teintes = list(dict.fromkeys(_teintes_etiquette(etiquette, types_par_couleur)))
+        roles = roles_cepages(plat('\n'.join(r['droite'])))
+        if not teintes or not roles:
+            return []
+        conditionnels = CONDITION.search(plat('\n'.join(r['droite'])))
+        if conditionnels:
+            noms = {c['nom'] for c in cepages_liste(conditionnels[1])}
+            for liste in roles.values():
+                for c in liste:
+                    if c['nom'] in noms:
+                        c['condition'] = plat(conditionnels[2])
+        bloc = dict(contexte=etiquette[:200], couleurs=teintes, **roles)
+        sec = r['section'] or ''
+        if re.search(r'\bsuivie?\b', sec):
+            noms = re.findall(r'«\s*([^»]+?)\s*»', sec)
+            if len(noms) < 2:
+                return []
+            bloc['denomination'] = re.sub(r'\s*-\s*', '-', noms[-1])
+        out.append(bloc)
+    return out if len(out) >= 2 else []
+
+
 def roles_cepages(b):
     """Cépages d'un bloc par rôle ; les variétés admises sous convention forment le rôle `sous_convention`."""
     # Un en-tête commun annonce la liste ordinaire et les variétés ; la réserve ne vise que la liste dédiée.
@@ -266,7 +386,7 @@ def roles_cepages(b):
 CEPAGE_UNIQUE = re.compile(r"\bissus?\s+(?:exclusivement\s+)?du\s+c[ée]page\s+([a-zà-ÿœ][a-zà-ÿœ'’\- ]{1,30}?)(?:\s+(N|B|G|Rs|Rg))?\s*[.;]")
 
 
-def encepagement(txt):
+def encepagement(txt, types_par_couleur=None):
     s1 = sous(txt, 1) or txt
     if cellules := tableau_cellules(s1):
         return cellules
@@ -295,6 +415,9 @@ def encepagement(txt):
                                          or len(LIGNE_TABLEAU.findall(b)) > 1):
                 bloc['couleurs_melees'] = True
             out.append(bloc)
+    # Couleurs restées mêlées après aplatissement : le tableau est relu en colonnes (Côtes de Provence, Rasteau).
+    if any(b.get('couleurs_melees') for b in out) and (colonnes := tableau_colonnes(s1, types_par_couleur)):
+        return colonnes
     return out
 
 
@@ -513,7 +636,8 @@ def extraire(tx_layout, noms, corrections=None, non_appliquees=None):
     if 'aires' in s:
         out['aire_geographique'] = dict(valeurs=aires(s['aires'], corrections.get('aire_geographique', ()), non_appliquees), brut=plat(sous(s['aires'], 1) or s['aires'])[:8000])
     if 'encepagement' in s:
-        out['encepagement'] = dict(valeurs=encepagement(s['encepagement']), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
+        tpc = ((out.get('couleurs_types') or {}).get('valeurs') or {}).get('types_par_couleur')
+        out['encepagement'] = dict(valeurs=encepagement(s['encepagement'], tpc), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
     if 'rendements' in s:
         out['rendements'] = dict(valeurs=rendements(s['rendements']), brut=plat(s['rendements'])[:4000])
     out['regles'] = regles(seg)
