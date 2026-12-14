@@ -44,16 +44,42 @@ def nombre(texte):
     return float(texte) if texte not in (None, '') else None
 
 
-def rendements_couleur(champs, couleur):
+def couleurs_libelle(libelle):
+    """Couleurs nommées par un libellé de rendement, hors noms cités entre guillemets (« Rosé de Loire ») :
+    « Vins rouges et rosés » vaut pour le rouge et le rosé, « Vins blancs, rouges et rosés » pour les trois."""
+    hors_noms = re.sub(r'[«“"][^»”"]*[»”"]', ' ', norm(libelle))
+    return {c for c, p in (('rouge', r'\brouges?\b'), ('rose', r'\broses?\b'), ('blanc', r'\bblancs?\b'), ('gris', r'\bgris\b'))
+            if re.search(p, hors_noms)}
+
+
+def rendements_couleur(champs, couleur, une_couleur=False, nom=None):
     rd = ((champs or {}).get('rendements') or {}).get('valeurs') or {}
     out = {}
     for cle in ('rendement', 'rendement_butoir'):
         vals = rd.get(cle) or []
         # Ligne unique : vaut pour toutes les couleurs d'une appellation propre. Lignes propres à une dénomination
         # (`lignes_propres`, posé par l'exporteur) : les couleurs du tableau sont celles de la mère (Chignin-Bergeron
-        # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements`.
-        unique = len(vals) == 1 and not ((champs or {}).get('rendements') or {}).get('lignes_propres')
-        choix = [v for v in vals if couleur_de(v['libelle']) == couleur] or (vals if unique else [])
+        # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements` ;
+        # une ligne propre sans couleur vaut toutefois pour une dénomination d'une seule couleur (Coteaux du Layon Chaume).
+        propres = ((champs or {}).get('rendements') or {}).get('lignes_propres')
+        # Lignes de jeunes vignes (« Vignes en 3ème feuille ») : conditions particulières, écartées s'il reste d'autres lignes.
+        vals = [v for v in vals if not re.search(r'\bfeuilles?\b', norm(v['libelle']))] or vals
+        if not propres:
+            # Appellation elle-même : les lignes d'une dénomination ou d'une variante (« … suivie de … ») sont écartées
+            # quand des lignes générales existent (Languedoc sans Cabrières, Côtes de Provence sans Pierrefeu).
+            generales = [v for v in vals if not re.search(r'\bdenominations?\b|\bsuivie?s?\b', norm(v['libelle']))]
+            vals = generales or vals
+        unique = len(vals) == 1 and (not propres or (une_couleur and not couleurs_libelle(vals[0]['libelle'])))
+        choix = [v for v in vals if couleur in couleurs_libelle(v['libelle'])] or (vals if unique else [])
+        if len(choix) > 1:
+            # Ligne des vins tranquilles préférée à celle des mousseux ou d'une indication (« gamay ») pour la même couleur.
+            tranquilles = [v for v in choix if not re.search(r'\b(?:mousseux|petillants?|indication)\b', norm(v['libelle'].split(' / ')[-1]))]
+            choix = tranquilles if len(tranquilles) == 1 else choix
+        if len(choix) > 1 and nom:
+            # Cahier commun (Anjou, Cabernet d'Anjou, Rosé d'Anjou) : la ligne qui cite l'appellation entre guillemets.
+            from cahiers_aop.champs import n as forme
+            siennes = [v for v in choix if forme(nom) in {forme(q) for q in re.findall(r'[«“]\s*([^»”]+?)\s*[»”]', v['libelle'])}]
+            choix = siennes if len(siennes) == 1 else choix
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd
 
@@ -349,7 +375,7 @@ def construire_lignes(export=EXPORT):
         if (champs or {}).get('portee') == 'appellation':  # n_communes d'une dénomination : celui de la mère
             aire, aire_source = aire_propre(aire, aire_source, n_com)
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
-            rend, rd = rendements_couleur(champs, c)
+            rend, rd = rendements_couleur(champs, c, len(couleurs & set(COULEURS)) == 1, fiche.get('nom') or appellation['nom'])
             qualite = {'origine_modele': sorted(origine), 'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
                        'volume': 'couleur' if volumes.get(c) else 'absent',
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
