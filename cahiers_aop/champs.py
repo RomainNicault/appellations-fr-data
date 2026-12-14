@@ -524,9 +524,18 @@ APRES_TABLEAU = re.compile(r'^\s{0,2}[b-z]\)\s*[-–]\s*(?:Pour|Le|La|Les|Dans|E
 
 def table(s):
     """Tableau en entrées : un libellé commence par Vins/AOC/Mention… ; les lignes suivantes
-    complètent le libellé ; un ou deux nombres en fin de ligne (rendement, puis butoir) rejoignent l'entrée."""
-    out, cur, ctx, hors = [], None, '', False
+    complètent le libellé ; un ou deux nombres en fin de ligne (rendement, puis butoir) rejoignent l'entrée.
+
+    Une ligne vide après le nombre d'une entrée la ferme (Coteaux du Layon : libellés « « Coteaux du Layon » … »).
+    Avec deux colonnes « RENDEMENT » et « RENDEMENT BUTOIR » en en-tête, un nombre isolé va à la colonne la plus
+    proche (Languedoc : butoir 60 sur la ligne du libellé, rendement 50 sur la suivante). Un butoir isolé entre deux
+    entrées, la seconde sans butoir, est une cellule fusionnée : il vaut pour les deux (Cabrières rouges et rosés)."""
+    out, cur, ctx, hors, colonnes, ferme, entre = [], None, '', False, None, False, False
     for l in s.splitlines():
+        if re.search(r'RENDEMENT', l) and re.search(r'BUTOIR', l):
+            pos = [m.start() for m in re.finditer(r'RENDEMENT', l)]
+            if len(pos) == 2:
+                colonnes = (pos[0] + len('RENDEMENT') // 2, pos[1] + len('RENDEMENT BUTOIR') // 2)
         if re.search(r'COULEUR|RENDEMENT|hectolitres par hectare\)|^\s*MENTION\s*$|Publié au BO|^\s*\d+/\d+\s*$', l):
             continue
         if re.search(r'fix[ée]s?\s*[àa]?\s*:\s*$|^\s*\d\s*°', l):
@@ -536,26 +545,47 @@ def table(s):
             cur, hors = None, True
         if hors:
             continue
+        if not l.strip():
+            ferme = cur is not None and cur['rendement'] is not None
+            entre = False  # une ligne vide rompt la cellule fusionnée
+            continue
         m = re.match(r'^(.*?)(?:\s{3,}|^\s*)' + NUM + r'(?:\s{3,}' + NUM + r')?\s*$', l)
         texte = (m[1] if m else l).strip()
         texte = re.sub(r'^\d+/\d+\s+', '', texte)
-        if texte and (cur is None or DEBUT.match(texte)):
+        if texte and (cur is None or DEBUT.match(texte) or ferme):
             # Une entrée sans nombre suivie d'une autre entrée est un en-tête de groupe (« AOC « Beaune » », « premier cru »).
             if cur is not None and cur['rendement'] is None and not re.match(r'^Vins?\b', cur['libelle'], re.I):
                 ctx = re.sub(r'^.* / ', '', cur['libelle']); out.remove(cur)
             elif cur is not None and cur['rendement'] is None:
                 ctx = cur['libelle']; out.remove(cur)
+            if entre and cur is not None:
+                cur['butoir_partage'] = True
             cur = dict(libelle=(ctx + ' / ' if ctx and re.match(r'^Vins?\b', texte, re.I) else '') + texte, rendement=None, butoir=None)
             out.append(cur)
         elif texte:
             cur['libelle'] += ' ' + texte
+        ferme = False
+        entre = False
         if m and cur is None and not texte and not re.search(r'hectolitres?\s+par', l):
             cur = dict(libelle='général', rendement=None, butoir=None); out.append(cur)
         if m and cur is not None and not re.search(r'hectolitres?\s+par', l):
-            if cur['rendement'] is None:
+            if colonnes and not m[3]:
+                butoir = abs(m.start(2) - colonnes[1]) < abs(m.start(2) - colonnes[0])
+                if butoir and cur['butoir'] is None:
+                    cur['butoir'] = _f(m[2])
+                    entre = not texte and cur['rendement'] is not None
+                elif not butoir and cur['rendement'] is None:
+                    cur['rendement'] = _f(m[2])
+            elif cur['rendement'] is None:
                 cur['rendement'], cur['butoir'] = _f(m[2]), _f(m[3])
             elif cur['butoir'] is None:
                 cur['butoir'] = _f(m[2])
+    # Cellule fusionnée : la seconde entrée sans butoir reçoit celui de la première.
+    for i, x in enumerate(out):
+        suivant = out[i + 1] if i + 1 < len(out) else None
+        if (x.pop('butoir_partage', False) and suivant and suivant['butoir'] is None
+                and suivant['rendement'] is not None and x['butoir'] >= suivant['rendement']):
+            suivant['butoir'] = x['butoir']
     return [x for x in out if x['rendement'] is not None]
 
 
@@ -563,7 +593,8 @@ def prose(s, butoir):
     p = plat(s)
     mot = r'\brendement butoir' if butoir else r'\brendement(?! butoir)(?! et)'
     # « est fixé à 60 hl/ha » ou « est fixé, pour les vins blancs, à 60 hectolitres par (l’)hectare ».
-    rx = mot + r'\s+vis[ée][\s\S]{0,220}?fix[ée]s?\s*(?:,\s*(pour [^,]{3,120}),\s*)?[àa]\s+' + NUM + r'\s+hectolitres?\s+par\s+(?:l.)?hectare'
+    # Libellé « pour … » : virgules admises entre guillemets (« Cru Sainte-Victoire », « Fréjus » …), virgule finale facultative.
+    rx = mot + r'\s+vis[ée][\s\S]{0,220}?fix[ée]s?\s*(?:,\s*(pour (?:[^,«]|«[^»]{0,60}»|,\s*(?=«)){3,240}?),?\s*)?[àa]\s+' + NUM + r'\s+hectolitres?\s+par\s+(?:l.)?hectare'
     out = [dict(libelle=m[1] or 'général (énoncé en texte)', valeur=_f(m[2])) for m in re.finditer(rx, p, re.I)]
     if out:
         return out

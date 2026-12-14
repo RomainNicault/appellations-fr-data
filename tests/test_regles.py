@@ -424,5 +424,64 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual(v['elevage_min_mois'], 12)
 
 
+class RendementsTest(unittest.TestCase):
+    """Tableaux de rendement : entrées fermées par une ligne vide, deux colonnes, cellule fusionnée ; couleurs d'un libellé."""
+    g = staticmethod(lambda libelle, *cols: libelle.ljust(50) + ''.join(str(c).rjust(w) for c, w in cols))
+
+    def test_ligne_vide_ferme_une_entree(self):
+        # Coteaux du Layon : chaque libellé commence par « « Coteaux du Layon » » ; le butoir de Chaume (30) n'est pas celui de l'AOC (40).
+        s = '\n'.join(['  « Coteaux du Layon »'.ljust(80) + '40', '', '  « Coteaux du Layon » suivie du nom de la',
+                       ' ' * 80 + '35', '  commune de provenance des raisins', '', '  « Coteaux du Layon » suivie de la mention',
+                       '  « premier cru » « Chaume »'.ljust(80) + '30'])
+        self.assertEqual([x['rendement'] for x in champs.table(s)], [40.0, 35.0, 30.0])
+
+    def test_deux_colonnes_et_cellule_fusionnee(self):
+        # Languedoc : butoir sur la ligne du libellé, rendement sur la suivante ; Cabrières : un butoir pour rouges et rosés.
+        s = '\n'.join(['  DÉNOMINATIONS'.ljust(40) + 'RENDEMENT'.ljust(30) + 'RENDEMENT BUTOIR',
+                       '  AOC « Languedoc » - Vins'.ljust(80) + '60', ' ' * 51 + '50', '  rouges',
+                       '  Dénomination « Cabrières »'.ljust(51) + '42', '  (Vins rouges)', ' ' * 80 + '50',
+                       '  Dénomination « Cabrières »'.ljust(51) + '46', '  (Vins rosés)'])
+        t = champs.table(s)
+        self.assertEqual([(x['rendement'], x['butoir']) for x in t], [(50.0, 60.0), (42.0, 50.0), (46.0, 50.0)])
+
+    def test_prose_libelle_avec_noms_entre_guillemets(self):
+        s = ("1°- Rendement b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins "
+             "susceptibles de bénéficier des dénominations « Fréjus », « La Londe » et « Notre-Dame des Anges », à 50 hectolitres par hectare.")
+        self.assertEqual([x['valeur'] for x in champs.prose(s, False)], [50.0])
+
+    def test_libelle_a_plusieurs_couleurs(self):
+        from cahiers_aop import table
+        self.assertEqual(table.couleurs_libelle('« Amboise » / Vins blancs, rouges et rosés'), {'blanc', 'rouge', 'rose'})
+        self.assertEqual(table.couleurs_libelle('« Rosé de Loire »'), set())
+        rd = {'rendements': {'lignes_propres': True, 'valeurs': {'rendement': [{'libelle': '« Amboise » / Vins rouges et rosés', 'hl_ha': 55.0}],
+                                                                 'rendement_butoir': [{'libelle': '« Chaume »', 'hl_ha': 30.0}]}}}
+        self.assertEqual(table.rendements_couleur(rd, 'rose')[0], {'rendement': 55.0, 'rendement_butoir': None})
+        self.assertEqual(table.rendements_couleur(rd, 'rose', une_couleur=True)[0], {'rendement': 55.0, 'rendement_butoir': 30.0})
+
+    def test_contre_exemples_de_revue(self):
+        from cahiers_aop import table
+        # Ligne vide : pas de butoir partagé entre deux entrées indépendantes.
+        h = ' ' * 40 + 'RENDEMENT'.ljust(30) + 'RENDEMENT BUTOIR'
+        t = champs.table('\n'.join([h, 'Vins rouges'.ljust(45) + '50', ' ' * 78 + '60', '', 'Vins blancs'.ljust(45) + '70']))
+        self.assertEqual([(x['rendement'], x['butoir']) for x in t], [(50.0, 60.0), (70.0, None)])
+        # Une ligne rouge ne renseigne pas le rosé.
+        rd = {'rendements': {'valeurs': {'rendement': [{'libelle': 'Vins rouges', 'hl_ha': 50},
+                                                      {'libelle': 'Vins rosés en 3ème feuille', 'hl_ha': 35}]}}}
+        self.assertIsNone(table.rendements_couleur(rd, 'rose')[0]['rendement'])
+        # Cahier commun : Cabernet d'Anjou ne prend pas les lignes d'Anjou ; Anjou rosé ne prend pas la ligne mousseux.
+        lignes = [('« Anjou » / Vins tranquilles rouges', 60), ('« Anjou » / Vins mousseux blancs et rosés', 67),
+                  ('« Cabernet d’Anjou » / Vins tranquilles rosés', 60)]
+        rd = {'rendements': {'valeurs': {'rendement': [{'libelle': l, 'hl_ha': v} for l, v in lignes]}}}
+        # Côtes de Bordeaux : ligne AOC sans couleur, appellation réservée aux rouges ; le blanc reste vide.
+        rdb = {'rendements': {'valeurs': {'rendement_butoir': [{'libelle': 'AOC « Côtes de Bordeaux »', 'hl_ha': 65},
+                                                               {'libelle': 'Dénomination « Blaye »', 'hl_ha': 72}]}}}
+        args = dict(nom='Côtes de Bordeaux', appellations={champs.n('Blaye'), champs.n('Côtes de Bordeaux')})
+        self.assertIsNone(table.rendements_couleur(rdb, 'blanc', **args)[0]['rendement_butoir'])
+        noms = {champs.n('Anjou'), champs.n('Cabernet d’Anjou')}
+        self.assertIsNone(table.rendements_couleur(rd, 'rouge', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'])
+        self.assertEqual(table.rendements_couleur(rd, 'rose', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'], 60)
+        self.assertIsNone(table.rendements_couleur(rd, 'rose', nom='Anjou', appellations=noms)[0]['rendement'])
+
+
 if __name__ == '__main__':
     unittest.main()
