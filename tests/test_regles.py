@@ -424,10 +424,6 @@ class JustesseTest(unittest.TestCase):
         self.assertEqual(v['elevage_min_mois'], 12)
 
 
-if __name__ == '__main__':
-    unittest.main()
-
-
 class RendementsTest(unittest.TestCase):
     """Tableaux de rendement : entrées fermées par une ligne vide, deux colonnes, cellule fusionnée ; couleurs d'un libellé."""
     g = staticmethod(lambda libelle, *cols: libelle.ljust(50) + ''.join(str(c).rjust(w) for c, w in cols))
@@ -461,3 +457,26 @@ class RendementsTest(unittest.TestCase):
                                                                  'rendement_butoir': [{'libelle': '« Chaume »', 'hl_ha': 30.0}]}}}
         self.assertEqual(table.rendements_couleur(rd, 'rose')[0], {'rendement': 55.0, 'rendement_butoir': None})
         self.assertEqual(table.rendements_couleur(rd, 'rose', une_couleur=True)[0], {'rendement': 55.0, 'rendement_butoir': 30.0})
+
+    def test_contre_exemples_de_revue(self):
+        from cahiers_aop import table
+        # Ligne vide : pas de butoir partagé entre deux entrées indépendantes.
+        h = ' ' * 40 + 'RENDEMENT'.ljust(30) + 'RENDEMENT BUTOIR'
+        t = champs.table('\n'.join([h, 'Vins rouges'.ljust(45) + '50', ' ' * 78 + '60', '', 'Vins blancs'.ljust(45) + '70']))
+        self.assertEqual([(x['rendement'], x['butoir']) for x in t], [(50.0, 60.0), (70.0, None)])
+        # Une ligne rouge ne renseigne pas le rosé.
+        rd = {'rendements': {'valeurs': {'rendement': [{'libelle': 'Vins rouges', 'hl_ha': 50},
+                                                      {'libelle': 'Vins rosés en 3ème feuille', 'hl_ha': 35}]}}}
+        self.assertIsNone(table.rendements_couleur(rd, 'rose')[0]['rendement'])
+        # Cahier commun : Cabernet d'Anjou ne prend pas les lignes d'Anjou ; Anjou rosé ne prend pas la ligne mousseux.
+        lignes = [('« Anjou » / Vins tranquilles rouges', 60), ('« Anjou » / Vins mousseux blancs et rosés', 67),
+                  ('« Cabernet d’Anjou » / Vins tranquilles rosés', 60)]
+        rd = {'rendements': {'valeurs': {'rendement': [{'libelle': l, 'hl_ha': v} for l, v in lignes]}}}
+        noms = {champs.n('Anjou'), champs.n('Cabernet d’Anjou')}
+        self.assertIsNone(table.rendements_couleur(rd, 'rouge', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'])
+        self.assertEqual(table.rendements_couleur(rd, 'rose', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'], 60)
+        self.assertIsNone(table.rendements_couleur(rd, 'rose', nom='Anjou', appellations=noms)[0]['rendement'])
+
+
+if __name__ == '__main__':
+    unittest.main()

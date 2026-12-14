@@ -52,9 +52,10 @@ def couleurs_libelle(libelle):
             if re.search(p, hors_noms)}
 
 
-def rendements_couleur(champs, couleur, une_couleur=False):
+def rendements_couleur(champs, couleur, une_couleur=False, nom=None, appellations=frozenset()):
     rd = ((champs or {}).get('rendements') or {}).get('valeurs') or {}
     out = {}
+    from cahiers_aop.champs import n as forme
     for cle in ('rendement', 'rendement_butoir'):
         vals = rd.get(cle) or []
         # Ligne unique : vaut pour toutes les couleurs d'une appellation propre. Lignes propres à une dénomination
@@ -62,18 +63,26 @@ def rendements_couleur(champs, couleur, une_couleur=False):
         # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements` ;
         # une ligne propre sans couleur vaut toutefois pour une dénomination d'une seule couleur (Coteaux du Layon Chaume).
         propres = ((champs or {}).get('rendements') or {}).get('lignes_propres')
+        if not propres and nom:
+            # Cahier commun (Anjou, Cabernet d'Anjou, Rosé d'Anjou) : les lignes qui citent une autre appellation du dépôt
+            # (et pas celle-ci) sont écartées ; « premier cru » ou « gamay » ne sont pas des appellations.
+            cites = lambda v: {forme(q) for q in re.findall(r'[«“]\s*([^»”]+?)\s*[»”]', v['libelle'])}
+            autres = set(appellations) - {forme(nom)}
+            vals = [v for v in vals if forme(nom) in cites(v) or not (cites(v) & autres)]
+        if couleur != 'effervescent':
+            # Lignes de vins mousseux ou pétillants : pas le rendement d'une couleur de vin tranquille.
+            # Appellation seulement mousseuse (Bugey Cerdon) : ses lignes restent.
+            vals = [v for v in vals if not re.search(r'\b(?:mousseux|petillants?)\b', norm(v['libelle'].split(' / ')[-1]))] or vals
         # Lignes de jeunes vignes (« Vignes en 3ème feuille ») : conditions particulières, écartées s'il reste d'autres lignes.
         vals = [v for v in vals if not re.search(r'\bfeuilles?\b', norm(v['libelle']))] or vals
-        if not propres and any(v['libelle'].startswith('général') for v in vals):
+        if not propres and any(v['libelle'] == 'général (énoncé en texte)' for v in vals):
             # Rendement général énoncé en texte (Côtes de Provence 55) : les lignes propres aux dénominations ne valent pas
             # pour l'appellation elle-même.
             vals = [v for v in vals if not re.search(r'\bdenominations?\b', norm(v['libelle']))]
-        unique = len(vals) == 1 and (not propres or (une_couleur and not couleurs_libelle(vals[0]['libelle'])))
+        # Repli par unicité interdit si la ligne restante nomme d'autres couleurs que la couleur cherchée.
+        seule = len(vals) == 1 and not (couleurs_libelle(vals[0]['libelle']) - {couleur})
+        unique = seule and (not propres or (une_couleur and not couleurs_libelle(vals[0]['libelle'])))
         choix = [v for v in vals if couleur in couleurs_libelle(v['libelle'])] or (vals if unique else [])
-        if len(choix) > 1:
-            # Anjou : « Vins tranquilles blancs » et « Vins mousseux blancs et rosés » ; la ligne tranquille vaut pour la couleur.
-            tranquilles = [v for v in choix if not re.search(r'\b(?:mousseux|petillants?)\b', norm(v['libelle'].split(' / ')[-1]))]
-            choix = tranquilles if len(tranquilles) == 1 else choix
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd
 
@@ -338,6 +347,8 @@ def construire_lignes(export=EXPORT):
         f = Path(export) / 'appellations' / f"{appellation['slug']}.json"
         fiches[appellation['slug']] = json.loads(f.read_text(encoding='utf-8')) if f.exists() else {}
     titulaires = titulaires_siqo(fiches)
+    from cahiers_aop.champs import n as forme
+    noms_appellations = frozenset(forme(a['nom']) for a in identite)
     for appellation in sorted(identite, key=lambda j: j['slug']):
         ident, slug = appellation['appellation_id'], appellation['slug']
         fiche = fiches[slug]
@@ -369,7 +380,7 @@ def construire_lignes(export=EXPORT):
         if (champs or {}).get('portee') == 'appellation':  # n_communes d'une dénomination : celui de la mère
             aire, aire_source = aire_propre(aire, aire_source, n_com)
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
-            rend, rd = rendements_couleur(champs, c, len(couleurs & set(COULEURS)) == 1)
+            rend, rd = rendements_couleur(champs, c, len(couleurs & set(COULEURS)) == 1, fiche.get('nom') or appellation['nom'], noms_appellations)
             qualite = {'origine_modele': sorted(origine), 'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
                        'volume': 'couleur' if volumes.get(c) else 'absent',
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),

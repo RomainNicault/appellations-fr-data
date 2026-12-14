@@ -547,6 +547,7 @@ def table(s):
             continue
         if not l.strip():
             ferme = cur is not None and cur['rendement'] is not None
+            entre = False  # une ligne vide rompt la cellule fusionnée
             continue
         m = re.match(r'^(.*?)(?:\s{3,}|^\s*)' + NUM + r'(?:\s{3,}' + NUM + r')?\s*$', l)
         texte = (m[1] if m else l).strip()
@@ -581,8 +582,10 @@ def table(s):
                 cur['butoir'] = _f(m[2])
     # Cellule fusionnée : la seconde entrée sans butoir reçoit celui de la première.
     for i, x in enumerate(out):
-        if x.pop('butoir_partage', False) and i + 1 < len(out) and out[i + 1]['butoir'] is None:
-            out[i + 1]['butoir'] = x['butoir']
+        suivant = out[i + 1] if i + 1 < len(out) else None
+        if (x.pop('butoir_partage', False) and suivant and suivant['butoir'] is None
+                and suivant['rendement'] is not None and x['butoir'] >= suivant['rendement']):
+            suivant['butoir'] = x['butoir']
     return [x for x in out if x['rendement'] is not None]
 
 
