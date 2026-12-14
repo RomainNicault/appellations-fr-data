@@ -261,11 +261,25 @@ CHAMPS_MERE_OMIS = ('cepages', 'cepages_roles', 'types', 'n_communes', 'densite_
                     'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles')
 
 
+def blocs_de_la_denomination(champs, nom, mere):
+    """Lignes du tableau d'encépagement propres à la dénomination (`denomination`, posé par la lecture en colonnes) :
+    « Côtes de Provence Ste-Victoire » ↔ « Cru Sainte-Victoire ». [] si aucune ligne ne la nomme."""
+    from cahiers_aop.champs import n
+    propre = n(nom)
+    for alias in re.split(r'\s+ou\s+', mere or ''):
+        if alias and propre.startswith(n(alias) + ' '):
+            propre = propre[len(n(alias)) + 1:]
+    blocs = graphies_unifiees(((champs or {}).get('encepagement') or {}).get('valeurs') or [])
+    return [b for b in blocs if b.get('denomination') and (n(b['denomination']) == propre or n(b['denomination']).endswith(' ' + propre))]
+
+
 def omettre_portee_mere(ligne):
     """Vide les champs mère-seulement d'une dénomination (portée appellation_mere) et le note dans `qualite`."""
+    propres = ligne.pop('_cepages_propres', False)
     if ligne.get('_portee') != 'appellation_mere':
         return ligne
-    omis = [c for c in CHAMPS_MERE_OMIS if ligne.get(c) is not None]
+    gardes = ('cepages', 'cepages_roles') if propres else ()
+    omis = [c for c in CHAMPS_MERE_OMIS if ligne.get(c) is not None and c not in gardes]
     for c in omis:
         ligne[c] = None
     q = json.loads(ligne['qualite'])
@@ -328,6 +342,12 @@ def construire_lignes(export=EXPORT):
         volumes = {c: (nombre(rf.get(f'{c}_hl')) if rf and (parts or c == 'effervescent') else None) for c in COULEURS if c != 'gris'}
         couleurs_cahier = {couleur_de(c) for c in ((champs or {}).get('couleurs_types') or {}).get('valeurs', {}).get('couleurs', [])} - {None}
         couleurs = couleurs_cahier | set(app_siqo.get('couleurs', {})) | {c for c, v in volumes.items() if v}
+        propres = blocs_de_la_denomination(champs, appellation['nom'], cahier.get('recherche')) if (champs or {}).get('portee') == 'appellation_mere' else []
+        if propres:
+            # Dénomination au tableau d'encépagement de la mère (Côtes de Provence Fréjus) : ses couleurs et ses cépages,
+            # pas ceux de la mère ni de l'identifiant SIQO partagé.
+            couleurs = couleurs_cahier = {c for b in propres for c in b['couleurs']}
+            champs = dict(champs, encepagement=dict(champs['encepagement'], valeurs=[dict(b, denomination=None) for b in propres]))
         d = dates.get(ident)
         apps = jointure.get(slug, {}).get('apps', [])
         id_siqo = (fiche.get('siqo') or {}).get('id_appellation')
@@ -386,7 +406,7 @@ def construire_lignes(export=EXPORT):
                 'surface_couleur_ha': dm and dm['surface'], 'volume_couleur_hl': dm and dm['volume'],
                 'rendement_effectif_hl_ha': dm and dm['rendement'], 'douanes_campagnes': dm and dm['campagnes'],
                 'douanes_perimetre': 'appellation_et_denominations' if dm else None,
-                '_portee': (champs or {}).get('portee')})
+                '_portee': (champs or {}).get('portee'), '_cepages_propres': bool(propres)})
     lignes = [omettre_portee_mere(l) for l in lignes]
     lignes, inutiles = appliquer_corrections(lignes, lire_corrections())
     for slug, champ in inutiles:
