@@ -472,6 +472,11 @@ class RendementsTest(unittest.TestCase):
         lignes = [('« Anjou » / Vins tranquilles rouges', 60), ('« Anjou » / Vins mousseux blancs et rosés', 67),
                   ('« Cabernet d’Anjou » / Vins tranquilles rosés', 60)]
         rd = {'rendements': {'valeurs': {'rendement': [{'libelle': l, 'hl_ha': v} for l, v in lignes]}}}
+        # Côtes de Bordeaux : ligne AOC sans couleur, appellation réservée aux rouges ; le blanc reste vide.
+        rdb = {'rendements': {'valeurs': {'rendement_butoir': [{'libelle': 'AOC « Côtes de Bordeaux »', 'hl_ha': 65},
+                                                               {'libelle': 'Dénomination « Blaye »', 'hl_ha': 72}]}}}
+        args = dict(nom='Côtes de Bordeaux', appellations={champs.n('Blaye'), champs.n('Côtes de Bordeaux')})
+        self.assertIsNone(table.rendements_couleur(rdb, 'blanc', **args)[0]['rendement_butoir'])
         noms = {champs.n('Anjou'), champs.n('Cabernet d’Anjou')}
         self.assertIsNone(table.rendements_couleur(rd, 'rouge', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'])
         self.assertEqual(table.rendements_couleur(rd, 'rose', nom='Cabernet d’Anjou', appellations=noms)[0]['rendement'], 60)

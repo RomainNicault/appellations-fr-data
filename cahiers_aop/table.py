@@ -63,12 +63,14 @@ def rendements_couleur(champs, couleur, une_couleur=False, nom=None, appellation
         # n'est que blanc) ; seule une ligne qui nomme la couleur vaut, sinon la valeur reste au détail `rendements` ;
         # une ligne propre sans couleur vaut toutefois pour une dénomination d'une seule couleur (Coteaux du Layon Chaume).
         propres = ((champs or {}).get('rendements') or {}).get('lignes_propres')
+        ecartees = False
         if not propres and nom:
             # Cahier commun (Anjou, Cabernet d'Anjou, Rosé d'Anjou) : les lignes qui citent une autre appellation du dépôt
             # (et pas celle-ci) sont écartées ; « premier cru » ou « gamay » ne sont pas des appellations.
             cites = lambda v: {forme(q) for q in re.findall(r'[«“]\s*([^»”]+?)\s*[»”]', v['libelle'])}
             autres = set(appellations) - {forme(nom)}
-            vals = [v for v in vals if forme(nom) in cites(v) or not (cites(v) & autres)]
+            gardees = [v for v in vals if forme(nom) in cites(v) or not (cites(v) & autres)]
+            ecartees, vals = len(vals) > len(gardees), gardees
         if couleur != 'effervescent':
             # Lignes de vins mousseux ou pétillants : pas le rendement d'une couleur de vin tranquille.
             # Appellation seulement mousseuse (Bugey Cerdon) : ses lignes restent.
@@ -79,8 +81,10 @@ def rendements_couleur(champs, couleur, une_couleur=False, nom=None, appellation
             # Rendement général énoncé en texte (Côtes de Provence 55) : les lignes propres aux dénominations ne valent pas
             # pour l'appellation elle-même.
             vals = [v for v in vals if not re.search(r'\bdenominations?\b', norm(v['libelle']))]
-        # Repli par unicité interdit si la ligne restante nomme d'autres couleurs que la couleur cherchée.
-        seule = len(vals) == 1 and not (couleurs_libelle(vals[0]['libelle']) - {couleur})
+        # Repli par unicité interdit si la ligne restante nomme d'autres couleurs, ou si des lignes d'autres appellations
+        # viennent d'être écartées (Côtes de Bordeaux : la ligne AOC sans couleur vaut pour les rouges, les blancs relèvent
+        # de « Blaye » et des autres dénominations).
+        seule = not ecartees and len(vals) == 1 and not (couleurs_libelle(vals[0]['libelle']) - {couleur})
         unique = seule and (not propres or (une_couleur and not couleurs_libelle(vals[0]['libelle'])))
         choix = [v for v in vals if couleur in couleurs_libelle(v['libelle'])] or (vals if unique else [])
         out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
