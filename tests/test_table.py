@@ -21,6 +21,17 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(table.aire_propre(corse, 'mere', 184), (corse, 'mere'))  # même aire, écart de graphie
         self.assertEqual(table.aire_propre(corse, 'mere', None), (corse, 'mere'))
 
+    def test_denomination_au_tableau_de_la_mere(self):
+        # Côtes de Provence : « Cru Sainte-Victoire » n'a que rouges et rosés, avec ses propres cépages.
+        cep = lambda *noms: [{'nom': x, 'couleur_baie': 'N'} for x in noms]
+        champs = {'encepagement': {'valeurs': [
+            {'couleurs': ['rouge', 'rose'], 'principaux': cep('cinsaut', 'tibouren')},
+            {'couleurs': ['rouge', 'rose'], 'principaux': cep('cinsaut', 'syrah'), 'denomination': 'Cru Sainte-Victoire'},
+            {'couleurs': ['rouge'], 'principaux': cep('grenache'), 'denomination': 'Fréjus'}]}}
+        blocs = table.blocs_de_la_denomination(champs, 'Côtes de Provence Ste-Victoire', 'Côtes de Provence')
+        self.assertEqual([b['denomination'] for b in blocs], ['Cru Sainte-Victoire'])
+        self.assertEqual(table.blocs_de_la_denomination(champs, 'Côtes de Provence La Londe', 'Côtes de Provence'), [])
+
     def test_monocepage_sans_couleur_de_bloc(self):
         champs = {'encepagement': {'valeurs': [{'contexte': 'Les vins sont issus exclusivement du cépage chardonnay B.',
                                                 'couleurs': [], 'cepages': [{'nom': 'chardonnay', 'couleur_baie': 'B'}]}]}}
