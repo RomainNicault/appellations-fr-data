@@ -314,7 +314,8 @@ def aires(txt, corrections=(), non_appliquees=None):
     if chai_seul and re.search(r'\bla récolte des raisins\b', p[:chai_seul.start()], re.I):
         p = p[:chai_seul.start()]
     # Aires des dénominations complémentaires (Côtes de Provence b) à g)) : hors de l'aire de l'appellation.
-    fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?(?:\s+compl[ée]mentaires?|\s+[«“"])|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
+    # Aire propre à une mention (Mâcon b) : « Pour la mention « Villages » ») : hors de l'aire de l'appellation.
+    fin = re.search(r'\s(?:[b-z]\)\s*[-–]?\s*)?Pour\s+(?:(?:la|les)\s+d[ée]nominations?\s+g[ée]ographiques?(?:\s+compl[ée]mentaires?|\s+[«“"])|la\s+mention\s+[«“"]|l[’\']application des conditions de production particuli[èe]res)', p, re.I)
     if fin and fin.start() > 0:
         p = p[:fin.start()]
     for ancien, nouveau in corrections:

@@ -191,6 +191,14 @@ class JustesseTest(unittest.TestCase):
                "3. Aire de proximité immédiate Le territoire des communes suivantes du département de Moselle : Ay-sur-Moselle, Malling, Marsal.")
         self.assertEqual(champs.aires(txt)['communes'], ['Arnaville', 'Ancy-Dornot', 'Ars-sur-Moselle', 'Jussy'])
 
+    def test_aire_sans_aire_propre_a_une_mention(self):
+        # Mâcon : l'aire de la mention « Villages » (b) répète l'aire (a) avec une autre graphie ; elle n'en fait pas partie.
+        txt = ("1°- Aire géographique a) - La récolte des raisins, la vinification et l’élaboration des vins ont lieu dans l’aire géographique dont le "
+               "périmètre englobe le territoire des communes suivantes de Saône et Loire : Burgy, Chevagny-lès-Chevrières, Viré. "
+               "b) - Pour la mention « Villages », la récolte des raisins ont lieu dans le territoire des communes suivantes : "
+               "Burgy, Chevagny-les-Chevrières.")
+        self.assertEqual(champs.aires(txt)['communes'], ['Burgy', 'Chevagny-lès-Chevrières', 'Viré'])
+
     def test_commune_a_article_minuscule(self):
         # Saint-Sardos : « le Burgaud » ne doit pas faire rejeter tout le département.
         txt = "1°- Aire géographique Le territoire des communes suivantes : - Département de la Haute-Garonne : Bellesserre, le Burgaud, Lagraulet-Saint-Nicolas ; - Département de Tarn-et-Garonne : Beaupuy, Belbèse."
