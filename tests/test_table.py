@@ -12,6 +12,15 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(table.valeurs_lues(lecture, {'pdf': {'sha256': 'b'}}), {})
         self.assertEqual(table.valeurs_lues(lecture, {}), {})
 
+    def test_aire_mere_ecartee_si_le_cahier_liste_ses_communes(self):
+        # Montpeyroux : 4 communes au cahier ; l'aire du Languedoc (530 communes, 4 départements, 206 km) n'est pas la sienne.
+        languedoc = {'communes': 530, 'departements': 4, 'diametre_km': 206.0}
+        self.assertEqual(table.aire_propre(languedoc, 'mere', 4), (None, None))
+        self.assertEqual(table.aire_propre(languedoc, 'nom', 4), (languedoc, 'nom'))
+        corse = {'communes': 182, 'departements': 2, 'diametre_km': 175.2}
+        self.assertEqual(table.aire_propre(corse, 'mere', 184), (corse, 'mere'))  # même aire, écart de graphie
+        self.assertEqual(table.aire_propre(corse, 'mere', None), (corse, 'mere'))
+
     def test_monocepage_sans_couleur_de_bloc(self):
         champs = {'encepagement': {'valeurs': [{'contexte': 'Les vins sont issus exclusivement du cépage chardonnay B.',
                                                 'couleurs': [], 'cepages': [{'nom': 'chardonnay', 'couleur_baie': 'B'}]}]}}

@@ -167,6 +167,15 @@ def aire_de(nom, mere, aires):
     return None, None
 
 
+def aire_propre(aire, source, n_communes):
+    """Aire de l'appellation mère gardée seulement si le cahier ne donne pas d'autre aire : quand il liste ses communes
+    et que leur nombre diffère de celui de l'aire mère (Montpeyroux : 4 communes, aire du Languedoc 530), l'étendue
+    de la mère (diamètre, départements) serait fausse ; aucune aire n'est alors rattachée."""
+    if source == 'mere' and aire and n_communes and abs(aire['communes'] - n_communes) > max(2, 0.02 * n_communes):
+        return None, None
+    return aire, source
+
+
 def lectures_modele():
     """Valeurs lues par le second lecteur (citation vérifiée mot pour mot), par appellation ; absentes si le fichier n'existe pas."""
     f = DATA / 'lectures.json'
@@ -337,6 +346,8 @@ def construire_lignes(export=EXPORT):
                 rg[cle] = dict(min=min(vals), max=max(vals))
                 origine[cle] = 'modele'
         n_com = (((champs or {}).get('aire_geographique') or {}).get('valeurs') or {}).get('n_communes')
+        if (champs or {}).get('portee') == 'appellation':  # n_communes d'une dénomination : celui de la mère
+            aire, aire_source = aire_propre(aire, aire_source, n_com)
         for c in (sorted(couleurs & set(COULEURS), key=COULEURS.index) or [INCONNUE]):
             rend, rd = rendements_couleur(champs, c)
             qualite = {'origine_modele': sorted(origine), 'grain_appellation': ['regions', 'signe', 'delegation_inao', 'date_creation', 'surface_moy_ha', 'n_communes'],
