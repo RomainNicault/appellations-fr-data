@@ -327,6 +327,47 @@ class JustesseTest(unittest.TestCase):
         rec = {'encepagement': {'valeurs': champs.encepagement(txt.replace('Sauvignon B, sauvignon gris G.', 'Sauvignon B.'))}}
         self.assertEqual(table.cepages_roles_couleur(rec, 'blanc'), [{'nom': 'sauvignon', 'couleur_baie': 'B', 'role': None}])
 
+    def test_tableau_encepagement_lu_en_colonnes(self):
+        """Côtes de Provence : « Vins rouges et rosés » garde ses accessoires blancs ; condition de plantation gardée ;
+        section d'une dénomination marquée ; étiquette centrée ou non (Coteaux varois) et lignes collées (Limoux)."""
+        g = lambda gauche, droite='': f"{gauche:<40}{droite}"
+        cdp = '\n'.join(['1°- Encépagement', 'Les vins sont issus des cépages suivants :', '', g('  APPELLATION', 'ENCEPAGEMENT'),
+                         g('  COULEUR DES VINS'), '', '                    AOC « Côtes de Provence »',
+                         g('', '- cépages principaux : cinsaut N, grenache N ;'),
+                         g('  Vins rouges et rosés', '- cépages accessoires : carignan N, clairette B,'),
+                         g('', 'rousseli Rs, vermentino B'),
+                         g('', 'Toutefois, les cépages barbaroux Rs et calitor N'),
+                         g('', 'sont autorisés en tant que cépages accessoires'),
+                         g('', 'pour les parcelles plantées avant le 31 juillet 1994.'),
+                         g('', '- cépages principaux : clairette B, vermentino B.'), g('  Vins blancs'), '',
+                         '  AOC « Côtes de Provence » suivie de la dénomination géographique complémentaire « Fréjus »', '',
+                         g('  Vins rouges', 'grenache N, syrah N.'), '', '2°- Règles de proportion'])
+        blocs = champs.encepagement(cdp)
+        rr, bl, fr = blocs
+        self.assertEqual(rr['couleurs'], ['rouge', 'rose'])
+        self.assertEqual([c['nom'] for c in rr['accessoires']], ['carignan', 'clairette', 'rousseli', 'vermentino', 'barbaroux', 'calitor'])
+        self.assertEqual([c.get('condition') for c in rr['accessoires']][-2:], ['pour les parcelles plantées avant le 31 juillet 1994'] * 2)
+        self.assertEqual((bl['couleurs'], [c['nom'] for c in bl['principaux']]), (['blanc'], ['clairette', 'vermentino']))
+        self.assertEqual((fr['denomination'], fr['couleurs']), ('Fréjus', ['rouge']))
+        from cahiers_aop import table
+        rouge = table.cepages_roles_couleur({'encepagement': {'valeurs': blocs}}, 'rouge')
+        self.assertNotIn('syrah', [c['nom'] for c in rouge])  # ligne de Fréjus écartée
+        self.assertIn({'nom': 'clairette', 'role': 'accessoire', 'couleur_baie': 'B'}, rouge)
+
+        varois = '\n'.join(['1°- Encépagement', 'Les vins sont issus des cépages suivants :', g('  COULEUR DES VINS', 'CEPAGES'), '',
+                            g('', '- cépages principaux : cinsaut N, grenache N ;'), g('  Vins rouges et rosés'),
+                            g('', '- cépages accessoires : carignan N, caladoc N'),
+                            g('', '- variétés d’intérêt à fin d’adaptation :'), g('', 'vidoc N sous réserve de la'),
+                            g('', 'signature d’une convention.'), g('', 'clairette B, ugni'), g('  Vins blancs'), g('', 'blanc B, vermentino B.'),
+                            '', g('  Vins mousseux de la', '- cépage principal : mauzac B ;'), g('  mention « blanquette »', '- cépages accessoires : chenin B'),
+                            g('  Vins mousseux de la'), g('', 'mauzac B'), g('  mention « méthode ancestrale »'), '', '2°- Règles'])
+        # Couleurs des « Vins mousseux » d'après le III (types par couleur).
+        rr, bl, bq, ma = champs.encepagement(varois, {'blanc': ['mousseux', 'tranquille'], 'rouge': ['tranquille']})
+        self.assertEqual(bq['couleurs'], ['blanc'])
+        self.assertEqual([c['nom'] for c in rr['sous_convention']], ['vidoc'])
+        self.assertEqual([c['nom'] for c in bl['cepages']], ['clairette', 'ugni blanc', 'vermentino'])
+        self.assertEqual(([c['nom'] for c in bq['accessoires']], [c['nom'] for c in ma['cepages']]), (['chenin'], ['mauzac']))
+
     def test_cepage_sous_convention_dans_une_liste(self):
         """Corbières : « et marselan N (sous réserve … d'une convention …) » n'est pas un cépage accessoire."""
         txt = ("1°- Encépagement Les vins rouges sont issus des cépages suivants : - cépages accessoires : cinsaut N, terret noir N. "
