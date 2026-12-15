@@ -87,7 +87,17 @@ def rendements_couleur(champs, couleur, une_couleur=False, nom=None, appellation
         seule = not ecartees and len(vals) == 1 and not (couleurs_libelle(vals[0]['libelle']) - {couleur})
         unique = seule and (not propres or (une_couleur and not couleurs_libelle(vals[0]['libelle'])))
         choix = [v for v in vals if couleur in couleurs_libelle(v['libelle'])] or (vals if unique else [])
-        out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
+        if len(choix) > 1 and (champs or {}).get('portee') == 'appellation':
+            valeurs = {v['hl_ha'] for v in choix}
+            if len(valeurs) > 1:
+                base = [v for v in choix if not re.search(
+                    r'\b(?:mention|premiers? crus?|grands? crus?|vendanges? tardives?|selection de grains nobles|denominations? geographiques? complementaires?|villages|nom de (?:la )?commune)\b',
+                    norm(v['libelle']))]
+                choix = base or choix
+            valeurs = {v['hl_ha'] for v in choix}
+            out[cle] = next(iter(valeurs)) if len(valeurs) == 1 else None
+        else:
+            out[cle] = choix[0]['hl_ha'] if len(choix) == 1 else None
     return out, rd
 
 
