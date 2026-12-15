@@ -9,7 +9,8 @@ import statistics
 COULEURS = ('rouge', 'rose', 'blanc')
 COLONNES = ('taille_centile', 'taille_bande', 'pyramide_niveau', 'contrainte_bande',
             'rendement_ecart_pct', 'rendement_bande', 'rendement_recolte_pct',
-            'anciennete_annee', 'anciennete_bande', 'soeurs', 'patience_mois', 'patience_bande')
+            'anciennete_annee', 'anciennete_bande', 'soeurs', 'patience_mois', 'patience_bande',
+            'recolte_ecart_pct', 'recolte_bande')
 SEUIL_DISTANCE = 0.35
 
 
@@ -108,6 +109,8 @@ def ajouter(lignes, complements):
         surfaces = sorted(nombre(l['surface_couleur_ha']) for l in groupe if nombre(l.get('surface_couleur_ha')) is not None)
         rendements = sorted(nombre(l['rendement_hl_ha']) for l in groupe if nombre(l.get('rendement_hl_ha')) is not None)
         med = statistics.median(rendements) if rendements else None
+        effectifs = [nombre(l['rendement_effectif_hl_ha']) for l in groupe if nombre(l.get('rendement_effectif_hl_ha')) is not None]
+        med_effectif = statistics.median(effectifs) if effectifs else None
         for l in groupe:
             surface = nombre(l.get('surface_couleur_ha'))
             if surface is not None:
@@ -120,6 +123,11 @@ def ajouter(lignes, complements):
                 l['rendement_bande'] = 'strict' if ecart <= -10 + 1e-9 else 'genereux' if ecart >= 10 - 1e-9 else 'median'
             if rendement and effectif is not None:
                 l['rendement_recolte_pct'] = round(100 * effectif / rendement)
+            # Intensité de production : récolte moyenne réelle (Douanes) comparée à la médiane nationale de la couleur.
+            if effectif is not None and med_effectif:
+                ecart = 100 * (effectif / med_effectif - 1)
+                l['recolte_ecart_pct'] = round(ecart)
+                l['recolte_bande'] = 'basse' if ecart <= -10 + 1e-9 else 'haute' if ecart >= 10 - 1e-9 else 'mediane'
         candidats = [l for l in refs if l['couleur'] == couleur]
         for l in candidats:
             d = json.loads(l.get('contrainte_composantes') or '{}')
