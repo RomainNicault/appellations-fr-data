@@ -31,12 +31,12 @@
   "nom": "Anjou",
   "date": "1936-11-14",
   "nature": "decret_aoc",
-  "source": "autre",
+  "source": "bo_agri",
   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-cbea3bbc-3662-449a-9ace-a05174e06031/telechargement",
   "confiance": "haute",
   "approximative": false,
   "citation": "« Anjou », initialement reconnue par les décrets du 14 novembre 1936 (vins tranquilles blancs)",
-  "note": "Premier décret : blancs ; rouges en 1937, mousseux en 1938 et 1957."
+  "note": "Premier décret : blancs ; rouges en 1937, mousseux en 1938 et 1957. Source officielle relue le 2026-12-15 (auparavant : autre)."
  },
  {
   "appellation_id": "appellation:dbcf86b11bf575505d75e138ba4fcf47fe1d5a43d8b291243fa5536bd34807c9",
@@ -96,12 +96,12 @@
   "nom": "Bonnezeaux",
   "date": "1951-11-06",
   "nature": "decret_aoc",
-  "source": "autre",
+  "source": "bo_agri",
   "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-0907f990-4a72-4a49-8594-850cda4db1fe/telechargement",
   "confiance": "haute",
   "approximative": false,
-  "citation": "« Bonnezeaux », initialement reconnue par le décret du 6 novembre 1951",
-  "note": ""
+  "citation": "Seuls peuvent prétendre à l’appellation d’origine contrôlée « Bonnezeaux », initialement reconnue par le décret du 6 novembre 1951, les vins répondant aux dispositions particulières fixées ci-après.",
+  "note": "Source officielle relue le 2026-12-15 (auparavant : autre)."
  },
  {
   "appellation_id": "appellation:37b407693e18ea93f2c2f15aa66c8ea2b12421de327605679d025437298d3e7e",
@@ -135,12 +135,12 @@
   "nom": "Bourgogne Chitry",
   "date": "1993-03-26",
   "nature": "denomination",
-  "source": "autre",
-  "url": "https://www.abcduvin.com/index.php/term/6,601.xhtml",
-  "confiance": "moyenne",
+  "source": "legifrance",
+  "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002160356",
+  "confiance": "haute",
   "approximative": true,
-  "citation": "Bourgogne Chitry Catégorie de l'appellation Classement AOC Date du classement 26/03/1993 Carte ... Histoire : Le 26 mars 1993, l’appellation d’origine contrôlée Bourgogne",
-  "note": ""
+  "citation": "Décret n° 93-499 du 26 mars 1993 relatif à l'appellation d'origine contrôlée « Bourgogne » […] II. - Les noms de communes suivants peuvent être adjoints à celui de « Bourgogne », ou « Bourgogne clairet » ou « Bourgogne rosé », pour les vins à l’intérieur de l’aire délimitée de l’appellation « Bourgogne » sur les territoires, et le cas échéant dans les conditions particulières, ci-après définis : 1° « Chitry »",
+  "note": "Source officielle relue le 2026-12-15 (auparavant : autre)."
  },
  {
   "appellation_id": "appellation:532c02d1cb1d15b417ca83c1bc25f4225f049b996ee6309aa628fdc6b089ec5c",
@@ -161,12 +161,12 @@
   "nom": "Bourgogne Côte d'Or",
   "date": "2017-10-30",
   "nature": "denomination",
-  "source": "wikipedia",
-  "url": "https://fr.wikipedia.org/wiki/Bourgogne_c%C3%B4te-d'or",
-  "confiance": "moyenne",
+  "source": "legifrance",
+  "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000035988988",
+  "confiance": "haute",
   "approximative": true,
-  "citation": "C'est l'arrêté du 30 octobre 2017 qui instaure la dénomination géographique complémentaire « Côte d'Or »",
-  "note": ""
+  "citation": "Arrêté du 30 octobre 2017 modifiant le cahier des charges de l'appellation d'origine contrôlée « Bourgogne » […] La dénomination géographique complémentaire « Côte d'Or » est ajoutée au 2° du II, au b) du 3° du IV, au b) du 1° du X et au 2° du XII",
+  "note": "Source officielle relue le 2026-12-15 (auparavant : wikipedia)."
  },
  {
   "appellation_id": "appellation:ee25844e0f284aa9db09c99e9f82b0b42a1958ca212f5c31462ee2b281e34177",
@@ -174,12 +174,12 @@
   "nom": "Bourgogne Côtes d'Auxerre",
   "date": "1993-03-26",
   "nature": "denomination",
-  "source": "autre",
-  "url": "https://www.abcduvin.com/index.php/term/6,625.xhtml",
-  "confiance": "moyenne",
+  "source": "legifrance",
+  "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002160356",
+  "confiance": "haute",
   "approximative": true,
-  "citation": "Date du classement 26/03/1993",
-  "note": "Décret également consulté : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000726523."
+  "citation": "Décret n° 93-499 du 26 mars 1993 relatif à l'appellation d'origine contrôlée « Bourgogne » […] 4° « Côtes d’Auxerre », sur les parcelles délimitées à l’intérieur de l’aire géographique suivante du département de l’Yonne",
+  "note": "Décret également consulté : https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000726523. Source officielle relue le 2026-12-15 (auparavant : autre)."
  },
  {
   "appellation_id": "appellation:5dcb844e4d0171ae65321f2dcd0fe6a53f60bd75f615350907b70d92cdcb21e1",
@@ -200,12 +200,12 @@
   "nom": "Bourgogne Coulanges-la-Vineuse",
   "date": "1993-03-26",
   "nature": "denomination",
-  "source": "wikipedia",
-  "url": "https://fr.wikipedia.org/wiki/Bourgogne_coulanges-la-vineuse",
-  "confiance": "moyenne",
+  "source": "legifrance",
+  "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002160356",
+  "confiance": "haute",
   "approximative": true,
-  "citation": "Par le décret du 26 mars 1993, la « sous-région » (on utilise ensuite la notion de dénomination géographique) « coulanges-la-vineuse » est reconnue au sein de l'appellation bourgogne (on peut la rajou",
-  "note": ""
+  "citation": "Décret n° 93-499 du 26 mars 1993 relatif à l'appellation d'origine contrôlée « Bourgogne » […] 2° « Coulanges-la-Vineuse », dans le département de l’Yonne",
+  "note": "Source officielle relue le 2026-12-15 (auparavant : wikipedia)."
  },
  {
   "appellation_id": "appellation:91ae5fedb0051ea623d4f22025ec5e0b08bc0515be61aae446e42129a49afe01",
@@ -213,12 +213,12 @@
   "nom": "Bourgogne Epineuil",
   "date": "1993-03-26",
   "nature": "denomination",
-  "source": "autre",
-  "url": "https://www.abcduvin.com/index.php/term/6,667.xhtml",
-  "confiance": "moyenne",
+  "source": "legifrance",
+  "url": "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002160356",
+  "confiance": "haute",
   "approximative": true,
-  "citation": "Bourgogne Epineuil Catégorie de l'appellation Classement AOC Date du classement 26/03/1993 Carte ... Le 26 mars 1993, l’appellation d’origine contrôlée Bourgogne",
-  "note": ""
+  "citation": "Décret n° 93-499 du 26 mars 1993 relatif à l'appellation d'origine contrôlée « Bourgogne » […] 3° « Epineuil », dans le département de l’Yonne",
+  "note": "Source officielle relue le 2026-12-15 (auparavant : autre)."
  },
  {
   "appellation_id": "appellation:142d00e2459d8b81bacd52cdb3d5619532aa0811189d29befbd88e9f56634135",
