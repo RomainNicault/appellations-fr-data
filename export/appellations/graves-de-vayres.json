@@ -211,6 +211,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4° - Dispositions relatives au stockage :\n\nLes produits conditionnés sont entreposés dans un lieu de stockage à l’abri de la lumière et des grands\nécarts de température.\n\n5° - Disposition relative à la mise en marché à destination du consommateur :\n\nDate de mise en marché à destination du consommateur.\n- Les vins blancs sont mis en marché à destination du consommateur selon les dispositions de l’article\nD. 645-17 du code rural et de la pêche maritime.\n- A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur\nà partir du 1er septembre de l’année qui suit celle de la récolte."
+  }
  }
 }

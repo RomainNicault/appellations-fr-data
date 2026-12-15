@@ -604,6 +604,9 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Côtes d'Auxerre »."
+  "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Côtes d'Auxerre ».",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Les vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-\n17 du code rural et de la pêche maritime ;\n\nb) - A l’issue de la période d’élevage, les vins bénéficiant des dénominations géographiques\ncomplémentaires « Hautes Côtes de Beaune », « Hautes Côtes de Nuits » sont mis en marché à destination\ndu consommateur à partir du 15 mars de l'année qui suit celle de la récolte."
+  }
  }
 }

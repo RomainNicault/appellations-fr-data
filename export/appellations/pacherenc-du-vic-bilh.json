@@ -227,6 +227,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du con-\nsommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\n  APPELLATION D’ORIGINE CONTRÔLEE,\n                                                                              DATE\n                  MENTION\n  AOC « Pacherenc du Vic-Bilh » suivie de la             Selon les dispositions de l’article D. 645-17 du\n  mention « sec »                                        code rural et de la pêche maritime.\n                                                         A l’issue de la période d’élevage, à partir du 1er\n  AOC « Pacherenc du Vic-Bilh »\n                                                         avril de l’année qui suit celle de la récolte"
+  }
  }
 }

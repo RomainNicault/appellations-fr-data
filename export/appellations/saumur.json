@@ -88,6 +88,10 @@
     "primeur"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\nCOULEUR DES VINS, TYPE DE VIN,\nDENOMINATION GEOGRAPHIQUE                                                      DATE\nCOMPLEMENTAIRE\n\n                                                    A l’issue de la période d’élevage, à partir du 15 janvier de\nVins tranquilles blancs et rouges\n                                                    l’année qui suit celle de la récolte\n\n                                                    A l’issue de la période d’élevage minimale de 9 mois à\nVins mousseux blancs et rosés\n                                                    compter de la date de tirage\n\nDénomination géographique complémentaire            A l’issue de la période d’élevage, à partir du 1er juin de\n« Puy-Notre-Dame »                                  l’année qui suit celle de la récolte\n\n                                                    Selon les dispositions de l’article D. 645-17 du code rural\nVins tranquilles rosés\n                                                    et de la pêche maritime\n\fPublié au BO Agri du MAASA le 21 mai 2026",
+   "primeur": true
+  }
  }
 }

@@ -342,6 +342,10 @@
     "primeur"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\nAPPELLATION D’ORIGINE\nCONTRÔLEE, INDICATION,                                                 DATE\nTYPE ET COULEUR DES VINS\n\n« Anjou »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles blancs\n                                      maritime\n\n                                      A l’issue de la période d’élevage, à partir du 15 janvier de l’année qui\nVins tranquilles rouges\n                                      suit celle de la récolte\n\n                                      A l’issue de la période d’élevage minimale de 9 mois à compter de la\nVins mousseux blancs et rosés\n                                      date de tirage\n\nIndication « gamay » complétée ou\n                                  Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nnon par la mention « primeur » ou\n                                  maritime\n« nouveau »\n« Cabernet d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime\n« Rosé d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\fPublié au BO Agri du MAASA le 7 mai 2026\n\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime",
+   "primeur": true
+  }
  }
 }

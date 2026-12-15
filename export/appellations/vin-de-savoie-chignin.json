@@ -429,6 +429,9 @@
    "valeurs": []
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Vin de Savoie ou Savoie », non restreints à la dénomination « Vin de Savoie Chignin »."
+  "avertissement": "Champs du cahier de l'appellation mère « Vin de Savoie ou Savoie », non restreints à la dénomination « Vin de Savoie Chignin ».",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n                                     DISPOSITIONS GENERALES\n\n - Les vins tranquilles sont mis en marché à destination du consommateur selon les dispositions de\n l’article D. 645-17 du code rural et de la pêche maritime ;\n - Les vins mousseux de qualité sont mis en marché à destination du consommateur à l’issue de la durée\n minimale de 9 mois de conservation en bouteilles sur lies, après tirage.\n\n                      VINS BENEFICIANT DE L’INDICATION « CREMANT »\n - Les vins sont mis en marché à destination du consommateur à l’issue d’une période minimale de 12\n mois à compter de la date de tirage ;\n - Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée\n par un opérateur, la période minimale d'élevage est déterminée à compter de la date du nouveau tirage\n en bouteille."
+  }
  }
 }

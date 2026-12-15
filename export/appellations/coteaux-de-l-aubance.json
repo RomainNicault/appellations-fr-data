@@ -162,6 +162,9 @@
     "selection_grains_nobles"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nA l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur à partir du 1 er\nmars de l’année qui suit celle de la récolte.\nA l’issue de la période d’élevage, les vins bénéficiant de la mention « sélection de grains nobles » sont mis en\nmarché à destination du consommateur à partir du 15 juin de la 2ème année qui suit celle de la récolte."
+  }
  }
 }

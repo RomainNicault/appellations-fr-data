@@ -163,6 +163,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "3°- Dispositions relatives au conditionnement\n Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n     - les informations figurant dans le registre des manipulations visé à l’article D. 645-18 du code\n         rural et de la pêche maritime;\n     - une analyse réalisée avant ou après le conditionnement.\n Les bulletins d’analyse doivent être conservés pendant une période de 6 mois à compter de la date du\n conditionnement.\n\n 4°- Stockage\n - L’opérateur justifie d’un lieu adapté pour le stockage des produits conditionnés. - La température\n d’élevage et du stockage du vin ne dépasse pas 19°C. 5°- Dispositions relatives à la mise en marché à\n destination du consommateur\n\n a) - Date de mise en marché à destination du consommateur\n     -   Les vins rosés sont mis en marché à destination du consommateur selon les dispositions de\n         l’article D.645-17 du code rural et de la pêche maritime ;\n     -   Les vins rouges sont mis en marché à destination du consommateur à partir du 1er janvier de\n         l’année qui suit celle de la récolte."
+  }
  }
 }

@@ -234,6 +234,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5° - Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur :\n\na) - Date de mise à la consommation.\nA l’issue de la période d’élevage, les vins rouges et blancs liquoreux sont mis en marché à destination\ndu consommateur à partir du 31 mars de l’année qui suit celle de la récolte et les vins blancs moelleux\nà partir du 1er janvier de l’année qui suit celle de la récolte.\nLes vins blancs secs sont mis en marché à destination du consommateur selon les dispositions de\nl’article D. 645-17 du code rural et de la pêche maritime."
+  }
  }
 }

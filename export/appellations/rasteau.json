@@ -275,6 +275,9 @@
     "grenat"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\nA l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur au plus tôt\nle :\n\n\n       TYPE DE PRODUIT, MENTION                                          DATE\n\n\nVins tranquilles                                    31 mars de l’année qui suit celle de la récolte\n                                             Les vins sont mis en marché à destination du\nVins doux naturels bénéficiant de la mention consommateur selon les dispositions de l'article\n« rosé »                                     D. 645-17 du code rural et de la pêche\n                                             maritime.\nVins doux naturels bénéficiant de la mention er\n                                             1 mai de l’année qui suit celle de la récolte\n« blanc » ou « grenat »\n\nVins doux naturels bénéficiant de la mention 1er mars de la 3ème année qui suit celle de la\n« ambré » ou « tuilé »                       récolte\n\nVins doux naturels bénéficiant de la mention 1er septembre de la 5ème année qui suit celle de\n« hors d’âge »                               la récolte."
+  }
  }
 }

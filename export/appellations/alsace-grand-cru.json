@@ -369,6 +369,9 @@
     "grand_cru"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du consommateur\n\na) - Date de mise en marché à destination du consommateur.\n- A l'issue de la période d'élevage, les vins blancs et rouges ne peuvent être mis en marché à destination du consommateur\nqu'à partir du 1er novembre de l'année suivant celle de la récolte.\n- A l'issue de la période d'élevage, les vins bénéficiant des mentions « vendanges tardives » ou « sélection de grains nobles\n» sont mis en marché à destination du consommateur à partir du 1 er juin de la 2ème année qui suit celle de la récolte."
+  }
  }
 }

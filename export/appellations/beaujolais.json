@@ -315,6 +315,10 @@
     "primeur"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n- Les vins sont mis en marché à destination du consommateur selon les dispositions de l'article D. 645-17\ndu code rural et de la pêche maritime ;\n- A l’issue de la période d’élevage, les vins rouges, à l’exception des vins bénéficiant de la mention «\nprimeur » ou « nouveau », sont mis en marché à destination du consommateur à partir du 15 janvier de\nl’année qui suit celle de la récolte.",
+   "primeur": true
+  }
  }
 }

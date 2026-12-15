@@ -250,6 +250,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5° - Dispositions relatives à la mise en marché à destination du consommateur :\n\nLes vins blancs secs sont mis en marché à destination du consommateur selon les dispositions de\nl’article D. 645-17 du code rural et de la pêche maritime.\nA l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur à\npartir du 1er mai de l’année qui suit celle de la récolte.\nA l’issue de la période d’élevage, les vins blancs avec sucres résiduels sont mis en marché à\ndestination du consommateur à partir du 31 janvier de l’année qui suit celle de la récolte."
+  }
  }
 }

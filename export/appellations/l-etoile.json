@@ -244,6 +244,9 @@
     "vin_de_paille"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "1°- Dispositions générales\n\nLes vins sont vinifiés conformément aux usages locaux, loyaux et constants.\n\na) - Assemblage des cépages.\nLes vins sont issus d’un ou plusieurs cépages. Ils ne peuvent être issus du seul cépage accessoire.\nDans les assemblages, les vins proviennent de raisins issus majoritairement des cépages principaux.\nPour chaque lot destiné à la commercialisation, la proportion des cépages aligoté B, chenin B, enfariné N,\ngringet B, marsanne B, roussanne B, sacy B, ensemble ou séparément, est inférieure ou égale à 10% de\nl’assemblage final. Pour les exploitations exploitant moins de 3 hectares en AOP « L’Etoile », cette proportion\nmaximale est relevée à 20%.\n\nb) - Normes analytiques.\nAu stade du conditionnement et de la mise en marché à destination du consommateur:\n- Les vins (à l’exception de ceux susceptibles de bénéficier de la mention « vin de paille ») présentent une\nteneur en sucres fermentescibles (glucose + fructose) inférieure ou égale à 3 grammes par litre.\n- Les vins susceptibles de bénéficier de la mention « vin de paille » présentent une teneur en acidité volatile\ninférieure à 25 milliéquivalents par litre.\n\nc) - Pratiques œnologiques et traitements physiques.\n- L’utilisation des morceaux de bois est interdite;\n- Les vins ne dépassent pas, après enrichissement, le titre alcoométrique volumique total de 14 %.\n\nd) - Capacité globale de la cuverie de vinification et d’élevage.\n- La capacité de cuverie de vinification est au moins équivalente à 1,2 fois le volume de vin de la déclaration\nde récolte de l’année précédente, à surface égale.\n- La capacité globale d’élevage sous bois est au moins équivalente à 2 fois le volume de vin revendiqué sous\nla mention « vin de paille » de la déclaration de récolte de l’année précédente, à surface égale.\n\ne) - Bon état d’entretien global du chai (sol et murs) et du matériel (hygiène).\nLe chai (sols et murs) et le matériel de vinification présentent un bon état d’entretien général."
+  }
  }
 }
