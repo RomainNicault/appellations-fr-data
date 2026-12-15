@@ -42,6 +42,14 @@ class ReperesTest(unittest.TestCase):
         self.assertIsNone(a[0]['anciennete_annee'])
         self.assertEqual(a[-1]['contrainte_bande'], 'encadree')
 
+    def test_patience(self):
+        self.assertIsNone(reperes.patience({}))
+        self.assertEqual(reperes.patience({'mise_en_marche': '{"regime": "general", "mois_apres_recolte": 2}'}), 2)
+        self.assertEqual(reperes.patience({'mise_en_marche': '{"regime": "general", "mois_apres_recolte": 2}', 'elevage_min_mois': 12}), 12)
+        self.assertEqual(reperes.patience({'elevage_min_mois': '15'}), 15)
+        self.assertEqual([reperes.bande_patience(m) for m in (2, 3, 6, 7, 12, 13)],
+                         ['regime_general', 'quelques_mois', 'quelques_mois', 'pres_d_un_an', 'pres_d_un_an', 'plus_d_un_an'])
+
     def test_soeurs_deterministes_et_exclusion_identite(self):
         jeu = [ligne(str(i), 10, i + 1) for i in range(5)]
         jeu[1]['appellation_id'] = jeu[0]['appellation_id']

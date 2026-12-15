@@ -9,7 +9,7 @@ import statistics
 COULEURS = ('rouge', 'rose', 'blanc')
 COLONNES = ('taille_centile', 'taille_bande', 'pyramide_niveau', 'contrainte_bande',
             'rendement_ecart_pct', 'rendement_bande', 'rendement_recolte_pct',
-            'anciennete_annee', 'anciennete_bande', 'soeurs')
+            'anciennete_annee', 'anciennete_bande', 'soeurs', 'patience_mois', 'patience_bande')
 SEUIL_DISTANCE = 0.35
 
 
@@ -54,6 +54,18 @@ def anciennete(l, complements):
     return int(date[:4]) if exact or officiel else None
 
 
+def patience(l):
+    """Mois depuis le 1er octobre de la récolte avant la première mise en marché : date du cahier ou régime
+    général (15 décembre), allongée par une durée minimale d'élevage plus longue. None sans l'une ni l'autre."""
+    marche = json.loads(l.get('mise_en_marche') or 'null') or {}
+    valeurs = [v for v in (marche.get('mois_apres_recolte'), nombre(l.get('elevage_min_mois'))) if v is not None]
+    return int(max(valeurs)) if valeurs else None
+
+
+def bande_patience(mois):
+    return 'regime_general' if mois <= 2 else 'quelques_mois' if mois <= 6 else 'pres_d_un_an' if mois <= 12 else 'plus_d_un_an'
+
+
 def cepages(l):
     roles = json.loads(l.get('cepages_roles') or '[]')
     principaux = {x['nom'] for x in roles if x.get('role') == 'principal'}
@@ -78,6 +90,9 @@ def ajouter(lignes, complements):
     total = len(refs)
     for l in affichables:
         l['pyramide_niveau'] = pyramide(l)
+        mois = patience(l)
+        if mois is not None:
+            l['patience_mois'], l['patience_bande'] = mois, bande_patience(mois)
         annee = anciennete(l, complements)
         if annee is not None:
             l['anciennete_annee'] = annee

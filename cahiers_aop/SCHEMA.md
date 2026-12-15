@@ -86,6 +86,7 @@ Calculés uniquement pour les lignes affichables (cahier trouvé, couleur prése
 - `rendement_ecart_pct`, `rendement_bande` : écart à la médiane de couleur, `strict` à -10 % ou moins, `genereux` à +10 % ou plus, sinon `median`. `rendement_recolte_pct` : rapport effectif/autorisé.
 - `anciennete_annee`, `anciennete_bande` : date exacte ou complément officiel de confiance haute et non hérité d'un parent ; bandes `premieres_aoc` avant 1940, `avant_1970`, `1970_1995`, `apres_1995`.
 - `soeurs` : liste JSON d'au plus trois slugs de même couleur dans la population de référence, hors même appellation. Distance : moitié Jaccard sur cépages principaux ou tous les cépages, moitié racine de la moyenne des carrés des écarts des centiles D1, D2, D3, log surface et rendement. Trois dimensions numériques communes au moins ; seuil provisoire 0,35. Égalités triées par slug. Ce rapprochement descriptif ne mesure pas la qualité.
+- `patience_mois`, `patience_bande` (contrat 1.8.0) : mois écoulés depuis le 1er octobre de la récolte avant la première mise en marché à destination du consommateur, d'après `mise_en_marche` (régime général : 2) ou une durée minimale d'élevage plus longue (`elevage_min_mois`). Bandes : `regime_general` (2 mois au plus, 15 décembre de la récolte), `quelques_mois` (3 à 6), `pres_d_un_an` (7 à 12), `plus_d_un_an` (au-delà). Vide sans l'une ni l'autre donnée : l'absence ne prouve pas l'absence de règle. Une échéance d'élevage datée (`regles.elevage_echeance`) n'est pas une date de mise en marché et n'est pas comptée.
 
 ### Second lecteur
 

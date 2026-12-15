@@ -1,5 +1,5 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "politique": "Ajouter une colonne : version mineure. Retirer, renommer ou changer le type d'une colonne : version majeure, annoncée une version mineure à l'avance dans la colonne `deprecie`.",
  "cle": [
   "appellation_id",
@@ -71,7 +71,9 @@
   "rendement_recolte_pct": "entier",
   "anciennete_annee": "entier",
   "anciennete_bande": "texte",
-  "soeurs": "json"
+  "soeurs": "json",
+  "patience_mois": "entier",
+  "patience_bande": "texte"
  },
  "deprecie": []
 }
