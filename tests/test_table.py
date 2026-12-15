@@ -111,6 +111,28 @@ class CepagesTest(unittest.TestCase):
         self.assertEqual(inutiles, [])
 
 
+class RendementBaseTest(unittest.TestCase):
+    def test_valeur_de_base_et_ambiguite(self):
+        cas = [
+            ('rouge', [('AOC « Aloxe-Corton » / Vins rouges', 50), ('Vins susceptibles de bénéficier de la mention « premier cru » / Vins rouges', 48)], 50),
+            ('blanc', [('Appellations visées à l’article I / Vins blancs', 50), ('Appellations complétées par la mention « vendanges tardives » / Vins blancs', 45), ('mention « sélection de grains nobles » / Vins blancs', 40)], 50),
+            ('rose', [('Vins tranquilles rosés', 60), ('Vins tranquilles rosés', 60), ('Vins mousseux rosés', 67)], 60),
+            ('rouge', [('Vins rouges secteur nord', 50), ('Vins rouges secteur sud', 48)], None),
+        ]
+        for couleur, paires, attendu in cas:
+            with self.subTest(paires=paires):
+                lignes = [dict(libelle=libelle, hl_ha=valeur) for libelle, valeur in paires]
+                champs = {'portee': 'appellation', 'rendements': {'valeurs': {'rendement': lignes, 'rendement_butoir': lignes}}}
+                rend, _ = table.rendements_couleur(champs, couleur)
+                self.assertEqual(rend['rendement'], attendu)
+                self.assertEqual(rend['rendement_butoir'], attendu)
+
+    def test_denomination_ne_profite_pas_de_la_nouvelle_regle(self):
+        lignes = [dict(libelle='Vins blancs', hl_ha=60), dict(libelle='Vins blancs', hl_ha=60)]
+        champs = {'portee': 'appellation_mere', 'rendements': {'lignes_propres': True, 'valeurs': {'rendement': lignes}}}
+        self.assertIsNone(table.rendements_couleur(champs, 'blanc')[0]['rendement'])
+
+
 class PorteeMereTest(unittest.TestCase):
     def test_rendements_non_attribues_a_une_denomination(self):
         from cahiers_aop import exporter
