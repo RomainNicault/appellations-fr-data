@@ -18,8 +18,10 @@ class ReperesTest(unittest.TestCase):
     def test_taille_sur_table_et_pyramide(self):
         lignes = table.construire_lignes(Path(__file__).resolve().parent.parent / 'export')
         par_slug = {l['slug']: l for l in lignes if l['couleur'] == 'rouge'}
-        for slug, niveau in [('morgon', 'cru'), ('sancerre', 'locale'), ('beaujolais', 'sous_regionale'), ('bordeaux', 'regionale')]:
-            self.assertEqual(par_slug[slug]['pyramide_niveau'], niveau)
+        niveaux = {l['slug']: l['pyramide_niveau'] for l in lignes if l.get('pyramide_niveau')}
+        for slug, niveau in [('morgon', 'cru'), ('sancerre', 'locale'), ('beaujolais', 'sous_regionale'), ('bordeaux', 'regionale'),
+                             ('champagne', 'regionale'), ('chablis', 'locale'), ('chablis-grand-cru', 'cru'), ('alsace-grand-cru', 'cru')]:
+            self.assertEqual(niveaux[slug], niveau, slug)
         self.assertIsInstance(par_slug['morgon']['taille_centile'], int)
 
     def test_centiles_bandes_et_ordre(self):

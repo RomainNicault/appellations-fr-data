@@ -47,7 +47,7 @@ Principes communs : bandes qualitatives, jamais de score à la décimale ; un re
 ### 2. Place dans la pyramide
 
 - Formule : niveau dérivé de l'aire INAO, de la portée et des mentions.
-  - **cru** : mention `grand_cru` ou `premier_cru` au cahier de l'appellation, ou 1 à 3 communes ;
+  - **cru** : nom de l'appellation portant « premier cru » ou « grand cru », ou 1 à 3 communes (une mention de cru au cahier ne suffit pas) ;
   - **locale** : 4 à 40 communes ;
   - **sous-régionale** : 41 à 150 communes ;
   - **régionale** : plus de 150 communes.

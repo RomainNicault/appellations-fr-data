@@ -1,6 +1,8 @@
 """Repères descriptifs calculés à partir de la table, sans collecte extérieure."""
 import bisect
 import json
+import unicodedata
+import re
 import math
 import statistics
 
@@ -26,9 +28,11 @@ def bande_taille(v):
 def pyramide(l):
     if l.get('cahier_portee') == 'appellation_mere':
         return 'denomination'
-    mentions = json.loads(l.get('mentions') or '[]')
+    # Une mention « premier cru » ou « grand cru » au cahier ne fait pas de l'appellation un cru (Champagne,
+    # Chablis) : seul le nom de l'appellation ou une aire de une à trois communes le fait.
+    nom = unicodedata.normalize('NFKD', (l.get('nom') or '').casefold())
     n = nombre(l.get('aire_communes_inao'))
-    if 'premier_cru' in mentions or 'grand_cru' in mentions or (n is not None and 1 <= n <= 3):
+    if re.search(r'\b(?:premier|grand)\s+cru\b', nom) or (n is not None and 1 <= n <= 3):
         return 'cru'
     if n is None:
         return None
