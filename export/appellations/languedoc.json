@@ -10,7 +10,7 @@
   "id_appellation": "257",
   "appellation": "Languedoc"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -853,11 +853,11 @@
     "rendement": [
      {
       "libelle": "AOC « Languedoc » - Vins rouges",
-      "hl_ha": 60.0
+      "hl_ha": 50.0
      },
      {
       "libelle": "AOC « Languedoc » (Vins rosés)",
-      "hl_ha": 60.0
+      "hl_ha": 54.0
      },
      {
       "libelle": "AOC « Languedoc » (Vins blancs)",
@@ -899,11 +899,11 @@
     "rendement_butoir": [
      {
       "libelle": "AOC « Languedoc » - Vins rouges",
-      "hl_ha": 50.0
+      "hl_ha": 60.0
      },
      {
       "libelle": "AOC « Languedoc » (Vins rosés)",
-      "hl_ha": 54.0
+      "hl_ha": 60.0
      },
      {
       "libelle": "AOC « Languedoc » (Vins blancs)",
@@ -911,6 +911,10 @@
      },
      {
       "libelle": "Dénomination géographique complémentaire « Cabrières » (Vins rouges)",
+      "hl_ha": 50.0
+     },
+     {
+      "libelle": "Dénomination géographique complémentaire « Cabrières » (Vins rosés)",
       "hl_ha": 50.0
      },
      {
@@ -941,6 +945,10 @@
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE CONTRÔLÉE, DÉNOMINATIONS RENDEMENT RENDEMENT BUTOIR GÉOGRAPHIQUES (hectolitres par hectare) (hectolitres par hectare) COMPLEMENTAIRES, COULEUR DES VINS AOC « Languedoc » - Vins 60 50 rouges Publié au BO Agri du MAASA le 20 août 2026 AOC « Languedoc » (Vins 60 54 rosés) AOC « Languedoc » (Vins 60 70 blancs) Dénomination géographique complémentaire 42 « Cabrières » (Vins rouges) 50 Dénomination géographique complémentaire 46 « Cabrières » (Vins rosés) Dénominations géographiques complémentaires : 45 54 - « Pézenas » ; - « Sommières ». Dénominations géographiques complémentaires : - « La Méjanelle » ; 42 50 - « Quatourze » ; - « Saint-Christol ». Dénomination géographique complémentaire 42 50 « Saint-Saturnin » (Vins rouges) Dénomination géographique complémentaire 50 55 « Saint-Saturnin » (Vins rosés) Dénomination géographique complémentaire « Saint- 42 48 Georges-d’Orques » Dénomination géographique complémentaire « Saint- 40 45 Drézéry » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la (Xème) année indiquée dans le tableau ci-dessous suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles des jeunes vignes qu’à partir de la (Xème moins une) année indiquée dans le tableau ci- dessous suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation et sous réserve du respect des dispositions ci-dessous relatives aux plantations en place et au greffage en place. Publié au BO Agri du MAASA le 20 août 2026 APPELLATION D’ORIGINE CONTRÔLÉE, ENTRÉE EN PRODUCTION DES JEUNES VIGNES DÉNOMINATIONS GÉOGRAPHIQUES Vins rouges Vins rosés Vins blancs COMPLEMENTAIRES AOC « Languedoc » 2ème année 2 ème année 2 ème année Dénomination géographique 5 ème année 3 ème année - complémentaire « Cabrières » Dénomination géographique complémentaire 6 ème année « La Méjanelle » Dénomination géographique 6 ème année complémentaire « Pézenas » Dénomination géographique 4 ème année complémentaire « Quatourze » Dénomination géographique complémentaire 6 ème année « Saint-Christol » Dénomination géographique complémentaire « Saint- 8 ème année Drézéry » (Cépage carignan N) Dénomination géographique complémentaire « Saint- 5 ème année Drézéry » (Autres cépages) Dénomination géographique complémentaire 8 ème année « Saint-Georges-d’Orques » (Cépage carignan N) Dénomination géographique complémentaire 5 ème année « Saint-Georges-d’Orques » (Autres cépages) Dénomination géographique complémentaire 5ème année 3 ème année « Saint-Saturnin » Dénomination géographique 5 ème année complémentaire « Sommières » Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. Publié au BO Agri du MAASA le 20 août 2026"
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nDate de mise en marché à destination du consommateur.\nLes vins sont mis en marché à destination du consommateur :\n\n APPELLATION D’ORIGINE CONTRÔLÉE,\n  DÉNOMINATIONS GÉOGRAPHIQUES\n                                                                           DATES\nCOMPLEMENTAIRES, COULEUR DES VINS,\n             MENTION.\n AOC « Languedoc » complétée ou non par la            Selon les dispositions de l’article D. 645-17 du\n mention « primeur » ou « nouveau »                   code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             Selon les dispositions de l’article D. 645-17 du\n «Cabrières » (Vins rosés)                            code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n «Cabrières » (Vins rouges)                           juin de l’année suivant celle de la récolte\n\n Dénominations géographiques\n complémentaires :\n                                                      A l’issue de la période d’élevage, à partir du 1er\n - « La Méjanelle » ;\n                                                      juin de l’année suivant celle de la récolte\n - « Quatourze » ;\n - « Saint-Christol »\n\n\n\n Dénominations géographiques\n complémentaires :\n                                                      A l’issue de la période d’élevage, à partir du 1er\n - « Pézenas » ;\n                                                      septembre de l’année suivant celle de la récolte\n - « Saint-Drézéry » ;\n - « Saint-Saturnin » (Vins rouges)\n\n\n Dénomination géographique complémentaire             Selon les dispositions de l’article D. 645-17 du\n «Saint-Saturnin » (Vins rosés)                       code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n « Saint-Georges-d’Orques »                           juillet de l’année suivant celle de la récolte\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n « Sommières »                                        décembre de l’année suivant celle de la récolte\n\fPublié au BO Agri du MAASA le 20 août 2026",
+   "primeur": true
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
@@ -966,10 +974,6 @@
     "primeur"
    ]
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nDate de mise en marché à destination du consommateur.\nLes vins sont mis en marché à destination du consommateur :\n\n APPELLATION D’ORIGINE CONTRÔLÉE,\n  DÉNOMINATIONS GÉOGRAPHIQUES\n                                                                           DATES\nCOMPLEMENTAIRES, COULEUR DES VINS,\n             MENTION.\n AOC « Languedoc » complétée ou non par la            Selon les dispositions de l’article D. 645-17 du\n mention « primeur » ou « nouveau »                   code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             Selon les dispositions de l’article D. 645-17 du\n «Cabrières » (Vins rosés)                            code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n «Cabrières » (Vins rouges)                           juin de l’année suivant celle de la récolte\n\n Dénominations géographiques\n complémentaires :\n                                                      A l’issue de la période d’élevage, à partir du 1er\n - « La Méjanelle » ;\n                                                      juin de l’année suivant celle de la récolte\n - « Quatourze » ;\n - « Saint-Christol »\n\n\n\n Dénominations géographiques\n complémentaires :\n                                                      A l’issue de la période d’élevage, à partir du 1er\n - « Pézenas » ;\n                                                      septembre de l’année suivant celle de la récolte\n - « Saint-Drézéry » ;\n - « Saint-Saturnin » (Vins rouges)\n\n\n Dénomination géographique complémentaire             Selon les dispositions de l’article D. 645-17 du\n «Saint-Saturnin » (Vins rosés)                       code rural et de la pêche maritime\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n « Saint-Georges-d’Orques »                           juillet de l’année suivant celle de la récolte\n\n Dénomination géographique complémentaire             A l’issue de la période d’élevage, à partir du 1er\n « Sommières »                                        décembre de l’année suivant celle de la récolte\n\fPublié au BO Agri du MAASA le 20 août 2026",
-   "primeur": true
-  }
+  "portee": "appellation"
  }
 }

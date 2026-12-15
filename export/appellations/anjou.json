@@ -10,7 +10,7 @@
   "id_appellation": "76",
   "appellation": "Anjou"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -281,26 +281,54 @@
       "hl_ha": 60.0
      },
      {
-      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés Indication « gamay » « Cabernet d’Anjou »",
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés",
       "hl_ha": 67.0
      },
      {
-      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rosés « Rosé d’Anjou »",
+      "libelle": "Indication « gamay »",
       "hl_ha": 60.0
      },
      {
-      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rosés",
+      "libelle": "« Cabernet d’Anjou » / Vins tranquilles rosés",
+      "hl_ha": 60.0
+     },
+     {
+      "libelle": "« Rosé d’Anjou » / Vins tranquilles rosés",
       "hl_ha": 65.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés Indication « gamay » « Cabernet d’Anjou »",
-      "hl_ha": 60.0
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles blancs",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins tranquilles rouges",
+      "hl_ha": 65.0
+     },
+     {
+      "libelle": "APPELLATION D’ORIGINE CONTRÔLEE, INDICATION, « Anjou » / Vins mousseux blancs et rosés",
+      "hl_ha": 76.0
+     },
+     {
+      "libelle": "Indication « gamay »",
+      "hl_ha": 72.0
+     },
+     {
+      "libelle": "« Cabernet d’Anjou » / Vins tranquilles rosés",
+      "hl_ha": 69.0
+     },
+     {
+      "libelle": "« Rosé d’Anjou » / Vins tranquilles rosés",
+      "hl_ha": 75.0
      }
     ]
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE RENDEMENT CONTRÔLEE, INDICATION, (hectolitres par hectare) TYPE ET COULEUR DES VINS « Anjou » Vins tranquilles blancs 60 Vins tranquilles rouges 60 Vins mousseux blancs et rosés 67 Indication « gamay » 60 « Cabernet d’Anjou » Vins tranquilles rosés 60 « Rosé d’Anjou » Vins tranquilles rosés 65 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE RENDEMENT BUTOIR CONTRÔLEE, INDICATION, (hectolitres par hectare) TYPE ET COULEUR DES VINS Publié au BO Agri du MAASA le 7 mai 2026 « Anjou » Vins tranquilles blancs 65 Vins tranquilles rouges 65 Vins mousseux blancs et rosés 76 Indication « gamay » 72 « Cabernet d’Anjou » Vins tranquilles rosés 69 « Rosé d’Anjou » Vins tranquilles rosés 75 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet."
+  },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\nAPPELLATION D’ORIGINE\nCONTRÔLEE, INDICATION,                                                 DATE\nTYPE ET COULEUR DES VINS\n\n« Anjou »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles blancs\n                                      maritime\n\n                                      A l’issue de la période d’élevage, à partir du 15 janvier de l’année qui\nVins tranquilles rouges\n                                      suit celle de la récolte\n\n                                      A l’issue de la période d’élevage minimale de 9 mois à compter de la\nVins mousseux blancs et rosés\n                                      date de tirage\n\nIndication « gamay » complétée ou\n                                  Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nnon par la mention « primeur » ou\n                                  maritime\n« nouveau »\n« Cabernet d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime\n« Rosé d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\fPublié au BO Agri du MAASA le 7 mai 2026\n\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime",
+   "primeur": true
   },
   "regles": {
    "valeurs": {
@@ -342,10 +370,6 @@
     "primeur"
    ]
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\nAPPELLATION D’ORIGINE\nCONTRÔLEE, INDICATION,                                                 DATE\nTYPE ET COULEUR DES VINS\n\n« Anjou »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles blancs\n                                      maritime\n\n                                      A l’issue de la période d’élevage, à partir du 15 janvier de l’année qui\nVins tranquilles rouges\n                                      suit celle de la récolte\n\n                                      A l’issue de la période d’élevage minimale de 9 mois à compter de la\nVins mousseux blancs et rosés\n                                      date de tirage\n\nIndication « gamay » complétée ou\n                                  Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nnon par la mention « primeur » ou\n                                  maritime\n« nouveau »\n« Cabernet d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime\n« Rosé d’Anjou » complétée ou non par la mention « primeur » ou « nouveau »\n\fPublié au BO Agri du MAASA le 7 mai 2026\n\n\n                                      Selon les dispositions de l’article D. 645-17 du code rural et de la pêche\nVins tranquilles rosés\n                                      maritime",
-   "primeur": true
-  }
+  "portee": "appellation"
  }
 }

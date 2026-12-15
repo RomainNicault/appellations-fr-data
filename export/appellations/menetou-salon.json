@@ -10,7 +10,7 @@
   "id_appellation": "93",
   "appellation": "Menetou-Salon"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -158,6 +158,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 65 Vins rosés 63 Vins rouges 59 Publié au BO du MAAF n° 49 du 6 décembre 2013 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) Vins blancs 75 Vins rosés 69 Vins rouges 69 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\n- Les vins blancs et rosés sont mis en marché à destination du consommateur selon les dispositions de\nl’article D. 645-17 du code rural et de la pêche maritime;\n- Les vins rouges sont mis en marché à destination du consommateur à partir du 15 mars de l’année qui\nsuit celle de la récolte, à l’issue de la période d’élevage."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 6200,
@@ -198,9 +201,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\n- Les vins blancs et rosés sont mis en marché à destination du consommateur selon les dispositions de\nl’article D. 645-17 du code rural et de la pêche maritime;\n- Les vins rouges sont mis en marché à destination du consommateur à partir du 15 mars de l’année qui\nsuit celle de la récolte, à l’issue de la période d’élevage."
-  }
+  "portee": "appellation"
  }
 }

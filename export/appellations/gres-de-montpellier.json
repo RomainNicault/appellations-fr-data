@@ -7,7 +7,7 @@
   "478"
  ],
  "siqo": null,
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -160,18 +160,37 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                 Maximum en hectolitres par hectare Vignes en 4ème feuille Vignes en 5ème feuille Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300 pieds/ha et strictement inférieure à 4000 pieds par hectare",
+      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                 Maximum en hectolitres par hectare Vignes en 4ème feuille",
       "hl_ha": 20.0
+     },
+     {
+      "libelle": "Vignes en 5ème feuille",
+      "hl_ha": 30.0
+     },
+     {
+      "libelle": "Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300",
+      "hl_ha": 45.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                 Maximum en hectolitres par hectare Vignes en 4ème feuille Vignes en 5ème feuille Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300 pieds/ha et strictement inférieure à 4000 pieds par hectare",
+      "libelle": "Rendement Rendement butoir ÂGE DE LA VIGNE                 Maximum en hectolitres par hectare Vignes en 4ème feuille",
       "hl_ha": 20.0
+     },
+     {
+      "libelle": "Vignes en 5ème feuille",
+      "hl_ha": 30.0
+     },
+     {
+      "libelle": "Vignes à partir de la 6ème feuille Vignes dont la densité est supérieure ou égale à 4000 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est supérieure ou égale à 3300",
+      "hl_ha": 49.0
      }
     ]
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Rendement Rendement butoir ÂGE DE LA VIGNE Maximum en hectolitres par (hectolitres par hectare) hectare Vignes en 4ème feuille 20 20 Vignes en 5ème feuille 30 30 Vignes à partir de la 6ème feuille 45 49 Vignes dont la densité est supérieure ou égale à 4000 42 45 pieds/ha et strictement inférieure à 4400 pieds par hectare Vignes dont la densité est 38 42 supérieure ou égale à 3300 Publié au BO Agri du MAASA le 23 juillet 2026 pieds/ha et strictement inférieure à 4000 pieds par hectare 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant a) - des parcelles de jeune vigne qu’à partir de : - la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet - la 2ème année suivant celle au cours de laquelle suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet b) - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que les cépages admis pour l’appellation ; par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
+  },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nA l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur, à partir\ndu 1er octobre de l’année suivant celle de la récolte."
   },
   "regles": {
    "valeurs": {
@@ -202,9 +221,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nA l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur, à partir\ndu 1er octobre de l’année suivant celle de la récolte."
-  }
+  "portee": "appellation"
  }
 }

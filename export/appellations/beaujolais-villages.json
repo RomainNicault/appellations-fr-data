@@ -10,7 +10,7 @@
   "id_appellation": "1032",
   "appellation": "Beaujolais"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -240,17 +240,29 @@
      {
       "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins blancs",
       "hl_ha": 66.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins rosés et rouges",
+      "hl_ha": 58.0
      }
     ],
     "rendement_butoir": [
      {
       "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins blancs",
       "hl_ha": 73.0
+     },
+     {
+      "libelle": "AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins / Vins rosés et rouges",
+      "hl_ha": 63.0
      }
     ]
    },
    "brut": "1°- Rendement et rendement butoir a) - Le rendement et le rendement butoir, visés à l'article D. 645-7 du code rural et de la pêche maritime sont fixés à : APPELLATION D’ORIGINE RENDEMENT RENDEMENT BUTOIR CONTRÔLEE, MENTION, (hectolitres par hectare) (hectolitres par hectare) COULEUR DES VINS AOC « Beaujolais » Vins blancs 68 75 Vins rosés et rouges 60 65 Vins susceptibles de bénéficier 58 63 de la mention « supérieur » AOC « Beaujolais » suivie de la mention « Villages » ou du nom de la commune de provenance des raisins Vins blancs 66 73 Vins rosés et rouges 58 63 Publié au BO Agri du MAASA le 20 août 2026 b) Les vins susceptibles de bénéficier de la mention « primeur » ou « nouveau » sont issus d’une sélection qualitative qui, afin de conserver les caractères de primeur, ne peut conduire à un volume déclaré, en récolte ou production, en appellation d’origine contrôlée « Beaujolais » complétée par la mention « primeur » ou « nouveau », supérieur à 0,6 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais », et supérieur à 0,5 fois le volume pouvant être déclaré dans la limite du rendement autorisé pour l’appellation d’origine contrôlée « Beaujolais » suivie de la mention « Villages ». Le volume pouvant être déclaré s’entend du volume pouvant être récolté ou produit sur l’ensemble des surfaces de gamay N en production d’une exploitation comprises dans l’aire parcellaire délimitée de l’AOC « Beaujolais » et hors surfaces délimitées en crus du Beaujolais. Pour une récolte déterminée, et notamment en fonction des caractéristiques du millésime, ces proportions respectives peuvent être diminuées par décision du comité national compétent, prise après avis de l’organisme de défense et de gestion de l’appellation d’origine contrôlée. Cette décision est approuvée par arrêté conjoint des ministres concernés. 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - de parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause.",
    "lignes_propres": true
+  },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n- Les vins sont mis en marché à destination du consommateur selon les dispositions de l'article D. 645-17\ndu code rural et de la pêche maritime ;\n- A l’issue de la période d’élevage, les vins rouges, à l’exception des vins bénéficiant de la mention «\nprimeur » ou « nouveau », sont mis en marché à destination du consommateur à partir du 15 janvier de\nl’année qui suit celle de la récolte.",
+   "primeur": true
   },
   "regles": {
    "valeurs": {
@@ -284,10 +296,6 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Beaujolais », non restreints à la dénomination « Beaujolais-Villages ».",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n- Les vins sont mis en marché à destination du consommateur selon les dispositions de l'article D. 645-17\ndu code rural et de la pêche maritime ;\n- A l’issue de la période d’élevage, les vins rouges, à l’exception des vins bénéficiant de la mention «\nprimeur » ou « nouveau », sont mis en marché à destination du consommateur à partir du 15 janvier de\nl’année qui suit celle de la récolte.",
-   "primeur": true
-  }
+  "avertissement": "Champs du cahier de l'appellation mère « Beaujolais », non restreints à la dénomination « Beaujolais-Villages »."
  }
 }

@@ -10,7 +10,7 @@
   "id_appellation": "138",
   "appellation": "Bourgogne"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -590,6 +590,9 @@
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT COULEUR DES VINS, DÉNOMINATIONS (hectolitres par hectare) GÉOGRAPHIQUES COMPLÉMENTAIRES AOC « Bourgogne » Vins blancs 68 Vins rouges et rosés 60 AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des dénominations géographiques complémentaires « Hautes Côtes de Beaune », « Hautes Côtes de Nuits » et « Tonnerre » Vins blancs 66 Vins rouges et rosés 58 Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » Vins blancs 66 Vins rouges et rosés 60 Dénomination géographique complémentaire « Tonnerre » Vins blancs 63 b) - Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), le volume pouvant être revendiqué en appellation d’origine contrôlée ou en appellation d’origine contrôlée suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » est calculé sur la base du rendement autorisé pour l’appellation d’origine contrôlée ou pour l’appellation d’origine contrôlée suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits », affecté du coefficient de 0,90. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : APPELLATION D’ORIGINE CONTRÔLÉE, RENDEMENT BUTOIR COULEUR DES VINS, DÉNOMINATIONS (hectolitres par hectare) GÉOGRAPHIQUES COMPLÉMENTAIRES AOC « Bourgogne » Vins blancs 77 Vins rouges et rosés 69 AOC « Bourgogne » suivie par une dénomination géographique complémentaire, à l’exception des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et Hautes Côtes de Nuits » Vins blancs 77 Vins rouges et rosés 67 Dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » Vins blancs 77 Vins rouges et rosés 66 b) – Pour les vignes présentant une densité de plantation inférieure à 5000 pieds par hectare, dans le vignoble délimité de l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vignes dites « larges »), le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : - 65 hectolitres par hectare pour les vins blancs ; - 60 hectolitres par hectare pour les vins rouges et rosés. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause.",
    "lignes_propres": true
   },
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Les vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-\n17 du code rural et de la pêche maritime ;\n\nb) - A l’issue de la période d’élevage, les vins bénéficiant des dénominations géographiques\ncomplémentaires « Hautes Côtes de Beaune », « Hautes Côtes de Nuits » sont mis en marché à destination\ndu consommateur à partir du 15 mars de l'année qui suit celle de la récolte."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 5000,
@@ -625,9 +628,6 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Hautes-Côtes de Nuits ».",
-  "mise_en_marche": {
-   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Les vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-\n17 du code rural et de la pêche maritime ;\n\nb) - A l’issue de la période d’élevage, les vins bénéficiant des dénominations géographiques\ncomplémentaires « Hautes Côtes de Beaune », « Hautes Côtes de Nuits » sont mis en marché à destination\ndu consommateur à partir du 15 mars de l'année qui suit celle de la récolte."
-  }
+  "avertissement": "Champs du cahier de l'appellation mère « Bourgogne », non restreints à la dénomination « Bourgogne Hautes-Côtes de Nuits »."
  }
 }

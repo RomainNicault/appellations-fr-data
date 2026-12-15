@@ -5,7 +5,7 @@
  "appellation_id": "appellation:18a5a8a8a1f82d0759d84869c702166b7bfdae5eee325bdd4b2ab1e8400fcd3c",
  "douanes": [],
  "siqo": null,
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -336,6 +336,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 50 Vins rouges 40 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 50 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 40 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, en hectolitre par hectare, à : Appellations visées à l’article I Vins blancs 60 Vins rouges 48 Appellations visées à l’article I complétées par la mention « vendanges tardives » Vins blancs 60 Appellations visées à l’article I complétées par la mention « sélection de grains nobles » Vins blancs 48 3°- Rendement maximum de production Un rendement maximum de production est fixé, pour tout cépage d’une appellation visée par le présent cahier des charges, à 77 hectolitres par hectare. Ce rendement correspond à la production totale des parcelles revendiquées, y compris celle livrée aux usages industriels prévue à l'article D. 645-14 du code rural et de la pêche maritime. Publié au BO Agri du MAASA le 15 janvier 2026 4°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu'à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet, - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet, - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80% de l'encépagement de chaque parcelle en cause. Appellations visées à l’article I complétées par les mentions « vendanges tardives » ou « sélection de grains nobles » - des parcelles de jeunes vignes qu'à partir de la 9ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 8ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l'objet d'un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80 % de l'encépagement de chaque parcelle en cause. 5°- Dispositions particulières Pas de disposition particulière complémentaire."
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du consommateur\n\na) - Date de mise en marché à destination du consommateur.\n- A l'issue de la période d'élevage, les vins blancs et rouges ne peuvent être mis en marché à destination du consommateur\nqu'à partir du 1er novembre de l'année suivant celle de la récolte.\n- A l'issue de la période d'élevage, les vins bénéficiant des mentions « vendanges tardives » ou « sélection de grains nobles\n» sont mis en marché à destination du consommateur à partir du 1 er juin de la 2ème année qui suit celle de la récolte."
+  },
   "regles": {
    "valeurs": {
     "vendange_manuelle": true,
@@ -369,9 +372,6 @@
     "grand_cru"
    ]
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du consommateur\n\na) - Date de mise en marché à destination du consommateur.\n- A l'issue de la période d'élevage, les vins blancs et rouges ne peuvent être mis en marché à destination du consommateur\nqu'à partir du 1er novembre de l'année suivant celle de la récolte.\n- A l'issue de la période d'élevage, les vins bénéficiant des mentions « vendanges tardives » ou « sélection de grains nobles\n» sont mis en marché à destination du consommateur à partir du 1 er juin de la 2ème année qui suit celle de la récolte."
-  }
+  "portee": "appellation"
  }
 }

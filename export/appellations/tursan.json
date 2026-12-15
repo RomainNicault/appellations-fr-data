@@ -10,7 +10,7 @@
   "id_appellation": "1020",
   "appellation": "Tursan"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -225,6 +225,9 @@
    },
    "brut": "1°- Rendement et rendement butoir a) - Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : RENDEMENT RENDEMENT BUTOIR COULEUR DES VINS (hectolitres par hectare) (hectolitres par hectare) Vins rouges 55 63 Vins blancs, vins rosés 60 68 b) - Pour les parcelles de vigne plantées en terrasses avant la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée (N) affecté de la surface de 4 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N × 4) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 4 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. c) - Pour les parcelles de vigne plantées en terrasses après la date d’homologation du présent cahier des charges, le volume pouvant bénéficier de l’appellation d’origine contrôlée résulte du produit entre la surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée [N] affecté de la surface de 3 mètres carrés et le rendement de l’appellation d’origine contrôlée (R en hectolitres par hectare), soit la formule (N× 3) × (R / 10 000). La surface égale au nombre de pieds réellement plantés à la plantation sur la parcelle concernée affecté de la surface de 3 mètres carrés par pied ne peut pas dépasser la surface cadastrale de la parcelle. 2°- Entrée en production des jeunes vignes Le bénéfice de l'appellation d’origine contrôlée ne peut être accordé aux vins provenant : Publié au BO Agri du MAASA le 10 décembre 2026 - des parcelles de jeunes vignes qu'à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu'à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l'objet d'un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l'appellation. Par dérogation, l'année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l'appellation peuvent ne représenter que 80% de l'encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D.64517\ndu code rural et de la pêche maritime."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
@@ -261,9 +264,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D.64517\ndu code rural et de la pêche maritime."
-  }
+  "portee": "appellation"
  }
 }

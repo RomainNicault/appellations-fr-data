@@ -10,7 +10,7 @@
   "id_appellation": "98",
   "appellation": "Muscadet Coteaux de la Loire"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -125,6 +125,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 66 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage qu’à partir de la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que ces parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "3°- Dispositions relatives au conditionnement\n\na) - Afin de préserver leurs caractéristiques essentielles, notamment leur complexité aromatique dont\ncertaines composantes s’expriment après conditionnement, et compte tenu de leur teneur en gaz\ncarbonique endogène, les vins sont mis en marché à destination du consommateur une fois\nconditionnés en bouteilles.\n\nb) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n- les informations figurant dans le registre des manipulations visé à l’article D. 645-18 du code rural et\nde la pêche maritime ;\n- l’analyse réalisée avant ou après le conditionnement.\nLes résultats d’analyse sont conservés pendant une période de 12 mois à compter de la date du\nconditionnement.\n\nc) - Pour préserver les caractéristiques issues de leur mode de vinification et d’élevage, notamment\nleur fraîcheur, leur complexité aromatique et le léger perlant dû à leur teneur en gaz carbonique\nendogène, afin de limiter les transvasements, les vins susceptibles de bénéficier de la mention « sur\nlie » sont conditionnés en bouteilles dans l’aire géographique ou l’aire de proximité immédiate entre le\n1er mars de l’année qui suit celle de la récolte et le 30 juin de la deuxième année qui suit celle de la\nrécolte."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 5000,
@@ -158,9 +161,6 @@
     "sur_lie"
    ]
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "3°- Dispositions relatives au conditionnement\n\na) - Afin de préserver leurs caractéristiques essentielles, notamment leur complexité aromatique dont\ncertaines composantes s’expriment après conditionnement, et compte tenu de leur teneur en gaz\ncarbonique endogène, les vins sont mis en marché à destination du consommateur une fois\nconditionnés en bouteilles.\n\nb) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n- les informations figurant dans le registre des manipulations visé à l’article D. 645-18 du code rural et\nde la pêche maritime ;\n- l’analyse réalisée avant ou après le conditionnement.\nLes résultats d’analyse sont conservés pendant une période de 12 mois à compter de la date du\nconditionnement.\n\nc) - Pour préserver les caractéristiques issues de leur mode de vinification et d’élevage, notamment\nleur fraîcheur, leur complexité aromatique et le léger perlant dû à leur teneur en gaz carbonique\nendogène, afin de limiter les transvasements, les vins susceptibles de bénéficier de la mention « sur\nlie » sont conditionnés en bouteilles dans l’aire géographique ou l’aire de proximité immédiate entre le\n1er mars de l’année qui suit celle de la récolte et le 30 juin de la deuxième année qui suit celle de la\nrécolte."
-  }
+  "portee": "appellation"
  }
 }

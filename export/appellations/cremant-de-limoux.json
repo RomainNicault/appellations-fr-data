@@ -10,7 +10,7 @@
   "id_appellation": "250",
   "appellation": "Crémant de Limoux"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -168,6 +168,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 70 hectolitres par hectare. 2°- Rendement butoir Publié au BO-AGRI le 19 octobre 2017 Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 78 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 87 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3 ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2 ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 5°- Dispositions particulières - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre. - Le taux de « rebêches » visé à l’article D. 645-16 du code rural et de la pêche maritime est un minimum d’extraction fixé annuellement entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\n- Les vins ne peuvent être mis en marché à destination du consommateur qu’à l’issue d’une période\nminimale d’élevage de 12 mois à compter de la date de tirage.\n- Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée\npar un opérateur, la période minimale d’élevage est déterminée à compter de la date du nouveau tirage\nen bouteille."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
@@ -200,9 +203,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\n- Les vins ne peuvent être mis en marché à destination du consommateur qu’à l’issue d’une période\nminimale d’élevage de 12 mois à compter de la date de tirage.\n- Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est effectuée\npar un opérateur, la période minimale d’élevage est déterminée à compter de la date du nouveau tirage\nen bouteille."
-  }
+  "portee": "appellation"
  }
 }

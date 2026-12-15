@@ -10,7 +10,7 @@
   "id_appellation": "6",
   "appellation": "Coteaux champenois"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -150,6 +150,9 @@
    },
    "brut": "1° - Rendement Le rendement visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 12 400 kilogrammes de raisins à l’hectare. 2° - Rendement butoir Le rendement butoir visé à l’article D.645-7 du code rural et de la pêche maritime est fixé à 15 500 kilogrammes de raisins à l’hectare. 3°- Entrée en production des vignes : Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant des parcelles de jeunes vignes qu’à partir de la deuxième année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet. Publié au BO AGRI du MAASA du 10 décembre 2026. 4° - Dispositions particulières : a) Vins blancs - les vins sont obtenus dans la limite d’un volume de 102 litres de moûts débourbés pour 160 kilogrammes de raisins mis en œuvre. Pour une récolte déterminée, compte tenu notamment des caractéristiques de celle-ci, un arrêté interministériel peut diminuer ce volume ; - les bourbes résultant du pressurage sont extraites dans une proportion comprise entre 1 % et 4 % de la quantité de moûts débourbés. Elles sont éliminées dans le respect des dispositions encadrant l’élimination des sous-produits avant le 31 janvier de l’année qui suit la récolte ; - les moûts destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont débourbés préalablement à toute sortie du centre de pressurage ; - les vins de presse obtenus en fin de pressurage au-delà du rendement maximum autorisé sont assimilés aux rebêches ; - une macération pelliculaire peut être mise en œuvre. Les raisins doivent être livrés en grappes entières au centre de pressurage. b) Vins rouges et vins rosés de macération ou de saignée - les vins sont obtenus dans la limite d’un volume de 102 litres de vins pour 160 kilogrammes de raisins mis en œuvre, après égouttage et pressurage. Pour une récolte déterminée, compte tenu notamment des caractéristiques de celle-ci, un arrêté interministériel peut diminuer ce volume. - les vins de presse obtenus en fin de pressurage au-delà du rendement maximum autorisé sont assimilés aux rebêches. c) Prise en charge au compte de l’appellation d’origine contrôlée - les vins sont pris en charge au compte de l’appellation d’origine contrôlée, et au plus tard lors de la souscription de la déclaration de récolte, à raison de 98,5 % de leur volume. d) Taux de rebêches - le taux de rebêches est un minimum d’extraction compris entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée ; - ces rebêches sont éliminées avant le 15 décembre de l’année suivant celle de la récolte."
   },
+  "mise_en_marche": {
+   "brut": "5° - Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) Date de mise en marché à destination du consommateur\n\nLes vins rouges peuvent être mis en marché à destination du consommateur à partir du 1 er août de\nl’année qui suit celle de la récolte.\nLes vins blancs et rosés peuvent être mis en marché à destination du consommateur à partir du 1er juin\nde l’année qui suit celle de la récolte.\n\nb) Circulation avec un document d’accompagnement\n\nLes raisins et l’ensemble des produits destinés à l’élaboration d’un vin de l’appellation d’origine\ncontrôlée ne peuvent circuler avec un document d’accompagnement portant le nom de l’appellation\nd’origine contrôlée qu’à partir d’une commune appartenant à l’aire géographique définie au IV du\nprésent cahier des charges et à destination d’une autre commune appartenant à cette même aire en\napplication de l’article 466 du code général des impôts."
+  },
   "regles": {
    "valeurs": {
     "degre_naturel_min_pct": {
@@ -183,9 +186,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5° - Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) Date de mise en marché à destination du consommateur\n\nLes vins rouges peuvent être mis en marché à destination du consommateur à partir du 1 er août de\nl’année qui suit celle de la récolte.\nLes vins blancs et rosés peuvent être mis en marché à destination du consommateur à partir du 1er juin\nde l’année qui suit celle de la récolte.\n\nb) Circulation avec un document d’accompagnement\n\nLes raisins et l’ensemble des produits destinés à l’élaboration d’un vin de l’appellation d’origine\ncontrôlée ne peuvent circuler avec un document d’accompagnement portant le nom de l’appellation\nd’origine contrôlée qu’à partir d’une commune appartenant à l’aire géographique définie au IV du\nprésent cahier des charges et à destination d’une autre commune appartenant à cette même aire en\napplication de l’article 466 du code général des impôts."
-  }
+  "portee": "appellation"
  }
 }

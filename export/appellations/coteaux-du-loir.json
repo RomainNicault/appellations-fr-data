@@ -10,7 +10,7 @@
   "id_appellation": "89",
   "appellation": "Coteaux du Loir"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -189,6 +189,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 55 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 65 hectolitres par l’hectare. 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n\n\n                                                 5/12\n\fPublié au BO Agri du MAASA le 5 novembre 2026\n\n\n- A l’issue de la période d’élevage, les vins blancs et rosés sont mis en marché à destination du\nconsommateur à partir du 15 janvier de l’année qui suit celle de la récolte ;\n- A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur\nà partir du 15 mars de l’année qui suit celle de la récolte."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 5000,
@@ -219,9 +222,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\n\n\n                                                 5/12\n\fPublié au BO Agri du MAASA le 5 novembre 2026\n\n\n- A l’issue de la période d’élevage, les vins blancs et rosés sont mis en marché à destination du\nconsommateur à partir du 15 janvier de l’année qui suit celle de la récolte ;\n- A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur\nà partir du 15 mars de l’année qui suit celle de la récolte."
-  }
+  "portee": "appellation"
  }
 }

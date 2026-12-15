@@ -10,7 +10,7 @@
   "id_appellation": "10",
   "appellation": "Bergerac"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -334,6 +334,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT COULEUR DES VINS (hectolitres par hectare) Vins blancs 67 Vins rosés 62 Vins rouges 60 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT BUTOIR pour les vignes présentant une RENDEMENT BUTOIR COULEUR DES VINS densité à la plantation inférieure à (hectolitres par hectare) 4000 pieds par hectare (hectolitres par hectare) Vins blancs 77 75 Vins rosés 72 70 Publié au BO du MAA le 2 septembre 2021 Vins rouges 68 64 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80% de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-17 du\ncode rural et de la pêche maritime."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
@@ -356,9 +359,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-17 du\ncode rural et de la pêche maritime."
-  }
+  "portee": "appellation"
  }
 }

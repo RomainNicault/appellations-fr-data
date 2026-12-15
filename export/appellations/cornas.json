@@ -10,7 +10,7 @@
   "id_appellation": "271",
   "appellation": "Cornas"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -110,6 +110,9 @@
    },
    "brut": "1°- Rendement Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 40 hectolitres par hectare. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à 46 hectolitres par hectare. 3°- Perte du bénéfice de l’appellation d’origine contrôlée Les vins sont obtenus dans la limite d’un rendement de 50 hectolitres à l’hectare. Ce rendement correspond à la production totale des parcelles revendiquées. Tout dépassement de ce rendement fait perdre à la totalité de la récolte le bénéfice de l’appellation d’origine contrôlée. 3/12 Publié au BO du MASA le 25 juillet 2024 4°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la 1 ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "2°- Dispositions relatives au conditionnement\n a) - Les vins sont mis en marché à destination du consommateur uniquement en bouteille de verre.\n b) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n - les informations figurant dans le registre de manipulations visé à l’article D. 645-18 du code rural et\n de la pêche maritime ;\n - une analyse réalisée avant ou après le conditionnement.\n Les bulletins d’analyse sont conservés pendant une période de 6 mois à compter de la date du\n conditionnement.\n                                                  4/12\n\fPublié au BO du MASA le 25 juillet 2024"
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4400,
@@ -149,9 +152,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "2°- Dispositions relatives au conditionnement\n a) - Les vins sont mis en marché à destination du consommateur uniquement en bouteille de verre.\n b) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n - les informations figurant dans le registre de manipulations visé à l’article D. 645-18 du code rural et\n de la pêche maritime ;\n - une analyse réalisée avant ou après le conditionnement.\n Les bulletins d’analyse sont conservés pendant une période de 6 mois à compter de la date du\n conditionnement.\n                                                  4/12\n\fPublié au BO du MASA le 25 juillet 2024"
-  }
+  "portee": "appellation"
  }
 }

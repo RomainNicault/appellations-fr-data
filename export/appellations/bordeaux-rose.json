@@ -7,7 +7,7 @@
   "1S105S"
  ],
  "siqo": null,
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -803,6 +803,9 @@
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 67 hectolitres par hectare. b) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés, à 62 hectolitres par hectare. c) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à 60 hectolitres par hectare. d) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge », à 55 hectolitres par hectare. 2°- Rendement butoir a) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins blancs, à 77 hectolitres par hectare. b) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rosés, à 72 hectolitres par hectare. c) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins rouges, à 68 hectolitres par hectare. d) - Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé, pour les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge », à 60 hectolitres par hectare. 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - Des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - Des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - Des parcelles de vigne ayant fait l’objet d’un surgreffage au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause.",
    "lignes_propres": true
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n   - Les vins blancs et rosés sont mis en marché à destination du consommateur selon les dispositions de l’article\n   D. 645-17 du code rural et de la pêche maritime ;\n   - Les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge » sont mis en marché\n   à destination du consommateur selon les dispositions de l’article D. 645-17 du code rural et de la pêche\n   maritime ;\n   - Les vins rouges susceptibles de bénéficier de la mention « claret » sont mis en marché à destination du\n   consommateur selon les dispositions de l’article D. 645-17 du code rural et de la pêche maritime ;\n   - A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur à partir\n   du 15 janvier de l’année qui suit celle de la récolte."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4000,
@@ -837,9 +840,6 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Bordeaux », non restreints à la dénomination « Bordeaux Rosé ».",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n   - Les vins blancs et rosés sont mis en marché à destination du consommateur selon les dispositions de l’article\n   D. 645-17 du code rural et de la pêche maritime ;\n   - Les vins susceptibles de bénéficier de la dénomination géographique « Haut-Benauge » sont mis en marché\n   à destination du consommateur selon les dispositions de l’article D. 645-17 du code rural et de la pêche\n   maritime ;\n   - Les vins rouges susceptibles de bénéficier de la mention « claret » sont mis en marché à destination du\n   consommateur selon les dispositions de l’article D. 645-17 du code rural et de la pêche maritime ;\n   - A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du consommateur à partir\n   du 15 janvier de l’année qui suit celle de la récolte."
-  }
+  "avertissement": "Champs du cahier de l'appellation mère « Bordeaux », non restreints à la dénomination « Bordeaux Rosé »."
  }
 }

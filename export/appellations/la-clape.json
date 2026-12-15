@@ -10,7 +10,7 @@
   "id_appellation": "831",
   "appellation": "La Clape"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -179,6 +179,9 @@
    },
    "brut": "1°- Rendement et rendement butoir Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : a) Vins rouges : 42 hectolitres par hectare b) Vins blancs : 52 hectolitres par hectare Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : a) Vins rouges : 48 hectolitres par hectare b) Vins blancs 57 hectolitres par hectare 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles des jeunes vignes qu’à partir de la 4ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; Publié au BO agri du MASAF le 07 novembre 2024 - des parcelles des jeunes vignes qu’à partir de la 3ème année suivant celle au cours de laquelle le greffage en place a été réalisé avant le 31 juillet ; - des parcelles de vignes ayant fait l’objet d’un surgreffage, au plus tôt la première année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet et dès que les parcelles ne comportent plus que les cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur.\nLes vins rouges sont mis en marché à destination du consommateur à l’issue de la période d’élevage, à\npartir du 1er septembre de l’année suivant celle de la récolte.\nLes vins blancs sont mis en marché à destination du consommateur selon les dispositions de l’article D643-\n17 du code rural et de la pêche maritime."
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 4400,
@@ -205,9 +208,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur.\nLes vins rouges sont mis en marché à destination du consommateur à l’issue de la période d’élevage, à\npartir du 1er septembre de l’année suivant celle de la récolte.\nLes vins blancs sont mis en marché à destination du consommateur selon les dispositions de l’article D643-\n17 du code rural et de la pêche maritime."
-  }
+  "portee": "appellation"
  }
 }

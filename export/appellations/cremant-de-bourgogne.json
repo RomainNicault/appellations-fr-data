@@ -10,7 +10,7 @@
   "id_appellation": "175",
   "appellation": "Crémant de Bourgogne"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -511,18 +511,45 @@
    "valeurs": {
     "rendement": [
      {
-      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
+      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre",
       "hl_ha": 78.0
+     },
+     {
+      "libelle": "Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres",
+      "hl_ha": 74.0
+     },
+     {
+      "libelle": "Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres",
+      "hl_ha": 67.0
+     },
+     {
+      "libelle": "Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
+      "hl_ha": 60.0
      }
     ],
     "rendement_butoir": [
      {
-      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
-      "hl_ha": 74.0
+      "libelle": "ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre",
+      "hl_ha": 90.0
+     },
+     {
+      "libelle": "Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et inférieur ou égal à 2,20 mètres",
+      "hl_ha": 85.0
+     },
+     {
+      "libelle": "Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et inférieur ou égal à 2,50 mètres",
+      "hl_ha": 76.0
+     },
+     {
+      "libelle": "Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs supérieur à 2,50 mètres",
+      "hl_ha": 65.0
      }
     ]
    },
    "brut": "1°- Rendement a) - Le rendement visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé à : RENDEMENT ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement 78 entre les rangs inférieur ou égal à 1,80 mètre Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et 74 inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et 67 inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs 60 supérieur à 2,50 mètres b) - En l’absence de déclaration préalable d’affectation parcellaire, le volume pouvant bénéficier du droit à l’appellation d’origine contrôlée sera pour la récolte considérée : - pour les vignes présentant un écartement entre les rangs inférieur ou égal à 2,50 mètres, sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée, - pour les vignes présentant un écartement entre les rangs supérieur à 2,50 mètres sur la base du rendement autorisé pour l’appellation d’origine contrôlée « Bourgogne » suivie des dénominations géographiques complémentaires « Hautes Côtes de Beaune » et « Hautes Côtes de Nuits » (vins blancs) si celui-ci est inférieur au rendement autorisé pour l’appellation d’origine contrôlée. 2°- Rendement butoir Le rendement butoir visé à l’article D. 645-7 du code rural et de la pêche maritime est fixé : RENDEMENT BUTOIR ECARTEMENT ENTRE LES RANGS (hectolitres de vin par hectare) Parcelles de vigne présentant un écartement entre les rangs inférieur ou égal à 1,80 mètre 90 Parcelles de vigne présentant un écartement entre les rangs supérieur à 1,80 mètre et 85 inférieur ou égal à 2,20 mètres Parcelles de vigne présentant un écartement entre les rangs supérieur à 2,20 mètres et 76 inférieur ou égal à 2,50 mètres Parcelles du vignoble des Hautes Côtes présentant un écartement entre les rangs 65 supérieur à 2,50 mètres 7/20 Publié au BO Agri du MAASA le 10 septembre 2026 3°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que des cépages admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, les cépages admis pour l’appellation peuvent ne représenter que 80 % de l’encépagement de chaque parcelle en cause. 4°- Dispositions particulières a) - Les vins de base destinés à l’élaboration des vins susceptibles de bénéficier de l’appellation d’origine contrôlée sont obtenus dans la limite de 100 litres de moûts pour 150 kilogrammes de raisins mis en œuvre. b) - Le taux de « rebêches », visé à l’article D. 645-16 du code rural et de la pêche maritime, est un minimum d’extraction fixé entre 0 % et 10 % de la quantité de moûts débourbés pouvant prétendre à l’appellation d’origine contrôlée."
+  },
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur à l’issue d’une période de 12 mois à compter\nde la date de tirage."
   },
   "regles": {
    "valeurs": {
@@ -563,9 +590,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur à l’issue d’une période de 12 mois à compter\nde la date de tirage."
-  }
+  "portee": "appellation"
  }
 }

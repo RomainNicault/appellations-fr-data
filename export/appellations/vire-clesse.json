@@ -10,7 +10,7 @@
   "id_appellation": "246",
   "appellation": "Viré-Clessé"
  },
- "date_export": "2026-12-12T04:13:33+00:00",
+ "date_export": "2026-12-15T20:17:57+00:00",
  "statut": "trouve",
  "motif": null,
  "cahier": {
@@ -153,6 +153,9 @@
    },
    "brut": "1°- Rendement et rendement butoir Le rendement et le rendement butoir visés à l’article D. 645-7 du code rural et de la pêche maritime sont fixés à : Publié au BO Agri du MAASA le 13 août 2026 APPELLATION D’ORIGINE CONTRÔLEE, UNITÉ RENDEMENT RENDEMENT BUTOIR GÉOGRAPHIQUE PLUS PETITE, (hectolitres par hectare) (hectolitres par hectare) MENTION AOC « Viré-Clessé » 64 70 AOC « Viré-Clessé » suivie du nom d’une unité géographique 62 68 plus petite AOC « Viré-Clessé » complétée de 48 52 la mention « Levrouté » 2°- Entrée en production des jeunes vignes Le bénéfice de l’appellation d’origine contrôlée ne peut être accordé aux vins provenant : - des parcelles de jeunes vignes qu’à partir de la 2ème année suivant celle au cours de laquelle la plantation a été réalisée en place avant le 31 juillet ; - des parcelles de jeunes vignes qu’à partir de la 1ère année suivant celle au cours de laquelle le greffage sur place a été réalisé en place avant le 31 juillet ; - des parcelles de vigne ayant fait l’objet d’un surgreffage, au plus tôt la 1ère année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, et dès que les parcelles ne comportent plus que le cépage admis pour l’appellation. Par dérogation, l’année suivant celle au cours de laquelle le surgreffage a été réalisé avant le 31 juillet, le cépage admis pour l’appellation peut ne représenter que 80 % de l’encépagement de chaque parcelle en cause."
   },
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\n  consommateur\n\n  A l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur :\n\n\n    APPELLATION D’ORIGINE CONTRÔLEE,\n                                                                                DATE\n     UNITÉ GÉOGRAPHIQUE PLUS PETITE\n                                                        A partir du 15 février de l’année qui suit celle de\n   AOC « Viré-Clessé »\n                                                        la récolte\n   AOC « Viré-Clessé » suivie du nom d’une unité        A partir du 15 avril de l’année qui suit celle de la\n   géographique plus petite                             récolte\n   AOC « Viré-Clessé » complétée de la mention          A partir du 15 février de la deuxième année qui\n   « Levrouté »                                         suit celle de la récolte"
+  },
   "regles": {
    "valeurs": {
     "densite_min_pieds_ha": 7000,
@@ -195,9 +198,6 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation",
-  "mise_en_marche": {
-   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\n  consommateur\n\n  A l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur :\n\n\n    APPELLATION D’ORIGINE CONTRÔLEE,\n                                                                                DATE\n     UNITÉ GÉOGRAPHIQUE PLUS PETITE\n                                                        A partir du 15 février de l’année qui suit celle de\n   AOC « Viré-Clessé »\n                                                        la récolte\n   AOC « Viré-Clessé » suivie du nom d’une unité        A partir du 15 avril de l’année qui suit celle de la\n   géographique plus petite                             récolte\n   AOC « Viré-Clessé » complétée de la mention          A partir du 15 février de la deuxième année qui\n   « Levrouté »                                         suit celle de la récolte"
-  }
+  "portee": "appellation"
  }
 }
