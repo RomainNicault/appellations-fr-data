@@ -151,6 +151,9 @@
     "vin_jaune"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "1°- Dispositions générales\nLes vins sont vinifiés conformément aux usages locaux, loyaux et constants.\n\na) - Assemblage des cépages.\nPour chaque lot destiné à la commercialisation, la proportion des cépages enfariné N et gringet B,\nensemble ou séparément, est inférieure ou égale à 10% de l’assemblage final.\n\nPour les exploitations exploitant moins de 3 hectares en AOP « Château-Chalon », cette proportion\nmaximale est relevée à 20%.\n\nb) - Normes analytiques.\nAu stade du conditionnement et de la mise en marché à destination du consommateur, les vins ne peuvent\nprésenter une teneur en sucres fermentescibles (glucose + fructose) supérieure à 3 grammes par litre.\n\nc) - Pratiques œnologiques et traitements physiques.\n- L’utilisation des morceaux de bois est interdite.\n- Les vins (avant élevage sous voile) ne dépassent pas, après enrichissement, le titre alcoométrique\nvolumique total de 14 %.\n\nd) - Capacité de cuverie.\nLa capacité globale de la cuverie est au moins équivalente à 1,2 fois le volume de vin revendiqué sur la\ndéclaration de récolte de l’année précédente, à surface égale.\n\n\n\n                                                    4/11\n\fPublié au BO Agri du MAASA le 27 août 2026\n\ne) - Entretien global du chai et du matériel.\nLe chai (sols et murs) et le matériel de vinification présentent un bon état d’entretien général."
+  }
  }
 }

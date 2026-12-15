@@ -184,6 +184,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur :\n\na) - Date de mise en marché à destination du consommateur.\nLes vins sont mis en marché à destination du consommateur :\n\n\n                COULEUR DES VINS                                                DATE\n\n                                                        Selon les dispositions de l’article D. 645-17 du\n Vins rosés\n                                                        code rural et de la pêche maritime.\n\n                                                        A l’issue de la période d’élevage, à partir du 15\n Vins rouges\n                                                        avril de l’année qui suit celle de la récolte"
+  }
  }
 }

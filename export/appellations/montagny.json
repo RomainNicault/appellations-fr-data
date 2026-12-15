@@ -156,6 +156,9 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nA l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur :\n\n  APPELLATION D’ORIGINE CONTRÔLEE,\n                                                                              DATE\n              MENTION\n\n                                                      A partir du 15 février de l’année qui suit celle de\nAOC « Montagny »\n                                                      la récolte\n\n\n\fVins susceptibles de bénéficier de la mention        A partir du 15 avril de l’année qui suit celle de la\n« premier cru »                                      récolte"
+  }
  }
 }

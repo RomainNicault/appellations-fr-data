@@ -360,6 +360,10 @@
     "primeur"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du consommateur\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur :\n\n       APPELLATION D’ORIGINE CONTRÔLEE\n                                                                                  DATE\n          COULEUR DES VINS, MENTION\n     Vins bénéficiant de la mention « primeur » ou «         Selon les dispositions de l’article D.645-17 du\n     nouveau »                                               code rural et de la pêche maritime\n\n                                                             Selon les dispositions de l’article D.645-17 du\n     Vins blancs, rouges et rosés\n                                                             code rural et de la pêche maritime",
+   "primeur": true
+  }
  }
 }

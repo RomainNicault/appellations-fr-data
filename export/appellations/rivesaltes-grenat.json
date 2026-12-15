@@ -260,6 +260,9 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Rivesaltes », non restreints à la dénomination « Rivesaltes Grenat »."
+  "avertissement": "Champs du cahier de l'appellation mère « Rivesaltes », non restreints à la dénomination « Rivesaltes Grenat ».",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du consommateur\n\nDate de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur :\n\n\n                      MENTIONS                                                      DATES\n\n                                                       Selon les dispositions de l’article D. 645-17 du code rural et\n Vins bénéficiant de la mention « rosé »\n                                                       de la pêche maritime\n\n Vins bénéficiant de la mention « grenat »             A partir du 1er mai de l’année qui suit celle de la récolte\n\n Vins bénéficiant de la mention « ambré » ou A partir du 1er septembre de la deuxième année qui suit celle\n « tuilé »                                     de la récolte\n                                               A partir du 1er septembre de la cinquième année qui suit celle\n Vins bénéficiant de la mention « hors d’âge »\n                                               de la récolte."
+  }
  }
 }

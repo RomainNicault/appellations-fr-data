@@ -37,6 +37,29 @@ def comparer(avant, apres):
     return dict(nouvelles=sorted(apres.keys() - avant.keys()), disparues=sorted(avant.keys() - apres.keys()), modifies=modifies)
 
 
+def importer_marche(dest, source):
+    """Actualise seulement la section consommateur depuis un export des mêmes PDF."""
+    dest, source = Path(dest), Path(source)
+    rapport = comparer(lire_index(dest), lire_index(source))
+    if any(rapport.values()):
+        raise ValueError('Les deux exports ne portent pas sur les mêmes cahiers')
+    for fichier in (dest / 'appellations').glob('*.json'):
+        fiche = json.loads(fichier.read_text(encoding='utf-8'))
+        autre = json.loads((source / 'appellations' / fichier.name).read_text(encoding='utf-8'))
+        champs = fiche.get('champs')
+        if not champs:
+            continue
+        section = (autre.get('champs') or {}).get('mise_en_marche')
+        if section:
+            champs['mise_en_marche'] = section
+        else:
+            champs.pop('mise_en_marche', None)
+        part = fichier.with_suffix('.part')
+        part.write_text(json.dumps(fiche, ensure_ascii=False, indent=1), encoding='utf-8')
+        part.replace(fichier)
+    shutil.copy(Path(__file__).with_name('SCHEMA.md'), dest / 'SCHEMA.md')
+
+
 def regenerer(dest, tolerance=3):
     dest = Path(dest)
     if not (BO_DIR / 'passe1.jsonl').exists():
@@ -141,7 +164,12 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog='cahiers')
     ap.add_argument('commande', choices=['regenerer', 'rafraichir', 'table'])
     ap.add_argument('--dest', default=str(EXPORT))
+    ap.add_argument('--marche-depuis', help='table : importer uniquement la mise en marché d’un export régénéré')
     a = ap.parse_args(argv)
+    if a.marche_depuis:
+        if a.commande != 'table':
+            ap.error('--marche-depuis exige table')
+        importer_marche(a.dest, a.marche_depuis)
     if a.commande == 'table':
         from cahiers_aop import table
         return table.main(['--export', a.dest])

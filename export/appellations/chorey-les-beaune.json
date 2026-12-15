@@ -187,6 +187,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - A l’issue de la période d’élevage, les vins blancs sont mis en marché à destination du\nconsommateur à partir du 30 avril de l’année qui suit celle de la récolte.\n\nb) - A l’issue de la période d’élevage, les vins rouges sont mis en marché à destination du\nconsommateur à partir du 30 juin de l’année qui suit celle de la récolte."
+  }
  }
 }

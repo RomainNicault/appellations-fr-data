@@ -175,6 +175,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur\n- A l’issue de la période d’élevage, les vins tranquilles sont mis en marché à destination du\nconsommateur à partir du 1er février de l’année qui suit celle de la récolte ;\n- Les vins mousseux de qualité et pétillants sont mis en marché à destination du consommateur à\nl’issue d’une période d’élevage de 12 mois au moins à compter de la date de tirage et pas avant\nle 1er janvier de l’année n+2 après l’année de récolte.\n- Lorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est\neffectuée par un opérateur, la période minimale d'élevage est déterminée à compter de la date du\nnouveau tirage en bouteille."
+  }
  }
 }

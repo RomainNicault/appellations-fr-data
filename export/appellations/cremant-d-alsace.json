@@ -354,6 +354,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - Date de mise en marché à destination du consommateur.\nLes vins ne peuvent être mis en marché à destination du consommateur qu'à l'issue d'une période\nd'élevage de 12 mois minimum à compter de la date de tirage.\nLorsqu’une remise en cercle, correspondant à une remise en vrac des lots embouteillés, est\neffectuée par un opérateur, la période minimale d'élevage est déterminée à compter de la date\ndu nouveau tirage en bouteille."
+  }
  }
 }

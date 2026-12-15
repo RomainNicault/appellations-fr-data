@@ -157,6 +157,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5° Dispositions relatives à la mise en marché à destination du consommateur :\n\n    A l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur à partir\n    du 1e avril de l’année qui suit celle de la récolte."
+  }
  }
 }

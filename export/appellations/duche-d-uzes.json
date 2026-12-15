@@ -298,6 +298,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\n     COULEUR DES VINS                                               DATE\n Vins rouges                        A l’issue de la période d’élevage, à partir du 15 février de l’année\n                                    qui suit celle de la récolte\n Vins rosés et blancs               Selon les dispositions de l’article D.645-17 du code rural et de la\n                                    pêche maritime."
+  }
  }
 }

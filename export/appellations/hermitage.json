@@ -217,6 +217,9 @@
     "vin_de_paille"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination des\nconsommateurs\na) - Date de mise en marché à destination du consommateur.\n- Les vins blancs et rouges sont mis en marché à destination du consommateur selon les dispositions\nde l’article D. 645-17 du code rural et de la pêche maritime ;"
+  }
  }
 }
