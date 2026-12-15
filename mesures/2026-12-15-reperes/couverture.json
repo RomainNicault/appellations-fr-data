@@ -1,0 +1,189 @@
+{
+ "lignes": 635,
+ "populations": {
+  "toutes": 635,
+  "affichables": 597,
+  "affichables_propres": 443,
+  "affichables_meres": 154
+ },
+ "couleurs_affichables": {
+  "rouge": 227,
+  "rose": 135,
+  "blanc": 232,
+  "gris": 3
+ },
+ "couverture": {
+  "taille": {
+   "toutes": 391,
+   "affichables": 380,
+   "affichables_propres": 380,
+   "affichables_meres": 0
+  },
+  "taille_couleur_surface": {
+   "toutes": 391,
+   "affichables": 380,
+   "affichables_propres": 380,
+   "affichables_meres": 0
+  },
+  "taille_couleur_volume": {
+   "toutes": 391,
+   "affichables": 380,
+   "affichables_propres": 380,
+   "affichables_meres": 0
+  },
+  "taille_repli_appellation": {
+   "toutes": 383,
+   "affichables": 355,
+   "affichables_propres": 283,
+   "affichables_meres": 72
+  },
+  "pyramide": {
+   "toutes": 590,
+   "affichables": 562,
+   "affichables_propres": 428,
+   "affichables_meres": 134
+  },
+  "pyramide_mention_cru": {
+   "toutes": 60,
+   "affichables": 58,
+   "affichables_propres": 56,
+   "affichables_meres": 2
+  },
+  "contrainte": {
+   "toutes": 453,
+   "affichables": 441,
+   "affichables_propres": 441,
+   "affichables_meres": 0
+  },
+  "contrainte_reference": {
+   "toutes": 441,
+   "affichables": 441,
+   "affichables_propres": 441,
+   "affichables_meres": 0
+  },
+  "rendement_autorise": {
+   "toutes": 356,
+   "affichables": 346,
+   "affichables_propres": 313,
+   "affichables_meres": 33
+  },
+  "rendement_effectif": {
+   "toutes": 273,
+   "affichables": 272,
+   "affichables_propres": 272,
+   "affichables_meres": 0
+  },
+  "anciennete": {
+   "toutes": 632,
+   "affichables": 597,
+   "affichables_propres": 443,
+   "affichables_meres": 154
+  },
+  "anciennete_exacte": {
+   "toutes": 406,
+   "affichables": 380,
+   "affichables_propres": 380,
+   "affichables_meres": 0
+  },
+  "patience": {
+   "toutes": 293,
+   "affichables": 275,
+   "affichables_propres": 275,
+   "affichables_meres": 0
+  },
+  "patience_mois": {
+   "toutes": 70,
+   "affichables": 57,
+   "affichables_propres": 57,
+   "affichables_meres": 0
+  },
+  "patience_echeance": {
+   "toutes": 253,
+   "affichables": 245,
+   "affichables_propres": 245,
+   "affichables_meres": 0
+  },
+  "jumelles": {
+   "toutes": 453,
+   "affichables": 441,
+   "affichables_propres": 441,
+   "affichables_meres": 0
+  }
+ },
+ "par_couleur": {
+  "blanc": {
+   "taille": 142,
+   "pyramide": 217,
+   "contrainte": 177,
+   "rendement_autorise": 128,
+   "rendement_effectif": 88,
+   "anciennete": 232,
+   "patience": 110,
+   "jumelles": 177
+  },
+  "gris": {
+   "taille": 0,
+   "pyramide": 3,
+   "contrainte": 3,
+   "rendement_autorise": 3,
+   "rendement_effectif": 0,
+   "anciennete": 3,
+   "patience": 0,
+   "jumelles": 3
+  },
+  "rose": {
+   "taille": 76,
+   "pyramide": 127,
+   "contrainte": 89,
+   "rendement_autorise": 80,
+   "rendement_effectif": 65,
+   "anciennete": 135,
+   "patience": 48,
+   "jumelles": 89
+  },
+  "rouge": {
+   "taille": 162,
+   "pyramide": 215,
+   "contrainte": 172,
+   "rendement_autorise": 135,
+   "rendement_effectif": 119,
+   "anciennete": 227,
+   "patience": 117,
+   "jumelles": 172
+  }
+ },
+ "distributions": {
+  "rendement_autorise_hl_ha_quartiles": [
+   50.0,
+   55.0,
+   60.0
+  ],
+  "surface_couleur_ha_quartiles": [
+   53.85,
+   178.8,
+   737.22
+  ],
+  "ratio_effectif_autorise_quartiles": [
+   0.63,
+   0.71,
+   0.79
+  ],
+  "annee_creation_quartiles": [
+   1937.0,
+   1968.0,
+   1993.0
+  ],
+  "contrainte_largeur_p10_p90_mediane": 14.4,
+  "rangs_reference": 441,
+  "elevage_min_mois_valeurs": {
+   "11": 2,
+   "9": 18,
+   "8": 7,
+   "18": 3,
+   "15": 2,
+   "12": 18,
+   "2": 2,
+   "6": 5
+  }
+ }
+}
