@@ -17,6 +17,62 @@ CHAPITRE II
 
 
 class RegleTest(unittest.TestCase):
+    def test_mise_en_marche_par_couleur_et_ambiguite(self):
+        debut = 'Les vins sont mis en marché à destination du consommateur à partir du '
+        suivant = ' de l’année qui suit celle de la récolte'
+        cairanne = ('- Les vins blancs sont mis en marché à destination du consommateur selon les dispositions '
+                    'de l’article D. 645-17 du code rural et de la pêche maritime ; - A l’issue de la période '
+                    'd’élevage, les vins rouges sont mis en marché à destination du consommateur à partir du '
+                    '1er mars' + suivant + '.')
+        for nom, texte, couleur, mois in [
+            ('Blaye', debut + '1er avril de la deuxième année qui suit celle de la récolte.', 'rouge', 18),
+            ('Cadillac', debut + '31 mars' + suivant + '.', 'blanc', 6),
+            ('Chablis', 'Les vins sont mis en marché à destination du consommateur selon les dispositions '
+             'de l’article D. 645- 17 du code rural et de la pêche maritime.', 'blanc', 2),
+            ('Cairanne', cairanne, 'blanc', 2), ('Cairanne', cairanne, 'rouge', 5),
+        ]:
+            with self.subTest(nom=nom, couleur=couleur):
+                valeur = champs.mise_en_marche(texte, couleur)
+                self.assertEqual(valeur['regime'], 'general' if mois == 2 else 'cahier')
+                self.assertEqual(valeur['mois_apres_recolte'], mois)
+                self.assertEqual('echeance' in valeur, mois != 2)
+        rouge = 'Les vins rouges sont mis en marché à partir du 31 mars' + suivant + '.'
+        self.assertIsNone(champs.mise_en_marche(rouge, 'blanc'))
+        self.assertIsNone(champs.mise_en_marche(rouge + ' ' + rouge.replace('31 mars', '1er juin'), 'rouge'))
+        self.assertIsNone(champs.mise_en_marche('Élevage jusqu’au 31 mars' + suivant, 'rouge'))
+        cru = rouge.replace('rouges', 'rouges premier cru').replace('31 mars', '1er juin')
+        self.assertIsNone(champs.mise_en_marche(cru, 'rouge'))
+        self.assertEqual(champs.mise_en_marche(cru + ' ' + rouge, 'rouge')['echeance'], '31 mars' + suivant)
+        self.assertIsNone(champs.mise_en_marche(rouge, 'rouge', 'Fréjus'))
+        self.assertEqual(champs.mise_en_marche(rouge.replace('rouges', 'rouges « Fréjus »'), 'rouge',
+                                               'Fréjus')['mois_apres_recolte'], 6)
+
+    def test_marche_mentions_et_circulation(self):
+        texte = ('Les vins sont mis en marché selon l’article D. 64517 ; les vins bénéficiant des '
+                 'dénominations géographiques « Hautes Côtes de Beaune » sont mis en marché à partir '
+                 'du 15 mars de l’année qui suit celle de la récolte.')
+        self.assertEqual(champs.mise_en_marche(texte, 'rouge')['regime'], 'general')
+        self.assertEqual(champs.mise_en_marche(texte, 'rouge', 'Hautes Côtes de Beaune')['mois_apres_recolte'], 5)
+        bandol = 'Les vins rouges sont mis en marché à partir du 1er mai de la 2ème année qui suit celle de la récolte.'
+        self.assertEqual(champs.mise_en_marche(bandol, 'rouge')['mois_apres_recolte'], 19)
+        primeur = bandol.replace('rouges', 'rouges, à l’exception des vins « nouveau »,')
+        self.assertTrue(champs.mise_en_marche(primeur, 'rouge')['primeur'])
+        self.assertIsNone(champs.mise_en_marche('Date de mise en marché à destination du consommateur. '
+                                               'Les vins circulent le 1er mai de l’année qui suit celle de la récolte.', 'rouge'))
+
+    def test_tableau_cabardes(self):
+        texte = """Les vins sont mis en marché à destination du consommateur :
+             COULEUR DES VINS                         DATE
+                                      Selon les dispositions de l’article D. 64517 du
+ Vins rosés
+                                      code rural et de la pêche maritime.
+
+                                      A l’issue de la période d’élevage, à partir du 15
+ Vins rouges
+                                      avril de l’année qui suit celle de la récolte."""
+        self.assertEqual(champs.mise_en_marche(texte, 'rose')['regime'], 'general')
+        self.assertEqual(champs.mise_en_marche(texte, 'rouge')['mois_apres_recolte'], 6)
+
     def test_cremant_de_loire_convention_limitee_aux_varietes_adaptation(self):
         txt = ("1°- Encépagement\nLes vins sont issus des cépages et variétés suivants :\n"
                "- cépages blancs : chardonnay B, chenin B, orbois B ;\n"

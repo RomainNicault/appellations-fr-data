@@ -650,6 +650,108 @@ def mentions(seg):
 PIED_DE_PAGE = re.compile(r'\n[ \t]*\d{1,3}[ \t]*\n(?=[ \t\n]*\f)')
 
 
+_MARCHE = r'mis(?:e|es)?\s+en\s+march[ée]'
+_DESTINATION = _MARCHE + r'\s+à\s+destination\s+du\s+consommateur'
+_PRIMEUR = r'[«“"]\s*(?:primeur|nouveau)\s*[»”"]'
+
+
+_MOIS_MARCHE = 'janvier fevrier mars avril mai juin juillet aout septembre octobre novembre decembre'.split()
+_ANNEES = 'premiere deuxieme troisieme quatrieme cinquieme sixieme septieme huitieme neuvieme dixieme'.split()
+_DATE_MARCHE = re.compile(
+    r"\b(\d{1,2})(?:\s*er?)? (janvier|f[ée]vrier|mars|avril|mai|juin|juillet|ao[uû]t|septembre|octobre|novembre|d[ée]cembre) "
+    r"(?:de (?:l['’] *(?:ann[ée]e)|la (\w+) ann[ée]e) )?(qui suit (?:celle de )?|suivant )?(?:de )?la r[ée]colte\b", re.I)
+
+
+def _date_marche(ligne):
+    dates = list(_DATE_MARCHE.finditer(ligne))
+    general = re.search(r'\bD\.? *645 *[-–]? *17\b', ligne, re.I)
+    if not dates and general:
+        return dict(regime='general', mois_apres_recolte=2)
+    if len(dates) != 1 or general:
+        return None
+    date = dates[0]
+    jour, mois, rang, suite = date.groups()
+    an = int(bool(suite))
+    if rang:
+        ordinal = re.fullmatch(r'([1-9])(?:e|eme|ere)', n(rang))
+        if not suite or not (ordinal or n(rang) in _ANNEES):
+            return None
+        an = int(ordinal[1]) if ordinal else _ANNEES.index(n(rang)) + 1
+    mois = _MOIS_MARCHE.index(n(mois)) + 1
+    delai = 12 * an + mois - 10 + (int(jour) > 15)
+    if delai < 0 or not 1 <= int(jour) <= 31:
+        return None
+    return dict(regime='cahier', echeance=date[0], mois_apres_recolte=delai)
+
+
+def _lignes_marche(texte):
+    # La colonne de gauche peut être centrée entre deux lignes de la date (Cabardès).
+    entete = re.search(r'COULEURS? DES VINS\s+DATE\b', texte, re.I)
+    if entete:
+        for bloc in re.split(r'\n[ \t]*\n', texte[entete.end():].strip()):
+            etiquette = re.findall(r'^\s*Vins? (?:rouges?|blancs?|rosés?)\b', bloc, re.I | re.M)
+            if len(etiquette) == 1:
+                yield plat(etiquette[0] + ' ' + bloc.replace(etiquette[0], '', 1))
+        return
+    # Ne pas aplatir les autres tableaux : leurs en-têtes et leurs dates se mêleraient.
+    if re.search(r'\bDATE\b', texte) or re.search(r'\bentrepositaires?\b', texte, re.I):
+        return
+    for phrase in re.split(r';|(?<!D)\.(?=\s|$)', plat(texte), flags=re.I):
+        if re.search(_MARCHE, phrase, re.I):
+            yield phrase.strip(' -')
+
+
+def regle_marche(texte, couleur, denomination=None, primeur=False):
+    """Date ordinaire et citation. Une règle de couleur prime sur la disposition commune."""
+    propres, communes = [], []
+    for ligne in _lignes_marche(texte):
+        libelle = n(ligne).split('a l exception')[0].split('autres que')[0]
+        if denomination:
+            if ' ' + n(denomination) + ' ' not in ' ' + libelle + ' ':
+                continue
+        elif re.search(r'\b(?:denominations?|appellation d origine|geographiques?)\b', libelle):
+            continue
+        if re.search(r'\b(?:mentions?|superieurs?|crus?|villages|primeur|nouveau)\b', libelle) and 'sans mention' not in libelle:
+            continue
+        couleurs = set(re.findall(r'\b(rouge|blanc|rose|gris)s?\b', libelle))
+        if couleurs and n(couleur) not in couleurs:
+            continue
+        valeur = _date_marche(ligne)
+        if valeur or couleurs:
+            (propres if couleurs else communes).append((valeur, ligne))
+    choix = propres or communes
+    if not choix or any(v != choix[0][0] for v, _ in choix):
+        return None, None
+    valeur, citation = choix[0]
+    if valeur and (primeur or re.search(_PRIMEUR, texte, re.I)):
+        valeur['primeur'] = True
+    return valeur, citation
+
+
+def mise_en_marche(texte, couleur, denomination=None):
+    return regle_marche(texte, couleur, denomination)[0]
+
+
+def section_marche(seg):
+    """Conserve la disposition consommateur, avant la circulation entre entrepositaires et le lien à l’origine."""
+    chapitre = CHAP2.split(seg, 1)[0]
+    avant = re.split(r'lien\s+avec\s+(?:la\s+)?zone\s+g[ée]ographique', chapitre, maxsplit=1, flags=re.I)[0]
+    ancre = re.search(_DESTINATION, avant, re.I)
+    if not ancre:
+        return None
+    titres = list(re.finditer(r'^\s*\d\s*°[^\n]*Dispositions', avant[:ancre.start()], re.I | re.M))
+    debut = titres[-1].start() if titres else max(avant.rfind('\n\n', 0, ancre.start()), 0)
+    fin = re.search(r'^\s*(?:(?:[b-d]\s*\)\s*[-–]?\s*)?(?:Date de circulation|Dispositions relatives à la circulation|Période au cours|Les vins peuvent circuler)|X\s*[.\-–]|\d°)',
+                    avant[ancre.end():], re.I | re.M)
+    brut = avant[debut:ancre.end() + fin.start() if fin else None].strip()
+    if len(brut) > 4000:
+        return None
+    section = dict(brut=brut)
+    if re.search(_PRIMEUR, avant, re.I):
+        section['primeur'] = True
+    return section
+
+
 def extraire(tx_layout, noms, corrections=None, non_appliquees=None):
     """`corrections` : {champ: [(ancien, nouveau), …]} du registre cahiers_aop/data/corrections_extraction.csv pour ce cahier."""
     corrections = corrections or {}
@@ -671,6 +773,9 @@ def extraire(tx_layout, noms, corrections=None, non_appliquees=None):
         out['encepagement'] = dict(valeurs=encepagement(s['encepagement'], tpc), brut=plat(sous(s['encepagement'], 1) or s['encepagement'])[:6000])
     if 'rendements' in s:
         out['rendements'] = dict(valeurs=rendements(s['rendements']), brut=plat(s['rendements'])[:4000])
+    marche = section_marche(seg)
+    if marche:
+        out['mise_en_marche'] = marche
     out['regles'] = regles(seg)
     out['mentions'] = dict(valeurs=mentions(seg))
     return out

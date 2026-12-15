@@ -223,6 +223,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nA l’issue d’une période d’élevage, les vins sont mis en marché à destination du consommateur à l’issue d’une\npériode d’au moins 12 mois à compter de la date de tirage."
+  }
  }
 }

@@ -166,6 +166,9 @@
     "sur_lie"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "3°- Dispositions relatives au conditionnement\n\na) - Afin de préserver leurs caractéristiques essentielles, notamment leur complexité aromatique dont\ncertaines composantes s’expriment après conditionnement, et compte tenu de leur teneur en gaz\ncarbonique endogène, les vins sont mis en marché à destination du consommateur une fois\nconditionnés en bouteilles.\n\nb) - Pour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n- les informations figurant dans le registre des manipulations visé à l’article D. 645-18 du code rural et\nde la pêche maritime ;\n- l’analyse réalisée avant ou après le conditionnement.\nLes résultats d’analyse sont conservés pendant une période de 12 mois à compter de la date du\nconditionnement.\n\nc) - Pour préserver les caractéristiques issues de leur mode de vinification et d’élevage, notamment\nleur fraîcheur, leur complexité aromatique et le léger perlant dû à leur teneur en gaz carbonique\nendogène, afin de limiter les transvasements, les vins susceptibles de bénéficier de la mention « sur\nlie » sont conditionnés en bouteilles dans l’aire géographique ou l’aire de proximité entre le 1er mars\nde l’année qui suit celle de la récolte et le 30 juin de la deuxième année qui suit celle de la récolte."
+  }
  }
 }

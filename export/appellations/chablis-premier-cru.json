@@ -164,6 +164,9 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Chablis », non restreints à la dénomination « Chablis Premier Cru »."
+  "avertissement": "Champs du cahier de l'appellation mère « Chablis », non restreints à la dénomination « Chablis Premier Cru ».",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-\n17 du code rural et de la pêche maritime."
+  }
  }
 }

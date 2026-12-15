@@ -183,6 +183,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5° - Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) Date de mise en marché à destination du consommateur\n\nLes vins rouges peuvent être mis en marché à destination du consommateur à partir du 1 er août de\nl’année qui suit celle de la récolte.\nLes vins blancs et rosés peuvent être mis en marché à destination du consommateur à partir du 1er juin\nde l’année qui suit celle de la récolte.\n\nb) Circulation avec un document d’accompagnement\n\nLes raisins et l’ensemble des produits destinés à l’élaboration d’un vin de l’appellation d’origine\ncontrôlée ne peuvent circuler avec un document d’accompagnement portant le nom de l’appellation\nd’origine contrôlée qu’à partir d’une commune appartenant à l’aire géographique définie au IV du\nprésent cahier des charges et à destination d’une autre commune appartenant à cette même aire en\napplication de l’article 466 du code général des impôts."
+  }
  }
 }

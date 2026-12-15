@@ -140,6 +140,9 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\n consommateur\n\n A l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur :\n\n     APPELLATION D’ORIGINE PROTEGEE\n                                                                                DATE\n\n                                                         A partir du 15 février de l’année qui suit celle de\n   AOP « Pouilly-Vinzelles»\n                                                         la récolte\n   AOP « Pouilly-Vinzelles » susceptibles de             A partir du 15 juillet de l’année qui suit celle de\n   bénéficier de la mention « premier cru »              la récolte"
+  }
  }
 }

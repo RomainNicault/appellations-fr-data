@@ -239,6 +239,10 @@
     "primeur"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "3°- Dispositions relatives au conditionnement\nPour tout lot conditionné, l’opérateur tient à disposition de l’organisme de contrôle agréé :\n- les informations figurant dans le registre des manipulations visé à l’article D. 645-18 du code rural et\nde la pêche maritime;\n- une analyse réalisée avant ou après le conditionnement et, dans ce dernier cas, dans un délai\nmaximum de 15 jours suite au conditionnement.\nLes bulletins d’analyse sont conservés pendant une période de 6 mois à compter de la date du\nconditionnement.\n\n4°- Disposition relative au stockage\nL’opérateur justifie d’un lieu adapté pour le stockage des produits conditionnés.\n\n5°- Disposition relative à la mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 645-\n17 du code rural et de la pêche maritime.",
+   "primeur": true
+  }
  }
 }

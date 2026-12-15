@@ -166,7 +166,7 @@ COLONNES_AIRE = ('aire_diametre_km', 'aire_departements', 'aire_communes_inao', 
 COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'delegation_inao', 'produits_siqo', 'cahier_statut',
             'cahier_date_acte', 'cahier_pdf_url', 'couleur_au_cahier', 'cahier_portee', 'cahier_mere_nom', 'cepages', 'cepages_roles', 'rendement_hl_ha', 'rendement_butoir_hl_ha',
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
-            'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
+            'irrigation', 'enrichissement', 'elevage_min_mois', 'mise_en_marche', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
             'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes',
             'diversite_score', 'diversite_p10', 'diversite_p90', 'diversite_rang', 'diversite_rang_p10', 'diversite_rang_p90', 'diversite_confiance', *reperes.COLONNES)
 
@@ -305,14 +305,20 @@ CHAMPS_MERE_OMIS = ('cepages', 'cepages_roles', 'types', 'n_communes', 'densite_
                     'vendange_manuelle', 'enrichissement', 'elevage_min_mois', 'regles')
 
 
-def blocs_de_la_denomination(champs, nom, mere):
-    """Lignes du tableau d'encépagement propres à la dénomination (`denomination`, posé par la lecture en colonnes) :
-    « Côtes de Provence Ste-Victoire » ↔ « Cru Sainte-Victoire ». [] si aucune ligne ne la nomme."""
+def nom_propre(nom, mere):
     from cahiers_aop.champs import n
     propre = n(nom)
     for alias in re.split(r'\s+ou\s+', mere or ''):
         if alias and propre.startswith(n(alias) + ' '):
             propre = propre[len(n(alias)) + 1:]
+    return propre
+
+
+def blocs_de_la_denomination(champs, nom, mere):
+    """Lignes du tableau d'encépagement propres à la dénomination (`denomination`, posé par la lecture en colonnes) :
+    « Côtes de Provence Ste-Victoire » ↔ « Cru Sainte-Victoire ». [] si aucune ligne ne la nomme."""
+    from cahiers_aop.champs import n
+    propre = nom_propre(nom, mere)
     blocs = graphies_unifiees(((champs or {}).get('encepagement') or {}).get('valeurs') or [])
     return [b for b in blocs if b.get('denomination') and (n(b['denomination']) == propre or n(b['denomination']).endswith(' ' + propre))]
 
@@ -421,6 +427,16 @@ def construire_lignes(export=EXPORT):
                        'couleur_source': [s for s, ok in (('cahier', c in couleurs_cahier), ('siqo', c in app_siqo.get('couleurs', {})),
                                                           ('douanes', bool(volumes.get(c)))) if ok],
                        'rendement': 'couleur' if rend['rendement'] is not None else 'absent_ou_ambigu'}
+            marche = None
+            section = (champs or {}).get('mise_en_marche')
+            if section and c in couleurs_cahier and fiche.get('statut') == 'trouve':
+                from cahiers_aop.champs import regle_marche
+                denomination = None
+                if champs.get('portee') == 'appellation_mere':
+                    denomination = nom_propre(appellation['nom'], cahier.get('recherche'))
+                marche, citation = regle_marche(section['brut'], c, denomination, section.get('primeur'))
+                if marche:
+                    qualite['mise_en_marche'] = dict(methode='regle', citation=citation)
             dm = mesures_douanes(id_siqo, c, siqo_codes, produits) if slug in titulaires else None
             camp = (rf or {}).get(f'campagnes_{c}') or (rf or {}).get('campagnes') or ''
             lignes.append({
@@ -440,6 +456,7 @@ def construire_lignes(export=EXPORT):
                 'degre_naturel_max_pct': (rg.get('degre_naturel_min_pct') or {}).get('max'),
                 'vendange_manuelle': int(rg['vendange_manuelle']) if 'vendange_manuelle' in rg else None,
                 'irrigation': rg.get('irrigation'), 'enrichissement': rg.get('enrichissement'), 'elevage_min_mois': rg.get('elevage_min_mois'),
+                'mise_en_marche': json.dumps(marche, ensure_ascii=False) if marche else None,
                 'regles': json.dumps(rg, ensure_ascii=False) if rg else None,
                 'types': json.dumps(types_couleur(champs, c), ensure_ascii=False) if champs and champs.get('couleurs_types') else None,
                 'mentions': json.dumps(((champs or {}).get('mentions') or {}).get('valeurs') or [], ensure_ascii=False) if champs else None,

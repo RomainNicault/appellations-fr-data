@@ -62,6 +62,8 @@ def lignes(table, export=EXPORT, collecte=''):
         sortie += [ligne(c, 'bo_agri', r['cahier_pdf_url'], 'regle', 'moyenne', extrait_section(fiche, c)) for c in CAHIER]
         sortie += [ligne(c, 'bo_agri', r['cahier_pdf_url'], 'modele' if c in origine else 'regle', 'basse' if c in origine else 'moyenne',
                          extrait_regle(fiche, c)) for c in REGLES]
+        sortie += [ligne('mise_en_marche', 'bo_agri', r['cahier_pdf_url'], 'regle', 'moyenne',
+                         qualite.get('mise_en_marche', {}).get('citation', ''))]
         sortie += [ligne('date_creation', 'decrets_reconnaissance', '', 'officiel', 'basse' if r['date_creation_approximative'] == '1' else 'haute',
                          r['date_creation_source'])]
         sortie += [ligne(c, 'douane_production', URL['douane_production'], 'officiel', 'haute', 'campagnes ' + (r['douanes_campagnes'] or r['campagnes'] or ''))

@@ -260,6 +260,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives au stockage\nL’opérateur justifie d’un lieu adapté pour le stockage des produits conditionnés.\n\n5 - Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\na) - Les vins rosés sont mis en marché à destination du consommateur selon les dispositions de\nl’article D. 645-17 du code rural et de la pêche maritime;\nb) - Les vins blancs sont mis en marché à destination du consommateur à l’issue de la période\nd’élevage prévue au IX.-2° points a et b.\nc) – Les vins rouges sont mis en marché à destination du consommateur à l’issue de la période\nd’élevage prévue au IX.-2° points a et b."
+  }
  }
 }

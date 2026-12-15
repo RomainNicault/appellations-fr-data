@@ -163,6 +163,9 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la mise en marché à destination du consommateur\n\nLes vins sont mis en marché à destination du consommateur :\n\n  APPELLATION D’ORIGINE CONTROLEE,\n                                                           DATE\n  MENTIONS\n\n                                                           A l’issue de la période d’élevage, à partir du 1er\n  « Coteaux du Layon »\n                                                           février de l’année qui suit celle de la récolte\n\n  « Coteaux du Layon » suivie du nom de la                 A l’issue de la période d’élevage, à partir du 1er mars\n  commune de provenance des raisins                        de l’année qui suit celle de la récolte\n\n  « Coteaux du Layon » suivie de la mention\n                                                           A l’issue de la période d’élevage, à partir du 1er\n  « premier cru » complétée de la dénomination\n                                                           septembre de l’année qui suit celle de la récolte\n  géographique complémentaire « Chaume »\n\n  Vins bénéficiant de la mention « sélection de grains     A l’issue de la période d’élevage, à partir du 15 juin\n  nobles »                                                 de la 2ème année qui suit celle de la récolte"
+  }
  }
 }

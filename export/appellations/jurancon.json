@@ -227,6 +227,9 @@
     "vendanges_tardives"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur :\n\nDate de mise en marché à destination du consommateur.\n\na)- Les vins sont mis en marché à destination du consommateur selon les dispositions de l’article D.\n645-17 du code rural et de la pêche maritime.\n\nb)- Les vins bénéficiant de la mention « vendanges tardives » sont mis en marché à destination du\nconsommateur à partir du 15 juin de la deuxième année qui suit celle de la récolte."
+  }
  }
 }

@@ -170,6 +170,9 @@
   "mentions": {
    "valeurs": []
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "5° - Dispositions relatives à la mise à disposition physique à destination du consommateur :\n\nA l’issue de la période d’élevage, les vins ne peuvent être mis en marché à destination du consommateur\nqu’à partir du 1er juillet de l’année suivant celle de la récolte."
+  }
  }
 }

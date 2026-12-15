@@ -275,6 +275,10 @@
    ]
   },
   "portee": "appellation_mere",
-  "avertissement": "Champs du cahier de l'appellation mère « Mâcon », non restreints à la dénomination « Mâcon-Villages »."
+  "avertissement": "Champs du cahier de l'appellation mère « Mâcon », non restreints à la dénomination « Mâcon-Villages ».",
+  "mise_en_marche": {
+   "brut": "5°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur :\n\fPublié au BO Agri du MAASA le 20 août 2026\n\n\n\n\na) - Date de mise en marché à destination du consommateur\nLes vins sont mis en marché à destination du consommateur selon les dispositions de l’article D. 64517 du\ncode rural et de la pêche maritime.",
+   "primeur": true
+  }
  }
 }

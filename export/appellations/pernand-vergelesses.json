@@ -212,6 +212,9 @@
     "premier_cru"
    ]
   },
-  "portee": "appellation"
+  "portee": "appellation",
+  "mise_en_marche": {
+   "brut": "4°- Dispositions relatives à la circulation des produits et à la mise en marché à destination du\nconsommateur\n\na) - A l’issue de la période d’élevage, les vins sont mis en marché à destination du consommateur à partir\ndu 31 mars de l’année qui suit celle de la récolte ;\n\nb) - A l’issue de la période d’élevage, les vins bénéficiant de la mention « premier cru », sont mis en\nmarché à destination du consommateur à partir du 30 juin de l’année qui suit celle de la récolte."
+  }
  }
 }
