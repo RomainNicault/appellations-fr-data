@@ -1,5 +1,5 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "politique": "Ajouter une colonne : version mineure. Retirer, renommer ou changer le type d'une colonne : version majeure, annoncée une version mineure à l'avance dans la colonne `deprecie`.",
  "cle": [
   "appellation_id",
@@ -60,7 +60,17 @@
   "diversite_rang": "entier",
   "diversite_rang_p10": "entier",
   "diversite_rang_p90": "entier",
-  "diversite_confiance": "texte"
+  "diversite_confiance": "texte",
+  "taille_centile": "entier",
+  "taille_bande": "texte",
+  "pyramide_niveau": "texte",
+  "contrainte_bande": "texte",
+  "rendement_ecart_pct": "entier",
+  "rendement_bande": "texte",
+  "rendement_recolte_pct": "entier",
+  "anciennete_annee": "entier",
+  "anciennete_bande": "texte",
+  "soeurs": "json"
  },
  "deprecie": []
 }

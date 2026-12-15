@@ -14,6 +14,7 @@ from pathlib import Path
 
 from cahiers_aop import DATA, EXPORT
 from cahiers_aop.aires import norm as norm_aire
+from cahiers_aop import reperes
 
 COULEURS = ('rouge', 'rose', 'blanc', 'gris', 'effervescent')
 INCONNUE = 'non_renseignee'
@@ -167,7 +168,7 @@ COLONNES = ('appellation_id', 'couleur', 'slug', 'nom', 'regions', 'signe', 'del
             'rendements', 'n_communes', 'densite_min_pieds_ha', 'degre_naturel_min_pct', 'degre_naturel_max_pct', 'vendange_manuelle',
             'irrigation', 'enrichissement', 'elevage_min_mois', 'regles', 'mentions', 'types', 'date_creation', 'date_creation_approximative',
             'date_creation_source', 'surface_moy_ha', 'volume_moy_hl', 'campagnes', 'qualite', *COLONNES_AIRE, *COLONNES_DOUANES, 'contrainte_score', 'contrainte_composantes',
-            'diversite_score', 'diversite_p10', 'diversite_p90', 'diversite_rang', 'diversite_rang_p10', 'diversite_rang_p90', 'diversite_confiance')
+            'diversite_score', 'diversite_p10', 'diversite_p90', 'diversite_rang', 'diversite_rang_p10', 'diversite_rang_p90', 'diversite_confiance', *reperes.COLONNES)
 
 
 def dates_creation(faits):
@@ -457,7 +458,9 @@ def construire_lignes(export=EXPORT):
     for slug, champ in inutiles:
         print('correction inutile (valeur déjà identique) :', slug, champ)
     from cahiers_aop import indice
-    return indice.ajouter(lignes)
+    indice.ajouter(lignes)
+    complements = {c['appellation_id']: c for c in lire_json('faits_dates_complement.json')}
+    return reperes.ajouter(lignes, complements)
 
 
 def ecrire(lignes, export=EXPORT):

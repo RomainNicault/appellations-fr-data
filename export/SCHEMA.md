@@ -74,6 +74,17 @@ Une ligne par appellation × couleur (`rouge`, `rose`, `blanc`, `gris`, `efferve
 | `contrainte_score`, `contrainte_composantes` | Indice de contrainte (100 - diversité) et note de chaque dimension (D1, D2, D3) | couleur |
 | `diversite_score`, `diversite_p10`, `diversite_p90`, `diversite_rang`, `diversite_rang_p10`, `diversite_rang_p90`, `diversite_confiance` | Diversité réglementaire potentielle, intervalles de score et de rang, population (`reference` ou `basse`) ; voir ci-dessous | couleur |
 
+### Repères appellation × couleur
+
+Calculés uniquement pour les lignes affichables (cahier trouvé, couleur présente). Les rangs de taille et les médianes de rendement sont calculés par couleur rouge, rosé ou blanc, jamais gris ou effervescent. Le centile est la proportion de valeurs strictement inférieures ; les bandes utilisent le centile entier arrondi. Les valeurs manquantes restent vides.
+
+- `taille_centile`, `taille_bande` : rang de surface, bandes `tres_petite`, `petite`, `moyenne`, `grande`, `tres_grande` aux seuils 20, 40, 60, 80.
+- `pyramide_niveau` : `denomination` pour un cahier mère, sinon `cru` si le nom de l'appellation porte « premier cru » ou « grand cru » ou si l'aire compte 1 à 3 communes (une simple mention de cru au cahier, comme en Champagne ou à Chablis, ne suffit pas), `locale` de 4 à 40, `sous_regionale` de 41 à 150, `regionale` au-delà. Approximation fondée sur le nom et l'aire de l'appellation.
+- `contrainte_bande` : tercile du rang de diversité dans la population de référence, 1 étant le plus libre ; `incertaine` lorsque l'intervalle de rang couvre trois terciles.
+- `rendement_ecart_pct`, `rendement_bande` : écart à la médiane de couleur, `strict` à -10 % ou moins, `genereux` à +10 % ou plus, sinon `median`. `rendement_recolte_pct` : rapport effectif/autorisé.
+- `anciennete_annee`, `anciennete_bande` : date exacte ou complément officiel de confiance haute et non hérité d'un parent ; bandes `premieres_aoc` avant 1940, `avant_1970`, `1970_1995`, `apres_1995`.
+- `soeurs` : liste JSON d'au plus trois slugs de même couleur dans la population de référence, hors même appellation. Distance : moitié Jaccard sur cépages principaux ou tous les cépages, moitié racine de la moyenne des carrés des écarts des centiles D1, D2, D3, log surface et rendement. Trois dimensions numériques communes au moins ; seuil provisoire 0,35. Égalités triées par slug. Ce rapprochement descriptif ne mesure pas la qualité.
+
 ### Second lecteur
 
 `cahiers_aop/data/lectures.json` porte, par appellation, les valeurs lues par un modèle de langage dans le chapitre Ier du cahier (degré naturel et acquis minimum, sucres fermentescibles maximum, élevage minimum), chacune avec sa citation. Une valeur n'est gardée que si sa citation figure mot pour mot dans le texte du cahier et contient le nombre lu. La lecture n'est reprise que si l'empreinte `sha256` du PDF lu est celle du cahier exporté. Elle complète une règle absente, sans jamais remplacer une valeur extraite par règles. Justesse relue sur un échantillon aléatoire de 25 valeurs : 25 conformes à leur citation, dont 3 lues dans un tableau dont la mise en page laisse un doute.

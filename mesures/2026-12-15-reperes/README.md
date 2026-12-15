@@ -22,11 +22,11 @@ Les rangs se calculent par couleur (rouge, rosé, blanc) sur les lignes qui port
 | Générosité du rendement, effectif / autorisé | couleur | 272 / 597 (45,6 %) | 272 | 0 |
 | Ancienneté (`date_creation`) | appellation | 597 / 597, dont 380 exactes (63,7 %) | 443 (380 exactes) | 154 (toutes approximatives) |
 | Patience imposée (`elevage_min_mois` ou `regles.elevage_echeance`) | appellation | 275 / 597 (46,1 %) : 57 durées, 245 échéances | 275 | 0 |
-| Appellations jumelles (cépages, région, contrainte) | couleur | 441 / 597 (73,9 %) | 441 | 0 |
+| Appellations sœurs (cépages, région, contrainte) | couleur | 441 / 597 (73,9 %) | 441 | 0 |
 
 Constats :
 
-- **Dénominations** : aucune n'a de mesure Douanes ni d'indice. Les Douanes rattachent la mesure au nom du produit SIQO ; l'indice exclut les cahiers de la mère. Les repères taille, contrainte, rendement effectif et jumelles y restent masqués.
+- **Dénominations** : aucune n'a de mesure Douanes ni d'indice. Les Douanes rattachent la mesure au nom du produit SIQO ; l'indice exclut les cahiers de la mère. Les repères taille, contrainte, rendement effectif et sœurs y restent masqués.
 - **Rendement autorisé** : 180 des 251 lignes sans `rendement_hl_ha` portent pourtant des valeurs dans `rendements`. La colonne reste vide quand plusieurs libellés de la même couleur divergent (appellation et premier cru, Beaujolais et Villages). Gain possible par extraction, sans nouvelle source.
 - **Champagne** : ni surface, ni volume, ni rendement. Le produit Douanes est effervescent ; il n'est pas réparti en blanc et rosé.
 - **Dates approximatives** : 217 lignes. Sources : autre 67, Wikipédia 61, Légifrance 43, INAO 41, eAmbrosia 5.
@@ -47,7 +47,7 @@ Principes communs : bandes qualitatives, jamais de score à la décimale ; un re
 ### 2. Place dans la pyramide
 
 - Formule : niveau dérivé de l'aire INAO, de la portée et des mentions.
-  - **cru** : mention `grand_cru` ou `premier_cru` au cahier de l'appellation, ou 1 à 3 communes ;
+  - **cru** : nom de l'appellation portant « premier cru » ou « grand cru », ou 1 à 3 communes (une mention de cru au cahier ne suffit pas) ;
   - **locale** : 4 à 40 communes ;
   - **sous-régionale** : 41 à 150 communes ;
   - **régionale** : plus de 150 communes.
@@ -80,7 +80,7 @@ Principes communs : bandes qualitatives, jamais de score à la décimale ; un re
 - Formule : `elevage_min_mois` (« au moins 12 mois d'élevage ») ou `regles.elevage_echeance` (« pas avant le 15 janvier qui suit la récolte »).
 - Pas de rang : la donnée manque sur plus de la moitié des lignes. Affichage là où la donnée existe, sans phrase négative ailleurs.
 
-### 7. Appellations jumelles
+### 7. Appellations sœurs
 
 - Formule : même couleur, population `reference`. Distance = 0,5 × (1 - Jaccard des cépages principaux, sinon de tous) + 0,5 × distance euclidienne normalisée sur D1, D2, D3, log de la surface et rendement autorisé (composante absente ignorée). Trois plus proches, hors dénominations de la même mère.
 - Affichage : au moins trois voisins sous un seuil de distance fixé sur témoins (E2).
@@ -98,4 +98,4 @@ Un repère part en v1 si sa couverture dépasse 60 % des lignes affichables. Sin
 | Rendement | non (58,0 % / 45,6 %) | lecture des `rendements` multi-libellés |
 | Ancienneté | oui (63,7 % exactes) | dates des dénominations (Légifrance) |
 | Patience | là où la donnée existe | élevage et mise en marché (document unique eAmbrosia) |
-| Jumelles | oui (73,9 %) | - |
+| Sœurs | oui (73,9 %) | - |
