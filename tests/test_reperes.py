@@ -42,6 +42,14 @@ class ReperesTest(unittest.TestCase):
         self.assertIsNone(a[0]['anciennete_annee'])
         self.assertEqual(a[-1]['contrainte_bande'], 'encadree')
 
+    def test_recolte_par_couleur(self):
+        lignes = [ligne('a', 10, 1), ligne('b', 20, 2), ligne('c', 30, 3)]
+        for l, effectif in zip(lignes, (30, 40, 50)):
+            l['rendement_effectif_hl_ha'] = effectif
+        reperes.ajouter(lignes, {})
+        self.assertEqual([(l['recolte_ecart_pct'], l['recolte_bande']) for l in lignes],
+                         [(-25, 'basse'), (0, 'mediane'), (25, 'haute')])
+
     def test_patience(self):
         self.assertIsNone(reperes.patience({}))
         self.assertEqual(reperes.patience({'mise_en_marche': '{"regime": "general", "mois_apres_recolte": 2}'}), 2)
