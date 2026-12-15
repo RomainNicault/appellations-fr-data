@@ -123,7 +123,7 @@ def ajouter(lignes, complements):
                 l['rendement_bande'] = 'strict' if ecart <= -10 + 1e-9 else 'genereux' if ecart >= 10 - 1e-9 else 'median'
             if rendement and effectif is not None:
                 l['rendement_recolte_pct'] = round(100 * effectif / rendement)
-            # Intensité de production : récolte moyenne réelle (Douanes) comparée à la médiane nationale de la couleur.
+            # Récolte moyenne réelle (Douanes) comparée à la médiane nationale de la couleur.
             if effectif is not None and med_effectif:
                 ecart = 100 * (effectif / med_effectif - 1)
                 l['recolte_ecart_pct'] = round(ecart)
